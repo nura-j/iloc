@@ -1,0 +1,6050 @@
+{
+  "contract": {
+    "target": "gpt2",
+    "model": "gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "dtype": "float32",
+    "batch_size": 2,
+    "num_threads": 2,
+    "max_examples": 16,
+    "prompt_files": {
+      "beneficiary": {
+        "path": "analysis/gpt2/splits_variants/beneficiary_v3_s2.csv",
+        "sha256": "88096eb2e36d30052c44558f53163fbc73094013462929bab29221b09ffed0cc"
+      },
+      "goal": {
+        "path": "analysis/gpt2/splits_variants/goal_v3_s2.csv",
+        "sha256": "e2b17d0a2c931f458bf730b6fcd5cec2af00bad29f32f51c144939b19e269ccb"
+      },
+      "greaterthan": {
+        "path": "analysis/gpt2/splits_variants/greaterthan_v3_s2.csv",
+        "sha256": "57847175fa66532b7cf18a27bf4985aa33581b1b961ab0dbeb17eb521bb7043a"
+      },
+      "instrument": {
+        "path": "analysis/gpt2/splits_variants/instrument_v3_s2.csv",
+        "sha256": "6cddca811da13e7384c55af43535a0ce21bcffc3241542379dc6d758b1a7066f"
+      },
+      "location": {
+        "path": "analysis/gpt2/splits_variants/location_v3_s2.csv",
+        "sha256": "ee461cfd560c2a066fa462b8470d741a8ba6a94db3bb08eeaabc3f6d51375d79"
+      },
+      "path": {
+        "path": "analysis/gpt2/splits_variants/path_v3_s0.csv",
+        "sha256": "9fb1fc8e8acdd720bd845ba775dd593c09afda7d285ec70086b918e234046889"
+      },
+      "source": {
+        "path": "analysis/gpt2/splits_variants/source_v3_s2.csv",
+        "sha256": "dd30e6023aa888ab917c156e3d49ad4d540277f5b75efd217fb9119814d936f7"
+      },
+      "sva": {
+        "path": "analysis/gpt2/splits_variants/sva_v3_s2.csv",
+        "sha256": "882a39a82bb2932f4d8e17f3b4a40878eb6661ea11e8bec3c49d4b4baaa7b701"
+      },
+      "time": {
+        "path": "analysis/gpt2/splits_variants/time_v3_s0.csv",
+        "sha256": "f279d541cd34b594a4c00d740e9cd4266a0ffaf2bf0ef4946bf0f7745603fa17"
+      },
+      "topic": {
+        "path": "analysis/gpt2/splits_variants/topic_v3_s2.csv",
+        "sha256": "24ba844c6aace542f290b8c08a226b5648877108cad33556342c18754f3702d2"
+      }
+    },
+    "candidates": {
+      "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": "77cd004bbfbbcd11b704c35e2f2b3a0b6e4af2481da040c18d5d174ed9f7703c",
+      "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": "a2ba303302a4facd995f05e67afc38f15d240186d9e1c9bca7b40a675b312842",
+      "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": "b183a94f286e2e2a96bee014d744ba748feab836ad7ea889f608811d655fedf7",
+      "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": "ebedec4298640106c36c2bb6fef5ff0106876686b65781e3d352a7def3718818",
+      "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": "67d10dfd5b356aa79bb2b0b55a05c489290cb7b867bfd41bee980ac460b5778b",
+      "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": "27c622a323ae8c21f4a29f5e072c8e9601682a9e96197239ebed053ddcf50d20",
+      "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": "f9b290de56782fd84e4e5aedd828dc9adfe5ad2ba013a811d158ac2500f64e1b",
+      "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": "07d1c3897c1cd84598b0ed7c7be24d7ae7db9623f4d6004ccb2328412a1207c5",
+      "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": "06d31c22f1c91cd0b56aed10a8857390c38bf765a66e09439903e0f3448cbc01",
+      "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": "1fec990e0af73ba85f37532758ed9ca14966913d60052792b573e48a1b821adb",
+      "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": "d521f638183d9ef6299133cedc266bc7514e3c8a9dbd029fe56e0f3d0babaecd"
+    },
+    "code": {
+      "eap/graph.py": "cbe99b68e7236de289504b144de3e207f62f9927dac59a8a0a84124eebcb8042",
+      "eap/evaluate.py": "e149213d45c613995277fc3510330f7d113aa92eff02c3605cb78ff14516cd5f",
+      "eap/utils.py": "863dbdbd121f76c55984426a2a1f4c94745e3682caf61defd216cc1739d6d72c",
+      "eap/cnp.py": "f5bcb5903061768647807047b9fad0e63cd09c6e8bd7affc5152e6e28b89af85",
+      "intervention/live.py": "da3969c7a704173308efc3c6f775fa23a39f9b6d34d43863442fc43b5407670f"
+    },
+    "missing_prompt_tasks": [],
+    "packages": {
+      "torch": "2.7.1",
+      "transformer-lens": "2.16.1",
+      "transformers": "4.52.4"
+    }
+  },
+  "fingerprint": "de8ff6349803a533ec4f0b9bb5b8f6095cb2368d52f7566728946a73d7742eb8",
+  "queries": {
+    "beneficiary": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "beneficiary_00477",
+          "clean": "The teacher we saw saved the shelf for the",
+          "corrupted": "The teacher we saw saved the shelf to the",
+          "labels": [
+            17872,
+            18739
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "beneficiary_01297",
+          "clean": "The painter we saw prepared the package for the",
+          "corrupted": "The painter we saw prepared the package to the",
+          "labels": [
+            8319,
+            4860
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "beneficiary_01812",
+          "clean": "The writer we saw packed the plan for the",
+          "corrupted": "The writer we saw packed the plan to the",
+          "labels": [
+            21493,
+            4860
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "beneficiary_01702",
+          "clean": "The artist we saw saved the shelf for the",
+          "corrupted": "The artist we saw saved the shelf to the",
+          "labels": [
+            1545,
+            6253
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "beneficiary_01002",
+          "clean": "The writer we saw cooked the lamp for the",
+          "corrupted": "The writer we saw cooked the lamp to the",
+          "labels": [
+            21493,
+            18739
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "beneficiary_01473",
+          "clean": "The doctor we saw packed the cake for the",
+          "corrupted": "The doctor we saw packed the cake to the",
+          "labels": [
+            1545,
+            18739
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "beneficiary_00773",
+          "clean": "The artist we saw saved the chair for the",
+          "corrupted": "The artist we saw saved the chair to the",
+          "labels": [
+            17872,
+            8383
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "beneficiary_01237",
+          "clean": "The teacher we saw cooked the frame for the",
+          "corrupted": "The teacher we saw cooked the frame to the",
+          "labels": [
+            8319,
+            8383
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "beneficiary_00778",
+          "clean": "The clerk we saw cooked the letter for the",
+          "corrupted": "The clerk we saw cooked the letter to the",
+          "labels": [
+            1200,
+            6253
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "beneficiary_01141",
+          "clean": "The busy we saw cooked the door for the",
+          "corrupted": "The busy we saw cooked the door to the",
+          "labels": [
+            1200,
+            6253
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "beneficiary_00442",
+          "clean": "The doctor we saw saved the box for the",
+          "corrupted": "The doctor we saw saved the box to the",
+          "labels": [
+            17872,
+            4860
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "beneficiary_00800",
+          "clean": "The baker we saw packed the plan for the",
+          "corrupted": "The baker we saw packed the plan to the",
+          "labels": [
+            1200,
+            4639
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "beneficiary_00008",
+          "clean": "The writer we saw prepared the box for the",
+          "corrupted": "The writer we saw prepared the box to the",
+          "labels": [
+            1545,
+            4639
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "beneficiary_00659",
+          "clean": "The guard we saw prepared the file for the",
+          "corrupted": "The guard we saw prepared the file to the",
+          "labels": [
+            1074,
+            6253
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "beneficiary_00465",
+          "clean": "The chef we saw cooked the package for the",
+          "corrupted": "The chef we saw cooked the package to the",
+          "labels": [
+            8319,
+            4639
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "beneficiary_00798",
+          "clean": "The busy we saw cooked the list for the",
+          "corrupted": "The busy we saw cooked the list to the",
+          "labels": [
+            5212,
+            8383
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.8789348602294922,
+          2.956949234008789,
+          0.4270973205566406,
+          0.9529285430908203,
+          0.03630352020263672,
+          1.8574414253234863,
+          1.0869789123535156,
+          2.2185959815979004,
+          0.26241111755371094,
+          -0.3333587646484375,
+          1.1219334602355957,
+          1.9470653533935547,
+          0.8681907653808594,
+          1.8030991554260254,
+          1.9871492385864258,
+          1.0664482116699219
+        ],
+        "mean": 1.1961355209350586
+      },
+      "empty": {
+        "values": [
+          0.1503915786743164,
+          -0.09956741333007812,
+          -0.41165924072265625,
+          -0.08744239807128906,
+          -0.7299404144287109,
+          -0.07085418701171875,
+          0.8895978927612305,
+          -2.181995391845703,
+          -1.1273798942565918,
+          -1.1593189239501953,
+          -1.362236499786377,
+          -1.6591434478759766,
+          -0.8088035583496094,
+          0.0669565200805664,
+          0.3562631607055664,
+          -1.9537544250488281
+        ],
+        "mean": -0.6368054151535034
+      },
+      "baseline_seconds": 2.3311492656357586,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            0.32755088806152344,
+            2.6983771324157715,
+            0.9030895233154297,
+            0.3424701690673828,
+            -0.2488574981689453,
+            0.5918521881103516,
+            1.3197383880615234,
+            1.5665016174316406,
+            0.6818299293518066,
+            -0.9152288436889648,
+            0.4991741180419922,
+            1.6539239883422852,
+            0.6138334274291992,
+            1.936981201171875,
+            2.422060012817383,
+            0.017098426818847656
+          ],
+          "mean": 0.9006496667861938,
+          "delta": 1.5374550819396973,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0077009676024318,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            0.5693049430847168,
+            2.149609088897705,
+            0.5074081420898438,
+            0.8386917114257812,
+            -0.8028602600097656,
+            0.7672824859619141,
+            1.240304946899414,
+            -0.04209613800048828,
+            0.17527437210083008,
+            -0.5915470123291016,
+            -0.0027666091918945312,
+            1.009242057800293,
+            0.1319103240966797,
+            2.54789400100708,
+            2.1630325317382812,
+            -0.5679874420166016
+          ],
+          "mean": 0.630793571472168,
+          "delta": 1.2675989866256714,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.2618065788410604,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            0.3017749786376953,
+            -0.1381978988647461,
+            -0.2984323501586914,
+            -0.11531734466552734,
+            -0.8492021560668945,
+            -0.16089725494384766,
+            1.038588523864746,
+            -2.1897640228271484,
+            -1.1065268516540527,
+            -1.1738080978393555,
+            -1.0444421768188477,
+            -1.7079486846923828,
+            -0.8757519721984863,
+            0.04485797882080078,
+            0.32898712158203125,
+            -2.007248878479004
+          ],
+          "mean": -0.6220830678939819,
+          "delta": 0.014722347259521484,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3453909140080214,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -0.17902278900146484,
+            2.701554775238037,
+            0.7036476135253906,
+            0.20801448822021484,
+            -0.6398544311523438,
+            0.7469024658203125,
+            1.413858413696289,
+            0.4771919250488281,
+            0.4584774971008301,
+            -0.7584934234619141,
+            -0.6107702255249023,
+            1.3038253784179688,
+            -0.36939191818237305,
+            1.4186758995056152,
+            1.5643854141235352,
+            0.2365283966064453
+          ],
+          "mean": 0.5422205924987793,
+          "delta": 1.1790260076522827,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0075003607198596,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            0.02275562286376953,
+            -0.2503242492675781,
+            -0.41499805450439453,
+            -0.20086288452148438,
+            -0.7234706878662109,
+            0.08504962921142578,
+            0.8245162963867188,
+            -2.1462020874023438,
+            -1.0337743759155273,
+            -1.2057971954345703,
+            -1.450573444366455,
+            -1.7734184265136719,
+            -0.6927199363708496,
+            0.034331321716308594,
+            0.3011598587036133,
+            -2.0566205978393555
+          ],
+          "mean": -0.6675593256950378,
+          "delta": -0.030753910541534424,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.426062704063952,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            0.7435379028320312,
+            2.288332462310791,
+            0.5236949920654297,
+            -0.7787418365478516,
+            -0.5959434509277344,
+            -0.4938831329345703,
+            1.490490436553955,
+            0.06826591491699219,
+            -0.24454116821289062,
+            -1.1481819152832031,
+            -0.07927513122558594,
+            1.1098690032958984,
+            -0.43069934844970703,
+            1.8271799087524414,
+            1.431959629058838,
+            -1.494140625
+          ],
+          "mean": 0.2636202275753021,
+          "delta": 0.9004256427288055,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0082254689186811,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.48740291595458984,
+            1.989147663116455,
+            0.16759109497070312,
+            -0.38267993927001953,
+            -0.6039190292358398,
+            0.09860992431640625,
+            1.9878501892089844,
+            0.6279993057250977,
+            -0.26169490814208984,
+            -1.0368118286132812,
+            -0.5512771606445312,
+            -0.1286020278930664,
+            -0.5310144424438477,
+            0.9282283782958984,
+            1.6399497985839844,
+            0.07493972778320312
+          ],
+          "mean": 0.2816074788570404,
+          "delta": 0.9184128940105438,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.4117628880776465,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            0.26367950439453125,
+            1.3872451782226562,
+            0.0819091796875,
+            -0.5016202926635742,
+            -0.8430137634277344,
+            0.5026702880859375,
+            1.4787349700927734,
+            0.3021697998046875,
+            0.055960655212402344,
+            -0.9961166381835938,
+            -0.5060815811157227,
+            0.8495302200317383,
+            -0.29683685302734375,
+            1.1198182106018066,
+            1.4984216690063477,
+            0.5239162445068359
+          ],
+          "mean": 0.307524174451828,
+          "delta": 0.9443295896053314,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0067006251774728,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.16435718536376953,
+            1.834770679473877,
+            0.3898591995239258,
+            -0.19156455993652344,
+            -0.3907642364501953,
+            0.28341197967529297,
+            1.1565284729003906,
+            -0.38947486877441406,
+            -0.27105140686035156,
+            -1.1762676239013672,
+            -1.342677116394043,
+            0.3870983123779297,
+            0.3835315704345703,
+            1.1799983978271484,
+            1.3278093338012695,
+            -1.1785717010498047
+          ],
+          "mean": 0.11489245295524597,
+          "delta": 0.7516978681087494,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.398750017862767,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.13441038131713867,
+            1.2957448959350586,
+            -0.30507755279541016,
+            -0.23215484619140625,
+            -0.42267417907714844,
+            0.5541086196899414,
+            1.5792970657348633,
+            -0.45557308197021484,
+            -0.057211875915527344,
+            -0.9735593795776367,
+            -1.137420654296875,
+            0.32114410400390625,
+            -0.15576410293579102,
+            1.5647850036621094,
+            1.6706581115722656,
+            -0.38190650939941406
+          ],
+          "mean": 0.17062407732009888,
+          "delta": 0.8074294924736023,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0040713711641729,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.6423778533935547,
+            2.093092918395996,
+            0.014804840087890625,
+            0.055397987365722656,
+            -0.6208181381225586,
+            0.35759639739990234,
+            1.469874382019043,
+            0.4194498062133789,
+            0.08319759368896484,
+            -0.8761777877807617,
+            0.1357879638671875,
+            0.4680166244506836,
+            -0.16778326034545898,
+            1.3904719352722168,
+            1.8778572082519531,
+            0.1663827896118164
+          ],
+          "mean": 0.4693455696105957,
+          "delta": 1.1061509847640991,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.36136518092826,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "goal": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "goal_01943",
+          "clean": "The writer we saw sent the bread to the",
+          "corrupted": "The writer we saw sent the bread about the",
+          "labels": [
+            4706,
+            1730
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "goal_01226",
+          "clean": "The baker we saw handed the list to the",
+          "corrupted": "The baker we saw handed the list in the",
+          "labels": [
+            3710,
+            12699
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "goal_01857",
+          "clean": "The teacher we saw gave the crate to the",
+          "corrupted": "The teacher we saw gave the crate in the",
+          "labels": [
+            4860,
+            2119
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "goal_00503",
+          "clean": "The manager we saw sent the table to the",
+          "corrupted": "The manager we saw sent the table about the",
+          "labels": [
+            18739,
+            1099
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "goal_00532",
+          "clean": "The doctor we saw passed the cup for the",
+          "corrupted": "The doctor we saw passed the cup in the",
+          "labels": [
+            6253,
+            2119
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "goal_01836",
+          "clean": "The writer we saw gave the box to the",
+          "corrupted": "The writer we saw gave the box about the",
+          "labels": [
+            15849,
+            1099
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "goal_00717",
+          "clean": "The builder we saw handed the letter to the",
+          "corrupted": "The builder we saw handed the letter about the",
+          "labels": [
+            6253,
+            3896
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "goal_01379",
+          "clean": "The farmer we saw handed the bread to the",
+          "corrupted": "The farmer we saw handed the bread in the",
+          "labels": [
+            4860,
+            9592
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "goal_00507",
+          "clean": "The mover we saw gave the cup for the",
+          "corrupted": "The mover we saw gave the cup in the",
+          "labels": [
+            8383,
+            11376
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "goal_01532",
+          "clean": "The farmer we saw sent the chair to the",
+          "corrupted": "The farmer we saw sent the chair about the",
+          "labels": [
+            6253,
+            1410
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "goal_00868",
+          "clean": "The chef we saw passed the door for the",
+          "corrupted": "The chef we saw passed the door in the",
+          "labels": [
+            3710,
+            6899
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "goal_01268",
+          "clean": "The farmer we saw offered the cup to the",
+          "corrupted": "The farmer we saw offered the cup in the",
+          "labels": [
+            4706,
+            8860
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "goal_00261",
+          "clean": "The nurse we saw offered the list to the",
+          "corrupted": "The nurse we saw offered the list about the",
+          "labels": [
+            21120,
+            2071
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "goal_00727",
+          "clean": "The chef we saw sent the wall to the",
+          "corrupted": "The chef we saw sent the wall about the",
+          "labels": [
+            4701,
+            4876
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "goal_01085",
+          "clean": "The painter we saw offered the rule to the",
+          "corrupted": "The painter we saw offered the rule for the",
+          "labels": [
+            4706,
+            17872
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "goal_00595",
+          "clean": "The chef we saw gave the cup for the",
+          "corrupted": "The chef we saw gave the cup about the",
+          "labels": [
+            4706,
+            2526
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          4.161957740783691,
+          4.613605499267578,
+          1.2525663375854492,
+          1.0753412246704102,
+          2.01023006439209,
+          1.6842689514160156,
+          2.972903251647949,
+          0.3898324966430664,
+          0.13956451416015625,
+          4.5923261642456055,
+          0.6338663101196289,
+          1.8683490753173828,
+          4.386077404022217,
+          0.3054361343383789,
+          -0.3318796157836914,
+          1.6120796203613281
+        ],
+        "mean": 1.9604078233242035
+      },
+      "empty": {
+        "values": [
+          -1.9790754318237305,
+          -1.1925830841064453,
+          -4.514126777648926,
+          -1.857651710510254,
+          -0.8448359966278076,
+          -1.9957237243652344,
+          -1.4026689529418945,
+          -5.2213239669799805,
+          -3.568519115447998,
+          -1.2059946060180664,
+          -2.9459495544433594,
+          -1.3610262870788574,
+          -3.5525856018066406,
+          -0.7351818084716797,
+          -1.0863122940063477,
+          -2.333745002746582
+        ],
+        "mean": -2.2373314946889877
+      },
+      "baseline_seconds": 1.684959061909467,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            3.514608383178711,
+            4.41487979888916,
+            0.5809698104858398,
+            0.8403806686401367,
+            3.6169111728668213,
+            0.34423828125,
+            3.5782241821289062,
+            0.5911874771118164,
+            0.050472259521484375,
+            3.5323572158813477,
+            2.0588345527648926,
+            2.500762462615967,
+            2.1859092712402344,
+            -0.4416980743408203,
+            -0.6481027603149414,
+            -0.013932228088378906
+          ],
+          "mean": 1.6691251546144485,
+          "delta": 3.9064566493034363,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0258749551139772,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            3.6482839584350586,
+            3.346752166748047,
+            0.19260406494140625,
+            0.1634502410888672,
+            2.624582290649414,
+            -0.20012569427490234,
+            2.9425582885742188,
+            -0.0584564208984375,
+            -0.3782358169555664,
+            3.829648017883301,
+            0.090576171875,
+            2.1997547149658203,
+            1.3404970169067383,
+            -0.1528167724609375,
+            -0.5695772171020508,
+            -0.19240188598632812
+          ],
+          "mean": 1.176693320274353,
+          "delta": 3.4140248149633408,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.400349859148264,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -1.7827744483947754,
+            -1.4276809692382812,
+            -4.720847129821777,
+            -1.711038589477539,
+            -0.8320591449737549,
+            -2.0851879119873047,
+            -1.5039749145507812,
+            -5.194733619689941,
+            -3.628242015838623,
+            -1.1167669296264648,
+            -2.740389347076416,
+            -1.4349241256713867,
+            -3.3661718368530273,
+            -0.5841999053955078,
+            -0.9900579452514648,
+            -2.2439804077148438
+          ],
+          "mean": -2.210189327597618,
+          "delta": 0.02714216709136963,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.002298432867974,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            2.5737533569335938,
+            3.215555191040039,
+            0.600825309753418,
+            0.11124610900878906,
+            3.873769760131836,
+            -0.06563377380371094,
+            1.8891220092773438,
+            -0.5797567367553711,
+            0.6589555740356445,
+            2.138476848602295,
+            0.6997475624084473,
+            2.404025077819824,
+            0.3639373779296875,
+            -0.09702873229980469,
+            -0.6775150299072266,
+            -0.24176788330078125
+          ],
+          "mean": 1.0542320013046265,
+          "delta": 3.291563495993614,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.4442589860409498,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.8168635368347168,
+            -1.322239875793457,
+            -4.546673774719238,
+            -1.8046550750732422,
+            -0.9452383518218994,
+            -1.9868049621582031,
+            -1.462489128112793,
+            -5.310625076293945,
+            -3.7219152450561523,
+            -1.1572036743164062,
+            -2.849947929382324,
+            -1.5247468948364258,
+            -3.714116096496582,
+            -0.6254653930664062,
+            -1.129709243774414,
+            -2.3212013244628906
+          ],
+          "mean": -2.2649934738874435,
+          "delta": -0.02766197919845581,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.2808186779730022,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            3.0421323776245117,
+            3.609243869781494,
+            -0.5806732177734375,
+            0.35440921783447266,
+            2.2908546924591064,
+            0.37778663635253906,
+            2.311202049255371,
+            -0.25778865814208984,
+            -1.237635612487793,
+            2.413318634033203,
+            -0.5727481842041016,
+            1.7144060134887695,
+            1.2449588775634766,
+            -0.14746761322021484,
+            -1.1336860656738281,
+            -0.1974010467529297
+          ],
+          "mean": 0.8269319981336594,
+          "delta": 3.064263492822647,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.5111935678869486,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            1.5423688888549805,
+            3.545318603515625,
+            0.7619543075561523,
+            -0.1637744903564453,
+            2.8579375743865967,
+            -0.11391830444335938,
+            0.8033723831176758,
+            -0.9356489181518555,
+            -0.4636259078979492,
+            1.1965079307556152,
+            1.0568079948425293,
+            2.3928117752075195,
+            1.4281158447265625,
+            -0.9843416213989258,
+            -1.2079839706420898,
+            -1.6185131072998047
+          ],
+          "mean": 0.6310868114233017,
+          "delta": 2.8684183061122894,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.201296057086438,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            2.705183506011963,
+            2.3287644386291504,
+            -1.350555419921875,
+            0.3458080291748047,
+            1.4792726039886475,
+            -0.21041202545166016,
+            2.3297500610351562,
+            -0.8333921432495117,
+            -0.24762916564941406,
+            3.063596248626709,
+            -0.22298526763916016,
+            0.6667995452880859,
+            0.3686943054199219,
+            -0.41166114807128906,
+            -0.9408416748046875,
+            -1.281254768371582
+          ],
+          "mean": 0.4868210703134537,
+          "delta": 2.7241525650024414,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3955104788765311,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            1.3349504470825195,
+            2.1838579177856445,
+            -1.3901634216308594,
+            -0.6729574203491211,
+            1.6848337650299072,
+            -0.7981719970703125,
+            0.2982044219970703,
+            -1.0306425094604492,
+            -0.26801490783691406,
+            2.0274767875671387,
+            -0.6859130859375,
+            1.1297988891601562,
+            -1.2519912719726562,
+            -0.16977405548095703,
+            -1.0042448043823242,
+            -1.8818168640136719
+          ],
+          "mean": -0.03091050684452057,
+          "delta": 2.206420987844467,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3155238321051002,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            0.4018125534057617,
+            1.5900802612304688,
+            -2.321650266647339,
+            -0.671635627746582,
+            0.36641693115234375,
+            -1.6781272888183594,
+            0.11301040649414062,
+            -1.6206321716308594,
+            -1.6729512214660645,
+            1.2199792861938477,
+            -1.3454742431640625,
+            -0.27002716064453125,
+            -1.9302000999450684,
+            -1.7640438079833984,
+            -0.8680744171142578,
+            -1.2305946350097656
+          ],
+          "mean": -0.7301319688558578,
+          "delta": 1.5071995258331299,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.5865253396332264,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.1441516876220703,
+            3.609072685241699,
+            0.16074848175048828,
+            0.2912616729736328,
+            1.7028491497039795,
+            -0.3184185028076172,
+            1.8031463623046875,
+            -0.8991289138793945,
+            0.2574129104614258,
+            1.7287359237670898,
+            -0.33355140686035156,
+            1.9819421768188477,
+            0.7499332427978516,
+            -0.24030017852783203,
+            -0.8992586135864258,
+            -1.2321338653564453
+          ],
+          "mean": 0.5941539257764816,
+          "delta": 2.8314854204654694,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.2940283240750432,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "greaterthan": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "gt_0668",
+          "clean": "Historical records date the renovation from the year 1183 to the year 11",
+          "corrupted": "Historical records date the renovation from the year 1101 to the year 11",
+          "labels": [
+            5999,
+            1120
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "gt_0408",
+          "clean": "Historical records date the occupation from the year 1527 to the year 15",
+          "corrupted": "Historical records date the occupation from the year 1501 to the year 15",
+          "labels": [
+            1983,
+            1238
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "gt_0488",
+          "clean": "Historical records date the drought from the year 1362 to the year 13",
+          "corrupted": "Historical records date the drought from the year 1301 to the year 13",
+          "labels": [
+            5237,
+            1120
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "gt_0316",
+          "clean": "Historical records date the treaty from the year 1488 to the year 14",
+          "corrupted": "Historical records date the treaty from the year 1401 to the year 14",
+          "labels": [
+            3459,
+            1120
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "gt_0197",
+          "clean": "Historical records date the expedition from the year 1287 to the year 12",
+          "corrupted": "Historical records date the expedition from the year 1201 to the year 12",
+          "labels": [
+            5774,
+            1314
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "gt_0041",
+          "clean": "Historical records date the pilgrimage from the year 1795 to the year 17",
+          "corrupted": "Historical records date the pilgrimage from the year 1701 to the year 17",
+          "labels": [
+            3865,
+            1507
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "gt_0915",
+          "clean": "Historical records date the famine from the year 1792 to the year 17",
+          "corrupted": "Historical records date the famine from the year 1701 to the year 17",
+          "labels": [
+            5892,
+            1120
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "gt_0924",
+          "clean": "Historical records date the war from the year 1326 to the year 13",
+          "corrupted": "Historical records date the war from the year 1301 to the year 13",
+          "labels": [
+            2075,
+            1238
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "gt_0764",
+          "clean": "Historical records date the rebellion from the year 1327 to the year 13",
+          "corrupted": "Historical records date the rebellion from the year 1301 to the year 13",
+          "labels": [
+            1983,
+            1314
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "gt_0447",
+          "clean": "Historical records date the expedition from the year 1188 to the year 11",
+          "corrupted": "Historical records date the expedition from the year 1101 to the year 11",
+          "labels": [
+            3459,
+            1120
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "gt_0164",
+          "clean": "Historical records date the war from the year 1534 to the year 15",
+          "corrupted": "Historical records date the war from the year 1501 to the year 15",
+          "labels": [
+            2682,
+            1238
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "gt_0128",
+          "clean": "Historical records date the marriage from the year 1692 to the year 16",
+          "corrupted": "Historical records date the marriage from the year 1601 to the year 16",
+          "labels": [
+            5892,
+            2931
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "gt_0816",
+          "clean": "Historical records date the renovation from the year 1379 to the year 13",
+          "corrupted": "Historical records date the renovation from the year 1301 to the year 13",
+          "labels": [
+            3720,
+            1238
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "gt_0752",
+          "clean": "Historical records date the rebellion from the year 1390 to the year 13",
+          "corrupted": "Historical records date the rebellion from the year 1301 to the year 13",
+          "labels": [
+            3829,
+            1314
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "gt_0121",
+          "clean": "Historical records date the pilgrimage from the year 1646 to the year 16",
+          "corrupted": "Historical records date the pilgrimage from the year 1601 to the year 16",
+          "labels": [
+            3510,
+            2931
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "gt_0776",
+          "clean": "Historical records date the occupation from the year 1227 to the year 12",
+          "corrupted": "Historical records date the occupation from the year 1201 to the year 12",
+          "labels": [
+            1983,
+            1314
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          3.185993194580078,
+          0.3760719299316406,
+          1.5977020263671875,
+          4.112392425537109,
+          6.1004180908203125,
+          5.002252578735352,
+          4.803142547607422,
+          1.1466445922851562,
+          1.7727546691894531,
+          3.3025894165039062,
+          0.6544609069824219,
+          4.927730560302734,
+          3.6908187866210938,
+          6.266349792480469,
+          1.9720458984375,
+          0.5174407958984375
+        ],
+        "mean": 3.089300513267517
+      },
+      "empty": {
+        "values": [
+          -1.9151151180267334,
+          -1.664111852645874,
+          -1.1838760375976562,
+          -0.936443567276001,
+          -1.9070854187011719,
+          -1.8535041809082031,
+          -1.1702537536621094,
+          -1.280353307723999,
+          -1.1668283939361572,
+          -1.9940643310546875,
+          -1.633514404296875,
+          -1.5608882904052734,
+          -2.4405364990234375,
+          -1.593606948852539,
+          -1.7378594875335693,
+          -1.5770072937011719
+        ],
+        "mean": -1.6009405553340912
+      },
+      "baseline_seconds": 1.3721749037504196,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -1.7324943542480469,
+            -1.605663537979126,
+            -0.972278356552124,
+            -0.80600905418396,
+            -1.7346265316009521,
+            -1.5252668857574463,
+            -0.9259355068206787,
+            -1.1109199523925781,
+            -1.0632438659667969,
+            -1.8201329708099365,
+            -1.4281806945800781,
+            -1.4022674560546875,
+            -2.1205711364746094,
+            -1.1813814640045166,
+            -1.6167850494384766,
+            -1.5225639343261719
+          ],
+          "mean": -1.4105200469493866,
+          "delta": 0.1904205083847046,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.4076771480031312,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.8500478267669678,
+            -1.6215779781341553,
+            -1.198211669921875,
+            -0.9610729217529297,
+            -1.8648221492767334,
+            -1.8050422668457031,
+            -1.1660115718841553,
+            -1.273254156112671,
+            -1.1451184749603271,
+            -1.9617328643798828,
+            -1.5708580017089844,
+            -1.5645716190338135,
+            -2.3667335510253906,
+            -1.5045623779296875,
+            -1.7906301021575928,
+            -1.5171699523925781
+          ],
+          "mean": -1.5725885927677155,
+          "delta": 0.028351962566375732,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.9985555796884,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            2.300109624862671,
+            -0.01636505126953125,
+            1.1587066650390625,
+            4.806770324707031,
+            4.339046478271484,
+            4.727685928344727,
+            4.837202072143555,
+            1.615722894668579,
+            1.4669685363769531,
+            2.812377691268921,
+            0.7633819580078125,
+            5.182079315185547,
+            3.4337923526763916,
+            5.349599838256836,
+            1.6902713775634766,
+            -0.033779144287109375
+          ],
+          "mean": 2.7770981788635254,
+          "delta": 4.378038734197617,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3660763129591942,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.9435155391693115,
+            -1.7149429321289062,
+            -1.0894968509674072,
+            -0.7491838932037354,
+            -1.7947235107421875,
+            -1.6818828582763672,
+            -1.1022570133209229,
+            -1.2193677425384521,
+            -1.1230583190917969,
+            -1.8394393920898438,
+            -1.5461349487304688,
+            -1.4972212314605713,
+            -2.4332923889160156,
+            -1.3082220554351807,
+            -1.7455081939697266,
+            -1.622771978378296
+          ],
+          "mean": -1.5256886780261993,
+          "delta": 0.07525187730789185,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3052538116462529,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -2.683460235595703,
+            -1.8386917114257812,
+            -1.907520055770874,
+            -1.264709234237671,
+            -2.235645294189453,
+            -2.194387435913086,
+            -1.4881880283355713,
+            -1.757007360458374,
+            -1.542419195175171,
+            -2.3753662109375,
+            -2.1176414489746094,
+            -2.135793924331665,
+            -3.0445024967193604,
+            -2.160423517227173,
+            -2.637392044067383,
+            -1.783966302871704
+          ],
+          "mean": -2.0729446560144424,
+          "delta": -0.47200410068035126,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0036379876546562,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -2.008014678955078,
+            -1.6071662902832031,
+            -1.2609941959381104,
+            -1.062551736831665,
+            -1.9919853210449219,
+            -1.8365552425384521,
+            -1.2844698429107666,
+            -1.2768135070800781,
+            -1.1353607177734375,
+            -2.0686397552490234,
+            -1.5332300662994385,
+            -1.6100711822509766,
+            -2.4690208435058594,
+            -1.6731107234954834,
+            -1.7046222686767578,
+            -1.5425302982330322
+          ],
+          "mean": -1.6290710419416428,
+          "delta": -0.028130486607551575,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.388050532899797,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -2.0584373474121094,
+            -1.5237579345703125,
+            -1.2908782958984375,
+            -1.1211986541748047,
+            -1.8691596984863281,
+            -1.9624273777008057,
+            -1.1495342254638672,
+            -1.2527506351470947,
+            -1.0514984130859375,
+            -2.1236133575439453,
+            -1.4840202331542969,
+            -1.5058536529541016,
+            -2.428734064102173,
+            -1.6526429653167725,
+            -1.696847915649414,
+            -1.4012641906738281
+          ],
+          "mean": -1.5982886850833893,
+          "delta": 0.0026518702507019043,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.00616714078933,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -1.8319547176361084,
+            -1.635009765625,
+            -1.116943597793579,
+            -0.9083881378173828,
+            -1.8788106441497803,
+            -1.848844289779663,
+            -1.170989990234375,
+            -1.2297630310058594,
+            -1.1538124084472656,
+            -1.8893413543701172,
+            -1.564556360244751,
+            -1.6112897396087646,
+            -2.3618316650390625,
+            -1.5061438083648682,
+            -1.7409017086029053,
+            -1.5621416568756104
+          ],
+          "mean": -1.5631701797246933,
+          "delta": 0.03777037560939789,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.4030292690731585,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -1.9800608158111572,
+            -1.6954305171966553,
+            -1.3474655151367188,
+            -1.0055084228515625,
+            -1.9328076839447021,
+            -1.9932727813720703,
+            -1.2378292083740234,
+            -1.2822113037109375,
+            -1.2073822021484375,
+            -2.047262191772461,
+            -1.6955296993255615,
+            -1.6088905334472656,
+            -2.474303960800171,
+            -1.605194091796875,
+            -1.7769947052001953,
+            -1.6677360534667969
+          ],
+          "mean": -1.6598674803972244,
+          "delta": -0.05892692506313324,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0033542360179126,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -2.3772621154785156,
+            -1.7295875549316406,
+            -1.35772705078125,
+            -1.2388746738433838,
+            -1.9419670104980469,
+            -1.912109375,
+            -1.0983695983886719,
+            -1.5370101928710938,
+            -1.2669563293457031,
+            -2.317049026489258,
+            -1.8145599365234375,
+            -1.4888362884521484,
+            -2.6001360416412354,
+            -1.5022180080413818,
+            -2.075084686279297,
+            -1.6356430053710938
+          ],
+          "mean": -1.7433369308710098,
+          "delta": -0.14239637553691864,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3778972160071135,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -2.0150644779205322,
+            -1.6410062313079834,
+            -1.2497100830078125,
+            -1.0230216979980469,
+            -2.0516817569732666,
+            -1.955517053604126,
+            -1.3480875492095947,
+            -1.2692527770996094,
+            -1.2137525081634521,
+            -2.0596580505371094,
+            -1.588379144668579,
+            -1.5768640041351318,
+            -2.4183084964752197,
+            -1.537386178970337,
+            -1.7389485836029053,
+            -1.5591356754302979
+          ],
+          "mean": -1.6403608918190002,
+          "delta": -0.03942033648490906,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0008979509584606,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "instrument": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "instrument_01284",
+          "clean": "The artist we saw marked the wall with a",
+          "corrupted": "The artist we saw marked the wall in the",
+          "labels": [
+            16007,
+            9592
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "instrument_01643",
+          "clean": "The driver we saw cut the cup using a",
+          "corrupted": "The driver we saw cut the cup in the",
+          "labels": [
+            3112,
+            1524
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "instrument_01060",
+          "clean": "The worker we saw drilled the shelf with the",
+          "corrupted": "The worker we saw drilled the shelf in the",
+          "labels": [
+            3112,
+            3952
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "instrument_01039",
+          "clean": "The farmer we saw drilled the bread using a",
+          "corrupted": "The farmer we saw drilled the bread in the",
+          "labels": [
+            9845,
+            1524
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "instrument_01283",
+          "clean": "The mover we saw carved the chair using a",
+          "corrupted": "The mover we saw carved the chair in the",
+          "labels": [
+            22740,
+            12699
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "instrument_01969",
+          "clean": "The manager we saw cut the chair using a",
+          "corrupted": "The manager we saw cut the chair in the",
+          "labels": [
+            15554,
+            15591
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "instrument_00802",
+          "clean": "The baker we saw opened the door using a",
+          "corrupted": "The baker we saw opened the door in the",
+          "labels": [
+            16007,
+            3952
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "instrument_00975",
+          "clean": "The guard we saw drew the parts with the",
+          "corrupted": "The guard we saw drew the parts in the",
+          "labels": [
+            14093,
+            9592
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "instrument_00342",
+          "clean": "The doctor we saw shaped the lamp with a",
+          "corrupted": "The doctor we saw shaped the lamp in the",
+          "labels": [
+            3112,
+            1524
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "instrument_01070",
+          "clean": "The writer we saw drilled the tools with a",
+          "corrupted": "The writer we saw drilled the tools in the",
+          "labels": [
+            22740,
+            2607
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "instrument_00091",
+          "clean": "The nurse we saw marked the wall using a",
+          "corrupted": "The nurse we saw marked the wall in the",
+          "labels": [
+            15554,
+            15591
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "instrument_01574",
+          "clean": "The driver we saw carved the parts with the",
+          "corrupted": "The driver we saw carved the parts in the",
+          "labels": [
+            23272,
+            15591
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "instrument_01143",
+          "clean": "The clerk we saw wrote the table with a",
+          "corrupted": "The clerk we saw wrote the table in the",
+          "labels": [
+            2497,
+            6899
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "instrument_00554",
+          "clean": "The farmer we saw marked the bread using a",
+          "corrupted": "The farmer we saw marked the bread in the",
+          "labels": [
+            14093,
+            2119
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "instrument_01243",
+          "clean": "The worker we saw carved the wall using a",
+          "corrupted": "The worker we saw carved the wall in the",
+          "labels": [
+            33677,
+            1524
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "instrument_00629",
+          "clean": "The guard we saw drilled the chair with a",
+          "corrupted": "The guard we saw drilled the chair in the",
+          "labels": [
+            9845,
+            15591
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.2963752746582031,
+          1.9309587478637695,
+          1.8975419998168945,
+          3.4956674575805664,
+          1.3522567749023438,
+          5.183525562286377,
+          2.682546615600586,
+          3.474091053009033,
+          0.2262725830078125,
+          5.256869316101074,
+          4.911819934844971,
+          3.490952491760254,
+          2.325063705444336,
+          4.746369361877441,
+          3.58889102935791,
+          7.111446857452393
+        ],
+        "mean": 3.248165547847748
+      },
+      "empty": {
+        "values": [
+          -4.099372863769531,
+          -0.37512969970703125,
+          -3.0461983680725098,
+          -0.7342419624328613,
+          -4.930505752563477,
+          -4.311399459838867,
+          -5.715353965759277,
+          -1.1858854293823242,
+          -1.932988166809082,
+          -4.305089473724365,
+          -5.826535224914551,
+          -5.326904296875,
+          -5.518694877624512,
+          -3.3920717239379883,
+          -3.0479960441589355,
+          -2.6642704010009766
+        ],
+        "mean": -3.5257898569107056
+      },
+      "baseline_seconds": 1.701915652025491,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.5330934524536133,
+            0.9727869033813477,
+            0.03845977783203125,
+            3.682088851928711,
+            -0.4869251251220703,
+            2.4088525772094727,
+            -0.5667829513549805,
+            1.3176498413085938,
+            0.8673701286315918,
+            2.931859016418457,
+            0.5536117553710938,
+            0.8579874038696289,
+            0.7421274185180664,
+            1.7559103965759277,
+            2.5298118591308594,
+            6.65630578994751
+          ],
+          "mean": 1.4830012619495392,
+          "delta": 5.008791118860245,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0050068576820195,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -0.8439207077026367,
+            1.4312143325805664,
+            0.7229776382446289,
+            3.9293951988220215,
+            -0.5246238708496094,
+            1.5253105163574219,
+            -0.7017173767089844,
+            1.9600257873535156,
+            0.8476486206054688,
+            2.4489574432373047,
+            -0.6904525756835938,
+            0.8919539451599121,
+            2.0834531784057617,
+            3.495314121246338,
+            1.6018352508544922,
+            6.235769271850586
+          ],
+          "mean": 1.5258212983608246,
+          "delta": 5.05161115527153,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3699667281471193,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -2.8120431900024414,
+            -0.6456890106201172,
+            -2.8216028213500977,
+            0.7531023025512695,
+            -4.965322971343994,
+            -3.0559606552124023,
+            -4.21360969543457,
+            -0.9671268463134766,
+            -1.9823379516601562,
+            -2.7212791442871094,
+            -4.6755499839782715,
+            -5.170405864715576,
+            -3.725876808166504,
+            -3.0378756523132324,
+            -1.2579574584960938,
+            0.3174400329589844
+          ],
+          "mean": -2.561380982398987,
+          "delta": 0.9644088745117188,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.320234518032521,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.0798110961914062,
+            -0.2592506408691406,
+            0.4374504089355469,
+            2.1445884704589844,
+            -1.0360169410705566,
+            2.0990428924560547,
+            -1.6021547317504883,
+            1.5798263549804688,
+            1.194016456604004,
+            3.184065818786621,
+            -0.5310630798339844,
+            0.07155036926269531,
+            1.998347282409668,
+            1.1578073501586914,
+            2.2874531745910645,
+            6.170733451843262
+          ],
+          "mean": 1.1135365962982178,
+          "delta": 4.639326453208923,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0052886391058564,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -4.401422500610352,
+            -0.49905967712402344,
+            -2.8544702529907227,
+            -1.0686826705932617,
+            -4.475655555725098,
+            -3.4904098510742188,
+            -5.94090461730957,
+            -1.1527800559997559,
+            -2.290010452270508,
+            -3.8876595497131348,
+            -5.763100624084473,
+            -5.225667953491211,
+            -5.290223121643066,
+            -2.729010581970215,
+            -3.022921562194824,
+            -2.3311843872070312
+          ],
+          "mean": -3.4014477133750916,
+          "delta": 0.12434214353561401,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.378999875858426,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.6272764205932617,
+            -0.22892284393310547,
+            -0.1315450668334961,
+            2.8493285179138184,
+            -1.6293931007385254,
+            1.5410041809082031,
+            -2.2838058471679688,
+            1.4587640762329102,
+            -0.24755382537841797,
+            3.799197196960449,
+            -1.5475358963012695,
+            -0.8205595016479492,
+            1.231551170349121,
+            0.4678001403808594,
+            0.8961238861083984,
+            6.605544090270996
+          ],
+          "mean": 0.7082950472831726,
+          "delta": 4.234084904193878,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0021989191882312,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -1.3012657165527344,
+            0.46466732025146484,
+            0.6612968444824219,
+            2.0156707763671875,
+            -1.3823347091674805,
+            0.7416362762451172,
+            -0.5003194808959961,
+            1.6915626525878906,
+            0.8862743377685547,
+            2.7125444412231445,
+            -0.2502279281616211,
+            0.8425283432006836,
+            0.910186767578125,
+            2.0463056564331055,
+            2.0902299880981445,
+            5.322214126586914
+          ],
+          "mean": 1.0594356060028076,
+          "delta": 4.585225462913513,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.358940643724054,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -1.6885499954223633,
+            -0.6047120094299316,
+            -0.39109182357788086,
+            2.991575241088867,
+            -1.5539956092834473,
+            0.989253044128418,
+            -2.334150791168213,
+            1.453460693359375,
+            -0.6769733428955078,
+            1.7784624099731445,
+            -2.5944700241088867,
+            -1.4617061614990234,
+            -0.5702333450317383,
+            1.1864094734191895,
+            0.0046539306640625,
+            4.3218889236450195
+          ],
+          "mean": 0.05311378836631775,
+          "delta": 3.5789036452770233,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0005476479418576,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.7493658065795898,
+            -0.3504600524902344,
+            -1.4064302444458008,
+            2.277266502380371,
+            -0.7234945297241211,
+            1.177825927734375,
+            -2.0710010528564453,
+            1.1626930236816406,
+            -1.1326112747192383,
+            3.220592498779297,
+            -2.7904891967773438,
+            -1.1447572708129883,
+            1.954233169555664,
+            -0.7506084442138672,
+            0.7837152481079102,
+            4.118166446685791
+          ],
+          "mean": 0.22345468401908875,
+          "delta": 3.7492445409297943,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.355484414845705,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -1.2750873565673828,
+            0.43949127197265625,
+            -0.8944845199584961,
+            3.437737464904785,
+            -0.5588264465332031,
+            1.4321069717407227,
+            -2.205160140991211,
+            0.9895448684692383,
+            -0.9750595092773438,
+            3.733029365539551,
+            -1.8876876831054688,
+            -1.3417329788208008,
+            1.8147211074829102,
+            1.3610544204711914,
+            1.2473363876342773,
+            5.325137138366699
+          ],
+          "mean": 0.6651325225830078,
+          "delta": 4.190922379493713,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.319541819859296,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -1.4404449462890625,
+            0.7219791412353516,
+            0.5113735198974609,
+            2.774571418762207,
+            -1.2622132301330566,
+            0.706291675567627,
+            -1.8240342140197754,
+            2.3100509643554688,
+            0.6833982467651367,
+            1.336176872253418,
+            -2.6084232330322266,
+            -0.24816608428955078,
+            0.3761777877807617,
+            1.310941219329834,
+            1.3366327285766602,
+            5.971993923187256
+          ],
+          "mean": 0.6660191118717194,
+          "delta": 4.191808968782425,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0083921770565212,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "location": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "location_00919",
+          "clean": "The baker we saw left the wall inside the",
+          "corrupted": "The baker we saw left the wall through the",
+          "labels": [
+            8860,
+            7850
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "location_00274",
+          "clean": "The farmer we saw left the cake inside the",
+          "corrupted": "The farmer we saw left the cake through the",
+          "labels": [
+            15591,
+            8946
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "location_00979",
+          "clean": "The teacher we saw fixed the plan at the",
+          "corrupted": "The teacher we saw fixed the plan with a",
+          "labels": [
+            1524,
+            9845
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "location_00251",
+          "clean": "The doctor we saw painted the plan inside the",
+          "corrupted": "The doctor we saw painted the plan with a",
+          "labels": [
+            8034,
+            15554
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "location_00515",
+          "clean": "The builder we saw painted the lamp near the",
+          "corrupted": "The builder we saw painted the lamp with a",
+          "labels": [
+            3952,
+            2497
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "location_01388",
+          "clean": "The teacher we saw painted the table inside the",
+          "corrupted": "The teacher we saw painted the table through the",
+          "labels": [
+            8034,
+            7850
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "location_00053",
+          "clean": "The driver we saw put the letter near the",
+          "corrupted": "The driver we saw put the letter from the",
+          "labels": [
+            11376,
+            5888
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "location_01105",
+          "clean": "The clerk we saw painted the shelf inside the",
+          "corrupted": "The clerk we saw painted the shelf with a",
+          "labels": [
+            2119,
+            9845
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "location_00685",
+          "clean": "The doctor we saw placed the chair in the",
+          "corrupted": "The doctor we saw placed the chair from the",
+          "labels": [
+            6899,
+            15591
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "location_00322",
+          "clean": "The mover we saw painted the letter in the",
+          "corrupted": "The mover we saw painted the letter to the",
+          "labels": [
+            8034,
+            3710
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "location_01854",
+          "clean": "The teacher we saw left the shelf in the",
+          "corrupted": "The teacher we saw left the shelf from the",
+          "labels": [
+            12699,
+            15591
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "location_01288",
+          "clean": "The farmer we saw left the tools in the",
+          "corrupted": "The farmer we saw left the tools with a",
+          "labels": [
+            3952,
+            33677
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "location_00130",
+          "clean": "The artist we saw placed the frame inside the",
+          "corrupted": "The artist we saw placed the frame with a",
+          "labels": [
+            1524,
+            9845
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "location_01155",
+          "clean": "The farmer we saw placed the rule inside the",
+          "corrupted": "The farmer we saw placed the rule through the",
+          "labels": [
+            8860,
+            7696
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "location_00445",
+          "clean": "The chef we saw painted the tools in the",
+          "corrupted": "The chef we saw painted the tools from the",
+          "labels": [
+            8034,
+            45164
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "location_00741",
+          "clean": "The painter we saw fixed the cup inside the",
+          "corrupted": "The painter we saw fixed the cup with a",
+          "labels": [
+            6899,
+            14093
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          3.8199381828308105,
+          0.8535585403442383,
+          6.351408004760742,
+          4.131426811218262,
+          3.142073631286621,
+          3.5297155380249023,
+          1.0571937561035156,
+          6.073657035827637,
+          0.3984670639038086,
+          1.7476959228515625,
+          1.3398666381835938,
+          0.37263965606689453,
+          1.4725866317749023,
+          2.1650924682617188,
+          0.2141132354736328,
+          -0.6278305053710938
+        ],
+        "mean": 2.2526001632213593
+      },
+      "empty": {
+        "values": [
+          -0.1349201202392578,
+          -3.0461339950561523,
+          -1.482966423034668,
+          -2.6117868423461914,
+          -1.7585430145263672,
+          -0.9232892990112305,
+          -1.6571664810180664,
+          -2.856133460998535,
+          -0.9165940284729004,
+          -0.5206165313720703,
+          -0.14372920989990234,
+          -4.288003444671631,
+          -1.9430017471313477,
+          -0.5199613571166992,
+          -0.546849250793457,
+          -6.898237228393555
+        ],
+        "mean": -1.890495777130127
+      },
+      "baseline_seconds": 1.7247054986655712,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            2.003082275390625,
+            -1.547245979309082,
+            4.517226219177246,
+            1.2051591873168945,
+            0.35243701934814453,
+            1.4355278015136719,
+            0.42599010467529297,
+            1.8389244079589844,
+            -0.30758094787597656,
+            0.1988811492919922,
+            0.5998773574829102,
+            2.3270363807678223,
+            0.6793184280395508,
+            0.1600933074951172,
+            -0.4284067153930664,
+            -4.619714736938477
+          ],
+          "mean": 0.5525378286838531,
+          "delta": 2.44303360581398,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.9964443598873913,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            2.183333396911621,
+            -1.517791748046875,
+            4.173124313354492,
+            2.21408748626709,
+            0.6156535148620605,
+            1.5364131927490234,
+            -0.18146610260009766,
+            3.3761110305786133,
+            0.24409866333007812,
+            -0.10233306884765625,
+            0.006876945495605469,
+            1.8842554092407227,
+            0.4255104064941406,
+            1.2784404754638672,
+            -0.6567316055297852,
+            -2.4060792922973633
+          ],
+          "mean": 0.8170939385890961,
+          "delta": 2.707589715719223,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3609846089966595,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.2296924591064453,
+            -2.8659753799438477,
+            -0.26350975036621094,
+            -1.501798152923584,
+            -0.8061819076538086,
+            -0.7960968017578125,
+            -1.6079235076904297,
+            -1.5526471138000488,
+            -0.8492355346679688,
+            -0.5963954925537109,
+            -0.11014175415039062,
+            -4.322773456573486,
+            -2.108116626739502,
+            -0.5529861450195312,
+            -0.5748519897460938,
+            -5.719003200531006
+          ],
+          "mean": -1.5285830795764923,
+          "delta": 0.36191269755363464,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.9968736101873219,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.7854013442993164,
+            -2.4870033264160156,
+            4.007111549377441,
+            1.2734508514404297,
+            0.4812355041503906,
+            0.9040946960449219,
+            -0.5414447784423828,
+            2.0703587532043457,
+            -0.4580860137939453,
+            -0.1559734344482422,
+            -0.10810661315917969,
+            0.522892951965332,
+            0.6116390228271484,
+            1.3397674560546875,
+            -0.34676074981689453,
+            -2.666651725769043
+          ],
+          "mean": 0.3894953429698944,
+          "delta": 2.2799911201000214,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3685704171657562,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -0.3923187255859375,
+            -3.0474472045898438,
+            -1.4304685592651367,
+            -2.8215112686157227,
+            -1.865250587463379,
+            -1.0342769622802734,
+            -1.9005775451660156,
+            -2.4063992500305176,
+            -0.8339166641235352,
+            -0.4180870056152344,
+            -0.05341053009033203,
+            -4.126926422119141,
+            -2.24051570892334,
+            -1.170790672302246,
+            -0.629460334777832,
+            -6.534860134124756
+          ],
+          "mean": -1.9316385984420776,
+          "delta": -0.041142821311950684,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.2959880148991942,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.0207762718200684,
+            -0.6879749298095703,
+            3.869574546813965,
+            0.23495864868164062,
+            0.3465747833251953,
+            1.1060781478881836,
+            -1.6237354278564453,
+            2.112351894378662,
+            -0.21950340270996094,
+            0.30407142639160156,
+            0.22454833984375,
+            0.8461093902587891,
+            0.4339408874511719,
+            2.0517148971557617,
+            -1.026151180267334,
+            -1.1696662902832031
+          ],
+          "mean": 0.5514792501926422,
+          "delta": 2.441975027322769,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0145144737325609,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            1.8422536849975586,
+            -1.2005643844604492,
+            2.989734649658203,
+            -0.2693004608154297,
+            -0.2133331298828125,
+            1.5020384788513184,
+            -0.11191177368164062,
+            1.2128496170043945,
+            -0.14838600158691406,
+            -0.3346128463745117,
+            0.39342594146728516,
+            -0.5027599334716797,
+            -0.035275936126708984,
+            0.0005283355712890625,
+            0.064971923828125,
+            -4.261375904083252
+          ],
+          "mean": 0.05801764130592346,
+          "delta": 1.9485134184360504,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3667186740785837,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.9620389938354492,
+            -2.0834407806396484,
+            2.686885356903076,
+            -0.31140899658203125,
+            -0.9719572067260742,
+            1.06895112991333,
+            -1.506972312927246,
+            1.533808708190918,
+            -0.5633516311645508,
+            -0.4868965148925781,
+            0.032146453857421875,
+            -0.22543716430664062,
+            0.09740066528320312,
+            0.5377902984619141,
+            -0.7805690765380859,
+            -4.148007869720459
+          ],
+          "mean": -0.19743874669075012,
+          "delta": 1.6930570304393768,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0044490401633084,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.726402759552002,
+            -1.443166732788086,
+            1.9990577697753906,
+            0.7536630630493164,
+            0.6259403228759766,
+            0.5825037956237793,
+            -1.0664176940917969,
+            1.2716784477233887,
+            0.12446784973144531,
+            0.5120868682861328,
+            0.5954303741455078,
+            0.13036441802978516,
+            0.060303688049316406,
+            0.8953170776367188,
+            -0.5113077163696289,
+            -3.668084144592285
+          ],
+          "mean": 0.09926500916481018,
+          "delta": 1.9897607862949371,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3783240099437535,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            0.966242790222168,
+            -2.1195716857910156,
+            2.9894862174987793,
+            0.3899240493774414,
+            0.5231361389160156,
+            0.0697641372680664,
+            -1.24859619140625,
+            0.9790563583374023,
+            0.06023216247558594,
+            0.4114189147949219,
+            0.3622913360595703,
+            0.4715614318847656,
+            -0.6167774200439453,
+            0.18502426147460938,
+            -0.7981910705566406,
+            -3.5701608657836914
+          ],
+          "mean": -0.05907246470451355,
+          "delta": 1.8314233124256134,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3056918154470623,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.9918255805969238,
+            -1.7765474319458008,
+            3.071082592010498,
+            0.777468204498291,
+            0.09372806549072266,
+            1.0318145751953125,
+            -1.363215446472168,
+            0.9894475936889648,
+            -0.1359233856201172,
+            0.16249847412109375,
+            0.37297725677490234,
+            0.38831424713134766,
+            -0.28038501739501953,
+            1.4457330703735352,
+            -0.7413606643676758,
+            -4.077282905578613
+          ],
+          "mean": 0.12188592553138733,
+          "delta": 2.0123817026615143,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.003504257183522,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "path": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "path_00080",
+          "clean": "The artist we saw drove through the",
+          "corrupted": "The artist we saw drove in the",
+          "labels": [
+            12699,
+            8034
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "path_00584",
+          "clean": "The teacher we saw moved through the",
+          "corrupted": "The teacher we saw moved in the",
+          "labels": [
+            7850,
+            15591
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "path_00127",
+          "clean": "The writer we saw walked through the",
+          "corrupted": "The writer we saw walked in the",
+          "labels": [
+            7850,
+            15591
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "path_00013",
+          "clean": "The doctor we saw walked through the",
+          "corrupted": "The doctor we saw walked in the",
+          "labels": [
+            8946,
+            3952
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "path_00353",
+          "clean": "The mover we saw drove through the",
+          "corrupted": "The mover we saw drove in the",
+          "labels": [
+            12699,
+            15591
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "path_00565",
+          "clean": "The worker we saw moved through the",
+          "corrupted": "The worker we saw moved in the",
+          "labels": [
+            3420,
+            9592
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "path_00297",
+          "clean": "The farmer we saw moved through the",
+          "corrupted": "The farmer we saw moved in the",
+          "labels": [
+            8946,
+            11376
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "path_00133",
+          "clean": "The worker we saw ran through the",
+          "corrupted": "The worker we saw ran in the",
+          "labels": [
+            2214,
+            3952
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "path_00633",
+          "clean": "The mover we saw drove through the",
+          "corrupted": "The mover we saw drove in the",
+          "labels": [
+            7696,
+            8860
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "path_00586",
+          "clean": "The clerk we saw walked through the",
+          "corrupted": "The clerk we saw walked in the",
+          "labels": [
+            8946,
+            9592
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "path_00350",
+          "clean": "The mover we saw walked through the",
+          "corrupted": "The mover we saw walked in the",
+          "labels": [
+            8946,
+            11376
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "path_00406",
+          "clean": "The clerk we saw drove through the",
+          "corrupted": "The clerk we saw drove in the",
+          "labels": [
+            8946,
+            15591
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "path_00464",
+          "clean": "The chef we saw drove through the",
+          "corrupted": "The chef we saw drove in the",
+          "labels": [
+            3420,
+            9592
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "path_00160",
+          "clean": "The briefly we saw moved through the",
+          "corrupted": "The briefly we saw moved in the",
+          "labels": [
+            8946,
+            15591
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "path_00123",
+          "clean": "The builder we saw drove through the",
+          "corrupted": "The builder we saw drove in the",
+          "labels": [
+            3420,
+            15591
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "path_00218",
+          "clean": "The mover we saw walked through the",
+          "corrupted": "The mover we saw walked in the",
+          "labels": [
+            13275,
+            2607
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          1.8453197479248047,
+          0.14136219024658203,
+          -0.01748371124267578,
+          1.284855842590332,
+          1.092991828918457,
+          2.1934502124786377,
+          0.03144073486328125,
+          0.5037517547607422,
+          0.9020862579345703,
+          1.9275968074798584,
+          1.9573001861572266,
+          2.615968704223633,
+          0.35845947265625,
+          1.5272064208984375,
+          0.20716285705566406,
+          1.303727149963379
+        ],
+        "mean": 1.1171997785568237
+      },
+      "empty": {
+        "values": [
+          -0.20536327362060547,
+          -0.4499692916870117,
+          -0.018555641174316406,
+          -1.9662914276123047,
+          -0.5616683959960938,
+          -0.37917327880859375,
+          -3.053375244140625,
+          -0.4905548095703125,
+          -0.10378265380859375,
+          -0.6054935455322266,
+          -0.019570350646972656,
+          -1.0901269912719727,
+          -1.459935188293457,
+          -1.7504806518554688,
+          -2.8273258209228516,
+          0.1591787338256836
+        ],
+        "mean": -0.9264054894447327
+      },
+      "baseline_seconds": 1.732977622654289,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.4946775436401367,
+            -0.4122467041015625,
+            0.10228347778320312,
+            0.11990928649902344,
+            0.7151126861572266,
+            1.5653035640716553,
+            -1.109065055847168,
+            0.194183349609375,
+            1.1747336387634277,
+            1.2200069427490234,
+            1.538278579711914,
+            0.9166755676269531,
+            0.0048580169677734375,
+            0.09859228134155273,
+            -1.2188091278076172,
+            0.721522331237793
+          ],
+          "mean": 0.4453760236501694,
+          "delta": 1.371781513094902,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.004162439610809,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            1.865748405456543,
+            0.48609352111816406,
+            1.0368690490722656,
+            -1.680119514465332,
+            0.33710575103759766,
+            1.3994626998901367,
+            -2.2788286209106445,
+            -0.1367502212524414,
+            0.21716880798339844,
+            1.061385154724121,
+            0.8469343185424805,
+            0.36757850646972656,
+            0.2855663299560547,
+            -0.1221308708190918,
+            -1.2207927703857422,
+            0.990595817565918
+          ],
+          "mean": 0.21599289774894714,
+          "delta": 1.1423983871936798,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3700469760224223,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.40239906311035156,
+            -0.48964691162109375,
+            -0.022192001342773438,
+            -1.990966796875,
+            -0.5357809066772461,
+            -0.1726522445678711,
+            -2.875027656555176,
+            -0.46042823791503906,
+            -0.20492935180664062,
+            -0.5408220291137695,
+            0.1601266860961914,
+            -1.094090461730957,
+            -1.6016979217529297,
+            -1.6792011260986328,
+            -2.9225950241088867,
+            0.1985330581665039
+          ],
+          "mean": -0.9146106243133545,
+          "delta": 0.011794865131378174,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.005884069018066,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.7842082977294922,
+            -0.3130760192871094,
+            -0.07682418823242188,
+            1.6828527450561523,
+            0.38208484649658203,
+            1.3348197937011719,
+            -0.6541814804077148,
+            0.2863807678222656,
+            0.14181232452392578,
+            1.392709732055664,
+            2.7216711044311523,
+            1.0941352844238281,
+            1.419154167175293,
+            0.0532078742980957,
+            -0.29605960845947266,
+            0.20351123809814453
+          ],
+          "mean": 0.6347754299640656,
+          "delta": 1.5611809194087982,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3805504748597741,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -0.32167625427246094,
+            -0.4930534362792969,
+            -0.22082042694091797,
+            -2.029376983642578,
+            -0.6301593780517578,
+            -0.45183277130126953,
+            -3.028871536254883,
+            -0.4607715606689453,
+            -0.4850330352783203,
+            -0.6040077209472656,
+            0.005063056945800781,
+            -1.3233156204223633,
+            -1.8068065643310547,
+            -1.8183574676513672,
+            -3.1102495193481445,
+            -0.17687034606933594
+          ],
+          "mean": -1.059758722782135,
+          "delta": -0.13335323333740234,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0045568658970296,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.1008424758911133,
+            0.15589094161987305,
+            0.3137521743774414,
+            0.7072372436523438,
+            0.6005792617797852,
+            1.3719291687011719,
+            -0.8375749588012695,
+            -0.1312694549560547,
+            0.7742471694946289,
+            1.3977766036987305,
+            2.080002784729004,
+            1.2187328338623047,
+            0.46146106719970703,
+            0.557741641998291,
+            -0.6732149124145508,
+            0.7502365112304688
+          ],
+          "mean": 0.6780231595039368,
+          "delta": 1.6044286489486694,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.35393336834386,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            1.4554252624511719,
+            -0.3106365203857422,
+            -0.006250858306884766,
+            0.19384384155273438,
+            0.4360485076904297,
+            1.1975948810577393,
+            -1.3872013092041016,
+            0.11496448516845703,
+            0.4221620559692383,
+            0.93890380859375,
+            1.4177923202514648,
+            0.7718029022216797,
+            -0.29211902618408203,
+            0.2836728096008301,
+            -1.1340093612670898,
+            0.9802465438842773
+          ],
+          "mean": 0.317640021443367,
+          "delta": 1.2440455108880997,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.9980865158140659,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            0.8580532073974609,
+            0.5271568298339844,
+            1.2001495361328125,
+            -1.0566530227661133,
+            -0.11556625366210938,
+            0.4085197448730469,
+            -1.9517488479614258,
+            0.013311386108398438,
+            0.2781658172607422,
+            0.8127546310424805,
+            0.6718082427978516,
+            0.21069622039794922,
+            -0.13704776763916016,
+            -0.42249155044555664,
+            -1.8064794540405273,
+            0.7593851089477539
+          ],
+          "mean": 0.015625864267349243,
+          "delta": 0.9420313537120819,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.358200083952397,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.5315485000610352,
+            0.1806774139404297,
+            0.7063632011413574,
+            -0.8606967926025391,
+            -0.38353729248046875,
+            0.6969947814941406,
+            -1.5657930374145508,
+            -0.43979358673095703,
+            0.619354248046875,
+            0.27579307556152344,
+            1.1455554962158203,
+            -0.4223966598510742,
+            -0.5724821090698242,
+            -0.5668635368347168,
+            -2.378157615661621,
+            0.5790300369262695
+          ],
+          "mean": -0.1534002423286438,
+          "delta": 0.7730052471160889,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.2988401725888252,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            0.9724788665771484,
+            -0.6906414031982422,
+            0.19687843322753906,
+            -0.053788185119628906,
+            -0.7143850326538086,
+            0.4158613681793213,
+            -1.694455862045288,
+            -0.7454824447631836,
+            0.6173381805419922,
+            0.26427459716796875,
+            1.2489862442016602,
+            -0.2857522964477539,
+            -0.5391635894775391,
+            -0.5365009307861328,
+            -2.1991376876831055,
+            0.5363550186157227
+          ],
+          "mean": -0.20044592022895813,
+          "delta": 0.7259595692157745,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0010818061418831,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.2916297912597656,
+            -0.8816399574279785,
+            0.2357177734375,
+            -0.8544445037841797,
+            -0.06636619567871094,
+            0.14785385131835938,
+            -2.169867515563965,
+            -0.1213531494140625,
+            0.5608329772949219,
+            0.7021713256835938,
+            0.4188814163208008,
+            0.05768013000488281,
+            -0.5616092681884766,
+            -0.5470614433288574,
+            -1.9894752502441406,
+            1.3246946334838867
+          ],
+          "mean": -0.15327221155166626,
+          "delta": 0.7731332778930664,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3885984341613948,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "source": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "source_01987",
+          "clean": "The baker we saw took the table from the",
+          "corrupted": "The baker we saw took the table of the",
+          "labels": [
+            8860,
+            7815
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "source_01560",
+          "clean": "The doctor we saw took the frame from the",
+          "corrupted": "The doctor we saw took the frame of the",
+          "labels": [
+            3650,
+            7771
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "source_00441",
+          "clean": "The doctor we saw brought the package from the",
+          "corrupted": "The doctor we saw brought the package of the",
+          "labels": [
+            25203,
+            25749
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "source_01003",
+          "clean": "The artist we saw brought the file from the",
+          "corrupted": "The artist we saw brought the file of the",
+          "labels": [
+            45164,
+            7771
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "source_01727",
+          "clean": "The painter we saw brought the box from the",
+          "corrupted": "The painter we saw brought the box of the",
+          "labels": [
+            45164,
+            3348
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "source_01693",
+          "clean": "The manager we saw brought the book from the",
+          "corrupted": "The manager we saw brought the book of the",
+          "labels": [
+            8860,
+            7815
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "source_01755",
+          "clean": "The chef we saw moved the list from the",
+          "corrupted": "The chef we saw moved the list of the",
+          "labels": [
+            25203,
+            7771
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "source_00979",
+          "clean": "The worker we saw carried the book from the",
+          "corrupted": "The worker we saw carried the book in the",
+          "labels": [
+            2156,
+            6899
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "source_00479",
+          "clean": "The doctor we saw took the crate from the",
+          "corrupted": "The doctor we saw took the crate of the",
+          "labels": [
+            5888,
+            15985
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "source_01653",
+          "clean": "The manager we saw retrieved the crate from the",
+          "corrupted": "The manager we saw retrieved the crate of the",
+          "labels": [
+            8860,
+            7815
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "source_00037",
+          "clean": "The baker we saw retrieved the list from the",
+          "corrupted": "The baker we saw retrieved the list of the",
+          "labels": [
+            45164,
+            15985
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "source_00187",
+          "clean": "The artist we saw fetched the frame from the",
+          "corrupted": "The artist we saw fetched the frame in the",
+          "labels": [
+            2156,
+            3952
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "source_00764",
+          "clean": "The guard we saw brought the plan from the",
+          "corrupted": "The guard we saw brought the plan of the",
+          "labels": [
+            45164,
+            7771
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "source_00548",
+          "clean": "The builder we saw brought the box from the",
+          "corrupted": "The builder we saw brought the box of the",
+          "labels": [
+            5888,
+            21558
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "source_01714",
+          "clean": "The nurse we saw took the rule from the",
+          "corrupted": "The nurse we saw took the rule of the",
+          "labels": [
+            5888,
+            7815
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "source_01542",
+          "clean": "The painter we saw retrieved the cup from the",
+          "corrupted": "The painter we saw retrieved the cup of the",
+          "labels": [
+            15591,
+            25749
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.5273513793945312,
+          1.4186477661132812,
+          5.643310546875,
+          1.0173072814941406,
+          1.6127424240112305,
+          2.5729713439941406,
+          0.4374570846557617,
+          1.3293485641479492,
+          3.7768211364746094,
+          1.3485355377197266,
+          3.086118698120117,
+          1.0042405128479004,
+          0.010454177856445312,
+          3.0863280296325684,
+          1.598358154296875,
+          3.494169235229492
+        ],
+        "mean": 1.9977601170539856
+      },
+      "empty": {
+        "values": [
+          -0.3439478874206543,
+          -1.3220758438110352,
+          -1.3233909606933594,
+          -3.0496692657470703,
+          -4.455327033996582,
+          -1.5468873977661133,
+          -0.5174646377563477,
+          -0.6201162338256836,
+          -0.8949193954467773,
+          -0.7069807052612305,
+          -1.7592449188232422,
+          -0.9059677124023438,
+          -2.0534467697143555,
+          -0.16480731964111328,
+          -0.8604335784912109,
+          -0.8765888214111328
+        ],
+        "mean": -1.3375792801380157
+      },
+      "baseline_seconds": 1.3457861919887364,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.3361625671386719,
+            -1.198251724243164,
+            0.27626895904541016,
+            -1.2605781555175781,
+            -2.410885810852051,
+            -0.7012391090393066,
+            -0.3621969223022461,
+            0.4272594451904297,
+            0.8690643310546875,
+            0.2109050750732422,
+            -0.8810920715332031,
+            0.19185543060302734,
+            -1.764078140258789,
+            1.2913665771484375,
+            0.21084022521972656,
+            0.6100053787231445
+          ],
+          "mean": -0.3016824424266815,
+          "delta": 1.0358968377113342,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3904466680251062,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            0.957942008972168,
+            -1.1038970947265625,
+            1.6316108703613281,
+            -1.1054973602294922,
+            -2.596242904663086,
+            0.5678739547729492,
+            -0.5266227722167969,
+            0.9781074523925781,
+            1.2701492309570312,
+            1.5817804336547852,
+            -0.7223014831542969,
+            -0.02768421173095703,
+            -1.2222962379455566,
+            0.7388429641723633,
+            0.4266700744628906,
+            1.6621131896972656
+          ],
+          "mean": 0.1569092571735382,
+          "delta": 1.494488537311554,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0007734168320894,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.3316497802734375,
+            -1.325312614440918,
+            -1.430624008178711,
+            -3.0432329177856445,
+            -4.507847309112549,
+            -1.5563278198242188,
+            -0.568751335144043,
+            -0.5261039733886719,
+            -1.0295944213867188,
+            -0.6600379943847656,
+            -1.7911853790283203,
+            -0.9116764068603516,
+            -2.088838577270508,
+            -0.10857582092285156,
+            -0.9643592834472656,
+            -1.1738433837890625
+          ],
+          "mean": -1.3761225640773773,
+          "delta": -0.03854328393936157,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.361996474210173,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.5834860801696777,
+            -1.1076507568359375,
+            0.5108613967895508,
+            -1.267704963684082,
+            -2.9767684936523438,
+            -0.6589822769165039,
+            -0.1670398712158203,
+            -0.07712554931640625,
+            0.8491477966308594,
+            1.0677714347839355,
+            -1.0786542892456055,
+            0.42722129821777344,
+            -1.5000801086425781,
+            1.166600227355957,
+            0.2139596939086914,
+            0.41783618927001953
+          ],
+          "mean": -0.22482013702392578,
+          "delta": 1.11275914311409,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3007295900024474,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -0.22618484497070312,
+            -1.2156429290771484,
+            -1.3764314651489258,
+            -3.066844940185547,
+            -4.49162483215332,
+            -1.5146293640136719,
+            -0.4490242004394531,
+            -0.5279121398925781,
+            -0.913395881652832,
+            -0.7129669189453125,
+            -1.7491540908813477,
+            -0.8178386688232422,
+            -2.023209571838379,
+            -0.0032682418823242188,
+            -0.9653167724609375,
+            -0.7669162750244141
+          ],
+          "mean": -1.3012725710868835,
+          "delta": 0.0363067090511322,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0018208688125014,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            0.5442876815795898,
+            -0.8446750640869141,
+            0.18764305114746094,
+            -1.3349971771240234,
+            -2.5947885513305664,
+            -0.31861019134521484,
+            -0.14129161834716797,
+            -0.10002708435058594,
+            0.8720989227294922,
+            0.8381633758544922,
+            -0.764007568359375,
+            -0.18091297149658203,
+            -0.8837080001831055,
+            1.3257026672363281,
+            0.36879730224609375,
+            0.7188358306884766
+          ],
+          "mean": -0.1442180871963501,
+          "delta": 1.1933611929416656,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3933370928280056,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.540682315826416,
+            -0.7982320785522461,
+            2.145817756652832,
+            -0.8830490112304688,
+            -0.9943647384643555,
+            -0.2586965560913086,
+            0.12502384185791016,
+            0.9402599334716797,
+            1.4703712463378906,
+            0.6605653762817383,
+            -0.2834815979003906,
+            -0.21823978424072266,
+            -0.744349479675293,
+            1.4938764572143555,
+            0.8361454010009766,
+            1.3300895690917969
+          ],
+          "mean": 0.33515116572380066,
+          "delta": 1.6727304458618164,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0015206560492516,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            0.5295867919921875,
+            -0.36155223846435547,
+            1.2252559661865234,
+            -1.1892814636230469,
+            -1.8716821670532227,
+            -0.6451826095581055,
+            -0.15667343139648438,
+            0.1981658935546875,
+            1.2602930068969727,
+            0.7982363700866699,
+            -0.5234880447387695,
+            -0.0048465728759765625,
+            -1.372023582458496,
+            1.0962486267089844,
+            -0.11112213134765625,
+            1.0868005752563477
+          ],
+          "mean": -0.0025790631771087646,
+          "delta": 1.335000216960907,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3650549198500812,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.027810096740722656,
+            -1.3704547882080078,
+            -0.558833122253418,
+            -2.3643550872802734,
+            -3.2935400009155273,
+            -0.7535667419433594,
+            -0.5308761596679688,
+            0.23342609405517578,
+            -0.11336612701416016,
+            0.12891578674316406,
+            -1.3409299850463867,
+            0.009235382080078125,
+            -1.9475650787353516,
+            0.4619140625,
+            -0.8477697372436523,
+            -0.4571380615234375
+          ],
+          "mean": -0.7982946038246155,
+          "delta": 0.5392846763134003,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0008477987721562,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.2402477264404297,
+            -1.2130537033081055,
+            -0.3491353988647461,
+            -1.918191909790039,
+            -2.9789390563964844,
+            -1.3901324272155762,
+            0.11628341674804688,
+            0.052478790283203125,
+            0.2600574493408203,
+            -0.14625167846679688,
+            -0.6045713424682617,
+            0.3125457763671875,
+            -1.3199281692504883,
+            0.3474760055541992,
+            -0.1579132080078125,
+            0.1697559356689453
+          ],
+          "mean": -0.5662354528903961,
+          "delta": 0.7713438272476196,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3581126728095114,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.21317672729492188,
+            -1.1192255020141602,
+            1.1382875442504883,
+            -1.7107954025268555,
+            -2.3522515296936035,
+            -0.22688865661621094,
+            -0.1873941421508789,
+            0.09368228912353516,
+            1.3775386810302734,
+            0.9906883239746094,
+            -0.7777996063232422,
+            0.42057132720947266,
+            -1.3774518966674805,
+            1.1464862823486328,
+            0.007974624633789062,
+            1.0787715911865234
+          ],
+          "mean": -0.0802893340587616,
+          "delta": 1.2572899460792542,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3058356661349535,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "sva": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "sva_v3_0400",
+          "clean": "The organizations that does know most actors",
+          "corrupted": "The organization that does know most actors",
+          "labels": [
+            7766,
+            10069
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "sva_v3_0660",
+          "clean": "The guy that had astounded a university",
+          "corrupted": "The guys that had astounded a university",
+          "labels": [
+            468,
+            423
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "sva_v3_0031",
+          "clean": "That adult that investigates these guests",
+          "corrupted": "Those adults that investigates these guests",
+          "labels": [
+            318,
+            389
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "sva_v3_0501",
+          "clean": "Some guys who investigated a patient",
+          "corrupted": "A guy who investigated a patient",
+          "labels": [
+            389,
+            318
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "sva_v3_0522",
+          "clean": "These drivers that criticize Janice",
+          "corrupted": "This driver that criticize Janice",
+          "labels": [
+            466,
+            857
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "sva_v3_0087",
+          "clean": "This teacher that hadn't left Harvard University",
+          "corrupted": "These teachers that hadn't left Harvard University",
+          "labels": [
+            31137,
+            6758
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "sva_v3_0374",
+          "clean": "These girls that returned to the students",
+          "corrupted": "This girl that returned to the students",
+          "labels": [
+            423,
+            468
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "sva_v3_0486",
+          "clean": "A guest who hadn't visited Catherine",
+          "corrupted": "Some guests who hadn't visited Catherine",
+          "labels": [
+            7228,
+            1064
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "sva_v3_0517",
+          "clean": "Some teachers that won't upset all waitresses",
+          "corrupted": "A teacher that won't upset all waitresses",
+          "labels": [
+            423,
+            468
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "sva_v3_0219",
+          "clean": "Some actors that could conceal all adults",
+          "corrupted": "An actor that could conceal all adults",
+          "labels": [
+            423,
+            468
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "sva_v3_0227",
+          "clean": "The guys that stunned a legislature",
+          "corrupted": "The guy that stunned a legislature",
+          "labels": [
+            423,
+            468
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "sva_v3_0662",
+          "clean": "These guys that aren't firing Rachel",
+          "corrupted": "This guy that aren't firing Rachel",
+          "labels": [
+            466,
+            857
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "sva_v3_0526",
+          "clean": "All universities that were distracting Todd",
+          "corrupted": "Every university that were distracting Todd",
+          "labels": [
+            2038,
+            10143
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "sva_v3_0038",
+          "clean": "The university that had a lot of unicycles",
+          "corrupted": "The universities that had a lot of unicycles",
+          "labels": [
+            36302,
+            10436
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "sva_v3_0626",
+          "clean": "Every actress who can scare Charles",
+          "corrupted": "All actresses who can scare Charles",
+          "labels": [
+            857,
+            466
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "sva_v3_0746",
+          "clean": "The actor that haven't referenced Lori",
+          "corrupted": "The actors that haven't referenced Lori",
+          "labels": [
+            15174,
+            2948
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          3.8875770568847656,
+          2.102860450744629,
+          3.583306074142456,
+          2.5229711532592773,
+          1.4056720733642578,
+          0.44759178161621094,
+          1.8616180419921875,
+          0.7124691009521484,
+          3.8211355209350586,
+          4.234774589538574,
+          1.1313657760620117,
+          0.7208366394042969,
+          0.8568868637084961,
+          0.2888298034667969,
+          0.8899984359741211,
+          1.6087589263916016
+        ],
+        "mean": 1.8797907680273056
+      },
+      "empty": {
+        "values": [
+          -0.8419132232666016,
+          -0.40762901306152344,
+          -3.4820258617401123,
+          -3.1260199546813965,
+          -2.6714701652526855,
+          -4.442967414855957,
+          -2.0524864196777344,
+          -1.3195562362670898,
+          -3.5548973083496094,
+          -0.6025390625,
+          -3.553420066833496,
+          -1.6560213565826416,
+          -0.5100173950195312,
+          -0.7916116714477539,
+          -2.030522346496582,
+          0.7554349899291992
+        ],
+        "mean": -1.8929789066314697
+      },
+      "baseline_seconds": 1.346077679656446,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.744420051574707,
+            -0.2850618362426758,
+            -3.0432510375976562,
+            -3.081932544708252,
+            -2.4619569778442383,
+            -4.306392669677734,
+            -2.01412296295166,
+            -1.2334232330322266,
+            -3.561983108520508,
+            -0.7965812683105469,
+            -3.503370761871338,
+            -1.5887749195098877,
+            -0.33120155334472656,
+            -0.8065128326416016,
+            -1.6445221900939941,
+            0.8586893081665039
+          ],
+          "mean": -1.784051164984703,
+          "delta": 0.10892774164676666,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.377822618931532,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -0.6752777099609375,
+            -0.3379688262939453,
+            -3.3231077194213867,
+            -3.1253795623779297,
+            -2.553457260131836,
+            -4.333504676818848,
+            -1.9865121841430664,
+            -1.3051681518554688,
+            -3.5558393001556396,
+            -0.656834602355957,
+            -3.4955577850341797,
+            -1.5875499248504639,
+            -0.42258644104003906,
+            -0.7018766403198242,
+            -1.8201751708984375,
+            0.7164735794067383
+          ],
+          "mean": -1.8227701485157013,
+          "delta": 0.07020875811576843,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.006560540292412,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.7282257080078125,
+            -0.4286003112792969,
+            -3.4220192432403564,
+            -3.069744110107422,
+            -2.6499433517456055,
+            -4.440365791320801,
+            -2.0629329681396484,
+            -1.2603168487548828,
+            -3.5284996032714844,
+            -0.8115749359130859,
+            -3.554410934448242,
+            -1.6528892517089844,
+            -0.567357063293457,
+            -0.84918212890625,
+            -2.0331029891967773,
+            0.7965078353881836
+          ],
+          "mean": -1.8914160877466202,
+          "delta": 0.0015628188848495483,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3923387117683887,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -0.7932748794555664,
+            -0.40302467346191406,
+            -3.2285642623901367,
+            -3.1098337173461914,
+            -2.559227466583252,
+            -4.413656234741211,
+            -2.0306663513183594,
+            -1.3117761611938477,
+            -3.5739622116088867,
+            -0.8345146179199219,
+            -3.473581314086914,
+            -1.8023545742034912,
+            -0.38097095489501953,
+            -0.7602739334106445,
+            -1.934988021850586,
+            0.7978696823120117
+          ],
+          "mean": -1.8632999807596207,
+          "delta": 0.02967892587184906,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.00194892892614,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -0.7474403381347656,
+            -0.4876995086669922,
+            -3.3014938831329346,
+            -3.121262550354004,
+            -2.40340518951416,
+            -4.439594268798828,
+            -1.9560470581054688,
+            -1.2688159942626953,
+            -3.3611791133880615,
+            -0.5314254760742188,
+            -3.428241729736328,
+            -1.6327440738677979,
+            -0.45639610290527344,
+            -0.7670927047729492,
+            -2.0421981811523438,
+            0.7937602996826172
+          ],
+          "mean": -1.8219547420740128,
+          "delta": 0.07102416455745697,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3911075699143112,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.7744226455688477,
+            -0.42141056060791016,
+            -3.3513412475585938,
+            -3.080875873565674,
+            -2.6618785858154297,
+            -4.451116561889648,
+            -2.0538625717163086,
+            -1.300027847290039,
+            -3.5676114559173584,
+            -0.5625019073486328,
+            -3.582003593444824,
+            -1.7756822109222412,
+            -0.5097932815551758,
+            -0.7483234405517578,
+            -2.1092653274536133,
+            0.8100643157958984
+          ],
+          "mean": -1.8837532997131348,
+          "delta": 0.009225606918334961,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3377983081154525,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -0.6934452056884766,
+            -0.38242340087890625,
+            -3.2751502990722656,
+            -3.1057262420654297,
+            -2.549828052520752,
+            -4.47215461730957,
+            -2.03216552734375,
+            -1.351205825805664,
+            -3.451173782348633,
+            -0.5765609741210938,
+            -3.536630630493164,
+            -1.6068391799926758,
+            -0.46805572509765625,
+            -0.7813491821289062,
+            -2.0368261337280273,
+            0.8012599945068359
+          ],
+          "mean": -1.8448921740055084,
+          "delta": 0.048086732625961304,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0266305529512465,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.8020210266113281,
+            -0.3719358444213867,
+            -3.237924337387085,
+            -3.174910545349121,
+            -2.6100988388061523,
+            -4.373029708862305,
+            -1.9638805389404297,
+            -1.3348541259765625,
+            -3.458441734313965,
+            -0.7899589538574219,
+            -3.5023112297058105,
+            -1.6191980838775635,
+            -0.4347496032714844,
+            -0.7196578979492188,
+            -2.0087661743164062,
+            0.7807903289794922
+          ],
+          "mean": -1.8513092696666718,
+          "delta": 0.041669636964797974,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.4188648057170212,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            1.7756366729736328,
+            1.5363969802856445,
+            0.2824277877807617,
+            0.2507610321044922,
+            -0.013088226318359375,
+            -2.5851316452026367,
+            0.5002765655517578,
+            -0.22972488403320312,
+            -0.2269134521484375,
+            2.7636852264404297,
+            -1.7503166198730469,
+            -0.61556077003479,
+            0.351837158203125,
+            -0.19560623168945312,
+            -0.36807918548583984,
+            1.2846088409423828
+          ],
+          "mean": 0.17257557809352875,
+          "delta": 2.0655544847249985,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0256561618298292,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.7701892852783203,
+            -0.36153602600097656,
+            -3.194774627685547,
+            -3.094085693359375,
+            -2.6460118293762207,
+            -4.373069763183594,
+            -1.9768657684326172,
+            -1.3659372329711914,
+            -3.3407843112945557,
+            -0.4191875457763672,
+            -3.398345947265625,
+            -1.5245935916900635,
+            -0.5711393356323242,
+            -0.7791671752929688,
+            -2.0652761459350586,
+            0.7849559783935547
+          ],
+          "mean": -1.8185005187988281,
+          "delta": 0.0744783878326416,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3723387620411813,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -0.7845191955566406,
+            -0.3740863800048828,
+            -3.320897102355957,
+            -3.132814407348633,
+            -2.503157138824463,
+            -4.405526161193848,
+            -2.0270442962646484,
+            -1.2880115509033203,
+            -3.5722293853759766,
+            -0.6269378662109375,
+            -3.522825241088867,
+            -1.58518385887146,
+            -0.5028667449951172,
+            -0.8016891479492188,
+            -2.1165523529052734,
+            0.8063430786132812
+          ],
+          "mean": -1.8598748594522476,
+          "delta": 0.03310404717922211,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.0164993568323553,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "time": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "time_00047",
+          "clean": "The manager we saw arrived on",
+          "corrupted": "The manager we saw arrived at",
+          "labels": [
+            3329,
+            15896
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "time_00395",
+          "clean": "The farmer we saw arrived on",
+          "corrupted": "The farmer we saw arrived at",
+          "labels": [
+            17577,
+            19613
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "time_00124",
+          "clean": "The worker we saw started on",
+          "corrupted": "The worker we saw started at",
+          "labels": [
+            3329,
+            19613
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "time_00021",
+          "clean": "The writer we saw arrived on",
+          "corrupted": "The writer we saw arrived at",
+          "labels": [
+            3329,
+            1755
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "time_00229",
+          "clean": "The mover we saw arrived on",
+          "corrupted": "The mover we saw arrived at",
+          "labels": [
+            15896,
+            19613
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "time_00494",
+          "clean": "The driver we saw started on",
+          "corrupted": "The driver we saw started at",
+          "labels": [
+            3329,
+            15896
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "time_00074",
+          "clean": "The doctor we saw arrived on",
+          "corrupted": "The doctor we saw arrived at",
+          "labels": [
+            6180,
+            19613
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "time_00246",
+          "clean": "The doctor we saw arrived on",
+          "corrupted": "The doctor we saw arrived at",
+          "labels": [
+            15896,
+            19613
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "time_00077",
+          "clean": "The driver we saw arrived on",
+          "corrupted": "The driver we saw arrived at",
+          "labels": [
+            6180,
+            46166
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "time_00354",
+          "clean": "The guard we saw started on",
+          "corrupted": "The guard we saw started at",
+          "labels": [
+            3329,
+            17577
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "time_00423",
+          "clean": "The builder we saw arrived on",
+          "corrupted": "The builder we saw arrived at",
+          "labels": [
+            3329,
+            46166
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "time_00239",
+          "clean": "The doctor we saw started on",
+          "corrupted": "The doctor we saw started at",
+          "labels": [
+            6180,
+            19613
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "time_00069",
+          "clean": "The teacher we saw stayed on",
+          "corrupted": "The teacher we saw stayed at",
+          "labels": [
+            3329,
+            17577
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "time_00293",
+          "clean": "The writer we saw stayed on",
+          "corrupted": "The writer we saw stayed at",
+          "labels": [
+            6180,
+            17577
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "time_00048",
+          "clean": "The guard we saw worked on",
+          "corrupted": "The guard we saw worked at",
+          "labels": [
+            6180,
+            46166
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "time_00169",
+          "clean": "The writer we saw started on",
+          "corrupted": "The writer we saw started at",
+          "labels": [
+            15896,
+            19613
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          2.497629165649414,
+          -0.026300430297851562,
+          2.4701128005981445,
+          0.5048303604125977,
+          0.6307811737060547,
+          1.548044204711914,
+          1.3238658905029297,
+          1.1532001495361328,
+          2.90102481842041,
+          2.1606626510620117,
+          5.072050094604492,
+          0.6597557067871094,
+          4.125757217407227,
+          3.2249021530151367,
+          2.3189697265625,
+          0.5637683868408203
+        ],
+        "mean": 1.9455658793449402
+      },
+      "empty": {
+        "values": [
+          -1.7639532089233398,
+          -0.3132209777832031,
+          -2.4804763793945312,
+          -1.9894037246704102,
+          0.07576179504394531,
+          -3.1086835861206055,
+          -3.573303699493408,
+          -0.14121055603027344,
+          -1.7719449996948242,
+          -0.04245185852050781,
+          -0.665034294128418,
+          -3.381768226623535,
+          -0.17987537384033203,
+          -0.9718503952026367,
+          -0.27310848236083984,
+          -0.419736385345459
+        ],
+        "mean": -1.3125162720680237
+      },
+      "baseline_seconds": 1.8480649390257895,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.1345434188842773,
+            -1.1366910934448242,
+            0.869041919708252,
+            -0.9708871841430664,
+            -0.11042976379394531,
+            0.8710823059082031,
+            -0.015362739562988281,
+            0.33997249603271484,
+            1.7853660583496094,
+            1.2298412322998047,
+            3.0947952270507812,
+            -0.6532983779907227,
+            3.191967010498047,
+            2.220396041870117,
+            1.2416677474975586,
+            0.13681507110595703
+          ],
+          "mean": 0.826801210641861,
+          "delta": 2.1393174827098846,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.5071544568054378,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            1.6449880599975586,
+            -0.3987569808959961,
+            0.00032329559326171875,
+            -0.4083290100097656,
+            0.41570091247558594,
+            -0.7679967880249023,
+            -0.6758623123168945,
+            0.4642953872680664,
+            1.132615089416504,
+            0.48293304443359375,
+            2.9856796264648438,
+            -1.2471075057983398,
+            2.4091806411743164,
+            1.6167488098144531,
+            1.7004642486572266,
+            0.06925010681152344
+          ],
+          "mean": 0.5890079140663147,
+          "delta": 1.9015241861343384,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0465319198556244,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            1.1740026473999023,
+            -0.3483543395996094,
+            0.29430103302001953,
+            -0.26465702056884766,
+            0.3520069122314453,
+            0.008589744567871094,
+            -0.608403205871582,
+            0.6073894500732422,
+            1.169057846069336,
+            0.4766817092895508,
+            3.3216142654418945,
+            -1.3478984832763672,
+            2.137887954711914,
+            0.939849853515625,
+            0.1404857635498047,
+            0.4406013488769531
+          ],
+          "mean": 0.530822217464447,
+          "delta": 1.8433384895324707,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.4318623659200966,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.8482398986816406,
+            0.18904685974121094,
+            2.083000659942627,
+            -0.3379402160644531,
+            0.5166711807250977,
+            1.6805763244628906,
+            0.9142589569091797,
+            1.205413818359375,
+            2.285355567932129,
+            2.7117090225219727,
+            4.086032867431641,
+            0.15793228149414062,
+            3.3227434158325195,
+            2.206049919128418,
+            1.8053932189941406,
+            0.1560344696044922
+          ],
+          "mean": 1.5519073903560638,
+          "delta": 2.8644236624240875,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0176470847800374,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -0.9667034149169922,
+            0.06696033477783203,
+            -1.2631983757019043,
+            -1.9985580444335938,
+            -0.22746038436889648,
+            -2.070805549621582,
+            -3.018411636352539,
+            -0.23080062866210938,
+            -1.7158422470092773,
+            0.31760501861572266,
+            -0.22867488861083984,
+            -2.3534293174743652,
+            0.6545696258544922,
+            -0.45354175567626953,
+            0.20582962036132812,
+            0.0646977424621582
+          ],
+          "mean": -0.8261102437973022,
+          "delta": 0.48640602827072144,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.4078793711960316,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.329591751098633,
+            -0.6281757354736328,
+            1.0667142868041992,
+            0.43621826171875,
+            0.22235870361328125,
+            0.6028680801391602,
+            0.35028743743896484,
+            0.7146930694580078,
+            2.225778579711914,
+            1.5023527145385742,
+            4.835935592651367,
+            -0.5652523040771484,
+            4.404723167419434,
+            2.728668212890625,
+            1.5850944519042969,
+            -0.08432292938232422
+          ],
+          "mean": 1.3579708337783813,
+          "delta": 2.670487105846405,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3379291160963476,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.9520463943481445,
+            -0.35303688049316406,
+            0.3927116394042969,
+            -1.107548713684082,
+            0.24967575073242188,
+            0.11467647552490234,
+            -0.12145233154296875,
+            0.7371034622192383,
+            1.4100275039672852,
+            0.6996364593505859,
+            2.7285356521606445,
+            -0.7914524078369141,
+            2.511882781982422,
+            1.7763175964355469,
+            0.5201292037963867,
+            0.27449893951416016
+          ],
+          "mean": 0.6246094703674316,
+          "delta": 1.9371257424354553,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0086342436261475,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.0459098815917969,
+            0.13802433013916016,
+            0.2939767837524414,
+            -0.7301158905029297,
+            0.2767667770385742,
+            -0.10204792022705078,
+            -0.3467416763305664,
+            0.8529758453369141,
+            1.094426155090332,
+            1.0281915664672852,
+            3.0507354736328125,
+            -1.3092765808105469,
+            3.5123538970947266,
+            2.214491844177246,
+            1.3190860748291016,
+            0.28087520599365234
+          ],
+          "mean": 0.7887269854545593,
+          "delta": 2.101243257522583,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.4261253611184657,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            2.616570472717285,
+            -0.3881416320800781,
+            2.0457887649536133,
+            0.3080301284790039,
+            0.7089405059814453,
+            1.383565902709961,
+            1.2552776336669922,
+            1.115652084350586,
+            2.75118350982666,
+            2.3350133895874023,
+            5.024321556091309,
+            0.3601541519165039,
+            4.447090148925781,
+            3.1161727905273438,
+            1.9993352890014648,
+            0.22338294982910156
+          ],
+          "mean": 1.8313961029052734,
+          "delta": 3.143912374973297,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0029851864092052,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            2.4445629119873047,
+            -0.3986835479736328,
+            2.3289613723754883,
+            0.046314239501953125,
+            0.6326189041137695,
+            1.7002325057983398,
+            1.2900028228759766,
+            0.8980751037597656,
+            2.7569456100463867,
+            2.547612190246582,
+            4.872689247131348,
+            0.22679901123046875,
+            4.398552894592285,
+            2.974884033203125,
+            2.48651123046875,
+            0.35584354400634766
+          ],
+          "mean": 1.8476201295852661,
+          "delta": 3.16013640165329,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.4255568613298237,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.5529193878173828,
+            -0.29412269592285156,
+            0.7477679252624512,
+            -0.14765357971191406,
+            -0.05819511413574219,
+            0.16738510131835938,
+            -0.6795330047607422,
+            0.5528373718261719,
+            1.021535873413086,
+            1.0933923721313477,
+            3.524226188659668,
+            -0.6974010467529297,
+            2.9348888397216797,
+            2.097519874572754,
+            1.117879867553711,
+            0.4151906967163086
+          ],
+          "mean": 0.8342898786067963,
+          "delta": 2.14680615067482,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0358639941550791,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    },
+    "topic": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "topic_00392",
+          "clean": "The guard we saw talked about the",
+          "corrupted": "The guard we saw talked in the",
+          "labels": [
+            2126,
+            8034
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "topic_00738",
+          "clean": "The artist we saw spoke about the",
+          "corrupted": "The artist we saw spoke to the",
+          "labels": [
+            2526,
+            4701
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "topic_00742",
+          "clean": "The writer we saw spoke about the",
+          "corrupted": "The writer we saw spoke in the",
+          "labels": [
+            2071,
+            6899
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "topic_00454",
+          "clean": "The painter we saw wrote about the",
+          "corrupted": "The painter we saw wrote to the",
+          "labels": [
+            1099,
+            6253
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "topic_00466",
+          "clean": "The farmer we saw reported about the",
+          "corrupted": "The farmer we saw reported to the",
+          "labels": [
+            1730,
+            4701
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "topic_00255",
+          "clean": "The writer we saw wrote about the",
+          "corrupted": "The writer we saw wrote in the",
+          "labels": [
+            2126,
+            1524
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "topic_00388",
+          "clean": "The mover we saw wrote about the",
+          "corrupted": "The mover we saw wrote to the",
+          "labels": [
+            3896,
+            4639
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "topic_00721",
+          "clean": "The clerk we saw spoke about the",
+          "corrupted": "The clerk we saw spoke to the",
+          "labels": [
+            3896,
+            15849
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "topic_00267",
+          "clean": "The mover we saw spoke about the",
+          "corrupted": "The mover we saw spoke in the",
+          "labels": [
+            4876,
+            9592
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "topic_00384",
+          "clean": "The clerk we saw reported about the",
+          "corrupted": "The clerk we saw reported in the",
+          "labels": [
+            2071,
+            15591
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "topic_00515",
+          "clean": "The builder we saw talked about the",
+          "corrupted": "The builder we saw talked to the",
+          "labels": [
+            2071,
+            4639
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "topic_00177",
+          "clean": "The driver we saw talked about the",
+          "corrupted": "The driver we saw talked to the",
+          "labels": [
+            3896,
+            15849
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "topic_00571",
+          "clean": "The mover we saw talked about the",
+          "corrupted": "The mover we saw talked to the",
+          "labels": [
+            2526,
+            21120
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "topic_00477",
+          "clean": "The guard we saw reported about the",
+          "corrupted": "The guard we saw reported to the",
+          "labels": [
+            2071,
+            4701
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "topic_00669",
+          "clean": "The guard we saw spoke about the",
+          "corrupted": "The guard we saw spoke to the",
+          "labels": [
+            2526,
+            15849
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "topic_00656",
+          "clean": "The driver we saw reported about the",
+          "corrupted": "The driver we saw reported to the",
+          "labels": [
+            3061,
+            4706
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          5.279543876647949,
+          2.379103660583496,
+          4.870209217071533,
+          1.8446855545043945,
+          3.4350056648254395,
+          2.427872657775879,
+          0.5744791030883789,
+          1.7387666702270508,
+          2.1592822074890137,
+          4.822940826416016,
+          3.206906318664551,
+          2.88590145111084,
+          5.706290245056152,
+          2.1099119186401367,
+          3.3471012115478516,
+          1.0674057006835938
+        ],
+        "mean": 2.990962892770767
+      },
+      "empty": {
+        "values": [
+          -6.220542907714844,
+          -0.8535146713256836,
+          -2.7918872833251953,
+          -1.3792028427124023,
+          -1.7956314086914062,
+          -2.4541406631469727,
+          -4.017360687255859,
+          -4.0141520500183105,
+          -6.210664749145508,
+          0.9778852462768555,
+          -2.066953659057617,
+          -4.6032867431640625,
+          -2.7384495735168457,
+          -1.2367630004882812,
+          -2.169800281524658,
+          -5.357453346252441
+        ],
+        "mean": -2.933244913816452
+      },
+      "baseline_seconds": 1.7346434188075364,
+      "candidates": {
+        "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            2.5100507736206055,
+            2.229114532470703,
+            3.0381031036376953,
+            0.5065650939941406,
+            2.186610221862793,
+            1.7807655334472656,
+            -0.7135467529296875,
+            0.5582437515258789,
+            -0.7809925079345703,
+            3.5932226181030273,
+            3.059811592102051,
+            0.8575286865234375,
+            2.978339195251465,
+            2.5188283920288086,
+            1.6905770301818848,
+            -0.3585672378540039
+          ],
+          "mean": 1.6034158766269684,
+          "delta": 4.53666079044342,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0124203711748123,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            3.44459867477417,
+            1.623708724975586,
+            2.8298988342285156,
+            0.5599775314331055,
+            1.09763765335083,
+            1.5319066047668457,
+            -0.4664297103881836,
+            0.6102476119995117,
+            -0.47086143493652344,
+            3.4651198387145996,
+            2.9148740768432617,
+            0.9041166305541992,
+            3.658026695251465,
+            1.7992591857910156,
+            1.3977560997009277,
+            -0.3271055221557617
+          ],
+          "mean": 1.5357957184314728,
+          "delta": 4.469040632247925,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.415203934069723,
+          "before_prune": {
+            "nodes": 131,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 100,
+            "edges": 904
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -6.4441728591918945,
+            -0.5733909606933594,
+            -2.8154659271240234,
+            -1.1427183151245117,
+            -1.6267585754394531,
+            -2.386617660522461,
+            -3.946070671081543,
+            -3.83941650390625,
+            -6.31062126159668,
+            1.187251091003418,
+            -1.7564096450805664,
+            -4.562256336212158,
+            -2.399202346801758,
+            -1.04827880859375,
+            -1.955500602722168,
+            -5.1220831871032715
+          ],
+          "mean": -2.796357035636902,
+          "delta": 0.13688787817955017,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0126060550101101,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 102,
+            "edges": 926
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.352893352508545,
+            1.201298713684082,
+            1.1612062454223633,
+            0.9211874008178711,
+            1.5426158905029297,
+            1.299314022064209,
+            -0.9691052436828613,
+            -1.1158761978149414,
+            -2.093143939971924,
+            2.3188257217407227,
+            1.1105422973632812,
+            -0.7632026672363281,
+            1.4027023315429688,
+            1.4901561737060547,
+            -0.10111093521118164,
+            -0.953557014465332
+          ],
+          "mean": 0.4877966344356537,
+          "delta": 3.4210415482521057,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.392034542746842,
+          "before_prune": {
+            "nodes": 124,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 96,
+            "edges": 934
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -6.307647228240967,
+            -0.8441228866577148,
+            -2.950871467590332,
+            -1.3397140502929688,
+            -1.7512102127075195,
+            -2.524937152862549,
+            -4.102069854736328,
+            -3.856666088104248,
+            -6.306390285491943,
+            1.0269384384155273,
+            -2.14260196685791,
+            -4.437757968902588,
+            -2.5869569778442383,
+            -1.2135381698608398,
+            -1.9611186981201172,
+            -5.324475288391113
+          ],
+          "mean": -2.9139462411403656,
+          "delta": 0.019298672676086426,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 1.3092967411503196,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 84,
+            "edges": 928
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.24459457397460938,
+            0.7173900604248047,
+            0.821990966796875,
+            -0.3611912727355957,
+            -0.00020313262939453125,
+            1.0494718551635742,
+            -2.366821765899658,
+            -1.0590252876281738,
+            -3.087002754211426,
+            2.074159622192383,
+            1.605799674987793,
+            0.05817985534667969,
+            1.995943546295166,
+            0.6542234420776367,
+            0.13304615020751953,
+            -2.2287769317626953
+          ],
+          "mean": -0.014838159084320068,
+          "delta": 2.918406754732132,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0135084260255098,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 95,
+            "edges": 938
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            1.4641990661621094,
+            1.436920166015625,
+            1.8850231170654297,
+            0.7081818580627441,
+            1.0325136184692383,
+            0.7344489097595215,
+            -1.4215435981750488,
+            -0.23037242889404297,
+            -2.1508564949035645,
+            1.0059928894042969,
+            2.0575599670410156,
+            0.343292236328125,
+            1.8755645751953125,
+            1.241455078125,
+            0.6056780815124512,
+            -0.7001762390136719
+          ],
+          "mean": 0.6179925501346588,
+          "delta": 3.551237463951111,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3977048373781145,
+          "before_prune": {
+            "nodes": 120,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 90,
+            "edges": 834
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.28292083740234375,
+            1.4286041259765625,
+            0.7055048942565918,
+            0.40920495986938477,
+            0.9505209922790527,
+            0.7291221618652344,
+            -0.8308777809143066,
+            0.362795352935791,
+            -1.8237347602844238,
+            2.475493907928467,
+            2.2152318954467773,
+            -0.09211921691894531,
+            1.865860939025879,
+            1.475912094116211,
+            0.8962459564208984,
+            -0.8890800476074219
+          ],
+          "mean": 0.599735289812088,
+          "delta": 3.53298020362854,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.0110131399706006,
+          "before_prune": {
+            "nodes": 122,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 93,
+            "edges": 921
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -3.309152603149414,
+            0.8376188278198242,
+            -1.7227582931518555,
+            0.5616106986999512,
+            -0.9205484390258789,
+            -0.7783317565917969,
+            -2.5290446281433105,
+            -1.489180564880371,
+            -4.288752555847168,
+            1.3099231719970703,
+            0.6777505874633789,
+            -1.6098365783691406,
+            0.35859203338623047,
+            0.06520366668701172,
+            -0.4559164047241211,
+            -3.77567195892334
+          ],
+          "mean": -1.066780924797058,
+          "delta": 1.866463989019394,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.3713861433789134,
+          "before_prune": {
+            "nodes": 126,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 103,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -3.0264854431152344,
+            -0.13371849060058594,
+            -0.666172981262207,
+            0.00135040283203125,
+            -0.5383968353271484,
+            -0.4321584701538086,
+            -2.086139678955078,
+            -1.7698960304260254,
+            -3.8089675903320312,
+            2.4527225494384766,
+            0.2625713348388672,
+            -1.922576904296875,
+            -0.19971466064453125,
+            0.23848915100097656,
+            -0.5468144416809082,
+            -3.5904083251953125
+          ],
+          "mean": -0.9853947758674622,
+          "delta": 1.9478501379489899,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 1.0131691857241094,
+          "before_prune": {
+            "nodes": 133,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 112,
+            "edges": 957
+          }
+        },
+        "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            2.593021869659424,
+            2.4270944595336914,
+            3.5170702934265137,
+            1.0039639472961426,
+            1.761490821838379,
+            1.7379388809204102,
+            -0.09619998931884766,
+            1.0391168594360352,
+            -0.6884365081787109,
+            2.3662052154541016,
+            3.3150453567504883,
+            1.5192718505859375,
+            3.921632766723633,
+            2.564342498779297,
+            1.969797134399414,
+            -0.04729175567626953
+          ],
+          "mean": 1.8065039813518524,
+          "delta": 4.739748895168304,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 1.3793566371314228,
+          "before_prune": {
+            "nodes": 125,
+            "edges": 1000
+          },
+          "after_prune": {
+            "nodes": 97,
+            "edges": 862
+          }
+        }
+      }
+    }
+  },
+  "model_load_seconds": 2.279894181061536,
+  "tokenizer": {
+    "name": "gpt2",
+    "cls": "GPT2TokenizerFast",
+    "vocab_digest": "855ec41a9d90094ebb1189ee8082e915505cf2dfe0691a4f39da9c020f9476b2",
+    "bos_id": 50256,
+    "pad_id": 50256
+  }
+}

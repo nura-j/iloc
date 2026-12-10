@@ -1,0 +1,6896 @@
+{
+ "settings": {
+  "target": "Qwen2.50.5B",
+  "witness": "c23e3aea66e8da69d90eb66930101e14a1960e8154626efe0472df8f89b04b9e",
+  "draws": 10,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "cfs_dir": "analysis/v2/cfs",
+  "controls": [
+   "same_function",
+   "same_function_coarse"
+  ]
+ },
+ "groups": {
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a18.h1",
+    "a18.h11",
+    "a19.h8",
+    "a2.h0",
+    "a20.h5",
+    "a20.h9",
+    "a21.h3",
+    "a23.h1",
+    "a6.h4",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 1.2669100165367126,
+   "circuit_cnp": 1.18841952085495,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a10.h2",
+    "a18.h1",
+    "a18.h11",
+    "a2.h0",
+    "a2.h3",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 3.2391346395015717,
+   "circuit_cnp": 1.690072774887085,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a10.h2",
+    "a18.h11",
+    "a18.h9",
+    "a19.h11",
+    "a19.h5",
+    "a19.h8",
+    "a2.h0",
+    "a2.h3",
+    "a21.h9",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 5.25709742307663,
+   "circuit_cnp": 2.5565330386161804,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a2.h0",
+    "a2.h3",
+    "a21.h9",
+    "a23.h1",
+    "a6.h4",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 3.761095851659775,
+   "circuit_cnp": 2.755632668733597,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a19.h8",
+    "a2.h0",
+    "a2.h3",
+    "a23.h1",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 0.8815457820892334,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|sva|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a19.h4",
+    "a2.h2",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 4.806295603513718,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a10.h2",
+    "a18.h11",
+    "a18.h9",
+    "a19.h8",
+    "a2.h0",
+    "a2.h3",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 3.264572560787201,
+   "circuit_cnp": 1.423373132944107,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a10.h2",
+    "a12.h8",
+    "a15.h2",
+    "a18.h1",
+    "a18.h10",
+    "a18.h12",
+    "a18.h13",
+    "a18.h4",
+    "a18.h5",
+    "a18.h6",
+    "a18.h7",
+    "a18.h9",
+    "a19.h10",
+    "a19.h11",
+    "a19.h12",
+    "a19.h5",
+    "a19.h7",
+    "a19.h8",
+    "a2.h0",
+    "a2.h3",
+    "a20.h0",
+    "a20.h12",
+    "a20.h2",
+    "a20.h6",
+    "a21.h11",
+    "a21.h3",
+    "a4.h2",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m0",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ],
+   "witness_effect": 6.295608073472977,
+   "circuit_cnp": 2.5565330386161804,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|ioi|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a13.h2",
+    "a19.h4",
+    "a20.h7",
+    "a20.h9",
+    "a22.h0",
+    "a7.h8",
+    "m18",
+    "m19"
+   ],
+   "witness_effect": 2.0145188607275486,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|location|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a19.h11",
+    "a19.h5",
+    "a20.h0",
+    "a20.h1",
+    "a20.h12",
+    "a20.h13",
+    "a20.h2",
+    "a21.h1",
+    "a21.h12",
+    "a21.h13",
+    "a21.h3",
+    "a21.h9",
+    "a22.h0",
+    "a22.h1",
+    "a22.h10",
+    "a22.h11",
+    "a22.h2",
+    "a22.h4",
+    "a22.h6",
+    "a22.h7",
+    "a22.h8",
+    "a23.h1",
+    "a23.h10",
+    "a23.h11",
+    "a23.h12",
+    "a23.h13",
+    "a23.h4",
+    "a23.h6",
+    "a23.h7",
+    "a23.h8",
+    "a23.h9",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 4.041462540626526,
+   "circuit_cnp": 2.755632668733597,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|path|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a10.h6",
+    "a12.h0",
+    "a13.h3",
+    "a14.h10",
+    "a18.h11",
+    "a18.h12",
+    "a18.h2",
+    "a18.h9",
+    "a19.h11",
+    "a19.h5",
+    "a19.h8",
+    "a19.h9",
+    "a2.h8",
+    "a23.h1",
+    "a4.h12",
+    "a4.h2",
+    "a7.h6",
+    "a8.h3",
+    "a8.h7",
+    "m0",
+    "m1",
+    "m10",
+    "m12",
+    "m18",
+    "m19",
+    "m2",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 0.3900189846754074,
+   "circuit_cnp": -0.034825727343559265,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a12.h8",
+    "a18.h11",
+    "a8.h12",
+    "m10",
+    "m19",
+    "m20",
+    "m22",
+    "m23",
+    "m6",
+    "m7",
+    "m8"
+   ],
+   "witness_effect": 0.933106005191803,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a13.h3",
+    "a14.h10",
+    "a19.h8",
+    "m10",
+    "m12",
+    "m18",
+    "m6",
+    "m9"
+   ],
+   "witness_effect": 0.2247239053249359,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a14.h10",
+    "a14.h11",
+    "a14.h7",
+    "a14.h8",
+    "a15.h10",
+    "a18.h11",
+    "a18.h9",
+    "a4.h12",
+    "a8.h7",
+    "a9.h10",
+    "m13",
+    "m15",
+    "m3",
+    "m4",
+    "m6"
+   ],
+   "witness_effect": 0.37800467014312744,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a15.h2",
+    "m6"
+   ],
+   "witness_effect": -0.09102657437324524,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a0.h0",
+    "a0.h1",
+    "a0.h10",
+    "a0.h11",
+    "a0.h12",
+    "a0.h13",
+    "a0.h2",
+    "a0.h3",
+    "a0.h6",
+    "a0.h8",
+    "a0.h9",
+    "a1.h0",
+    "a1.h1",
+    "a1.h10",
+    "a1.h11",
+    "a1.h12",
+    "a1.h13",
+    "a1.h2",
+    "a1.h3",
+    "a1.h4",
+    "a1.h5",
+    "a1.h6",
+    "a1.h7",
+    "a1.h8",
+    "a1.h9",
+    "a2.h2",
+    "a3.h4",
+    "m0",
+    "m1"
+   ],
+   "witness_effect": 5.097325384616852,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h8",
+    "a13.h3",
+    "a14.h2",
+    "a15.h2",
+    "a19.h1",
+    "a19.h4"
+   ],
+   "witness_effect": 4.779226183891296,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|time|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h6",
+    "a12.h0",
+    "a12.h1",
+    "a12.h6",
+    "a13.h1",
+    "a13.h3",
+    "a14.h1",
+    "a14.h10",
+    "a15.h1",
+    "a15.h10",
+    "a15.h3",
+    "a16.h10",
+    "a19.h11",
+    "a19.h8",
+    "a19.h9",
+    "a20.h2",
+    "a21.h9",
+    "a22.h10",
+    "a22.h4",
+    "a22.h8",
+    "a23.h1",
+    "a4.h12",
+    "a5.h9",
+    "a8.h3",
+    "m0",
+    "m1",
+    "m10",
+    "m12",
+    "m13",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m2",
+    "m20",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 2.844846546649933,
+   "circuit_cnp": 0.8367974758148193,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|topic|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a0.h1",
+    "a10.h6",
+    "a12.h0",
+    "a13.h3",
+    "a14.h1",
+    "a14.h10",
+    "a19.h8",
+    "a2.h0",
+    "a2.h8",
+    "a21.h9",
+    "a4.h12",
+    "a7.h0",
+    "a7.h4",
+    "a8.h3",
+    "a8.h7",
+    "m0",
+    "m1",
+    "m13",
+    "m16",
+    "m17",
+    "m19",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 4.718401938676834,
+   "circuit_cnp": 1.423373132944107,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "task|B|sva|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a19.h4",
+    "a2.h2",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 4.806295603513718,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|ioi|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a11.h10",
+    "a11.h8",
+    "a9.h10",
+    "a9.h13"
+   ],
+   "witness_effect": 0.544055387377739,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h11",
+      "a6.h9",
+      "a7.h2",
+      "a9.h4"
+     ],
+     [
+      "a0.h12",
+      "a12.h5",
+      "a4.h6",
+      "a9.h12"
+     ],
+     [
+      "a1.h2",
+      "a14.h2",
+      "a16.h6",
+      "a5.h5"
+     ],
+     [
+      "a11.h9",
+      "a18.h9",
+      "a2.h13",
+      "a8.h6"
+     ],
+     [
+      "a4.h0",
+      "a5.h5",
+      "a6.h9",
+      "a9.h6"
+     ],
+     [
+      "a12.h5",
+      "a19.h9",
+      "a6.h5",
+      "a6.h9"
+     ],
+     [
+      "a10.h8",
+      "a4.h2",
+      "a6.h10",
+      "a6.h3"
+     ],
+     [
+      "a11.h1",
+      "a13.h11",
+      "a16.h8",
+      "a3.h2"
+     ],
+     [
+      "a0.h11",
+      "a11.h6",
+      "a19.h9",
+      "a8.h6"
+     ],
+     [
+      "a11.h1",
+      "a14.h1",
+      "a5.h2",
+      "a6.h3"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a2.h12",
+      "a7.h7",
+      "a8.h12",
+      "a9.h1"
+     ],
+     [
+      "a10.h1",
+      "a13.h11",
+      "a7.h7",
+      "a9.h12"
+     ],
+     [
+      "a0.h13",
+      "a14.h8",
+      "a16.h6",
+      "a6.h10"
+     ],
+     [
+      "a14.h6",
+      "a16.h6",
+      "a3.h2",
+      "a6.h10"
+     ],
+     [
+      "a0.h1",
+      "a10.h7",
+      "a9.h1",
+      "a9.h3"
+     ],
+     [
+      "a18.h9",
+      "a22.h8",
+      "a3.h7",
+      "a9.h12"
+     ],
+     [
+      "a18.h9",
+      "a19.h12",
+      "a2.h12",
+      "a22.h4"
+     ],
+     [
+      "a0.h0",
+      "a0.h12",
+      "a16.h6",
+      "a6.h5"
+     ],
+     [
+      "a11.h2",
+      "a12.h11",
+      "a2.h12",
+      "a4.h0"
+     ],
+     [
+      "a0.h11",
+      "a19.h9",
+      "a2.h2",
+      "a5.h5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3973451294004917,
+   "control_effects": {
+    "same_function": [
+     0.06539738178253174,
+     -0.01782863214612007,
+     -0.05459986999630928,
+     -0.007398545742034912,
+     0.08954787626862526,
+     0.035839371383190155,
+     0.0731855109333992,
+     0.051926203072071075,
+     -0.14202698320150375,
+     -0.0392649844288826
+    ],
+    "same_function_coarse": [
+     0.1883196234703064,
+     0.22523055970668793,
+     0.08049368858337402,
+     -0.010616976767778397,
+     0.12015468254685402,
+     0.04701009765267372,
+     0.13025502488017082,
+     0.0,
+     -0.1121823787689209,
+     -0.2457990124821663
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a2.h0",
+    "a2.h3",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 0.37665189802646637,
+   "circuit_cnp": -0.034825727343559265,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h10",
+      "a21.h0",
+      "a22.h13",
+      "a4.h4",
+      "a5.h4",
+      "a7.h6",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a0.h3",
+      "a1.h1",
+      "a20.h6",
+      "a3.h0",
+      "a6.h11",
+      "a6.h5",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a12.h4",
+      "a14.h11",
+      "a21.h0",
+      "a7.h6",
+      "a8.h0",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "a10.h10",
+      "a10.h2",
+      "a14.h9",
+      "a3.h12",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h13",
+      "a18.h1",
+      "a22.h13",
+      "a4.h5",
+      "a6.h2",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a13.h0",
+      "a17.h1",
+      "a20.h0",
+      "a20.h6",
+      "a6.h11",
+      "a6.h6",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "a15.h11",
+      "a21.h0",
+      "a4.h4",
+      "a6.h11",
+      "a7.h9",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h8",
+      "a4.h5",
+      "a4.h8",
+      "a6.h11",
+      "a7.h8",
+      "a8.h9",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h7",
+      "a13.h0",
+      "a15.h7",
+      "a20.h6",
+      "a23.h8",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h11",
+      "a17.h2",
+      "a23.h8",
+      "a4.h4",
+      "a6.h2",
+      "a7.h6",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "a10.h2",
+      "a14.h5",
+      "a21.h4",
+      "a5.h13",
+      "a6.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h0",
+      "a17.h2",
+      "a3.h12",
+      "a5.h13",
+      "a5.h3",
+      "a5.h4",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a19.h9",
+      "a2.h2",
+      "a20.h0",
+      "a8.h0",
+      "a9.h5",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a15.h7",
+      "a15.h8",
+      "a23.h13",
+      "a4.h12",
+      "a6.h3",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a14.h5",
+      "a15.h1",
+      "a15.h8",
+      "a19.h9",
+      "a3.h0",
+      "a6.h6",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a1.h7",
+      "a1.h8",
+      "a21.h5",
+      "a3.h10",
+      "a7.h6",
+      "a9.h5",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a16.h8",
+      "a19.h12",
+      "a22.h9",
+      "a5.h13",
+      "a5.h3",
+      "a7.h8",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a1.h4",
+      "a1.h8",
+      "a15.h8",
+      "a19.h9",
+      "a2.h2",
+      "a22.h9",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h12",
+      "a10.h12",
+      "a13.h11",
+      "a19.h9",
+      "a5.h3",
+      "a6.h5",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a13.h11",
+      "a13.h12",
+      "a14.h3",
+      "a2.h4",
+      "a22.h11",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -0.034825727343559265,
+   "control_effects": {
+    "same_function": [
+     0.49391700327396393,
+     0.40624067187309265,
+     0.5657626092433929,
+     0.5648295432329178,
+     0.5200285017490387,
+     0.3968168795108795,
+     0.29755546152591705,
+     0.20948176085948944,
+     0.5638942271471024,
+     0.5024551153182983
+    ],
+    "same_function_coarse": [
+     0.32038815319538116,
+     0.48377184569835663,
+     0.4833415448665619,
+     0.5125526636838913,
+     0.3625240921974182,
+     0.5106427520513535,
+     0.41557200253009796,
+     0.3127291053533554,
+     0.3071444183588028,
+     0.33717212080955505
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|time|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "time",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a2.h0",
+    "a2.h3",
+    "a8.h12",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 2.1202781796455383,
+   "circuit_cnp": 0.8367974758148193,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h2",
+      "a13.h11",
+      "a20.h5",
+      "m1",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h4",
+      "a20.h0",
+      "a8.h10",
+      "m1",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m7"
+     ],
+     [
+      "a13.h0",
+      "a18.h6",
+      "a19.h13",
+      "m1",
+      "m15",
+      "m16",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h1",
+      "a19.h13",
+      "a20.h5",
+      "m1",
+      "m15",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h11",
+      "a16.h8",
+      "a22.h11",
+      "m1",
+      "m15",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h7",
+      "a11.h5",
+      "a22.h13",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "a4.h0",
+      "a8.h13",
+      "m1",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m7"
+     ],
+     [
+      "a0.h10",
+      "a13.h7",
+      "a2.h6",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a2.h1",
+      "a5.h1",
+      "m1",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m7"
+     ],
+     [
+      "a12.h0",
+      "a13.h7",
+      "a6.h7",
+      "m1",
+      "m15",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h10",
+      "a14.h1",
+      "a20.h12",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a14.h9",
+      "a18.h6",
+      "a20.h5",
+      "m1",
+      "m15",
+      "m16",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h13",
+      "a14.h2",
+      "a23.h9",
+      "m1",
+      "m15",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h6",
+      "a18.h3",
+      "a3.h12",
+      "m1",
+      "m15",
+      "m16",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a13.h7",
+      "a2.h1",
+      "a5.h10",
+      "m1",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m7"
+     ],
+     [
+      "a11.h5",
+      "a21.h1",
+      "a3.h1",
+      "m1",
+      "m15",
+      "m16",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "a22.h1",
+      "a22.h4",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "a19.h13",
+      "a9.h0",
+      "m15",
+      "m16",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h7",
+      "a14.h2",
+      "a20.h9",
+      "m1",
+      "m15",
+      "m17",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a14.h13",
+      "a22.h3",
+      "a4.h10",
+      "m1",
+      "m15",
+      "m16",
+      "m2",
+      "m4",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8367974758148193,
+   "control_effects": {
+    "same_function": [
+     2.3484557569026947,
+     2.2086827158927917,
+     2.222574144601822,
+     1.4159526824951172,
+     1.426403135061264,
+     2.1955685913562775,
+     2.212703973054886,
+     2.220826953649521,
+     2.2115631103515625,
+     1.3747927248477936
+    ],
+    "same_function_coarse": [
+     2.2442774772644043,
+     2.2226046323776245,
+     1.4210424721240997,
+     2.2167357802391052,
+     2.2161263525485992,
+     2.2073951363563538,
+     2.206736832857132,
+     2.2132430374622345,
+     1.4284895956516266,
+     2.197585314512253
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "m12",
+    "m13"
+   ],
+   "witness_effect": 0.3312958925962448,
+   "circuit_cnp": 1.18841952085495,
+   "controls": {
+    "same_function": [
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m15",
+      "m5"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m10",
+      "m15"
+     ],
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m15",
+      "m5"
+     ],
+     [
+      "m10",
+      "m15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.18841952085495,
+   "control_effects": {
+    "same_function": [
+     0.49151894450187683,
+     0.37833812832832336,
+     0.49151894450187683,
+     0.37833812832832336,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.37833812832832336,
+     0.49151894450187683,
+     0.37833812832832336
+    ],
+    "same_function_coarse": [
+     0.37833812832832336,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.49151894450187683,
+     0.37833812832832336,
+     0.37833812832832336,
+     0.49151894450187683
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a18.h10",
+    "a18.h12",
+    "a18.h4",
+    "a18.h9",
+    "a19.h11",
+    "a19.h5",
+    "a19.h6",
+    "a19.h8",
+    "a2.h0",
+    "a20.h5",
+    "a20.h9",
+    "a21.h3",
+    "a8.h7",
+    "m18",
+    "m19",
+    "m20"
+   ],
+   "witness_effect": 1.269927442073822,
+   "circuit_cnp": 1.18841952085495,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "a10.h8",
+      "a13.h3",
+      "a14.h11",
+      "a15.h1",
+      "a17.h0",
+      "a18.h1",
+      "a19.h0",
+      "a20.h0",
+      "a21.h2",
+      "a22.h2",
+      "a5.h1",
+      "a8.h2",
+      "a9.h2",
+      "m16",
+      "m17",
+      "m23"
+     ],
+     [
+      "a10.h0",
+      "a11.h5",
+      "a13.h0",
+      "a15.h5",
+      "a17.h1",
+      "a18.h1",
+      "a4.h6",
+      "a6.h8",
+      "a6.h9",
+      "a7.h4",
+      "a7.h8",
+      "a8.h10",
+      "a8.h2",
+      "a9.h2",
+      "m11",
+      "m21",
+      "m22"
+     ],
+     [
+      "a0.h11",
+      "a0.h2",
+      "a11.h3",
+      "a14.h9",
+      "a15.h11",
+      "a19.h1",
+      "a23.h10",
+      "a23.h4",
+      "a3.h0",
+      "a4.h1",
+      "a6.h8",
+      "a8.h0",
+      "a9.h13",
+      "a9.h5",
+      "m11",
+      "m17",
+      "m22"
+     ],
+     [
+      "a11.h4",
+      "a13.h6",
+      "a15.h3",
+      "a16.h8",
+      "a18.h6",
+      "a2.h5",
+      "a23.h2",
+      "a4.h1",
+      "a6.h8",
+      "a8.h0",
+      "a8.h2",
+      "a8.h5",
+      "a9.h2",
+      "a9.h6",
+      "m11",
+      "m17",
+      "m23"
+     ],
+     [
+      "a1.h0",
+      "a13.h4",
+      "a14.h4",
+      "a18.h5",
+      "a19.h4",
+      "a22.h3",
+      "a4.h4",
+      "a6.h7",
+      "a6.h8",
+      "a7.h1",
+      "a7.h2",
+      "a7.h9",
+      "a8.h0",
+      "a9.h5",
+      "m16",
+      "m17",
+      "m21"
+     ],
+     [
+      "a1.h1",
+      "a1.h6",
+      "a10.h12",
+      "a11.h0",
+      "a12.h0",
+      "a19.h1",
+      "a21.h4",
+      "a3.h7",
+      "a5.h11",
+      "a5.h5",
+      "a6.h2",
+      "a6.h8",
+      "a7.h2",
+      "a8.h0",
+      "m16",
+      "m17",
+      "m21"
+     ],
+     [
+      "a10.h3",
+      "a10.h7",
+      "a14.h0",
+      "a14.h6",
+      "a15.h1",
+      "a18.h1",
+      "a18.h5",
+      "a23.h9",
+      "a3.h7",
+      "a5.h6",
+      "a6.h10",
+      "a6.h8",
+      "a6.h9",
+      "a8.h2",
+      "m16",
+      "m21",
+      "m23"
+     ],
+     [
+      "a13.h9",
+      "a14.h12",
+      "a14.h8",
+      "a15.h5",
+      "a15.h8",
+      "a17.h0",
+      "a18.h7",
+      "a23.h0",
+      "a4.h11",
+      "a4.h13",
+      "a5.h2",
+      "a7.h1",
+      "a7.h10",
+      "a7.h4",
+      "m16",
+      "m21",
+      "m23"
+     ],
+     [
+      "a0.h1",
+      "a10.h3",
+      "a14.h10",
+      "a17.h0",
+      "a17.h1",
+      "a17.h4",
+      "a17.h8",
+      "a18.h2",
+      "a18.h3",
+      "a18.h7",
+      "a22.h1",
+      "a5.h9",
+      "a6.h10",
+      "a8.h0",
+      "m16",
+      "m22",
+      "m23"
+     ],
+     [
+      "a1.h2",
+      "a12.h13",
+      "a12.h2",
+      "a13.h4",
+      "a14.h0",
+      "a17.h0",
+      "a19.h1",
+      "a20.h0",
+      "a21.h9",
+      "a4.h13",
+      "a5.h10",
+      "a6.h7",
+      "a7.h5",
+      "a8.h13",
+      "m17",
+      "m21",
+      "m23"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.18841952085495,
+   "control_effects": {
+    "same_function_coarse": [
+     0.9302592277526855,
+     0.3832807391881943,
+     0.35972869396209717,
+     0.3378430902957916,
+     1.044510930776596,
+     1.156653642654419,
+     0.6944555640220642,
+     0.7706844210624695,
+     0.7222798466682434,
+     0.5364440679550171
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a15.h10",
+    "a9.h10",
+    "a9.h13",
+    "m15",
+    "m18",
+    "m19",
+    "m20",
+    "m9"
+   ],
+   "witness_effect": 1.4300134927034378,
+   "circuit_cnp": 1.18841952085495,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a10.h8",
+      "a16.h8",
+      "a22.h8",
+      "a23.h4",
+      "m13",
+      "m16",
+      "m17",
+      "m23",
+      "m3"
+     ],
+     [
+      "a15.h2",
+      "a23.h12",
+      "a23.h13",
+      "a23.h4",
+      "m1",
+      "m13",
+      "m16",
+      "m17",
+      "m23"
+     ],
+     [
+      "a19.h1",
+      "a22.h1",
+      "a7.h13",
+      "a8.h7",
+      "m0",
+      "m13",
+      "m16",
+      "m17",
+      "m23"
+     ],
+     [
+      "a14.h3",
+      "a18.h4",
+      "a4.h11",
+      "a4.h3",
+      "m1",
+      "m13",
+      "m16",
+      "m21",
+      "m22"
+     ],
+     [
+      "a13.h0",
+      "a20.h6",
+      "a3.h4",
+      "a6.h7",
+      "m0",
+      "m11",
+      "m13",
+      "m17",
+      "m21"
+     ],
+     [
+      "a1.h4",
+      "a18.h9",
+      "a21.h12",
+      "a23.h4",
+      "m0",
+      "m11",
+      "m13",
+      "m21",
+      "m23"
+     ],
+     [
+      "a11.h5",
+      "a3.h12",
+      "a4.h12",
+      "a6.h7",
+      "m0",
+      "m13",
+      "m16",
+      "m21",
+      "m23"
+     ],
+     [
+      "a10.h10",
+      "a23.h12",
+      "a3.h4",
+      "a8.h7",
+      "m0",
+      "m13",
+      "m17",
+      "m21",
+      "m23"
+     ],
+     [
+      "a10.h1",
+      "a12.h2",
+      "a14.h8",
+      "a5.h9",
+      "m13",
+      "m17",
+      "m21",
+      "m22",
+      "m3"
+     ],
+     [
+      "a1.h13",
+      "a20.h12",
+      "a21.h3",
+      "a5.h9",
+      "m11",
+      "m13",
+      "m16",
+      "m21",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.18841952085495,
+   "control_effects": {
+    "same_function_coarse": [
+     1.5599301755428314,
+     1.0543324649333954,
+     2.080563932657242,
+     0.9917168319225311,
+     2.0670114159584045,
+     2.0658559799194336,
+     2.0813505351543427,
+     2.0639299154281616,
+     1.181745857000351,
+     1.2219222486019135
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a10.h2",
+    "a12.h8",
+    "a15.h2",
+    "a2.h0",
+    "a23.h12",
+    "a23.h2",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m21",
+    "m22"
+   ],
+   "witness_effect": 0.8408305048942566,
+   "circuit_cnp": 1.18841952085495,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h13",
+      "a10.h13",
+      "a14.h0",
+      "a18.h7",
+      "a22.h11",
+      "a3.h7",
+      "a4.h12",
+      "a4.h3",
+      "a5.h2",
+      "a6.h11",
+      "m11",
+      "m17",
+      "m20"
+     ],
+     [
+      "a14.h0",
+      "a18.h6",
+      "a18.h8",
+      "a2.h13",
+      "a2.h3",
+      "a22.h0",
+      "a22.h5",
+      "a4.h2",
+      "a5.h8",
+      "a6.h11",
+      "m11",
+      "m20",
+      "m23"
+     ],
+     [
+      "a0.h1",
+      "a1.h3",
+      "a14.h5",
+      "a22.h3",
+      "a5.h13",
+      "a6.h11",
+      "a8.h6",
+      "a8.h9",
+      "a9.h1",
+      "a9.h2",
+      "m11",
+      "m16",
+      "m17"
+     ],
+     [
+      "a1.h2",
+      "a14.h3",
+      "a17.h10",
+      "a18.h12",
+      "a20.h12",
+      "a22.h13",
+      "a3.h1",
+      "a5.h6",
+      "a6.h11",
+      "a9.h0",
+      "m16",
+      "m19",
+      "m23"
+     ],
+     [
+      "a1.h2",
+      "a11.h5",
+      "a11.h6",
+      "a13.h12",
+      "a17.h11",
+      "a18.h4",
+      "a18.h5",
+      "a22.h0",
+      "a23.h11",
+      "a6.h11",
+      "m11",
+      "m19",
+      "m23"
+     ],
+     [
+      "a0.h5",
+      "a10.h11",
+      "a11.h5",
+      "a12.h4",
+      "a19.h1",
+      "a22.h11",
+      "a23.h7",
+      "a4.h0",
+      "a6.h11",
+      "a9.h2",
+      "m11",
+      "m17",
+      "m19"
+     ],
+     [
+      "a0.h10",
+      "a16.h11",
+      "a16.h8",
+      "a20.h1",
+      "a21.h12",
+      "a3.h10",
+      "a4.h0",
+      "a6.h11",
+      "a7.h6",
+      "a8.h13",
+      "m11",
+      "m19",
+      "m23"
+     ],
+     [
+      "a10.h7",
+      "a12.h12",
+      "a14.h0",
+      "a17.h1",
+      "a21.h1",
+      "a21.h12",
+      "a4.h3",
+      "a6.h11",
+      "a8.h9",
+      "a9.h2",
+      "m16",
+      "m20",
+      "m23"
+     ],
+     [
+      "a0.h11",
+      "a1.h4",
+      "a10.h0",
+      "a10.h5",
+      "a14.h4",
+      "a14.h8",
+      "a16.h8",
+      "a23.h3",
+      "a6.h11",
+      "a9.h12",
+      "m11",
+      "m17",
+      "m20"
+     ],
+     [
+      "a0.h5",
+      "a1.h3",
+      "a10.h13",
+      "a12.h12",
+      "a17.h10",
+      "a22.h2",
+      "a5.h10",
+      "a5.h11",
+      "a6.h11",
+      "a8.h9",
+      "m17",
+      "m20",
+      "m23"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a1.h2",
+      "a10.h4",
+      "a10.h8",
+      "a12.h10",
+      "a2.h5",
+      "a20.h9",
+      "a23.h4",
+      "a23.h9",
+      "a8.h4",
+      "a9.h1",
+      "m19",
+      "m20",
+      "m23"
+     ],
+     [
+      "a13.h0",
+      "a13.h11",
+      "a14.h9",
+      "a17.h2",
+      "a18.h12",
+      "a21.h2",
+      "a23.h13",
+      "a23.h4",
+      "a5.h10",
+      "a8.h13",
+      "m17",
+      "m19",
+      "m23"
+     ],
+     [
+      "a13.h12",
+      "a14.h2",
+      "a14.h3",
+      "a15.h8",
+      "a17.h3",
+      "a17.h4",
+      "a22.h3",
+      "a23.h4",
+      "a7.h8",
+      "a9.h4",
+      "m16",
+      "m17",
+      "m19"
+     ],
+     [
+      "a0.h10",
+      "a1.h2",
+      "a11.h2",
+      "a12.h7",
+      "a15.h10",
+      "a18.h11",
+      "a18.h4",
+      "a20.h2",
+      "a6.h7",
+      "a9.h10",
+      "m11",
+      "m16",
+      "m17"
+     ],
+     [
+      "a10.h4",
+      "a10.h5",
+      "a11.h2",
+      "a15.h3",
+      "a16.h13",
+      "a18.h8",
+      "a22.h10",
+      "a23.h4",
+      "a5.h6",
+      "a7.h3",
+      "m19",
+      "m20",
+      "m23"
+     ],
+     [
+      "a0.h13",
+      "a1.h6",
+      "a11.h5",
+      "a19.h0",
+      "a21.h1",
+      "a21.h11",
+      "a21.h2",
+      "a22.h10",
+      "a22.h13",
+      "a6.h7",
+      "m16",
+      "m19",
+      "m20"
+     ],
+     [
+      "a0.h13",
+      "a0.h5",
+      "a10.h13",
+      "a12.h7",
+      "a13.h0",
+      "a17.h2",
+      "a18.h5",
+      "a20.h12",
+      "a23.h11",
+      "a8.h2",
+      "m16",
+      "m17",
+      "m20"
+     ],
+     [
+      "a10.h4",
+      "a13.h5",
+      "a14.h8",
+      "a2.h8",
+      "a20.h6",
+      "a21.h2",
+      "a23.h4",
+      "a23.h7",
+      "a23.h9",
+      "a9.h6",
+      "m11",
+      "m17",
+      "m19"
+     ],
+     [
+      "a0.h3",
+      "a12.h0",
+      "a13.h4",
+      "a16.h5",
+      "a17.h12",
+      "a2.h9",
+      "a21.h4",
+      "a23.h11",
+      "a4.h4",
+      "a5.h5",
+      "m19",
+      "m20",
+      "m23"
+     ],
+     [
+      "a0.h13",
+      "a12.h9",
+      "a14.h8",
+      "a18.h12",
+      "a20.h6",
+      "a21.h2",
+      "a23.h10",
+      "a23.h8",
+      "a5.h9",
+      "a8.h8",
+      "m16",
+      "m19",
+      "m23"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.18841952085495,
+   "control_effects": {
+    "same_function": [
+     1.075520545244217,
+     0.7016233950853348,
+     0.908136785030365,
+     1.1828130036592484,
+     0.6529139280319214,
+     1.0831841975450516,
+     0.5521257519721985,
+     0.9429288059473038,
+     0.9222525954246521,
+     1.076854169368744
+    ],
+    "same_function_coarse": [
+     0.9830256700515747,
+     1.0496861338615417,
+     1.4874086380004883,
+     1.1104008853435516,
+     0.8312506973743439,
+     1.0487534403800964,
+     1.4250769913196564,
+     1.0339497774839401,
+     0.9523646533489227,
+     1.0740684270858765
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|goal|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a10.h2",
+    "a15.h2",
+    "m14",
+    "m9"
+   ],
+   "witness_effect": 0.4541581869125366,
+   "circuit_cnp": 1.690072774887085,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h4",
+      "a2.h7",
+      "m15",
+      "m5"
+     ],
+     [
+      "a1.h3",
+      "a3.h11",
+      "m1",
+      "m10"
+     ],
+     [
+      "a7.h3",
+      "a7.h8",
+      "m15",
+      "m5"
+     ],
+     [
+      "a20.h0",
+      "a23.h11",
+      "m1",
+      "m15"
+     ],
+     [
+      "a9.h13",
+      "a9.h3",
+      "m1",
+      "m15"
+     ],
+     [
+      "a12.h1",
+      "a12.h11",
+      "m15",
+      "m5"
+     ],
+     [
+      "a11.h6",
+      "a12.h1",
+      "m1",
+      "m15"
+     ],
+     [
+      "a11.h0",
+      "a23.h11",
+      "m10",
+      "m5"
+     ],
+     [
+      "a1.h6",
+      "a12.h10",
+      "m1",
+      "m10"
+     ],
+     [
+      "a12.h9",
+      "a5.h6",
+      "m15",
+      "m5"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a20.h13",
+      "a7.h8",
+      "m15",
+      "m5"
+     ],
+     [
+      "a11.h0",
+      "a22.h1",
+      "m15",
+      "m5"
+     ],
+     [
+      "a1.h9",
+      "a16.h10",
+      "m10",
+      "m5"
+     ],
+     [
+      "a21.h4",
+      "a22.h7",
+      "m10",
+      "m5"
+     ],
+     [
+      "a15.h13",
+      "a2.h1",
+      "m15",
+      "m3"
+     ],
+     [
+      "a18.h6",
+      "a2.h8",
+      "m15",
+      "m5"
+     ],
+     [
+      "a0.h13",
+      "a6.h1",
+      "m15",
+      "m3"
+     ],
+     [
+      "a17.h1",
+      "a4.h3",
+      "m15",
+      "m5"
+     ],
+     [
+      "a2.h8",
+      "a21.h1",
+      "m10",
+      "m3"
+     ],
+     [
+      "a2.h12",
+      "a9.h10",
+      "m1",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.690072774887085,
+   "control_effects": {
+    "same_function": [
+     0.706080973148346,
+     0.09014889597892761,
+     0.1530524492263794,
+     0.23493826389312744,
+     0.23910140991210938,
+     0.24210390448570251,
+     0.22023507952690125,
+     -0.14944973587989807,
+     0.09022077918052673,
+     0.214042067527771
+    ],
+    "same_function_coarse": [
+     0.19057708978652954,
+     0.22331801056861877,
+     -0.062351375818252563,
+     -0.15646159648895264,
+     0.025030910968780518,
+     0.11897948384284973,
+     -0.07942968606948853,
+     0.2133614420890808,
+     -0.25603625178337097,
+     0.06437726318836212
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|goal|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a10.h2",
+    "a15.h2",
+    "m14",
+    "m9"
+   ],
+   "witness_effect": 0.4541581869125366,
+   "circuit_cnp": 1.690072774887085,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h13",
+      "a7.h3",
+      "m15",
+      "m5"
+     ],
+     [
+      "a2.h5",
+      "a6.h3",
+      "m1",
+      "m10"
+     ],
+     [
+      "a20.h6",
+      "a5.h10",
+      "m10",
+      "m5"
+     ],
+     [
+      "a7.h1",
+      "a9.h0",
+      "m10",
+      "m5"
+     ],
+     [
+      "a0.h9",
+      "a22.h7",
+      "m15",
+      "m5"
+     ],
+     [
+      "a13.h7",
+      "a2.h4",
+      "m1",
+      "m15"
+     ],
+     [
+      "a10.h5",
+      "a4.h5",
+      "m15",
+      "m5"
+     ],
+     [
+      "a1.h6",
+      "a2.h5",
+      "m1",
+      "m10"
+     ],
+     [
+      "a1.h11",
+      "a2.h3",
+      "m1",
+      "m15"
+     ],
+     [
+      "a19.h7",
+      "a23.h8",
+      "m1",
+      "m15"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "a13.h1",
+      "m10",
+      "m5"
+     ],
+     [
+      "a1.h0",
+      "a4.h3",
+      "m10",
+      "m3"
+     ],
+     [
+      "a14.h13",
+      "a8.h9",
+      "m10",
+      "m5"
+     ],
+     [
+      "a18.h12",
+      "a20.h13",
+      "m10",
+      "m3"
+     ],
+     [
+      "a1.h9",
+      "a14.h11",
+      "m15",
+      "m3"
+     ],
+     [
+      "a14.h10",
+      "a9.h1",
+      "m15",
+      "m3"
+     ],
+     [
+      "a14.h10",
+      "a2.h8",
+      "m1",
+      "m15"
+     ],
+     [
+      "a5.h2",
+      "a7.h13",
+      "m10",
+      "m5"
+     ],
+     [
+      "a0.h3",
+      "a9.h2",
+      "m1",
+      "m15"
+     ],
+     [
+      "a13.h10",
+      "a4.h5",
+      "m15",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.690072774887085,
+   "control_effects": {
+    "same_function": [
+     0.15808948874473572,
+     0.11064603924751282,
+     -0.16307500004768372,
+     -0.14590421319007874,
+     0.21412184834480286,
+     0.24469909071922302,
+     0.2093018889427185,
+     0.11323520541191101,
+     0.22981315851211548,
+     0.2437206208705902
+    ],
+    "same_function_coarse": [
+     -0.10907253623008728,
+     -0.2017812430858612,
+     -0.08201488852500916,
+     -0.2552322447299957,
+     -0.006758689880371094,
+     -0.06876024603843689,
+     0.1739564836025238,
+     -0.19358566403388977,
+     0.24530288577079773,
+     0.20036137104034424
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|goal|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a13.h3",
+    "a14.h10",
+    "m13",
+    "m6",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": -0.11782246828079224,
+   "circuit_cnp": 1.690072774887085,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a11.h2",
+      "a18.h11",
+      "a18.h5",
+      "m0",
+      "m10",
+      "m11",
+      "m12"
+     ],
+     [
+      "a13.h7",
+      "a14.h8",
+      "a6.h11",
+      "m10",
+      "m11",
+      "m2",
+      "m4"
+     ],
+     [
+      "a20.h9",
+      "a22.h7",
+      "a5.h2",
+      "m0",
+      "m11",
+      "m12",
+      "m15"
+     ],
+     [
+      "a1.h13",
+      "a20.h9",
+      "a5.h2",
+      "m0",
+      "m11",
+      "m15",
+      "m2"
+     ],
+     [
+      "a0.h3",
+      "a12.h3",
+      "a4.h13",
+      "m0",
+      "m11",
+      "m12",
+      "m15"
+     ],
+     [
+      "a20.h12",
+      "a20.h9",
+      "a23.h8",
+      "m11",
+      "m15",
+      "m2",
+      "m4"
+     ],
+     [
+      "a18.h7",
+      "a5.h2",
+      "a5.h8",
+      "m10",
+      "m11",
+      "m2",
+      "m4"
+     ],
+     [
+      "a13.h13",
+      "a13.h6",
+      "a6.h11",
+      "m0",
+      "m11",
+      "m15",
+      "m2"
+     ],
+     [
+      "a2.h13",
+      "a20.h9",
+      "a22.h6",
+      "m11",
+      "m15",
+      "m2",
+      "m4"
+     ],
+     [
+      "a16.h11",
+      "a18.h6",
+      "a19.h4",
+      "m11",
+      "m12",
+      "m15",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.690072774887085,
+   "control_effects": {
+    "same_function_coarse": [
+     3.577644109725952,
+     1.1043021380901337,
+     3.5619328916072845,
+     3.6016460359096527,
+     3.562427192926407,
+     1.1193891167640686,
+     1.1080504059791565,
+     3.601241409778595,
+     1.1213901340961456,
+     0.7007677555084229
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|instrument|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a19.h3",
+    "m16",
+    "m19"
+   ],
+   "witness_effect": 2.8943028450012207,
+   "circuit_cnp": 2.5565330386161804,
+   "controls": {
+    "same_function": [
+     [
+      "a18.h7",
+      "m20",
+      "m23"
+     ],
+     [
+      "a0.h9",
+      "m18",
+      "m20"
+     ],
+     [
+      "a0.h1",
+      "m18",
+      "m20"
+     ],
+     [
+      "a16.h10",
+      "m18",
+      "m21"
+     ],
+     [
+      "a21.h8",
+      "m15",
+      "m18"
+     ],
+     [
+      "a2.h0",
+      "m22",
+      "m23"
+     ],
+     [
+      "a13.h10",
+      "m20",
+      "m22"
+     ],
+     [
+      "a13.h9",
+      "m18",
+      "m21"
+     ],
+     [
+      "a1.h5",
+      "m18",
+      "m21"
+     ],
+     [
+      "a1.h5",
+      "m18",
+      "m20"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a2.h0",
+      "m21",
+      "m23"
+     ],
+     [
+      "a0.h11",
+      "m15",
+      "m18"
+     ],
+     [
+      "a9.h2",
+      "m20",
+      "m22"
+     ],
+     [
+      "a2.h9",
+      "m18",
+      "m21"
+     ],
+     [
+      "a2.h10",
+      "m15",
+      "m22"
+     ],
+     [
+      "a22.h4",
+      "m20",
+      "m22"
+     ],
+     [
+      "a7.h0",
+      "m18",
+      "m20"
+     ],
+     [
+      "a1.h10",
+      "m15",
+      "m18"
+     ],
+     [
+      "a2.h10",
+      "m15",
+      "m18"
+     ],
+     [
+      "a13.h4",
+      "m15",
+      "m21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.5565330386161804,
+   "control_effects": {
+    "same_function": [
+     2.604639083147049,
+     2.7961380779743195,
+     2.8021118342876434,
+     1.7711276710033417,
+     1.4497849941253662,
+     1.2423151731491089,
+     2.2890267372131348,
+     1.5980446934700012,
+     1.5980446934700012,
+     2.803119719028473
+    ],
+    "same_function_coarse": [
+     1.6824211776256561,
+     1.9661729633808136,
+     2.263439804315567,
+     1.640423834323883,
+     1.02432781457901,
+     2.26961413025856,
+     3.02430659532547,
+     1.4497849941253662,
+     1.4497849941253662,
+     1.2359932363033295
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|instrument|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a1.h0",
+    "a1.h4",
+    "a1.h9",
+    "a10.h12",
+    "a10.h6",
+    "a10.h7",
+    "a11.h2",
+    "a11.h3",
+    "a11.h6",
+    "a12.h0",
+    "a12.h1",
+    "a12.h10",
+    "a12.h13",
+    "a12.h2",
+    "a12.h7",
+    "a12.h8",
+    "a12.h9",
+    "a13.h10",
+    "a13.h3",
+    "a13.h6",
+    "a14.h10",
+    "a14.h11",
+    "a14.h12",
+    "a14.h13",
+    "a14.h7",
+    "a14.h8",
+    "a14.h9",
+    "a15.h10",
+    "a15.h11",
+    "a15.h13",
+    "a15.h7",
+    "a15.h9",
+    "a16.h10",
+    "a17.h10",
+    "a18.h6",
+    "a19.h8",
+    "a2.h0",
+    "a2.h12",
+    "a2.h3",
+    "a2.h6",
+    "a2.h7",
+    "a2.h8",
+    "a2.h9",
+    "a20.h6",
+    "a3.h10",
+    "a3.h11",
+    "a4.h1",
+    "a4.h10",
+    "a4.h12",
+    "a4.h2",
+    "a5.h1",
+    "a5.h12",
+    "a5.h4",
+    "a5.h5",
+    "a5.h6",
+    "a5.h9",
+    "a6.h13",
+    "a6.h4",
+    "a6.h9",
+    "a7.h0",
+    "a7.h13",
+    "a7.h2",
+    "a7.h3",
+    "a7.h4",
+    "a7.h6",
+    "a8.h12",
+    "a8.h2",
+    "a8.h3",
+    "a8.h5",
+    "a8.h7",
+    "a8.h8",
+    "a9.h1",
+    "a9.h3",
+    "a9.h5",
+    "a9.h6"
+   ],
+   "witness_effect": 2.1993056535720825,
+   "circuit_cnp": 2.5565330386161804,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h1",
+      "a0.h2",
+      "a0.h5",
+      "a0.h9",
+      "a1.h11",
+      "a10.h3",
+      "a10.h4",
+      "a10.h5",
+      "a11.h0",
+      "a11.h12",
+      "a12.h12",
+      "a12.h5",
+      "a13.h2",
+      "a13.h7",
+      "a14.h0",
+      "a14.h1",
+      "a14.h4",
+      "a14.h5",
+      "a14.h6",
+      "a15.h1",
+      "a15.h3",
+      "a15.h5",
+      "a15.h8",
+      "a16.h12",
+      "a17.h13",
+      "a17.h4",
+      "a18.h2",
+      "a18.h3",
+      "a18.h5",
+      "a18.h8",
+      "a19.h1",
+      "a19.h10",
+      "a19.h11",
+      "a19.h12",
+      "a19.h4",
+      "a19.h5",
+      "a19.h7",
+      "a19.h9",
+      "a2.h1",
+      "a2.h10",
+      "a2.h11",
+      "a2.h13",
+      "a2.h5",
+      "a20.h0",
+      "a21.h0",
+      "a21.h12",
+      "a21.h8",
+      "a22.h0",
+      "a22.h10",
+      "a22.h2",
+      "a22.h3",
+      "a23.h2",
+      "a23.h4",
+      "a23.h9",
+      "a3.h4",
+      "a3.h7",
+      "a4.h11",
+      "a4.h13",
+      "a4.h3",
+      "a4.h4",
+      "a4.h7",
+      "a5.h11",
+      "a5.h3",
+      "a6.h1",
+      "a6.h10",
+      "a6.h11",
+      "a6.h2",
+      "a6.h5",
+      "a7.h10",
+      "a7.h5",
+      "a8.h1",
+      "a8.h13",
+      "a9.h0",
+      "a9.h11",
+      "a9.h13"
+     ],
+     [
+      "a0.h0",
+      "a0.h13",
+      "a0.h2",
+      "a0.h3",
+      "a0.h5",
+      "a0.h7",
+      "a0.h9",
+      "a1.h11",
+      "a1.h13",
+      "a1.h3",
+      "a10.h10",
+      "a10.h2",
+      "a10.h4",
+      "a11.h4",
+      "a11.h5",
+      "a12.h5",
+      "a13.h0",
+      "a13.h13",
+      "a13.h2",
+      "a13.h4",
+      "a13.h5",
+      "a14.h2",
+      "a14.h4",
+      "a14.h6",
+      "a15.h1",
+      "a15.h12",
+      "a15.h5",
+      "a16.h11",
+      "a16.h12",
+      "a17.h12",
+      "a17.h13",
+      "a18.h10",
+      "a18.h12",
+      "a18.h2",
+      "a18.h8",
+      "a19.h6",
+      "a19.h9",
+      "a2.h10",
+      "a2.h5",
+      "a20.h12",
+      "a20.h9",
+      "a21.h0",
+      "a21.h12",
+      "a21.h3",
+      "a21.h5",
+      "a22.h10",
+      "a22.h13",
+      "a22.h3",
+      "a22.h4",
+      "a22.h5",
+      "a22.h8",
+      "a23.h11",
+      "a23.h13",
+      "a23.h2",
+      "a23.h9",
+      "a3.h8",
+      "a4.h0",
+      "a4.h11",
+      "a4.h3",
+      "a4.h5",
+      "a4.h7",
+      "a5.h8",
+      "a6.h0",
+      "a6.h11",
+      "a6.h3",
+      "a6.h6",
+      "a7.h10",
+      "a7.h12",
+      "a8.h0",
+      "a8.h13",
+      "a8.h4",
+      "a8.h6",
+      "a9.h11",
+      "a9.h2",
+      "a9.h4"
+     ],
+     [
+      "a0.h0",
+      "a0.h1",
+      "a0.h11",
+      "a0.h5",
+      "a0.h7",
+      "a1.h10",
+      "a10.h10",
+      "a10.h3",
+      "a11.h0",
+      "a11.h12",
+      "a11.h4",
+      "a12.h11",
+      "a12.h6",
+      "a13.h13",
+      "a13.h2",
+      "a13.h9",
+      "a14.h2",
+      "a14.h5",
+      "a14.h6",
+      "a15.h1",
+      "a15.h2",
+      "a15.h5",
+      "a15.h8",
+      "a16.h11",
+      "a16.h12",
+      "a16.h8",
+      "a17.h4",
+      "a17.h9",
+      "a18.h10",
+      "a18.h2",
+      "a18.h7",
+      "a19.h1",
+      "a19.h10",
+      "a19.h12",
+      "a19.h4",
+      "a2.h10",
+      "a2.h13",
+      "a2.h4",
+      "a20.h1",
+      "a20.h13",
+      "a20.h9",
+      "a21.h0",
+      "a21.h12",
+      "a21.h5",
+      "a21.h8",
+      "a22.h10",
+      "a22.h12",
+      "a22.h7",
+      "a23.h11",
+      "a23.h12",
+      "a23.h2",
+      "a3.h1",
+      "a3.h2",
+      "a3.h9",
+      "a4.h11",
+      "a4.h7",
+      "a5.h3",
+      "a5.h7",
+      "a5.h8",
+      "a6.h1",
+      "a6.h11",
+      "a6.h12",
+      "a6.h3",
+      "a6.h5",
+      "a6.h6",
+      "a7.h10",
+      "a7.h11",
+      "a7.h5",
+      "a8.h1",
+      "a8.h10",
+      "a8.h13",
+      "a8.h6",
+      "a8.h9",
+      "a9.h2",
+      "a9.h4"
+     ],
+     [
+      "a0.h0",
+      "a0.h2",
+      "a0.h8",
+      "a0.h9",
+      "a1.h1",
+      "a1.h13",
+      "a10.h8",
+      "a10.h9",
+      "a11.h4",
+      "a12.h11",
+      "a13.h1",
+      "a13.h11",
+      "a13.h9",
+      "a14.h1",
+      "a14.h4",
+      "a14.h5",
+      "a14.h6",
+      "a15.h0",
+      "a15.h3",
+      "a15.h4",
+      "a15.h8",
+      "a16.h12",
+      "a16.h13",
+      "a17.h0",
+      "a17.h12",
+      "a17.h9",
+      "a18.h10",
+      "a18.h3",
+      "a18.h5",
+      "a18.h8",
+      "a19.h12",
+      "a19.h3",
+      "a19.h5",
+      "a19.h9",
+      "a2.h13",
+      "a2.h4",
+      "a20.h0",
+      "a20.h12",
+      "a20.h4",
+      "a20.h9",
+      "a21.h0",
+      "a21.h11",
+      "a21.h12",
+      "a21.h3",
+      "a21.h8",
+      "a22.h2",
+      "a22.h5",
+      "a22.h7",
+      "a23.h2",
+      "a23.h9",
+      "a3.h12",
+      "a3.h13",
+      "a3.h2",
+      "a3.h8",
+      "a4.h11",
+      "a4.h3",
+      "a4.h4",
+      "a4.h6",
+      "a4.h7",
+      "a5.h10",
+      "a5.h3",
+      "a5.h8",
+      "a6.h0",
+      "a6.h10",
+      "a6.h11",
+      "a6.h2",
+      "a6.h3",
+      "a6.h5",
+      "a6.h6",
+      "a7.h10",
+      "a7.h11",
+      "a7.h8",
+      "a8.h10",
+      "a8.h13",
+      "a8.h9"
+     ],
+     [
+      "a0.h1",
+      "a0.h5",
+      "a1.h10",
+      "a1.h13",
+      "a1.h2",
+      "a1.h3",
+      "a1.h5",
+      "a10.h2",
+      "a10.h3",
+      "a10.h4",
+      "a10.h5",
+      "a10.h8",
+      "a11.h5",
+      "a12.h11",
+      "a12.h12",
+      "a12.h4",
+      "a13.h0",
+      "a13.h1",
+      "a13.h2",
+      "a13.h5",
+      "a14.h4",
+      "a15.h1",
+      "a15.h2",
+      "a15.h4",
+      "a15.h6",
+      "a16.h11",
+      "a16.h7",
+      "a16.h8",
+      "a17.h0",
+      "a17.h12",
+      "a17.h13",
+      "a18.h5",
+      "a18.h8",
+      "a19.h10",
+      "a19.h3",
+      "a19.h5",
+      "a19.h6",
+      "a19.h7",
+      "a2.h10",
+      "a2.h2",
+      "a20.h12",
+      "a20.h7",
+      "a20.h9",
+      "a21.h0",
+      "a21.h12",
+      "a22.h1",
+      "a22.h10",
+      "a22.h11",
+      "a22.h5",
+      "a22.h7",
+      "a23.h0",
+      "a23.h12",
+      "a23.h9",
+      "a3.h13",
+      "a3.h2",
+      "a3.h6",
+      "a3.h8",
+      "a4.h11",
+      "a4.h3",
+      "a4.h4",
+      "a4.h7",
+      "a5.h13",
+      "a5.h3",
+      "a6.h0",
+      "a6.h1",
+      "a6.h11",
+      "a6.h5",
+      "a7.h1",
+      "a7.h11",
+      "a7.h8",
+      "a8.h6",
+      "a9.h0",
+      "a9.h11",
+      "a9.h13",
+      "a9.h4"
+     ],
+     [
+      "a0.h11",
+      "a0.h2",
+      "a0.h3",
+      "a0.h7",
+      "a0.h9",
+      "a1.h1",
+      "a1.h10",
+      "a1.h11",
+      "a1.h13",
+      "a1.h5",
+      "a10.h13",
+      "a10.h5",
+      "a10.h8",
+      "a10.h9",
+      "a11.h0",
+      "a11.h12",
+      "a11.h4",
+      "a12.h11",
+      "a12.h12",
+      "a12.h4",
+      "a13.h0",
+      "a13.h11",
+      "a13.h2",
+      "a13.h4",
+      "a14.h0",
+      "a14.h4",
+      "a15.h0",
+      "a15.h1",
+      "a15.h4",
+      "a15.h6",
+      "a18.h1",
+      "a18.h10",
+      "a18.h8",
+      "a19.h0",
+      "a19.h1",
+      "a19.h12",
+      "a19.h5",
+      "a19.h7",
+      "a2.h11",
+      "a2.h2",
+      "a2.h5",
+      "a20.h4",
+      "a20.h7",
+      "a20.h9",
+      "a21.h11",
+      "a22.h1",
+      "a22.h2",
+      "a22.h3",
+      "a22.h9",
+      "a23.h13",
+      "a23.h2",
+      "a23.h9",
+      "a3.h12",
+      "a3.h13",
+      "a3.h4",
+      "a3.h6",
+      "a3.h7",
+      "a3.h8",
+      "a3.h9",
+      "a4.h0",
+      "a4.h11",
+      "a4.h13",
+      "a4.h3",
+      "a4.h4",
+      "a4.h5",
+      "a5.h10",
+      "a6.h10",
+      "a6.h11",
+      "a6.h2",
+      "a6.h5",
+      "a7.h10",
+      "a7.h8",
+      "a8.h10",
+      "a8.h13",
+      "a9.h4"
+     ],
+     [
+      "a0.h0",
+      "a0.h1",
+      "a0.h2",
+      "a1.h1",
+      "a1.h10",
+      "a1.h6",
+      "a10.h13",
+      "a10.h8",
+      "a10.h9",
+      "a11.h4",
+      "a12.h4",
+      "a13.h0",
+      "a13.h13",
+      "a13.h2",
+      "a13.h4",
+      "a13.h7",
+      "a13.h9",
+      "a14.h0",
+      "a14.h2",
+      "a14.h6",
+      "a15.h1",
+      "a15.h3",
+      "a15.h5",
+      "a15.h6",
+      "a15.h8",
+      "a16.h11",
+      "a16.h12",
+      "a17.h0",
+      "a17.h11",
+      "a17.h3",
+      "a17.h4",
+      "a18.h1",
+      "a18.h10",
+      "a18.h11",
+      "a18.h13",
+      "a18.h2",
+      "a19.h12",
+      "a19.h6",
+      "a2.h10",
+      "a2.h11",
+      "a2.h13",
+      "a20.h0",
+      "a20.h1",
+      "a20.h4",
+      "a20.h9",
+      "a21.h0",
+      "a21.h11",
+      "a21.h12",
+      "a21.h8",
+      "a22.h2",
+      "a22.h3",
+      "a22.h5",
+      "a22.h8",
+      "a23.h11",
+      "a23.h2",
+      "a23.h9",
+      "a3.h1",
+      "a3.h12",
+      "a3.h13",
+      "a3.h4",
+      "a3.h8",
+      "a4.h11",
+      "a4.h13",
+      "a4.h3",
+      "a5.h13",
+      "a5.h3",
+      "a5.h8",
+      "a6.h1",
+      "a6.h11",
+      "a6.h3",
+      "a6.h7",
+      "a7.h10",
+      "a7.h5",
+      "a8.h4",
+      "a8.h9"
+     ],
+     [
+      "a0.h0",
+      "a0.h13",
+      "a0.h7",
+      "a1.h7",
+      "a10.h0",
+      "a10.h3",
+      "a10.h4",
+      "a10.h8",
+      "a11.h5",
+      "a12.h6",
+      "a13.h1",
+      "a13.h11",
+      "a13.h12",
+      "a13.h4",
+      "a14.h0",
+      "a14.h1",
+      "a14.h4",
+      "a15.h2",
+      "a15.h6",
+      "a15.h8",
+      "a16.h13",
+      "a16.h8",
+      "a17.h0",
+      "a17.h11",
+      "a17.h12",
+      "a17.h3",
+      "a18.h1",
+      "a18.h13",
+      "a18.h4",
+      "a19.h0",
+      "a19.h11",
+      "a2.h10",
+      "a2.h4",
+      "a20.h1",
+      "a20.h12",
+      "a20.h13",
+      "a20.h4",
+      "a20.h9",
+      "a21.h0",
+      "a21.h5",
+      "a21.h9",
+      "a22.h1",
+      "a22.h10",
+      "a22.h11",
+      "a22.h13",
+      "a22.h3",
+      "a22.h4",
+      "a22.h7",
+      "a23.h11",
+      "a23.h2",
+      "a23.h4",
+      "a23.h9",
+      "a3.h13",
+      "a3.h2",
+      "a3.h6",
+      "a3.h7",
+      "a3.h8",
+      "a4.h11",
+      "a4.h5",
+      "a4.h6",
+      "a4.h7",
+      "a5.h10",
+      "a5.h11",
+      "a5.h3",
+      "a5.h8",
+      "a6.h11",
+      "a6.h5",
+      "a7.h1",
+      "a7.h10",
+      "a7.h11",
+      "a8.h10",
+      "a8.h4",
+      "a8.h9",
+      "a9.h0",
+      "a9.h2"
+     ],
+     [
+      "a0.h1",
+      "a0.h13",
+      "a0.h2",
+      "a0.h5",
+      "a0.h7",
+      "a0.h8",
+      "a1.h11",
+      "a1.h13",
+      "a1.h7",
+      "a10.h2",
+      "a10.h4",
+      "a10.h8",
+      "a10.h9",
+      "a11.h12",
+      "a11.h4",
+      "a12.h6",
+      "a13.h0",
+      "a13.h4",
+      "a13.h5",
+      "a14.h1",
+      "a14.h4",
+      "a14.h5",
+      "a14.h6",
+      "a15.h0",
+      "a15.h2",
+      "a15.h5",
+      "a16.h11",
+      "a16.h12",
+      "a16.h8",
+      "a17.h11",
+      "a17.h12",
+      "a17.h13",
+      "a17.h2",
+      "a18.h10",
+      "a18.h11",
+      "a18.h12",
+      "a18.h5",
+      "a18.h7",
+      "a18.h8",
+      "a19.h10",
+      "a19.h6",
+      "a19.h9",
+      "a2.h11",
+      "a2.h4",
+      "a20.h1",
+      "a20.h13",
+      "a20.h9",
+      "a21.h0",
+      "a21.h11",
+      "a21.h8",
+      "a22.h12",
+      "a22.h13",
+      "a22.h5",
+      "a23.h2",
+      "a23.h7",
+      "a23.h9",
+      "a3.h6",
+      "a3.h7",
+      "a3.h9",
+      "a4.h0",
+      "a4.h11",
+      "a4.h4",
+      "a4.h5",
+      "a5.h11",
+      "a6.h0",
+      "a6.h11",
+      "a6.h3",
+      "a6.h5",
+      "a6.h6",
+      "a7.h10",
+      "a7.h12",
+      "a7.h5",
+      "a8.h0",
+      "a8.h10",
+      "a8.h6"
+     ],
+     [
+      "a0.h0",
+      "a0.h11",
+      "a0.h7",
+      "a1.h1",
+      "a1.h10",
+      "a1.h2",
+      "a1.h7",
+      "a10.h10",
+      "a10.h2",
+      "a10.h4",
+      "a11.h12",
+      "a12.h11",
+      "a12.h12",
+      "a12.h4",
+      "a13.h0",
+      "a14.h1",
+      "a14.h2",
+      "a14.h4",
+      "a15.h0",
+      "a15.h1",
+      "a15.h12",
+      "a15.h6",
+      "a16.h7",
+      "a17.h12",
+      "a17.h13",
+      "a17.h3",
+      "a18.h10",
+      "a18.h12",
+      "a18.h5",
+      "a18.h8",
+      "a19.h0",
+      "a19.h1",
+      "a19.h10",
+      "a19.h7",
+      "a19.h9",
+      "a2.h4",
+      "a20.h0",
+      "a20.h13",
+      "a20.h4",
+      "a20.h7",
+      "a20.h9",
+      "a21.h8",
+      "a22.h1",
+      "a22.h10",
+      "a22.h11",
+      "a22.h13",
+      "a22.h2",
+      "a22.h4",
+      "a22.h5",
+      "a22.h7",
+      "a22.h9",
+      "a23.h11",
+      "a23.h13",
+      "a23.h2",
+      "a23.h9",
+      "a3.h1",
+      "a3.h12",
+      "a3.h13",
+      "a3.h9",
+      "a4.h0",
+      "a4.h11",
+      "a4.h3",
+      "a4.h5",
+      "a5.h11",
+      "a5.h13",
+      "a5.h7",
+      "a6.h1",
+      "a6.h11",
+      "a6.h2",
+      "a6.h5",
+      "a6.h6",
+      "a6.h7",
+      "a8.h10",
+      "a8.h9",
+      "a9.h0"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.5565330386161804,
+   "control_effects": {
+    "same_function_coarse": [
+     0.6015922725200653,
+     0.04182356595993042,
+     0.6175744086503983,
+     0.2060258984565735,
+     0.5540373623371124,
+     0.8542170226573944,
+     0.3969884514808655,
+     0.04382893443107605,
+     0.5259523242712021,
+     0.5872389376163483
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a13.h2",
+    "a2.h2",
+    "a3.h0",
+    "a3.h4",
+    "a7.h8"
+   ],
+   "witness_effect": 0.8258802406489849,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h3",
+      "a11.h4",
+      "a16.h11",
+      "a19.h11",
+      "a6.h5"
+     ],
+     [
+      "a0.h12",
+      "a12.h7",
+      "a13.h5",
+      "a15.h12",
+      "a16.h11"
+     ],
+     [
+      "a11.h3",
+      "a15.h12",
+      "a15.h8",
+      "a19.h8",
+      "a9.h5"
+     ],
+     [
+      "a11.h3",
+      "a15.h12",
+      "a15.h4",
+      "a4.h0",
+      "a9.h2"
+     ],
+     [
+      "a11.h2",
+      "a11.h3",
+      "a16.h11",
+      "a18.h13",
+      "a4.h3"
+     ],
+     [
+      "a16.h11",
+      "a2.h13",
+      "a8.h5",
+      "a9.h5",
+      "a9.h8"
+     ],
+     [
+      "a10.h12",
+      "a11.h12",
+      "a11.h9",
+      "a15.h5",
+      "a9.h8"
+     ],
+     [
+      "a11.h2",
+      "a11.h3",
+      "a11.h4",
+      "a15.h12",
+      "a21.h9"
+     ],
+     [
+      "a11.h12",
+      "a16.h11",
+      "a2.h13",
+      "a3.h10",
+      "a4.h3"
+     ],
+     [
+      "a0.h11",
+      "a11.h12",
+      "a15.h12",
+      "a18.h13",
+      "a5.h1"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h1",
+      "a10.h4",
+      "a11.h4",
+      "a19.h0",
+      "a7.h5"
+     ],
+     [
+      "a10.h5",
+      "a11.h12",
+      "a19.h11",
+      "a4.h6",
+      "a7.h5"
+     ],
+     [
+      "a11.h0",
+      "a14.h13",
+      "a3.h3",
+      "a6.h2",
+      "a9.h12"
+     ],
+     [
+      "a0.h11",
+      "a19.h0",
+      "a19.h2",
+      "a5.h0",
+      "a6.h2"
+     ],
+     [
+      "a10.h5",
+      "a16.h5",
+      "a18.h9",
+      "a8.h0",
+      "a9.h8"
+     ],
+     [
+      "a0.h11",
+      "a11.h3",
+      "a14.h9",
+      "a15.h0",
+      "a9.h5"
+     ],
+     [
+      "a13.h9",
+      "a14.h5",
+      "a15.h2",
+      "a4.h13",
+      "a8.h7"
+     ],
+     [
+      "a15.h0",
+      "a15.h11",
+      "a5.h1",
+      "a5.h5",
+      "a8.h5"
+     ],
+     [
+      "a10.h10",
+      "a15.h11",
+      "a15.h9",
+      "a22.h2",
+      "a6.h5"
+     ],
+     [
+      "a12.h11",
+      "a12.h8",
+      "a14.h5",
+      "a3.h3",
+      "a9.h0"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3973451294004917,
+   "control_effects": {
+    "same_function": [
+     0.1940314956009388,
+     -0.029613733291625977,
+     -0.4994213245809078,
+     -0.07119781151413918,
+     -0.23589326068758965,
+     -0.03646330535411835,
+     0.5745888277888298,
+     -0.26230543479323387,
+     0.39587562903761864,
+     0.35637539252638817
+    ],
+    "same_function_coarse": [
+     -0.10004579648375511,
+     0.7145279087126255,
+     0.10030634328722954,
+     -0.06780877709388733,
+     0.041311848908662796,
+     -0.2615530453622341,
+     -0.07039207965135574,
+     0.05982964485883713,
+     -0.032478444278240204,
+     -0.1969280205667019
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a10.h6",
+    "a12.h0",
+    "a13.h2",
+    "a2.h8",
+    "a3.h4",
+    "a4.h12",
+    "a8.h3"
+   ],
+   "witness_effect": 0.813566617667675,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h13",
+      "a15.h13",
+      "a16.h11",
+      "a16.h5",
+      "a21.h12",
+      "a23.h4",
+      "a5.h10"
+     ],
+     [
+      "a15.h11",
+      "a20.h13",
+      "a3.h1",
+      "a4.h6",
+      "a6.h12",
+      "a9.h0",
+      "a9.h8"
+     ],
+     [
+      "a10.h9",
+      "a12.h10",
+      "a14.h7",
+      "a23.h4",
+      "a5.h12",
+      "a9.h2",
+      "a9.h6"
+     ],
+     [
+      "a11.h3",
+      "a15.h4",
+      "a18.h1",
+      "a19.h10",
+      "a23.h4",
+      "a5.h8",
+      "a7.h11"
+     ],
+     [
+      "a14.h10",
+      "a15.h13",
+      "a18.h3",
+      "a19.h0",
+      "a2.h12",
+      "a5.h9",
+      "a6.h12"
+     ],
+     [
+      "a16.h0",
+      "a19.h12",
+      "a19.h5",
+      "a21.h0",
+      "a21.h9",
+      "a23.h6",
+      "a5.h0"
+     ],
+     [
+      "a19.h11",
+      "a19.h2",
+      "a19.h7",
+      "a19.h8",
+      "a20.h13",
+      "a21.h0",
+      "a4.h5"
+     ],
+     [
+      "a10.h4",
+      "a12.h10",
+      "a13.h0",
+      "a14.h6",
+      "a14.h9",
+      "a5.h12",
+      "a6.h12"
+     ],
+     [
+      "a13.h0",
+      "a14.h7",
+      "a15.h11",
+      "a19.h11",
+      "a21.h12",
+      "a6.h12",
+      "a9.h3"
+     ],
+     [
+      "a10.h2",
+      "a14.h5",
+      "a16.h13",
+      "a18.h13",
+      "a21.h0",
+      "a3.h0",
+      "a7.h8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3973451294004917,
+   "control_effects": {
+    "same_function_coarse": [
+     0.09101793169975281,
+     0.15866805613040924,
+     0.026176225394010544,
+     -0.056866031140089035,
+     -0.10518360137939453,
+     0.2253200300037861,
+     0.1921805925667286,
+     0.012900464236736298,
+     0.5082907676696777,
+     0.1064845509827137
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a16.h0",
+    "a16.h7",
+    "a23.h12",
+    "a23.h2"
+   ],
+   "witness_effect": -0.009637061506509781,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a20.h9",
+      "a22.h0",
+      "a22.h6",
+      "a5.h9"
+     ],
+     [
+      "a20.h9",
+      "a21.h9",
+      "a22.h0",
+      "a23.h10"
+     ],
+     [
+      "a14.h7",
+      "a22.h0",
+      "a22.h11",
+      "a23.h1"
+     ],
+     [
+      "a20.h9",
+      "a21.h6",
+      "a22.h0",
+      "a8.h10"
+     ],
+     [
+      "a13.h1",
+      "a20.h9",
+      "a22.h0",
+      "a23.h8"
+     ],
+     [
+      "a21.h1",
+      "a22.h0",
+      "a23.h1",
+      "a5.h1"
+     ],
+     [
+      "a13.h13",
+      "a20.h9",
+      "a23.h1",
+      "a23.h9"
+     ],
+     [
+      "a20.h9",
+      "a21.h6",
+      "a22.h0",
+      "a3.h4"
+     ],
+     [
+      "a21.h6",
+      "a22.h0",
+      "a23.h1",
+      "a8.h2"
+     ],
+     [
+      "a12.h9",
+      "a20.h9",
+      "a22.h0",
+      "a22.h9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3973451294004917,
+   "control_effects": {
+    "same_function_coarse": [
+     1.5980604216456413,
+     2.027497462928295,
+     0.28089891374111176,
+     2.055062010884285,
+     2.0107247084379196,
+     0.28856176882982254,
+     1.7956756874918938,
+     2.5541969761252403,
+     0.3558450825512409,
+     1.9627103954553604
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a19.h10",
+    "a19.h5",
+    "a19.h6",
+    "a20.h1",
+    "a20.h9",
+    "a21.h0",
+    "a21.h1",
+    "m12",
+    "m13",
+    "m14"
+   ],
+   "witness_effect": 0.7265917658805847,
+   "circuit_cnp": 2.755632668733597,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h10",
+      "a13.h7",
+      "a2.h12",
+      "a20.h6",
+      "a23.h10",
+      "a4.h5",
+      "a7.h5",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a13.h7",
+      "a15.h3",
+      "a20.h7",
+      "a21.h8",
+      "a22.h13",
+      "a23.h9",
+      "a5.h8",
+      "m4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a13.h7",
+      "a14.h11",
+      "a19.h0",
+      "a22.h1",
+      "a3.h11",
+      "a4.h5",
+      "a5.h11",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a12.h2",
+      "a14.h11",
+      "a21.h8",
+      "a23.h10",
+      "a7.h1",
+      "a7.h9",
+      "a9.h0",
+      "m4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a12.h1",
+      "a14.h11",
+      "a21.h8",
+      "a22.h4",
+      "a3.h13",
+      "a5.h11",
+      "a7.h9",
+      "m17",
+      "m5",
+      "m9"
+     ],
+     [
+      "a1.h8",
+      "a22.h1",
+      "a3.h13",
+      "a4.h0",
+      "a4.h5",
+      "a7.h9",
+      "a9.h0",
+      "m4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a1.h8",
+      "a14.h11",
+      "a15.h3",
+      "a17.h8",
+      "a2.h0",
+      "a4.h5",
+      "a6.h10",
+      "m2",
+      "m6",
+      "m9"
+     ],
+     [
+      "a16.h5",
+      "a21.h8",
+      "a22.h13",
+      "a23.h9",
+      "a3.h13",
+      "a7.h9",
+      "a8.h4",
+      "m2",
+      "m6",
+      "m9"
+     ],
+     [
+      "a12.h1",
+      "a17.h1",
+      "a19.h0",
+      "a19.h3",
+      "a21.h8",
+      "a3.h13",
+      "a6.h8",
+      "m2",
+      "m5",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a13.h7",
+      "a15.h11",
+      "a2.h4",
+      "a23.h10",
+      "a4.h5",
+      "a6.h8",
+      "m17",
+      "m5",
+      "m9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h12",
+      "a14.h10",
+      "a2.h13",
+      "a21.h8",
+      "a3.h0",
+      "a5.h11",
+      "a9.h1",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a12.h13",
+      "a13.h4",
+      "a14.h7",
+      "a19.h3",
+      "a2.h0",
+      "a20.h6",
+      "a5.h11",
+      "m2",
+      "m5",
+      "m9"
+     ],
+     [
+      "a14.h13",
+      "a14.h9",
+      "a23.h13",
+      "a4.h1",
+      "a5.h11",
+      "a5.h12",
+      "a7.h5",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a1.h12",
+      "a10.h12",
+      "a20.h6",
+      "a23.h2",
+      "a6.h9",
+      "a7.h5",
+      "a8.h4",
+      "m4",
+      "m5",
+      "m9"
+     ],
+     [
+      "a1.h4",
+      "a13.h2",
+      "a17.h0",
+      "a20.h7",
+      "a23.h9",
+      "a5.h11",
+      "a7.h1",
+      "m2",
+      "m5",
+      "m9"
+     ],
+     [
+      "a1.h1",
+      "a15.h11",
+      "a21.h11",
+      "a4.h2",
+      "a4.h5",
+      "a6.h7",
+      "a9.h11",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a11.h3",
+      "a14.h10",
+      "a18.h13",
+      "a20.h12",
+      "a20.h2",
+      "a5.h6",
+      "a7.h1",
+      "m2",
+      "m6",
+      "m9"
+     ],
+     [
+      "a1.h7",
+      "a14.h7",
+      "a4.h7",
+      "a6.h6",
+      "a7.h2",
+      "a7.h5",
+      "a8.h5",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a1.h13",
+      "a14.h10",
+      "a23.h2",
+      "a4.h0",
+      "a4.h7",
+      "a5.h11",
+      "a9.h11",
+      "m17",
+      "m6",
+      "m9"
+     ],
+     [
+      "a14.h0",
+      "a14.h9",
+      "a15.h1",
+      "a15.h10",
+      "a21.h8",
+      "a3.h13",
+      "a8.h4",
+      "m4",
+      "m5",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.755632668733597,
+   "control_effects": {
+    "same_function": [
+     0.5500465631484985,
+     1.1876147985458374,
+     0.4817526638507843,
+     1.1277545094490051,
+     0.10604467988014221,
+     1.180273562669754,
+     1.2047624289989471,
+     1.1394992768764496,
+     0.488838791847229,
+     0.10457772016525269
+    ],
+    "same_function_coarse": [
+     0.34611910581588745,
+     0.5382642447948456,
+     0.5323566198348999,
+     0.6395572423934937,
+     0.5142987966537476,
+     0.5188906192779541,
+     1.1063855290412903,
+     0.5323833227157593,
+     0.37319880723953247,
+     0.6130164563655853
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a10.h2",
+    "a12.h8",
+    "a13.h3",
+    "a15.h2",
+    "a4.h12",
+    "a8.h3"
+   ],
+   "witness_effect": -0.09551683068275452,
+   "circuit_cnp": 2.755632668733597,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a11.h4",
+      "a14.h0",
+      "a22.h11",
+      "a5.h9",
+      "a6.h2",
+      "a8.h2"
+     ],
+     [
+      "a10.h9",
+      "a15.h1",
+      "a19.h8",
+      "a23.h9",
+      "a4.h0",
+      "a5.h10"
+     ],
+     [
+      "a1.h5",
+      "a1.h8",
+      "a15.h11",
+      "a23.h6",
+      "a5.h9",
+      "a8.h0"
+     ],
+     [
+      "a19.h8",
+      "a20.h1",
+      "a21.h9",
+      "a23.h10",
+      "a23.h9",
+      "a5.h13"
+     ],
+     [
+      "a15.h10",
+      "a16.h11",
+      "a18.h5",
+      "a22.h7",
+      "a23.h4",
+      "a23.h6"
+     ],
+     [
+      "a13.h1",
+      "a23.h4",
+      "a4.h7",
+      "a5.h9",
+      "a7.h2",
+      "a8.h12"
+     ],
+     [
+      "a15.h7",
+      "a18.h5",
+      "a22.h8",
+      "a23.h6",
+      "a5.h1",
+      "a5.h13"
+     ],
+     [
+      "a16.h11",
+      "a21.h1",
+      "a3.h11",
+      "a5.h2",
+      "a6.h13",
+      "a8.h7"
+     ],
+     [
+      "a1.h1",
+      "a12.h10",
+      "a22.h10",
+      "a23.h4",
+      "a8.h10",
+      "a8.h2"
+     ],
+     [
+      "a1.h9",
+      "a10.h13",
+      "a23.h9",
+      "a5.h10",
+      "a5.h8",
+      "a5.h9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.755632668733597,
+   "control_effects": {
+    "same_function_coarse": [
+     0.08672168850898743,
+     -0.2033211588859558,
+     0.0460493266582489,
+     -0.3237830102443695,
+     -0.0063627660274505615,
+     0.032410115003585815,
+     -0.0256844162940979,
+     -0.05701443552970886,
+     0.06475445628166199,
+     0.005708158016204834
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|path|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a2.h0",
+    "a2.h3",
+    "a6.h4",
+    "a8.h12",
+    "a8.h7",
+    "m18",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 0.37665189802646637,
+   "circuit_cnp": -0.034825727343559265,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h0",
+      "a14.h3",
+      "a4.h6",
+      "a5.h4",
+      "a7.h6",
+      "a7.h9",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h12",
+      "a12.h8",
+      "a21.h4",
+      "a6.h11",
+      "a7.h2",
+      "a8.h9",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h6",
+      "a12.h8",
+      "a18.h1",
+      "a2.h1",
+      "a2.h4",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h12",
+      "a14.h11",
+      "a17.h2",
+      "a3.h12",
+      "a6.h11",
+      "a6.h13",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h13",
+      "a10.h12",
+      "a2.h1",
+      "a22.h11",
+      "a6.h11",
+      "a6.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a15.h2",
+      "a6.h13",
+      "a7.h6",
+      "a9.h1",
+      "a9.h2",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a19.h1",
+      "a2.h1",
+      "a21.h0",
+      "a4.h5",
+      "a6.h11",
+      "a6.h2",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ],
+     [
+      "a1.h4",
+      "a10.h2",
+      "a12.h4",
+      "a15.h2",
+      "a18.h13",
+      "a6.h11",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h3",
+      "a12.h4",
+      "a17.h2",
+      "a3.h6",
+      "a6.h13",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a19.h1",
+      "a20.h6",
+      "a3.h6",
+      "a6.h3",
+      "a7.h6",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h5",
+      "a12.h6",
+      "a14.h11",
+      "a18.h13",
+      "a19.h9",
+      "a2.h5",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a15.h11",
+      "a3.h0",
+      "a3.h10",
+      "a6.h13",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h0",
+      "a14.h10",
+      "a17.h6",
+      "a2.h5",
+      "a3.h10",
+      "a4.h8",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a12.h0",
+      "a15.h7",
+      "a16.h8",
+      "a7.h2",
+      "a7.h6",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h12",
+      "a12.h6",
+      "a14.h10",
+      "a17.h1",
+      "a2.h2",
+      "a21.h0",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a13.h0",
+      "a21.h4",
+      "a23.h0",
+      "a4.h9",
+      "a5.h8",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h2",
+      "a10.h9",
+      "a19.h1",
+      "a23.h13",
+      "a4.h13",
+      "a5.h13",
+      "m13",
+      "m16",
+      "m19",
+      "m7",
+      "m8"
+     ],
+     [
+      "a15.h8",
+      "a17.h6",
+      "a4.h5",
+      "a5.h4",
+      "a6.h11",
+      "a7.h2",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h1",
+      "a12.h1",
+      "a14.h10",
+      "a17.h1",
+      "a18.h5",
+      "a22.h11",
+      "m13",
+      "m16",
+      "m19",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h5",
+      "a15.h9",
+      "a2.h1",
+      "a20.h4",
+      "a22.h8",
+      "a6.h5",
+      "m13",
+      "m14",
+      "m16",
+      "m19",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -0.034825727343559265,
+   "control_effects": {
+    "same_function": [
+     0.5680705457925797,
+     0.30477313697338104,
+     0.5855122208595276,
+     0.2809574007987976,
+     0.4503401666879654,
+     0.339680939912796,
+     0.354544997215271,
+     0.30670344829559326,
+     0.5564471334218979,
+     0.5112427473068237
+    ],
+    "same_function_coarse": [
+     0.5087252408266068,
+     0.2958189994096756,
+     0.37450262904167175,
+     0.3847758322954178,
+     0.3621722608804703,
+     0.3048870712518692,
+     0.4390123039484024,
+     0.1997939944267273,
+     0.425259068608284,
+     0.41139285266399384
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a12.h8",
+    "a15.h2",
+    "a7.h8",
+    "a8.h12",
+    "m7"
+   ],
+   "witness_effect": 0.14136609435081482,
+   "circuit_cnp": -0.06384384632110596,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h2",
+      "a18.h5",
+      "a2.h0",
+      "a6.h4",
+      "m13"
+     ],
+     [
+      "a1.h9",
+      "a13.h1",
+      "a14.h1",
+      "a6.h4",
+      "m9"
+     ],
+     [
+      "a13.h5",
+      "a15.h9",
+      "a18.h13",
+      "a2.h5",
+      "m13"
+     ],
+     [
+      "a2.h6",
+      "a4.h6",
+      "a6.h4",
+      "a9.h10",
+      "m13"
+     ],
+     [
+      "a1.h9",
+      "a14.h2",
+      "a2.h5",
+      "a5.h8",
+      "m9"
+     ],
+     [
+      "a1.h10",
+      "a3.h4",
+      "a6.h1",
+      "a6.h3",
+      "m13"
+     ],
+     [
+      "a11.h5",
+      "a13.h11",
+      "a18.h2",
+      "a5.h8",
+      "m9"
+     ],
+     [
+      "a14.h2",
+      "a4.h13",
+      "a5.h3",
+      "a9.h1",
+      "m9"
+     ],
+     [
+      "a18.h13",
+      "a22.h10",
+      "a4.h7",
+      "a8.h0",
+      "m9"
+     ],
+     [
+      "a1.h5",
+      "a12.h7",
+      "a18.h5",
+      "a20.h1",
+      "m13"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a15.h9",
+      "a17.h2",
+      "a17.h3",
+      "a6.h1",
+      "m9"
+     ],
+     [
+      "a12.h12",
+      "a20.h13",
+      "a4.h7",
+      "a9.h13",
+      "m13"
+     ],
+     [
+      "a15.h1",
+      "a4.h6",
+      "a5.h3",
+      "a5.h5",
+      "m13"
+     ],
+     [
+      "a17.h2",
+      "a18.h5",
+      "a5.h4",
+      "a9.h13",
+      "m9"
+     ],
+     [
+      "a2.h6",
+      "a20.h5",
+      "a3.h4",
+      "a5.h4",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a15.h5",
+      "a17.h2",
+      "a2.h0",
+      "m13"
+     ],
+     [
+      "a15.h11",
+      "a23.h3",
+      "a3.h4",
+      "a9.h1",
+      "m9"
+     ],
+     [
+      "a12.h5",
+      "a2.h7",
+      "a20.h0",
+      "a8.h11",
+      "m9"
+     ],
+     [
+      "a15.h11",
+      "a3.h6",
+      "a5.h8",
+      "a6.h6",
+      "m13"
+     ],
+     [
+      "a13.h1",
+      "a14.h8",
+      "a15.h11",
+      "a2.h13",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -0.06384384632110596,
+   "control_effects": {
+    "same_function": [
+     0.004382491111755371,
+     0.05285060405731201,
+     -0.02930760383605957,
+     0.0036270320415496826,
+     0.09190249443054199,
+     -0.03090304136276245,
+     0.04649952054023743,
+     0.039202749729156494,
+     0.05337125062942505,
+     -0.07106032967567444
+    ],
+    "same_function_coarse": [
+     0.03226521611213684,
+     -0.05815282464027405,
+     -0.01040959358215332,
+     0.02898925542831421,
+     0.03599032759666443,
+     0.004682183265686035,
+     0.03221902251243591,
+     0.31317999958992004,
+     -0.04813066124916077,
+     0.06572884321212769
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a19.h8",
+    "a2.h2",
+    "a21.h9",
+    "a23.h1",
+    "m18"
+   ],
+   "witness_effect": -0.07643939554691315,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h6",
+      "a12.h8",
+      "a16.h5",
+      "a23.h4",
+      "m17"
+     ],
+     [
+      "a0.h1",
+      "a14.h2",
+      "a23.h4",
+      "a5.h0",
+      "m19"
+     ],
+     [
+      "a0.h1",
+      "a12.h8",
+      "a23.h4",
+      "a5.h1",
+      "m22"
+     ],
+     [
+      "a0.h1",
+      "a14.h2",
+      "a23.h4",
+      "a3.h2",
+      "m20"
+     ],
+     [
+      "a0.h1",
+      "a20.h2",
+      "a23.h4",
+      "a5.h12",
+      "m22"
+     ],
+     [
+      "a0.h1",
+      "a2.h4",
+      "a23.h4",
+      "a5.h12",
+      "m22"
+     ],
+     [
+      "a0.h1",
+      "a23.h4",
+      "a4.h10",
+      "a4.h5",
+      "m16"
+     ],
+     [
+      "a0.h1",
+      "a17.h12",
+      "a23.h4",
+      "a5.h12",
+      "m17"
+     ],
+     [
+      "a0.h1",
+      "a12.h8",
+      "a17.h6",
+      "a23.h4",
+      "m22"
+     ],
+     [
+      "a10.h6",
+      "a19.h9",
+      "a23.h4",
+      "a5.h12",
+      "m23"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a3.h2",
+      "a5.h12",
+      "a6.h7",
+      "a7.h11",
+      "m21"
+     ],
+     [
+      "a1.h4",
+      "a10.h4",
+      "a23.h6",
+      "a6.h2",
+      "m16"
+     ],
+     [
+      "a1.h7",
+      "a19.h7",
+      "a6.h12",
+      "a8.h7",
+      "m21"
+     ],
+     [
+      "a12.h4",
+      "a21.h1",
+      "a23.h6",
+      "a4.h5",
+      "m16"
+     ],
+     [
+      "a0.h1",
+      "a1.h4",
+      "a20.h7",
+      "a6.h12",
+      "m16"
+     ],
+     [
+      "a11.h0",
+      "a17.h7",
+      "a23.h4",
+      "a3.h8",
+      "m20"
+     ],
+     [
+      "a11.h3",
+      "a22.h10",
+      "a23.h4",
+      "a3.h8",
+      "m20"
+     ],
+     [
+      "a0.h3",
+      "a3.h8",
+      "a6.h11",
+      "a6.h7",
+      "m16"
+     ],
+     [
+      "a14.h4",
+      "a20.h7",
+      "a23.h6",
+      "a6.h11",
+      "m19"
+     ],
+     [
+      "a15.h3",
+      "a20.h7",
+      "a23.h6",
+      "a8.h7",
+      "m21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function": [
+     0.2632414698600769,
+     0.6511002331972122,
+     1.1227124333381653,
+     0.9620796144008636,
+     1.0799424052238464,
+     1.090970203280449,
+     1.2316938638687134,
+     0.20108559727668762,
+     1.0929502546787262,
+     0.3716747909784317
+    ],
+    "same_function_coarse": [
+     0.6804875880479813,
+     1.230874478816986,
+     0.7490092515945435,
+     1.27846759557724,
+     1.1738194674253464,
+     0.9481451362371445,
+     1.074520856142044,
+     1.167767882347107,
+     0.6369182169437408,
+     0.7475456744432449
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a19.h4",
+    "a2.h2"
+   ],
+   "witness_effect": 4.4932698011398315,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a2.h8",
+      "a6.h8"
+     ],
+     [
+      "a17.h2",
+      "a6.h8"
+     ],
+     [
+      "a11.h5",
+      "a19.h1"
+     ],
+     [
+      "a14.h3",
+      "a19.h1"
+     ],
+     [
+      "a1.h1",
+      "a6.h8"
+     ],
+     [
+      "a19.h1",
+      "a5.h1"
+     ],
+     [
+      "a18.h10",
+      "a6.h8"
+     ],
+     [
+      "a12.h12",
+      "a6.h8"
+     ],
+     [
+      "a19.h1",
+      "a7.h7"
+     ],
+     [
+      "a13.h10",
+      "a6.h8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function_coarse": [
+     0.0008832961320877075,
+     -0.007166653871536255,
+     0.22977732121944427,
+     0.24332581460475922,
+     -0.018457889556884766,
+     0.27455613017082214,
+     0.0014084577560424805,
+     -0.0023841112852096558,
+     0.24332581460475922,
+     -0.0158078670501709
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h8",
+    "a6.h9",
+    "m5"
+   ],
+   "witness_effect": 0.1512099951505661,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function": [
+     [
+      "a14.h10",
+      "a5.h12",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a5.h12",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a5.h12",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a14.h2",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a4.h5",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a14.h2",
+      "m8"
+     ],
+     [
+      "a14.h10",
+      "a4.h5",
+      "m0"
+     ],
+     [
+      "a14.h10",
+      "a19.h8",
+      "m0"
+     ],
+     [
+      "a14.h10",
+      "a19.h8",
+      "m15"
+     ],
+     [
+      "a14.h10",
+      "a5.h12",
+      "m9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a5.h12",
+      "a7.h10",
+      "m0"
+     ],
+     [
+      "a13.h3",
+      "a17.h9",
+      "m0"
+     ],
+     [
+      "a12.h4",
+      "a22.h0",
+      "m8"
+     ],
+     [
+      "a1.h8",
+      "a12.h4",
+      "m15"
+     ],
+     [
+      "a1.h3",
+      "a11.h3",
+      "m0"
+     ],
+     [
+      "a2.h13",
+      "a5.h8",
+      "m9"
+     ],
+     [
+      "a10.h4",
+      "a23.h9",
+      "m9"
+     ],
+     [
+      "a20.h8",
+      "a3.h8",
+      "m3"
+     ],
+     [
+      "a12.h0",
+      "a5.h8",
+      "m8"
+     ],
+     [
+      "a1.h10",
+      "a19.h7",
+      "m6"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function": [
+     -0.039710283279418945,
+     -0.039710283279418945,
+     -0.039710283279418945,
+     -0.022925063967704773,
+     0.008062124252319336,
+     -0.11910663545131683,
+     5.096408233046532,
+     5.096265077590942,
+     -0.04797780513763428,
+     -0.055599942803382874
+    ],
+    "same_function_coarse": [
+     5.095959514379501,
+     5.097406417131424,
+     -0.10081803798675537,
+     -0.0019785910844802856,
+     5.095219001173973,
+     -0.06989942491054535,
+     -0.05252408981323242,
+     0.009297594428062439,
+     -0.12798084318637848,
+     0.14179043471813202
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a19.h4"
+   ],
+   "witness_effect": 4.491095408797264,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a19.h1"
+     ],
+     [
+      "a19.h1"
+     ],
+     [
+      "a6.h8"
+     ],
+     [
+      "a19.h1"
+     ],
+     [
+      "a19.h1"
+     ],
+     [
+      "a19.h1"
+     ],
+     [
+      "a6.h8"
+     ],
+     [
+      "a6.h8"
+     ],
+     [
+      "a6.h8"
+     ],
+     [
+      "a6.h8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function_coarse": [
+     0.24332581460475922,
+     0.24332581460475922,
+     -0.007166653871536255,
+     0.24332581460475922,
+     0.24332581460475922,
+     0.24332581460475922,
+     -0.007166653871536255,
+     -0.007166653871536255,
+     -0.007166653871536255,
+     -0.007166653871536255
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a13.h3",
+    "a14.h1",
+    "m13"
+   ],
+   "witness_effect": 0.11056223511695862,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a12.h13",
+      "a3.h11",
+      "a3.h8",
+      "m7"
+     ],
+     [
+      "a13.h6",
+      "a15.h2",
+      "a21.h9",
+      "m7"
+     ],
+     [
+      "a14.h2",
+      "a18.h4",
+      "a3.h10",
+      "m7"
+     ],
+     [
+      "a1.h2",
+      "a14.h12",
+      "a14.h2",
+      "m7"
+     ],
+     [
+      "a12.h8",
+      "a13.h2",
+      "a8.h3",
+      "m7"
+     ],
+     [
+      "a0.h11",
+      "a17.h11",
+      "a5.h8",
+      "m7"
+     ],
+     [
+      "a13.h0",
+      "a22.h0",
+      "a8.h1",
+      "m7"
+     ],
+     [
+      "a10.h7",
+      "a11.h2",
+      "a8.h7",
+      "m7"
+     ],
+     [
+      "a1.h8",
+      "a11.h3",
+      "a15.h10",
+      "m7"
+     ],
+     [
+      "a17.h3",
+      "a2.h0",
+      "a22.h9",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function_coarse": [
+     0.2817531228065491,
+     0.3048662394285202,
+     0.32018646597862244,
+     0.2981492727994919,
+     0.2959931045770645,
+     0.44291508197784424,
+     0.30559684336185455,
+     0.32476282119750977,
+     0.3039894253015518,
+     0.3236334025859833
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a1.h9",
+    "a10.h2",
+    "a10.h6",
+    "a12.h0",
+    "a12.h8",
+    "a13.h3",
+    "a14.h1",
+    "a2.h0",
+    "a2.h3",
+    "a4.h12",
+    "a4.h2",
+    "a8.h12",
+    "a8.h7"
+   ],
+   "witness_effect": 1.0238390564918518,
+   "circuit_cnp": 2.3571087419986725,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h1",
+      "a12.h2",
+      "a12.h9",
+      "a17.h11",
+      "a19.h8",
+      "a19.h9",
+      "a20.h10",
+      "a23.h3",
+      "a23.h7",
+      "a5.h10",
+      "a5.h12",
+      "a5.h6",
+      "a7.h11"
+     ],
+     [
+      "a0.h11",
+      "a1.h3",
+      "a12.h13",
+      "a14.h2",
+      "a20.h2",
+      "a20.h8",
+      "a21.h1",
+      "a22.h2",
+      "a22.h6",
+      "a4.h5",
+      "a6.h11",
+      "a7.h11",
+      "a8.h8"
+     ],
+     [
+      "a0.h1",
+      "a1.h10",
+      "a15.h8",
+      "a19.h5",
+      "a20.h9",
+      "a21.h13",
+      "a23.h10",
+      "a23.h13",
+      "a5.h12",
+      "a6.h9",
+      "a7.h7",
+      "a7.h9",
+      "a8.h1"
+     ],
+     [
+      "a0.h1",
+      "a1.h12",
+      "a1.h5",
+      "a11.h3",
+      "a13.h2",
+      "a17.h10",
+      "a17.h7",
+      "a19.h3",
+      "a22.h0",
+      "a22.h7",
+      "a23.h13",
+      "a23.h8",
+      "a4.h5"
+     ],
+     [
+      "a0.h1",
+      "a0.h9",
+      "a1.h3",
+      "a12.h4",
+      "a17.h9",
+      "a18.h3",
+      "a19.h0",
+      "a2.h4",
+      "a21.h13",
+      "a5.h0",
+      "a7.h11",
+      "a9.h1",
+      "a9.h2"
+     ],
+     [
+      "a0.h13",
+      "a11.h3",
+      "a11.h6",
+      "a12.h4",
+      "a14.h13",
+      "a14.h2",
+      "a17.h9",
+      "a18.h1",
+      "a2.h11",
+      "a20.h8",
+      "a22.h9",
+      "a5.h12",
+      "a5.h6"
+     ],
+     [
+      "a1.h10",
+      "a1.h12",
+      "a11.h3",
+      "a12.h4",
+      "a15.h6",
+      "a19.h2",
+      "a19.h6",
+      "a2.h11",
+      "a23.h11",
+      "a4.h0",
+      "a6.h11",
+      "a7.h11",
+      "a8.h3"
+     ],
+     [
+      "a11.h3",
+      "a12.h2",
+      "a13.h0",
+      "a13.h7",
+      "a14.h3",
+      "a15.h4",
+      "a15.h6",
+      "a2.h11",
+      "a20.h5",
+      "a21.h13",
+      "a22.h11",
+      "a4.h5",
+      "a8.h1"
+     ],
+     [
+      "a1.h0",
+      "a12.h4",
+      "a14.h10",
+      "a15.h1",
+      "a15.h10",
+      "a15.h8",
+      "a19.h6",
+      "a19.h7",
+      "a3.h8",
+      "a6.h13",
+      "a7.h11",
+      "a7.h3",
+      "a9.h2"
+     ],
+     [
+      "a0.h1",
+      "a0.h6",
+      "a10.h3",
+      "a12.h4",
+      "a19.h7",
+      "a23.h9",
+      "a3.h11",
+      "a4.h5",
+      "a5.h1",
+      "a5.h4",
+      "a5.h5",
+      "a6.h13",
+      "a9.h5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.3571087419986725,
+   "control_effects": {
+    "same_function_coarse": [
+     -0.03920264542102814,
+     0.19914111495018005,
+     -0.00582297146320343,
+     0.04299601912498474,
+     0.09130969643592834,
+     0.05057567358016968,
+     0.026402965188026428,
+     0.062012240290641785,
+     0.03810983896255493,
+     0.5239736884832382
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|time|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h6",
+    "a12.h0",
+    "a13.h3",
+    "a14.h1",
+    "a19.h8"
+   ],
+   "witness_effect": -0.22819966077804565,
+   "circuit_cnp": 0.8367974758148193,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h11",
+      "a15.h10",
+      "a2.h6",
+      "a22.h7",
+      "a23.h4"
+     ],
+     [
+      "a1.h3",
+      "a17.h5",
+      "a21.h12",
+      "a23.h4",
+      "a4.h3"
+     ],
+     [
+      "a16.h5",
+      "a21.h13",
+      "a22.h7",
+      "a6.h9",
+      "a9.h1"
+     ],
+     [
+      "a0.h13",
+      "a21.h6",
+      "a23.h6",
+      "a5.h10",
+      "a5.h7"
+     ],
+     [
+      "a1.h11",
+      "a10.h0",
+      "a23.h4",
+      "a5.h10",
+      "a5.h7"
+     ],
+     [
+      "a13.h0",
+      "a15.h10",
+      "a20.h9",
+      "a23.h6",
+      "a6.h0"
+     ],
+     [
+      "a0.h2",
+      "a1.h12",
+      "a21.h12",
+      "a22.h5",
+      "a6.h9"
+     ],
+     [
+      "a13.h5",
+      "a15.h1",
+      "a22.h3",
+      "a23.h4",
+      "a5.h1"
+     ],
+     [
+      "a18.h9",
+      "a23.h6",
+      "a23.h8",
+      "a5.h4",
+      "a8.h13"
+     ],
+     [
+      "a15.h6",
+      "a17.h4",
+      "a23.h4",
+      "a5.h10",
+      "a9.h6"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a1.h5",
+      "a22.h7",
+      "a23.h5",
+      "a5.h10",
+      "a5.h13"
+     ],
+     [
+      "a0.h1",
+      "a18.h8",
+      "a22.h13",
+      "a23.h6",
+      "a9.h1"
+     ],
+     [
+      "a10.h11",
+      "a14.h6",
+      "a22.h5",
+      "a6.h2",
+      "a6.h9"
+     ],
+     [
+      "a13.h5",
+      "a2.h11",
+      "a6.h9",
+      "a7.h5",
+      "a7.h8"
+     ],
+     [
+      "a10.h11",
+      "a14.h8",
+      "a16.h13",
+      "a22.h3",
+      "a6.h9"
+     ],
+     [
+      "a10.h11",
+      "a10.h5",
+      "a20.h6",
+      "a5.h11",
+      "a6.h0"
+     ],
+     [
+      "a1.h5",
+      "a22.h5",
+      "a23.h4",
+      "a5.h12",
+      "a8.h13"
+     ],
+     [
+      "a10.h4",
+      "a11.h3",
+      "a13.h5",
+      "a14.h3",
+      "a6.h9"
+     ],
+     [
+      "a17.h2",
+      "a18.h9",
+      "a19.h0",
+      "a2.h12",
+      "a23.h6"
+     ],
+     [
+      "a11.h3",
+      "a11.h6",
+      "a20.h8",
+      "a23.h6",
+      "a7.h10"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8367974758148193,
+   "control_effects": {
+    "same_function": [
+     -0.010269880294799805,
+     -0.03688174486160278,
+     0.03707987070083618,
+     0.0987207293510437,
+     -0.022821485996246338,
+     0.10743218660354614,
+     0.017227888107299805,
+     -0.05683368444442749,
+     0.05509078502655029,
+     -0.034749507904052734
+    ],
+    "same_function_coarse": [
+     0.010138273239135742,
+     0.14287543296813965,
+     0.013323009014129639,
+     -0.0007004737854003906,
+     -0.005821347236633301,
+     -0.01609361171722412,
+     -0.00017750263214111328,
+     0.025502562522888184,
+     0.08550465106964111,
+     0.12965142726898193
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|time|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h6",
+    "a12.h0",
+    "a13.h3",
+    "a14.h1",
+    "a14.h10",
+    "a4.h12",
+    "a8.h3",
+    "m18"
+   ],
+   "witness_effect": 0.6641721129417419,
+   "circuit_cnp": 0.8367974758148193,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h5",
+      "a14.h3",
+      "a22.h9",
+      "a23.h0",
+      "a3.h10",
+      "a7.h9",
+      "a9.h1",
+      "m7"
+     ],
+     [
+      "a20.h8",
+      "a22.h9",
+      "a23.h12",
+      "a3.h13",
+      "a5.h7",
+      "a6.h13",
+      "a8.h13",
+      "m7"
+     ],
+     [
+      "a11.h6",
+      "a13.h10",
+      "a15.h1",
+      "a20.h9",
+      "a22.h9",
+      "a23.h12",
+      "a23.h7",
+      "m7"
+     ],
+     [
+      "a17.h2",
+      "a2.h12",
+      "a21.h1",
+      "a23.h0",
+      "a23.h5",
+      "a3.h10",
+      "a5.h9",
+      "m7"
+     ],
+     [
+      "a0.h2",
+      "a12.h12",
+      "a23.h0",
+      "a23.h12",
+      "a23.h5",
+      "a4.h2",
+      "a4.h6",
+      "m7"
+     ],
+     [
+      "a0.h13",
+      "a11.h3",
+      "a2.h4",
+      "a22.h9",
+      "a23.h13",
+      "a23.h7",
+      "a5.h9",
+      "m7"
+     ],
+     [
+      "a1.h3",
+      "a20.h6",
+      "a21.h12",
+      "a22.h9",
+      "a23.h0",
+      "a6.h0",
+      "a6.h13",
+      "m7"
+     ],
+     [
+      "a19.h0",
+      "a2.h6",
+      "a21.h2",
+      "a23.h0",
+      "a23.h2",
+      "a23.h7",
+      "a4.h2",
+      "m7"
+     ],
+     [
+      "a0.h2",
+      "a1.h12",
+      "a15.h10",
+      "a22.h9",
+      "a23.h0",
+      "a4.h2",
+      "a4.h6",
+      "m7"
+     ],
+     [
+      "a1.h6",
+      "a15.h6",
+      "a22.h7",
+      "a22.h9",
+      "a3.h11",
+      "a4.h2",
+      "a6.h13",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h2",
+      "a15.h10",
+      "a15.h4",
+      "a22.h3",
+      "a23.h0",
+      "a23.h7",
+      "a8.h2",
+      "m7"
+     ],
+     [
+      "a14.h6",
+      "a15.h7",
+      "a16.h10",
+      "a20.h6",
+      "a21.h2",
+      "a23.h7",
+      "a5.h8",
+      "m7"
+     ],
+     [
+      "a0.h8",
+      "a16.h10",
+      "a21.h6",
+      "a23.h7",
+      "a3.h10",
+      "a5.h4",
+      "a6.h2",
+      "m7"
+     ],
+     [
+      "a13.h0",
+      "a18.h8",
+      "a23.h7",
+      "a5.h10",
+      "a5.h7",
+      "a5.h9",
+      "a6.h13",
+      "m7"
+     ],
+     [
+      "a15.h4",
+      "a2.h0",
+      "a2.h13",
+      "a22.h9",
+      "a23.h12",
+      "a3.h10",
+      "a9.h1",
+      "m7"
+     ],
+     [
+      "a0.h13",
+      "a10.h4",
+      "a22.h9",
+      "a3.h10",
+      "a5.h1",
+      "a5.h9",
+      "a8.h8",
+      "m7"
+     ],
+     [
+      "a0.h1",
+      "a15.h1",
+      "a21.h5",
+      "a22.h9",
+      "a5.h1",
+      "a5.h8",
+      "a5.h9",
+      "m7"
+     ],
+     [
+      "a1.h12",
+      "a12.h12",
+      "a16.h10",
+      "a20.h0",
+      "a21.h2",
+      "a23.h0",
+      "a23.h12",
+      "m7"
+     ],
+     [
+      "a18.h8",
+      "a20.h5",
+      "a23.h12",
+      "a23.h5",
+      "a4.h13",
+      "a5.h8",
+      "a7.h10",
+      "m7"
+     ],
+     [
+      "a15.h10",
+      "a17.h5",
+      "a20.h8",
+      "a23.h7",
+      "a4.h13",
+      "a5.h1",
+      "a5.h8",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8367974758148193,
+   "control_effects": {
+    "same_function": [
+     0.18339961767196655,
+     0.19728267192840576,
+     0.19185543060302734,
+     0.17710715532302856,
+     0.14646679162979126,
+     0.17672818899154663,
+     0.17795217037200928,
+     0.14997923374176025,
+     0.1542680859565735,
+     0.17462867498397827
+    ],
+    "same_function_coarse": [
+     0.2249656319618225,
+     0.29496699571609497,
+     0.2779163718223572,
+     0.16913044452667236,
+     0.1452786922454834,
+     0.12319380044937134,
+     0.13323205709457397,
+     0.29699385166168213,
+     0.17133933305740356,
+     0.14218562841415405
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|topic|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a23.h2",
+    "m21"
+   ],
+   "witness_effect": 0.393792986869812,
+   "circuit_cnp": 1.423373132944107,
+   "controls": {
+    "same_function": [
+     [
+      "a20.h2",
+      "m23"
+     ],
+     [
+      "a10.h12",
+      "m23"
+     ],
+     [
+      "a23.h9",
+      "m19"
+     ],
+     [
+      "a1.h11",
+      "m17"
+     ],
+     [
+      "a0.h3",
+      "m17"
+     ],
+     [
+      "a6.h1",
+      "m22"
+     ],
+     [
+      "a14.h0",
+      "m19"
+     ],
+     [
+      "a3.h8",
+      "m22"
+     ],
+     [
+      "a0.h8",
+      "m23"
+     ],
+     [
+      "a10.h10",
+      "m20"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h1",
+      "m20"
+     ],
+     [
+      "a15.h2",
+      "m20"
+     ],
+     [
+      "a14.h3",
+      "m20"
+     ],
+     [
+      "a12.h9",
+      "m20"
+     ],
+     [
+      "a15.h13",
+      "m17"
+     ],
+     [
+      "a20.h2",
+      "m20"
+     ],
+     [
+      "a21.h12",
+      "m22"
+     ],
+     [
+      "a18.h12",
+      "m19"
+     ],
+     [
+      "a21.h12",
+      "m20"
+     ],
+     [
+      "a17.h13",
+      "m18"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.423373132944107,
+   "control_effects": {
+    "same_function": [
+     -0.06312328577041626,
+     -0.10044801235198975,
+     1.2673739194869995,
+     0.8490954637527466,
+     0.8708949685096741,
+     0.14990198612213135,
+     1.2568844556808472,
+     0.164718359708786,
+     -0.09197402000427246,
+     1.4149331152439117
+    ],
+    "same_function_coarse": [
+     1.42001411318779,
+     1.4681849777698517,
+     1.4206400215625763,
+     1.4271422624588013,
+     0.8274335861206055,
+     1.4344599843025208,
+     0.14990198612213135,
+     1.3490550816059113,
+     1.42001411318779,
+     0.3689554035663605
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|goal|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a10.h2",
+    "a15.h2",
+    "m14",
+    "m9"
+   ],
+   "witness_effect": 0.4541581869125366,
+   "circuit_cnp": 1.690072774887085,
+   "controls": {
+    "same_function": [
+     [
+      "a13.h12",
+      "a3.h8",
+      "m10",
+      "m5"
+     ],
+     [
+      "a3.h12",
+      "a6.h6",
+      "m15",
+      "m3"
+     ],
+     [
+      "a2.h11",
+      "a2.h12",
+      "m10",
+      "m5"
+     ],
+     [
+      "a11.h0",
+      "a22.h1",
+      "m10",
+      "m5"
+     ],
+     [
+      "a13.h3",
+      "a4.h10",
+      "m15",
+      "m5"
+     ],
+     [
+      "a23.h13",
+      "a4.h5",
+      "m10",
+      "m5"
+     ],
+     [
+      "a15.h8",
+      "a21.h1",
+      "m15",
+      "m5"
+     ],
+     [
+      "a18.h13",
+      "a5.h5",
+      "m15",
+      "m3"
+     ],
+     [
+      "a1.h7",
+      "a10.h9",
+      "m15",
+      "m3"
+     ],
+     [
+      "a10.h6",
+      "a13.h12",
+      "m15",
+      "m5"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a15.h3",
+      "a20.h5",
+      "m10",
+      "m3"
+     ],
+     [
+      "a19.h3",
+      "a23.h13",
+      "m10",
+      "m5"
+     ],
+     [
+      "a14.h10",
+      "a14.h3",
+      "m1",
+      "m10"
+     ],
+     [
+      "a12.h7",
+      "a23.h12",
+      "m10",
+      "m3"
+     ],
+     [
+      "a16.h8",
+      "a2.h1",
+      "m1",
+      "m15"
+     ],
+     [
+      "a9.h11",
+      "a9.h5",
+      "m10",
+      "m5"
+     ],
+     [
+      "a4.h5",
+      "a7.h6",
+      "m15",
+      "m5"
+     ],
+     [
+      "a10.h10",
+      "a6.h9",
+      "m1",
+      "m10"
+     ],
+     [
+      "a15.h13",
+      "a4.h2",
+      "m15",
+      "m5"
+     ],
+     [
+      "a10.h11",
+      "a22.h7",
+      "m15",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.690072774887085,
+   "control_effects": {
+    "same_function": [
+     -0.10072445869445801,
+     -0.04917025566101074,
+     -0.09368550777435303,
+     -0.14712122082710266,
+     -0.04545557498931885,
+     -0.11353954672813416,
+     0.21830201148986816,
+     -0.019130617380142212,
+     0.02065703272819519,
+     0.2688645124435425
+    ],
+    "same_function_coarse": [
+     -0.1814727783203125,
+     -0.1575920581817627,
+     -0.04401658475399017,
+     -0.23509135842323303,
+     0.23990803956985474,
+     -0.14394986629486084,
+     0.6942204535007477,
+     0.12879076600074768,
+     0.18193146586418152,
+     0.23934108018875122
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|ioi|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a11.h10",
+    "a11.h8",
+    "a9.h10",
+    "a9.h13"
+   ],
+   "witness_effect": 0.544055387377739,
+   "circuit_cnp": 1.3973451294004917,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h9",
+      "a14.h1",
+      "a3.h2",
+      "a4.h6"
+     ],
+     [
+      "a10.h13",
+      "a4.h2",
+      "a8.h6",
+      "a9.h4"
+     ],
+     [
+      "a13.h4",
+      "a2.h2",
+      "a5.h6",
+      "a7.h7"
+     ],
+     [
+      "a11.h1",
+      "a13.h11",
+      "a16.h8",
+      "a4.h0"
+     ],
+     [
+      "a0.h0",
+      "a13.h3",
+      "a5.h6",
+      "a6.h0"
+     ],
+     [
+      "a0.h0",
+      "a11.h1",
+      "a14.h2",
+      "a6.h4"
+     ],
+     [
+      "a11.h9",
+      "a12.h1",
+      "a14.h2",
+      "a18.h9"
+     ],
+     [
+      "a10.h0",
+      "a11.h2",
+      "a6.h3",
+      "a6.h4"
+     ],
+     [
+      "a11.h9",
+      "a18.h9",
+      "a4.h6",
+      "a9.h6"
+     ],
+     [
+      "a11.h9",
+      "a14.h2",
+      "a6.h5",
+      "a9.h6"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h1",
+      "a14.h11",
+      "a22.h8",
+      "a6.h13"
+     ],
+     [
+      "a12.h5",
+      "a6.h13",
+      "a7.h13",
+      "a8.h11"
+     ],
+     [
+      "a10.h1",
+      "a19.h12",
+      "a3.h2",
+      "a6.h13"
+     ],
+     [
+      "a10.h6",
+      "a11.h2",
+      "a12.h13",
+      "a5.h11"
+     ],
+     [
+      "a11.h5",
+      "a3.h7",
+      "a4.h1",
+      "a8.h12"
+     ],
+     [
+      "a13.h7",
+      "a22.h4",
+      "a6.h10",
+      "a7.h13"
+     ],
+     [
+      "a10.h1",
+      "a12.h1",
+      "a12.h11",
+      "a14.h11"
+     ],
+     [
+      "a14.h0",
+      "a15.h7",
+      "a7.h7",
+      "a8.h4"
+     ],
+     [
+      "a19.h9",
+      "a22.h8",
+      "a8.h12",
+      "a9.h4"
+     ],
+     [
+      "a10.h6",
+      "a16.h8",
+      "a4.h2",
+      "a8.h12"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3973451294004917,
+   "control_effects": {
+    "same_function": [
+     -0.03282291814684868,
+     0.0368463508784771,
+     0.17302525788545609,
+     0.051926203072071075,
+     -0.030081260949373245,
+     -0.05072604864835739,
+     -0.0894576944410801,
+     -0.1082216314971447,
+     0.00351719930768013,
+     -0.035397328436374664
+    ],
+    "same_function_coarse": [
+     0.05600583925843239,
+     -0.04448916018009186,
+     0.04141108691692352,
+     0.0018903687596321106,
+     -0.01902882754802704,
+     0.05089946091175079,
+     -0.08902192488312721,
+     0.6555828489363194,
+     0.009026512503623962,
+     0.22991995513439178
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|time|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "time",
+   "source": "others",
+   "circuit": "analysis/v2/Qwen2.50.5B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a19.h8",
+    "m19"
+   ],
+   "witness_effect": 0.5427826046943665,
+   "circuit_cnp": 0.8367974758148193,
+   "controls": {
+    "same_function": [
+     [
+      "a23.h4",
+      "m15"
+     ],
+     [
+      "a23.h6",
+      "m21"
+     ],
+     [
+      "a23.h4",
+      "m16"
+     ],
+     [
+      "a6.h9",
+      "m15"
+     ],
+     [
+      "a23.h4",
+      "m4"
+     ],
+     [
+      "a23.h6",
+      "m20"
+     ],
+     [
+      "a6.h9",
+      "m20"
+     ],
+     [
+      "a23.h4",
+      "m15"
+     ],
+     [
+      "a6.h9",
+      "m20"
+     ],
+     [
+      "a6.h9",
+      "m21"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a5.h11",
+      "m23"
+     ],
+     [
+      "a5.h13",
+      "m17"
+     ],
+     [
+      "a23.h4",
+      "m15"
+     ],
+     [
+      "a23.h6",
+      "m4"
+     ],
+     [
+      "a23.h6",
+      "m4"
+     ],
+     [
+      "a5.h11",
+      "m1"
+     ],
+     [
+      "a23.h6",
+      "m1"
+     ],
+     [
+      "a6.h9",
+      "m16"
+     ],
+     [
+      "a23.h6",
+      "m16"
+     ],
+     [
+      "a6.h9",
+      "m23"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8367974758148193,
+   "control_effects": {
+    "same_function": [
+     -0.15425294637680054,
+     0.5161254703998566,
+     1.2420920729637146,
+     -0.13199269771575928,
+     0.34198057651519775,
+     1.1109672784805298,
+     1.047688901424408,
+     -0.15425294637680054,
+     1.047688901424408,
+     0.4495791792869568
+    ],
+    "same_function_coarse": [
+     0.48838871717453003,
+     0.13001304864883423,
+     -0.15425294637680054,
+     0.4502498507499695,
+     0.4502498507499695,
+     0.40488308668136597,
+     0.49531710147857666,
+     1.2839060127735138,
+     1.3747172355651855,
+     0.49271559715270996
+    ]
+   },
+   "status": "evaluated"
+  }
+ }
+}

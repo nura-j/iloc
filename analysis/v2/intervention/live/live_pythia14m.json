@@ -1,0 +1,5699 @@
+{
+  "contract": {
+    "target": "pythia14m",
+    "model": "EleutherAI/pythia-14m",
+    "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "dtype": "float32",
+    "batch_size": 2,
+    "num_threads": 2,
+    "max_examples": 16,
+    "prompt_files": {
+      "beneficiary": {
+        "path": "analysis/pythia14m/splits_variants/beneficiary_v3_s2.csv",
+        "sha256": "27359dd1945def42d74b124f06e6b9100e11d0548f25385adabfa466da9693e4"
+      },
+      "goal": {
+        "path": "analysis/pythia14m/splits_variants/goal_v3_s2.csv",
+        "sha256": "18917b40ca548bbc1090ca86c8e240bffefbf0b6a1e233a8e85f1f2bff73e651"
+      },
+      "greaterthan": {
+        "path": "analysis/pythia14m/splits_variants/greaterthan_v3_s2.csv",
+        "sha256": "5f87c195ede8bc815daa25b906cffb4cc9e84b5c6b6ac0422e5afa13c6471514"
+      },
+      "instrument": {
+        "path": "analysis/pythia14m/splits_variants/instrument_v3_s2.csv",
+        "sha256": "ccf80e5e041f4764fe0962e8ecd0c321ad6f205d6a11a38f6a4c057638d23e5f"
+      },
+      "location": {
+        "path": "analysis/pythia14m/splits_variants/location_v3_s2.csv",
+        "sha256": "a0dc7866fc232b503ef105efea1391869a6b74bc339b03045854e21872833c41"
+      },
+      "path": {
+        "path": "analysis/pythia14m/splits_variants/path_v3_s0.csv",
+        "sha256": "23d607197dcc997d10653be69feff53c4ce453b4c0f58ab82f968b68fb604065"
+      },
+      "source": {
+        "path": "analysis/pythia14m/splits_variants/source_v3_s2.csv",
+        "sha256": "687af9b3902052dfd60769a79af74f9185fecaf7c30d3a7152501465e29becfb"
+      },
+      "sva": {
+        "path": "analysis/pythia14m/splits_variants/sva_v3_s2.csv",
+        "sha256": "2b187eb671e023b6e96bb27bfa5478895a2d807626114fe83c8091920a08078d"
+      },
+      "time": {
+        "path": "analysis/pythia14m/splits_variants/time_v3_s0.csv",
+        "sha256": "b0212e006a0613af7220fabc75fa9b86446eaa4c4738586fbaab1ced7b575574"
+      },
+      "topic": {
+        "path": "analysis/pythia14m/splits_variants/topic_v3_s2.csv",
+        "sha256": "283b9598db951653956f0f595c6fc941c0eea37f5a096ec347e5d3f327949639"
+      }
+    },
+    "candidates": {
+      "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": "822c8cfa56efa8bc3f95bb8ea177589f0ac6cfe3e26835f3f58e4faf2f41a9a2",
+      "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": "606878043e3b08469379cea1367bfeeb60341f718639958a9eacaa543224af65",
+      "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": "2fcce1a2e1aae4e919a6223b7c8f8d1c866a7c46b7634f46f607ece72e1abaaa",
+      "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": "c76ccb3eceb4ae04424ca57f578860b4fa7a3114069b94f90683f25487d0cb89",
+      "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": "4b612d07284068b488a66d63af250e71a941149603cdea2f542647c5cfe7db8f",
+      "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": "8ba50f9eddbff72c2fcb44d0f3d912cad50985fda7bd6073fb57d765a8dafb10",
+      "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": "1610a39d8d439d03d5295f1a1846ab33a22659b731169c4ffdc9f1293d083298",
+      "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": "7fb94824c8b4d48e9de90974809f7ce825172e76054256840d126f1e82afaa2e",
+      "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": "dd3988e859d9dfed7c3e09f644e92c479883da41a593ba8794513c2fed70e91c",
+      "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": "0410fe73f87e5358af3b4d47598dd90bb36fc7b1cb076a8ec7c5b28325623f38"
+    },
+    "code": {
+      "eap/graph.py": "cbe99b68e7236de289504b144de3e207f62f9927dac59a8a0a84124eebcb8042",
+      "eap/evaluate.py": "e149213d45c613995277fc3510330f7d113aa92eff02c3605cb78ff14516cd5f",
+      "eap/utils.py": "863dbdbd121f76c55984426a2a1f4c94745e3682caf61defd216cc1739d6d72c",
+      "eap/cnp.py": "f5bcb5903061768647807047b9fad0e63cd09c6e8bd7affc5152e6e28b89af85",
+      "intervention/live.py": "da3969c7a704173308efc3c6f775fa23a39f9b6d34d43863442fc43b5407670f"
+    },
+    "missing_prompt_tasks": [],
+    "packages": {
+      "torch": "2.7.1",
+      "transformer-lens": "2.16.1",
+      "transformers": "4.52.4"
+    }
+  },
+  "fingerprint": "35d2045d3c1b7fe57ed618a82c95ca5228a5c2809c06fe449c7ce9017c6b2b7b",
+  "queries": {
+    "beneficiary": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "beneficiary_00684",
+          "clean": "The farmer we saw saved the door for the",
+          "corrupted": "The farmer we saw saved the door to the",
+          "labels": [
+            23218,
+            9732
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "beneficiary_00806",
+          "clean": "The driver we saw packed the letter for the",
+          "corrupted": "The driver we saw packed the letter to the",
+          "labels": [
+            5268,
+            21334
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "beneficiary_00330",
+          "clean": "The artist we saw cooked the bread for the",
+          "corrupted": "The artist we saw cooked the bread to the",
+          "labels": [
+            5268,
+            7345
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "beneficiary_01344",
+          "clean": "The mover we saw cooked the table for the",
+          "corrupted": "The mover we saw cooked the table to the",
+          "labels": [
+            23218,
+            9732
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "beneficiary_01584",
+          "clean": "The builder we saw prepared the cake for the",
+          "corrupted": "The builder we saw prepared the cake to the",
+          "labels": [
+            12141,
+            9732
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "beneficiary_01540",
+          "clean": "The teacher we saw saved the table for the",
+          "corrupted": "The teacher we saw saved the table to the",
+          "labels": [
+            23218,
+            21334
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "beneficiary_00688",
+          "clean": "The teacher we saw cooked the crate for the",
+          "corrupted": "The teacher we saw cooked the crate to the",
+          "labels": [
+            5268,
+            6254
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "beneficiary_01986",
+          "clean": "The guard we saw prepared the cup for the",
+          "corrupted": "The guard we saw prepared the cup to the",
+          "labels": [
+            12141,
+            24718
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "beneficiary_01213",
+          "clean": "The busy we saw prepared the bread for the",
+          "corrupted": "The busy we saw prepared the bread to the",
+          "labels": [
+            2285,
+            24718
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "beneficiary_01262",
+          "clean": "The baker we saw cooked the letter for the",
+          "corrupted": "The baker we saw cooked the letter to the",
+          "labels": [
+            12141,
+            21334
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "beneficiary_01157",
+          "clean": "The teacher we saw prepared the plan for the",
+          "corrupted": "The teacher we saw prepared the plan to the",
+          "labels": [
+            12141,
+            6254
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "beneficiary_00582",
+          "clean": "The teacher we saw packed the cake for the",
+          "corrupted": "The teacher we saw packed the cake to the",
+          "labels": [
+            5268,
+            6254
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "beneficiary_00046",
+          "clean": "The mover we saw packed the rule for the",
+          "corrupted": "The mover we saw packed the rule to the",
+          "labels": [
+            12141,
+            7345
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "beneficiary_01745",
+          "clean": "The writer we saw packed the list for the",
+          "corrupted": "The writer we saw packed the list to the",
+          "labels": [
+            5268,
+            5974
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "beneficiary_00021",
+          "clean": "The teacher we saw packed the chair for the",
+          "corrupted": "The teacher we saw packed the chair to the",
+          "labels": [
+            12141,
+            15339
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "beneficiary_01808",
+          "clean": "The mover we saw packed the letter for the",
+          "corrupted": "The mover we saw packed the letter to the",
+          "labels": [
+            5268,
+            9732
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.3821287155151367,
+          1.87567138671875,
+          1.1184206008911133,
+          0.4531421661376953,
+          0.9157695770263672,
+          0.01404571533203125,
+          0.1623830795288086,
+          1.6051864624023438,
+          1.156167984008789,
+          0.3701438903808594,
+          0.6911382675170898,
+          0.504974365234375,
+          0.7943305969238281,
+          -0.34708738327026367,
+          1.3285808563232422,
+          0.6840190887451172
+        ],
+        "mean": 0.7318134605884552
+      },
+      "empty": {
+        "values": [
+          -0.10469245910644531,
+          0.9077796936035156,
+          -0.12326431274414062,
+          0.02895069122314453,
+          -0.2591519355773926,
+          -0.46359825134277344,
+          -0.20096063613891602,
+          -0.07361793518066406,
+          0.1266007423400879,
+          -1.004206657409668,
+          -0.17177772521972656,
+          -0.19316911697387695,
+          -0.6364402770996094,
+          -0.539344310760498,
+          0.4144768714904785,
+          0.04509925842285156
+        ],
+        "mean": -0.14045727252960205
+      },
+      "baseline_seconds": 1.5795197137631476,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.7136430740356445,
+            2.6836800575256348,
+            0.8734474182128906,
+            2.1755189895629883,
+            2.027594566345215,
+            0.7025623321533203,
+            0.10290718078613281,
+            2.059652328491211,
+            2.4885997772216797,
+            1.0505008697509766,
+            0.19864273071289062,
+            0.46876049041748047,
+            0.8747177124023438,
+            0.08967971801757812,
+            1.5978484153747559,
+            2.70761775970459
+          ],
+          "mean": 1.3634608387947083,
+          "delta": 1.5039181113243103,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5023142513819039,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            1.729349136352539,
+            2.233046531677246,
+            0.08109569549560547,
+            2.369692802429199,
+            2.245272636413574,
+            1.191777229309082,
+            0.948512077331543,
+            3.4585084915161133,
+            3.111921787261963,
+            0.7941083908081055,
+            0.6337261199951172,
+            0.7184352874755859,
+            0.7443065643310547,
+            1.1261157989501953,
+            2.3370494842529297,
+            2.0264549255371094
+          ],
+          "mean": 1.6093358099460602,
+          "delta": 1.7497930824756622,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5072146453894675,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -1.2078132629394531,
+            -0.014809608459472656,
+            0.826258659362793,
+            -1.0105257034301758,
+            -1.562662124633789,
+            -1.074209213256836,
+            0.0765228271484375,
+            -0.9351773262023926,
+            -1.3567309379577637,
+            -1.7863831520080566,
+            -0.34212684631347656,
+            0.2793540954589844,
+            0.18373489379882812,
+            -1.3498139381408691,
+            0.3507232666015625,
+            -0.8032855987548828
+          ],
+          "mean": -0.6079339981079102,
+          "delta": -0.4674767255783081,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5030002039857209,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.14552783966064453,
+            1.8507957458496094,
+            -0.3209829330444336,
+            0.30889892578125,
+            0.11960220336914062,
+            -0.3479757308959961,
+            0.48906421661376953,
+            0.10545921325683594,
+            -0.2427196502685547,
+            -0.04796791076660156,
+            -0.3740806579589844,
+            0.5635967254638672,
+            -0.5462884902954102,
+            0.4902009963989258,
+            1.0887794494628906,
+            0.9418468475341797
+          ],
+          "mean": 0.2639847993850708,
+          "delta": 0.40444207191467285,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5034076320007443,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            1.2180423736572266,
+            1.6100702285766602,
+            1.447077751159668,
+            1.483774185180664,
+            0.20319557189941406,
+            1.1675338745117188,
+            0.7928380966186523,
+            0.3376808166503906,
+            0.24295377731323242,
+            -0.6761164665222168,
+            -0.30512046813964844,
+            0.8205070495605469,
+            0.6457271575927734,
+            -0.5111179351806641,
+            1.8136096000671387,
+            0.7748136520385742
+          ],
+          "mean": 0.6915918290615082,
+          "delta": 0.8320491015911102,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5059207761660218,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.4664649963378906,
+            1.5796480178833008,
+            0.9072484970092773,
+            0.34192466735839844,
+            0.40144920349121094,
+            0.10866260528564453,
+            -0.09211063385009766,
+            0.10460281372070312,
+            -1.856760025024414,
+            -0.046466827392578125,
+            0.7234926223754883,
+            0.011707305908203125,
+            1.0252246856689453,
+            -0.82000732421875,
+            1.962362289428711,
+            0.5050182342529297
+          ],
+          "mean": 0.33265382051467896,
+          "delta": 0.473111093044281,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.4994318219833076,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.9947137832641602,
+            2.012233257293701,
+            0.32749176025390625,
+            1.8542909622192383,
+            1.1724882125854492,
+            1.2254467010498047,
+            0.5967321395874023,
+            0.5959796905517578,
+            0.3377666473388672,
+            0.6641874313354492,
+            0.6484766006469727,
+            0.650181770324707,
+            0.7541046142578125,
+            -0.1442584991455078,
+            1.808459758758545,
+            1.2292938232421875
+          ],
+          "mean": 0.9829742908477783,
+          "delta": 1.1234315633773804,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5076886448077857,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.9003210067749023,
+            2.390626907348633,
+            0.7849636077880859,
+            1.081681251525879,
+            0.9945545196533203,
+            1.138570785522461,
+            0.22605133056640625,
+            1.0465812683105469,
+            0.9627690315246582,
+            1.0402307510375977,
+            0.2917947769165039,
+            0.27500057220458984,
+            0.6111831665039062,
+            -0.3417177200317383,
+            0.9900250434875488,
+            1.0712947845458984
+          ],
+          "mean": 0.84149569272995,
+          "delta": 0.981952965259552,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5026962640695274,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            1.1200838088989258,
+            1.3726229667663574,
+            0.5869073867797852,
+            1.6721744537353516,
+            1.1182851791381836,
+            0.34557342529296875,
+            -0.033233642578125,
+            1.0320043563842773,
+            0.512232780456543,
+            0.4528074264526367,
+            0.41177940368652344,
+            0.4157905578613281,
+            0.9502687454223633,
+            -0.9903154373168945,
+            2.3658218383789062,
+            1.1161422729492188
+          ],
+          "mean": 0.7780590951442719,
+          "delta": 0.9185163676738739,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.507174292113632,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.7735004425048828,
+            1.9335031509399414,
+            1.5152969360351562,
+            0.6553802490234375,
+            1.0034351348876953,
+            -0.05900382995605469,
+            -2.1495323181152344,
+            1.517160415649414,
+            3.317941665649414,
+            0.05577564239501953,
+            -2.192270278930664,
+            -2.058734893798828,
+            0.8657712936401367,
+            -0.39467525482177734,
+            2.3311662673950195,
+            1.7764739990234375
+          ],
+          "mean": 0.5556992888450623,
+          "delta": 0.6961565613746643,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5027871700003743,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "goal": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "goal_00463",
+          "clean": "The painter we saw passed the table to the",
+          "corrupted": "The painter we saw passed the table for the",
+          "labels": [
+            9732,
+            12141
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "goal_00310",
+          "clean": "The nurse we saw sent the frame for the",
+          "corrupted": "The nurse we saw sent the frame in the",
+          "labels": [
+            21334,
+            19476
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "goal_01214",
+          "clean": "The clerk we saw passed the package to the",
+          "corrupted": "The clerk we saw passed the package about the",
+          "labels": [
+            5974,
+            4836
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "goal_00478",
+          "clean": "The painter we saw offered the plan for the",
+          "corrupted": "The painter we saw offered the plan about the",
+          "labels": [
+            21334,
+            2495
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "goal_00757",
+          "clean": "The farmer we saw gave the tools to the",
+          "corrupted": "The farmer we saw gave the tools about the",
+          "labels": [
+            12954,
+            1569
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "goal_01974",
+          "clean": "The teacher we saw handed the letter to the",
+          "corrupted": "The teacher we saw handed the letter in the",
+          "labels": [
+            15339,
+            15789
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "goal_00490",
+          "clean": "The manager we saw sent the cake for the",
+          "corrupted": "The manager we saw sent the cake in the",
+          "labels": [
+            5974,
+            15789
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "goal_01362",
+          "clean": "The baker we saw offered the letter for the",
+          "corrupted": "The baker we saw offered the letter in the",
+          "labels": [
+            21334,
+            19476
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "goal_00064",
+          "clean": "The teacher we saw handed the frame to the",
+          "corrupted": "The teacher we saw handed the frame about the",
+          "labels": [
+            7205,
+            1304
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "goal_01180",
+          "clean": "The guard we saw offered the package to the",
+          "corrupted": "The guard we saw offered the package about the",
+          "labels": [
+            7345,
+            7563
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "goal_01783",
+          "clean": "The artist we saw sent the shelf to the",
+          "corrupted": "The artist we saw sent the shelf about the",
+          "labels": [
+            5974,
+            4836
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "goal_00542",
+          "clean": "The teacher we saw passed the frame to the",
+          "corrupted": "The teacher we saw passed the frame in the",
+          "labels": [
+            5974,
+            3906
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "goal_00055",
+          "clean": "The driver we saw offered the letter to the",
+          "corrupted": "The driver we saw offered the letter in the",
+          "labels": [
+            7345,
+            11803
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "goal_01217",
+          "clean": "The driver we saw passed the chair to the",
+          "corrupted": "The driver we saw passed the chair about the",
+          "labels": [
+            15339,
+            2934
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "goal_00156",
+          "clean": "The writer we saw gave the table to the",
+          "corrupted": "The writer we saw gave the table in the",
+          "labels": [
+            9732,
+            11803
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "goal_00217",
+          "clean": "The driver we saw gave the list to the",
+          "corrupted": "The driver we saw gave the list for the",
+          "labels": [
+            21334,
+            12141
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.13024234771728516,
+          0.6187715530395508,
+          2.816134452819824,
+          -0.8075094223022461,
+          -0.4553108215332031,
+          3.9327006340026855,
+          1.9484243392944336,
+          1.712045669555664,
+          1.8964457511901855,
+          0.24328994750976562,
+          1.6375384330749512,
+          0.7976007461547852,
+          1.0222234725952148,
+          -0.45245933532714844,
+          0.1941051483154297,
+          -1.4763622283935547
+        ],
+        "mean": 0.8598675429821014
+      },
+      "empty": {
+        "values": [
+          -1.2109375,
+          -2.6354966163635254,
+          0.0974283218383789,
+          -2.8075714111328125,
+          -1.3947572708129883,
+          -2.2163896560668945,
+          -1.6487932205200195,
+          -1.8001961708068848,
+          -0.3600330352783203,
+          -2.664823055267334,
+          -0.9641275405883789,
+          -1.863966941833496,
+          -3.4108409881591797,
+          -3.325392723083496,
+          -4.757469654083252,
+          -2.7671804428100586
+        ],
+        "mean": -2.1081592440605164
+      },
+      "baseline_seconds": 0.7822334999218583,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.1745328903198242,
+            0.19205474853515625,
+            1.3901653289794922,
+            -1.5789203643798828,
+            -5.251315593719482,
+            1.8822546005249023,
+            3.773622989654541,
+            0.7035274505615234,
+            -0.5657377243041992,
+            -2.50408935546875,
+            0.49316978454589844,
+            1.2961673736572266,
+            0.049048423767089844,
+            -2.9453415870666504,
+            -0.9361400604248047,
+            -0.8529558181762695
+          ],
+          "mean": -0.22999730706214905,
+          "delta": 1.8781619369983673,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.511562529951334,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            1.1175775527954102,
+            0.3676614761352539,
+            3.302368640899658,
+            -1.1957273483276367,
+            -0.6119613647460938,
+            3.8246450424194336,
+            1.4291801452636719,
+            0.9916877746582031,
+            1.1827917098999023,
+            -0.1957082748413086,
+            2.5253753662109375,
+            1.9480443000793457,
+            0.2377758026123047,
+            -0.5071773529052734,
+            0.9159374237060547,
+            -0.6322727203369141
+          ],
+          "mean": 0.9187623858451843,
+          "delta": 3.0269216299057007,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5067290682345629,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -2.5392065048217773,
+            -3.220874786376953,
+            0.2825651168823242,
+            -4.849590301513672,
+            -1.2046518325805664,
+            0.023761749267578125,
+            -0.542755126953125,
+            -2.060488700866699,
+            -1.9144058227539062,
+            1.3497438430786133,
+            -1.1875181198120117,
+            -0.9596052169799805,
+            0.7606639862060547,
+            -3.222792625427246,
+            -3.113981246948242,
+            -3.1684789657592773
+          ],
+          "mean": -1.5979759097099304,
+          "delta": 0.5101833343505859,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5067447712644935,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.4732351303100586,
+            0.18442535400390625,
+            2.1123499870300293,
+            -2.2996835708618164,
+            -1.3398208618164062,
+            0.6356706619262695,
+            0.7162303924560547,
+            0.7912940979003906,
+            -1.0297508239746094,
+            -3.1505789756774902,
+            2.023624897003174,
+            1.6163749694824219,
+            -0.8051795959472656,
+            -2.4741744995117188,
+            -1.2992973327636719,
+            -1.089949607849121
+          ],
+          "mean": -0.3084518611431122,
+          "delta": 1.7997073829174042,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5219789207912982,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.2995738983154297,
+            -0.7056064605712891,
+            1.7010555267333984,
+            -1.839930534362793,
+            -0.5313911437988281,
+            2.093010902404785,
+            3.2979965209960938,
+            -0.34455108642578125,
+            0.8875350952148438,
+            -1.0569543838500977,
+            2.024559497833252,
+            1.4608120918273926,
+            1.667149543762207,
+            -1.7182459831237793,
+            0.17350101470947266,
+            -2.2286996841430664
+          ],
+          "mean": 0.2862916886806488,
+          "delta": 2.394450932741165,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5225306721404195,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.046352386474609375,
+            -1.1564884185791016,
+            1.7401885986328125,
+            -0.2709379196166992,
+            -0.1793842315673828,
+            4.4762959480285645,
+            1.5902366638183594,
+            0.5214080810546875,
+            1.1726102828979492,
+            -2.8591184616088867,
+            -0.5142831802368164,
+            1.1085906028747559,
+            0.5621232986450195,
+            0.28473377227783203,
+            -0.41820859909057617,
+            -1.633091926574707
+          ],
+          "mean": 0.27943918108940125,
+          "delta": 2.3875984251499176,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5180791807360947,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            0.29714298248291016,
+            0.009721755981445312,
+            3.4840593338012695,
+            -1.7638740539550781,
+            -2.0930333137512207,
+            4.082915782928467,
+            2.524919033050537,
+            0.9523239135742188,
+            2.8466501235961914,
+            -0.7980527877807617,
+            2.9736170768737793,
+            0.6765880584716797,
+            -0.015180587768554688,
+            -0.3005485534667969,
+            0.30384254455566406,
+            -1.3156147003173828
+          ],
+          "mean": 0.741592288017273,
+          "delta": 2.8497515320777893,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5090554477646947,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.7190604209899902,
+            0.04620933532714844,
+            1.059267520904541,
+            -1.6793832778930664,
+            -1.8102130889892578,
+            2.657261848449707,
+            3.0802812576293945,
+            0.9187660217285156,
+            -1.3436837196350098,
+            -0.507110595703125,
+            0.4410881996154785,
+            0.950526237487793,
+            0.5314569473266602,
+            -2.8829140663146973,
+            0.17523479461669922,
+            -0.7523202896118164
+          ],
+          "mean": 0.10022047162055969,
+          "delta": 2.208379715681076,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5422083088196814,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.2013721466064453,
+            0.7411327362060547,
+            -0.503964900970459,
+            -4.045345306396484,
+            -0.1566462516784668,
+            1.6214570999145508,
+            2.3170928955078125,
+            0.7833614349365234,
+            -1.1441984176635742,
+            -1.627305030822754,
+            -0.6476221084594727,
+            -0.46646642684936523,
+            0.3903040885925293,
+            -1.3583717346191406,
+            -1.1349658966064453,
+            -1.2596344947814941
+          ],
+          "mean": -0.41828402876853943,
+          "delta": 1.689875215291977,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6034993287175894,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.7795181274414062,
+            -1.9410276412963867,
+            2.1205763816833496,
+            -3.811051368713379,
+            2.136216163635254,
+            0.5936002731323242,
+            -0.17568111419677734,
+            -1.8415422439575195,
+            -2.8478622436523438,
+            2.0211234092712402,
+            1.448072910308838,
+            1.0277214050292969,
+            -0.7824687957763672,
+            -4.007769584655762,
+            -1.4876503944396973,
+            -1.5013017654418945
+          ],
+          "mean": -0.5168454051017761,
+          "delta": 1.5913138389587402,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5985927828587592,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "greaterthan": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "gt_0675",
+          "clean": "Historical records date the pilgrimage from the year 1447 to the year 14",
+          "corrupted": "Historical records date the pilgrimage from the year 1401 to the year 14",
+          "labels": [
+            2504,
+            520
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "gt_0073",
+          "clean": "Historical records date the rebellion from the year 1113 to the year 11",
+          "corrupted": "Historical records date the rebellion from the year 1101 to the year 11",
+          "labels": [
+            1012,
+            520
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "gt_0206",
+          "clean": "Historical records date the contract from the year 1113 to the year 11",
+          "corrupted": "Historical records date the contract from the year 1101 to the year 11",
+          "labels": [
+            1012,
+            520
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "gt_0769",
+          "clean": "Historical records date the project from the year 1786 to the year 17",
+          "corrupted": "Historical records date the project from the year 1701 to the year 17",
+          "labels": [
+            2691,
+            520
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "gt_0699",
+          "clean": "Historical records date the renovation from the year 1313 to the year 13",
+          "corrupted": "Historical records date the renovation from the year 1301 to the year 13",
+          "labels": [
+            1012,
+            520
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "gt_0744",
+          "clean": "Historical records date the renovation from the year 1558 to the year 15",
+          "corrupted": "Historical records date the renovation from the year 1501 to the year 15",
+          "labels": [
+            3680,
+            520
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "gt_0098",
+          "clean": "Historical records date the renovation from the year 1688 to the year 16",
+          "corrupted": "Historical records date the renovation from the year 1601 to the year 16",
+          "labels": [
+            2055,
+            520
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "gt_0003",
+          "clean": "Historical records date the rebellion from the year 1527 to the year 15",
+          "corrupted": "Historical records date the rebellion from the year 1501 to the year 15",
+          "labels": [
+            1630,
+            520
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "gt_0918",
+          "clean": "Historical records date the project from the year 1581 to the year 15",
+          "corrupted": "Historical records date the project from the year 1501 to the year 15",
+          "labels": [
+            3593,
+            520
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "gt_0456",
+          "clean": "Historical records date the treaty from the year 1556 to the year 15",
+          "corrupted": "Historical records date the treaty from the year 1501 to the year 15",
+          "labels": [
+            3208,
+            520
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "gt_0519",
+          "clean": "Historical records date the pilgrimage from the year 1110 to the year 11",
+          "corrupted": "Historical records date the pilgrimage from the year 1101 to the year 11",
+          "labels": [
+            740,
+            520
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "gt_0079",
+          "clean": "Historical records date the project from the year 1260 to the year 12",
+          "corrupted": "Historical records date the project from the year 1201 to the year 12",
+          "labels": [
+            1549,
+            520
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "gt_0952",
+          "clean": "Historical records date the expedition from the year 1275 to the year 12",
+          "corrupted": "Historical records date the expedition from the year 1201 to the year 12",
+          "labels": [
+            1976,
+            520
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "gt_0605",
+          "clean": "Historical records date the empire from the year 1313 to the year 13",
+          "corrupted": "Historical records date the empire from the year 1301 to the year 13",
+          "labels": [
+            1012,
+            520
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "gt_0670",
+          "clean": "Historical records date the marriage from the year 1687 to the year 16",
+          "corrupted": "Historical records date the marriage from the year 1601 to the year 16",
+          "labels": [
+            2597,
+            520
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "gt_0375",
+          "clean": "Historical records date the famine from the year 1563 to the year 15",
+          "corrupted": "Historical records date the famine from the year 1501 to the year 15",
+          "labels": [
+            3571,
+            520
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          6.460845947265625,
+          1.278946876525879,
+          0.4960920810699463,
+          8.357351303100586,
+          7.888160228729248,
+          6.021556854248047,
+          9.696876525878906,
+          5.073856353759766,
+          5.143964767456055,
+          4.914583206176758,
+          4.1671600341796875,
+          4.425153732299805,
+          7.933810710906982,
+          7.585065841674805,
+          7.83516263961792,
+          5.993234634399414
+        ],
+        "mean": 5.829488858580589
+      },
+      "empty": {
+        "values": [
+          -7.3681745529174805,
+          -5.731728553771973,
+          -6.361871719360352,
+          -7.183536529541016,
+          -6.393421173095703,
+          -8.039788246154785,
+          -8.32446002960205,
+          -4.163074493408203,
+          -6.487495422363281,
+          -8.363404273986816,
+          -3.626007080078125,
+          -7.063729286193848,
+          -6.824210166931152,
+          -6.246495246887207,
+          -7.703675270080566,
+          -7.910716533660889
+        ],
+        "mean": -6.7369867861270905
+      },
+      "baseline_seconds": 0.9430309808813035,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -7.279548645019531,
+            -5.721210479736328,
+            -6.450715065002441,
+            -7.144095420837402,
+            -6.331801414489746,
+            -8.109296798706055,
+            -8.342142105102539,
+            -4.080069541931152,
+            -6.4609832763671875,
+            -8.235302925109863,
+            -3.6952953338623047,
+            -6.899984359741211,
+            -6.880749702453613,
+            -6.222776412963867,
+            -7.770543098449707,
+            -7.972167015075684
+          ],
+          "mean": -6.7247925996780396,
+          "delta": 0.012194186449050903,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.8422175301238894,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -7.580623626708984,
+            -5.668496131896973,
+            -6.351823806762695,
+            -7.394811630249023,
+            -6.673681259155273,
+            -8.465982437133789,
+            -8.794149398803711,
+            -4.453733444213867,
+            -6.623750686645508,
+            -8.847270965576172,
+            -3.6708908081054688,
+            -7.346385955810547,
+            -7.1358795166015625,
+            -6.5258378982543945,
+            -8.120492935180664,
+            -8.199748039245605
+          ],
+          "mean": -6.990847408771515,
+          "delta": -0.25386062264442444,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6022523241117597,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            8.729877471923828,
+            1.8528563976287842,
+            0.9991073608398438,
+            8.682645797729492,
+            8.850364685058594,
+            7.235811233520508,
+            9.87075424194336,
+            5.937416076660156,
+            4.452569961547852,
+            7.656471252441406,
+            3.225759267807007,
+            4.670442581176758,
+            7.249324798583984,
+            8.751153945922852,
+            7.904953479766846,
+            6.163671493530273
+          ],
+          "mean": 6.389573752880096,
+          "delta": 13.126560539007187,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.6011116006411612,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -7.409753799438477,
+            -5.347379684448242,
+            -5.948291778564453,
+            -7.227327346801758,
+            -6.1734619140625,
+            -8.141777992248535,
+            -8.30893325805664,
+            -4.27043342590332,
+            -6.448236465454102,
+            -8.141824722290039,
+            -3.4834156036376953,
+            -6.922451019287109,
+            -6.83812141418457,
+            -6.02943229675293,
+            -7.71330451965332,
+            -7.836202144622803
+          ],
+          "mean": -6.640021711587906,
+          "delta": 0.09696507453918457,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6022783657535911,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -7.5674028396606445,
+            -5.646024703979492,
+            -6.292703628540039,
+            -7.38808536529541,
+            -6.535321235656738,
+            -8.18183422088623,
+            -8.42222785949707,
+            -4.261791229248047,
+            -6.643365859985352,
+            -8.463351249694824,
+            -3.617002487182617,
+            -7.132983207702637,
+            -6.808366775512695,
+            -6.382332801818848,
+            -7.86809778213501,
+            -8.053577423095703
+          ],
+          "mean": -6.82902929186821,
+          "delta": -0.09204250574111938,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6083814008161426,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -7.918573379516602,
+            -5.556265830993652,
+            -6.2922773361206055,
+            -7.9523773193359375,
+            -5.757650375366211,
+            -9.169538497924805,
+            -9.07278060913086,
+            -4.369792938232422,
+            -6.234382629394531,
+            -9.148974418640137,
+            -4.240481376647949,
+            -7.669401168823242,
+            -7.8214569091796875,
+            -5.646270751953125,
+            -7.554412841796875,
+            -7.661014556884766
+          ],
+          "mean": -7.004103183746338,
+          "delta": -0.26711639761924744,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6006722198799253,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -7.628772258758545,
+            -5.707907676696777,
+            -6.402523994445801,
+            -7.326445579528809,
+            -6.678835868835449,
+            -8.486917495727539,
+            -8.468387603759766,
+            -4.097808837890625,
+            -6.657367706298828,
+            -8.553559303283691,
+            -3.682405471801758,
+            -7.116002082824707,
+            -7.159298896789551,
+            -6.548609733581543,
+            -7.915063381195068,
+            -8.063982963562012
+          ],
+          "mean": -6.905868053436279,
+          "delta": -0.16888126730918884,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6056654290296137,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -7.1395769119262695,
+            -5.639714241027832,
+            -6.331785202026367,
+            -6.918343544006348,
+            -6.300110816955566,
+            -8.117071151733398,
+            -8.252655982971191,
+            -4.266663551330566,
+            -6.233329772949219,
+            -8.390877723693848,
+            -3.596090316772461,
+            -6.964593887329102,
+            -6.663388252258301,
+            -6.149385452270508,
+            -7.595732688903809,
+            -7.688064098358154
+          ],
+          "mean": -6.640461474657059,
+          "delta": 0.09652531147003174,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6044568060897291,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -7.369804382324219,
+            -5.453800201416016,
+            -5.999017715454102,
+            -7.229779243469238,
+            -6.279162406921387,
+            -8.131503105163574,
+            -8.42703628540039,
+            -4.208648681640625,
+            -6.521249771118164,
+            -8.316125869750977,
+            -3.5379066467285156,
+            -7.143766403198242,
+            -6.923277854919434,
+            -6.138876914978027,
+            -7.656065940856934,
+            -7.807222843170166
+          ],
+          "mean": -6.696452766656876,
+          "delta": 0.040534019470214844,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.610839287750423,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -7.29194450378418,
+            -6.0043840408325195,
+            -6.698646545410156,
+            -7.042459487915039,
+            -6.29207706451416,
+            -8.111283302307129,
+            -8.126644134521484,
+            -4.220161437988281,
+            -6.304721832275391,
+            -8.255276679992676,
+            -3.5293445587158203,
+            -6.815798759460449,
+            -6.649899482727051,
+            -6.175229072570801,
+            -7.630298614501953,
+            -7.71587610244751
+          ],
+          "mean": -6.6790028512477875,
+          "delta": 0.05798393487930298,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.6037385840900242,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "instrument": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "instrument_01142",
+          "clean": "The farmer we saw drilled the frame with a",
+          "corrupted": "The farmer we saw drilled the frame in the",
+          "labels": [
+            24627,
+            15789
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "instrument_01378",
+          "clean": "The farmer we saw opened the frame using a",
+          "corrupted": "The farmer we saw opened the frame in the",
+          "labels": [
+            24627,
+            2316
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "instrument_01853",
+          "clean": "The mover we saw drew the parts using a",
+          "corrupted": "The mover we saw drew the parts with the",
+          "labels": [
+            21353,
+            10861
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "instrument_00623",
+          "clean": "The painter we saw wrote the table with the",
+          "corrupted": "The painter we saw wrote the table in the",
+          "labels": [
+            16463,
+            11803
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "instrument_01293",
+          "clean": "The teacher we saw wrote the shelf with a",
+          "corrupted": "The teacher we saw wrote the shelf in the",
+          "labels": [
+            12798,
+            7423
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "instrument_00147",
+          "clean": "The chef we saw shaped the door with a",
+          "corrupted": "The chef we saw shaped the door in the",
+          "labels": [
+            3047,
+            11803
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "instrument_01994",
+          "clean": "The teacher we saw carved the shelf with a",
+          "corrupted": "The teacher we saw carved the shelf in the",
+          "labels": [
+            29658,
+            13250
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "instrument_01476",
+          "clean": "The writer we saw carved the letter using a",
+          "corrupted": "The writer we saw carved the letter in the",
+          "labels": [
+            42553,
+            5603
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "instrument_00758",
+          "clean": "The farmer we saw cut the bread using a",
+          "corrupted": "The farmer we saw cut the bread in the",
+          "labels": [
+            29658,
+            7423
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "instrument_01675",
+          "clean": "The guard we saw marked the cake using a",
+          "corrupted": "The guard we saw marked the cake with the",
+          "labels": [
+            29658,
+            14426
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "instrument_00660",
+          "clean": "The mover we saw wrote the cake using a",
+          "corrupted": "The mover we saw wrote the cake in the",
+          "labels": [
+            16463,
+            13250
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "instrument_01510",
+          "clean": "The manager we saw marked the shelf using a",
+          "corrupted": "The manager we saw marked the shelf in the",
+          "labels": [
+            24627,
+            15789
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "instrument_01383",
+          "clean": "The builder we saw carved the frame with a",
+          "corrupted": "The builder we saw carved the frame in the",
+          "labels": [
+            42553,
+            8576
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "instrument_00708",
+          "clean": "The painter we saw carved the lamp using a",
+          "corrupted": "The painter we saw carved the lamp in the",
+          "labels": [
+            42553,
+            19476
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "instrument_01611",
+          "clean": "The driver we saw cut the lamp with a",
+          "corrupted": "The driver we saw cut the lamp in the",
+          "labels": [
+            4331,
+            10329
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "instrument_00626",
+          "clean": "The painter we saw cut the book using a",
+          "corrupted": "The painter we saw cut the book with the",
+          "labels": [
+            12798,
+            2770
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          2.5309457778930664,
+          0.6989374160766602,
+          0.8522396087646484,
+          -1.5189180374145508,
+          3.506091594696045,
+          0.796931266784668,
+          0.05953502655029297,
+          0.6030292510986328,
+          3.886049747467041,
+          1.5945911407470703,
+          1.0573334693908691,
+          1.3151416778564453,
+          -0.4222135543823242,
+          -0.00019550323486328125,
+          1.4019036293029785,
+          1.476973533630371
+        ],
+        "mean": 1.1148985028266907
+      },
+      "empty": {
+        "values": [
+          -3.7446136474609375,
+          -3.5308351516723633,
+          0.3453521728515625,
+          -4.521053791046143,
+          -5.20462703704834,
+          -4.2546000480651855,
+          -5.926215171813965,
+          -5.231459617614746,
+          -4.697314262390137,
+          -2.176577568054199,
+          -2.1085968017578125,
+          -4.4765543937683105,
+          -7.009382724761963,
+          -6.668890953063965,
+          -2.5561041831970215,
+          -1.0278491973876953
+        ],
+        "mean": -3.9243326485157013
+      },
+      "baseline_seconds": 0.9301317450590432,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -1.5425634384155273,
+            -2.907017230987549,
+            2.2500171661376953,
+            -1.3629035949707031,
+            3.0758819580078125,
+            -3.3345518112182617,
+            -2.369734764099121,
+            0.18865489959716797,
+            -0.5186424255371094,
+            -0.5427417755126953,
+            0.9974918365478516,
+            -0.8310890197753906,
+            -4.108213424682617,
+            -0.4353618621826172,
+            1.498425006866455,
+            -2.217259407043457
+          ],
+          "mean": -0.7599754929542542,
+          "delta": 3.164357155561447,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6036504511721432,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.2792248725891113,
+            -2.5051088333129883,
+            0.6948051452636719,
+            -2.062288284301758,
+            0.8374099731445312,
+            -0.7291812896728516,
+            -0.5660266876220703,
+            -4.177417755126953,
+            1.5085315704345703,
+            1.3376226425170898,
+            -1.0474128723144531,
+            -2.365391731262207,
+            -3.3455257415771484,
+            -4.030972003936768,
+            0.9830842018127441,
+            -0.5527229309082031
+          ],
+          "mean": -1.081238716840744,
+          "delta": 2.8430939316749573,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6028941655531526,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.884160041809082,
+            -5.906595230102539,
+            1.8474388122558594,
+            -3.011775493621826,
+            -3.941883087158203,
+            -0.5805883407592773,
+            -3.50461483001709,
+            -2.891244888305664,
+            -2.356599807739258,
+            0.7366504669189453,
+            -3.5655345916748047,
+            -2.315098762512207,
+            -7.191364288330078,
+            -6.540153503417969,
+            -2.8057336807250977,
+            -2.406508445739746
+          ],
+          "mean": -2.8323603570461273,
+          "delta": 1.091972291469574,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6052646040916443,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.004011631011963,
+            -2.12161922454834,
+            -0.6691064834594727,
+            -1.413689136505127,
+            3.091000556945801,
+            0.3387260437011719,
+            -0.7199430465698242,
+            -0.2676057815551758,
+            0.6940155029296875,
+            -1.0037574768066406,
+            0.012075424194335938,
+            0.21089458465576172,
+            0.39039039611816406,
+            -1.1727113723754883,
+            -0.04622650146484375,
+            0.17684268951416016
+          ],
+          "mean": -0.0935438871383667,
+          "delta": 3.8307887613773346,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6030545150861144,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.6528072357177734,
+            4.326911926269531,
+            -1.3354358673095703,
+            -4.365114688873291,
+            -2.661410331726074,
+            -1.8588056564331055,
+            -1.0734786987304688,
+            1.248748779296875,
+            -3.0073814392089844,
+            -2.6636953353881836,
+            -0.38346290588378906,
+            0.6491909027099609,
+            1.6498537063598633,
+            -0.5969867706298828,
+            2.000843048095703,
+            2.215911865234375
+          ],
+          "mean": -0.20009401440620422,
+          "delta": 3.724238634109497,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.609068501740694,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.7916679382324219,
+            -2.167057991027832,
+            3.883944511413574,
+            -2.06168270111084,
+            -2.1331233978271484,
+            -3.7471790313720703,
+            -2.8345346450805664,
+            -0.17888164520263672,
+            -3.3903636932373047,
+            0.8455009460449219,
+            -2.1654958724975586,
+            -1.0996370315551758,
+            -4.757569313049316,
+            -3.467761516571045,
+            -4.029232978820801,
+            2.153397560119629
+          ],
+          "mean": -1.5223755538463593,
+          "delta": 2.401957094669342,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.601003548130393,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -1.7915520668029785,
+            -3.9816150665283203,
+            -0.23996353149414062,
+            -3.8703746795654297,
+            1.9926834106445312,
+            -1.9969482421875,
+            0.8327102661132812,
+            -2.921027183532715,
+            2.7327041625976562,
+            -0.8782472610473633,
+            -0.8226709365844727,
+            -2.8215017318725586,
+            -2.3682079315185547,
+            -3.3557071685791016,
+            -1.6742305755615234,
+            -1.5429344177246094
+          ],
+          "mean": -1.4191801846027374,
+          "delta": 2.505152463912964,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6041541686281562,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -2.060880184173584,
+            -3.0624747276306152,
+            -1.7536554336547852,
+            -3.18216609954834,
+            -1.315018653869629,
+            -2.3532676696777344,
+            -2.8535070419311523,
+            -3.578195571899414,
+            -0.4786186218261719,
+            -1.2242317199707031,
+            -1.6608290672302246,
+            -3.1384048461914062,
+            -2.648408889770508,
+            -2.5749130249023438,
+            0.427215576171875,
+            -2.5027294158935547
+          ],
+          "mean": -2.122505336999893,
+          "delta": 1.801827311515808,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6070497198961675,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.38631248474121094,
+            -1.7707934379577637,
+            0.6239299774169922,
+            -5.437073230743408,
+            2.6695899963378906,
+            0.03672027587890625,
+            -0.7107105255126953,
+            0.4466381072998047,
+            0.5767898559570312,
+            0.2814521789550781,
+            -0.08490276336669922,
+            -1.0309066772460938,
+            -1.6387042999267578,
+            -1.6443672180175781,
+            0.8812055587768555,
+            0.5274448394775391
+          ],
+          "mean": -0.41624999046325684,
+          "delta": 3.5080826580524445,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6052918471395969,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.4089374542236328,
+            -0.9203147888183594,
+            3.2718982696533203,
+            -0.5001354217529297,
+            2.720905303955078,
+            -0.9253416061401367,
+            -1.956197738647461,
+            -3.3523149490356445,
+            0.9066200256347656,
+            0.09693336486816406,
+            -2.572564125061035,
+            1.3683786392211914,
+            -3.905855178833008,
+            -3.3117170333862305,
+            -2.6413402557373047,
+            1.584695816040039
+          ],
+          "mean": -0.5454632639884949,
+          "delta": 3.3788693845272064,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.6031797411851585,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "location": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "location_01312",
+          "clean": "The doctor we saw placed the parts in the",
+          "corrupted": "The doctor we saw placed the parts with a",
+          "labels": [
+            2143,
+            4331
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "location_00116",
+          "clean": "The driver we saw left the list near the",
+          "corrupted": "The driver we saw left the list with a",
+          "labels": [
+            13250,
+            12798
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "location_01877",
+          "clean": "The baker we saw painted the crate in the",
+          "corrupted": "The baker we saw painted the crate from the",
+          "labels": [
+            8576,
+            4657
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "location_01234",
+          "clean": "The worker we saw left the box near the",
+          "corrupted": "The worker we saw left the box with a",
+          "labels": [
+            2143,
+            16463
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "location_01455",
+          "clean": "The builder we saw placed the letter at the",
+          "corrupted": "The builder we saw placed the letter through the",
+          "labels": [
+            13250,
+            1673
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "location_00021",
+          "clean": "The farmer we saw stored the table at the",
+          "corrupted": "The farmer we saw stored the table through the",
+          "labels": [
+            3906,
+            6406
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "location_00130",
+          "clean": "The artist we saw placed the frame inside the",
+          "corrupted": "The artist we saw placed the frame with a",
+          "labels": [
+            2143,
+            12798
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "location_01911",
+          "clean": "The builder we saw put the tools inside the",
+          "corrupted": "The builder we saw put the tools with a",
+          "labels": [
+            10329,
+            29658
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "location_00332",
+          "clean": "The worker we saw painted the plan near the",
+          "corrupted": "The worker we saw painted the plan with a",
+          "labels": [
+            11803,
+            12798
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "location_01027",
+          "clean": "The writer we saw fixed the shelf near the",
+          "corrupted": "The writer we saw fixed the shelf with a",
+          "labels": [
+            3906,
+            12798
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "location_00816",
+          "clean": "The clerk we saw left the parts in the",
+          "corrupted": "The clerk we saw left the parts with a",
+          "labels": [
+            7423,
+            29658
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "location_00349",
+          "clean": "The painter we saw left the tools in the",
+          "corrupted": "The painter we saw left the tools with a",
+          "labels": [
+            7423,
+            24627
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "location_00595",
+          "clean": "The farmer we saw stored the table inside the",
+          "corrupted": "The farmer we saw stored the table from the",
+          "labels": [
+            5603,
+            13250
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "location_01494",
+          "clean": "The teacher we saw left the frame at the",
+          "corrupted": "The teacher we saw left the frame through the",
+          "labels": [
+            5603,
+            15789
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "location_01498",
+          "clean": "The painter we saw placed the letter near the",
+          "corrupted": "The painter we saw placed the letter with a",
+          "labels": [
+            3906,
+            4331
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "location_00658",
+          "clean": "The builder we saw stored the frame in the",
+          "corrupted": "The builder we saw stored the frame with a",
+          "labels": [
+            8576,
+            12798
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.6510810852050781,
+          5.289800643920898,
+          1.5274477005004883,
+          4.672496318817139,
+          1.1352739334106445,
+          1.8545360565185547,
+          1.8469390869140625,
+          3.5560617446899414,
+          3.748279571533203,
+          3.95005464553833,
+          7.648305416107178,
+          3.9889297485351562,
+          0.5226058959960938,
+          0.6426067352294922,
+          2.9635534286499023,
+          6.349897861480713
+        ],
+        "mean": 3.1467418670654297
+      },
+      "empty": {
+        "values": [
+          -1.2237348556518555,
+          -1.8487563133239746,
+          0.3513679504394531,
+          0.2546844482421875,
+          -0.6873135566711426,
+          0.04681396484375,
+          -2.55911922454834,
+          -0.2190723419189453,
+          -2.77911376953125,
+          -6.766849517822266,
+          -0.6512308120727539,
+          -2.4527082443237305,
+          0.05820131301879883,
+          -1.2166695594787598,
+          -5.263373374938965,
+          -1.9906558990478516
+        ],
+        "mean": -1.6842206120491028
+      },
+      "baseline_seconds": 0.9357452187687159,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            3.8759231567382812,
+            4.470396041870117,
+            -3.5821533203125,
+            6.391628265380859,
+            0.5477046966552734,
+            -0.7020378112792969,
+            6.151943206787109,
+            0.6898517608642578,
+            4.6587629318237305,
+            5.517709732055664,
+            5.04615592956543,
+            2.555990219116211,
+            2.193356513977051,
+            0.23699092864990234,
+            1.9264507293701172,
+            2.653900146484375
+          ],
+          "mean": 2.6645358204841614,
+          "delta": 4.348756432533264,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.6060147169046104,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -0.5109782218933105,
+            0.9486579895019531,
+            1.0186576843261719,
+            5.149354934692383,
+            -0.2596092224121094,
+            0.026375770568847656,
+            4.026815414428711,
+            2.7410030364990234,
+            1.7445049285888672,
+            2.4061050415039062,
+            5.993879318237305,
+            -0.1318531036376953,
+            1.6311578750610352,
+            0.015913963317871094,
+            -1.4821209907531738,
+            3.631606101989746
+          ],
+          "mean": 1.6843419075012207,
+          "delta": 3.3685625195503235,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.6001977701671422,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -1.6945781707763672,
+            0.4228696823120117,
+            0.7466402053833008,
+            1.8449220657348633,
+            -0.047469139099121094,
+            -0.4152393341064453,
+            -1.1168346405029297,
+            -2.6018190383911133,
+            -2.839667320251465,
+            -2.946847915649414,
+            3.0825490951538086,
+            0.31385135650634766,
+            -0.40546703338623047,
+            -0.5723319053649902,
+            -4.098888397216797,
+            -1.0520429611206055
+          ],
+          "mean": -0.7112720906734467,
+          "delta": 0.9729485213756561,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5113283460959792,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.4667329788208008,
+            3.8230981826782227,
+            0.6627912521362305,
+            2.4787683486938477,
+            0.8494663238525391,
+            0.3810997009277344,
+            1.9839143753051758,
+            1.6919498443603516,
+            0.44438648223876953,
+            2.3606081008911133,
+            5.7790422439575195,
+            3.8181629180908203,
+            0.43398475646972656,
+            1.5132980346679688,
+            1.0702085494995117,
+            6.088759422302246
+          ],
+          "mean": 2.115391969680786,
+          "delta": 3.799612581729889,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5137064419686794,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            0.9438257217407227,
+            4.562633514404297,
+            1.972639560699463,
+            4.417625904083252,
+            -1.634638786315918,
+            0.10579252243041992,
+            4.254496097564697,
+            0.9435148239135742,
+            0.06577110290527344,
+            3.134298324584961,
+            0.6762313842773438,
+            1.6156597137451172,
+            -0.17490148544311523,
+            -0.39822959899902344,
+            3.14312744140625,
+            3.641566276550293
+          ],
+          "mean": 1.7043382823467255,
+          "delta": 3.3885588943958282,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.7563424417749047,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            1.255889892578125,
+            3.2691688537597656,
+            0.8670158386230469,
+            4.065130233764648,
+            -0.17250823974609375,
+            -1.228384017944336,
+            5.171160697937012,
+            2.689030647277832,
+            2.1027069091796875,
+            1.2313261032104492,
+            4.60410213470459,
+            1.447549819946289,
+            0.1780862808227539,
+            -0.3693733215332031,
+            -3.3157825469970703,
+            0.2625570297241211
+          ],
+          "mean": 1.378604769706726,
+          "delta": 3.062825381755829,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5200848150998354,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -1.2954187393188477,
+            1.724752426147461,
+            1.360588550567627,
+            2.7564783096313477,
+            1.2034692764282227,
+            1.1405582427978516,
+            2.677496910095215,
+            0.37972450256347656,
+            0.7378244400024414,
+            2.901625633239746,
+            5.3901262283325195,
+            -0.7541294097900391,
+            0.14868831634521484,
+            -0.3628969192504883,
+            1.9606986045837402,
+            1.0151395797729492
+          ],
+          "mean": 1.3115453720092773,
+          "delta": 2.99576598405838,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5382736390456557,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.005167961120605469,
+            3.11761474609375,
+            1.0182523727416992,
+            4.514315605163574,
+            0.7199306488037109,
+            1.0366783142089844,
+            2.622852325439453,
+            0.9576053619384766,
+            3.627389907836914,
+            2.257505416870117,
+            4.499906539916992,
+            -0.03211688995361328,
+            1.0245771408081055,
+            -0.3952293395996094,
+            2.1872472763061523,
+            3.439925193786621
+          ],
+          "mean": 1.9119554162025452,
+          "delta": 3.596176028251648,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.516620796173811,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.6927928924560547,
+            3.00234317779541,
+            1.7412877082824707,
+            2.3360891342163086,
+            -1.232375144958496,
+            0.9535536766052246,
+            1.7081308364868164,
+            1.4139471054077148,
+            1.5115900039672852,
+            2.765742778778076,
+            3.455089569091797,
+            0.4613618850708008,
+            -0.3030872344970703,
+            0.792790412902832,
+            1.4903135299682617,
+            3.6154861450195312
+          ],
+          "mean": 1.4387169182300568,
+          "delta": 3.1229375302791595,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5369881461374462,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.10585784912109375,
+            1.2996606826782227,
+            0.42189693450927734,
+            2.0713624954223633,
+            0.8391599655151367,
+            1.198409080505371,
+            3.4969825744628906,
+            0.09970283508300781,
+            1.014780044555664,
+            -2.894407272338867,
+            8.246792793273926,
+            3.985175132751465,
+            2.5943007469177246,
+            -1.4316205978393555,
+            -7.503929615020752,
+            2.5372371673583984
+          ],
+          "mean": 1.005085051059723,
+          "delta": 2.6893056631088257,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5085933790542185,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "path": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "path_00499",
+          "clean": "The baker we saw walked through the",
+          "corrupted": "The baker we saw walked in the",
+          "labels": [
+            9729,
+            8576
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "path_00081",
+          "clean": "The briefly we saw drove through the",
+          "corrupted": "The briefly we saw drove in the",
+          "labels": [
+            8281,
+            3906
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "path_00032",
+          "clean": "The writer we saw walked through the",
+          "corrupted": "The writer we saw walked in the",
+          "labels": [
+            9729,
+            5603
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "path_00653",
+          "clean": "The manager we saw drove through the",
+          "corrupted": "The manager we saw drove in the",
+          "labels": [
+            9729,
+            10329
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "path_00478",
+          "clean": "The clerk we saw ran through the",
+          "corrupted": "The clerk we saw ran in the",
+          "labels": [
+            16583,
+            15789
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "path_00448",
+          "clean": "The guard we saw walked through the",
+          "corrupted": "The guard we saw walked in the",
+          "labels": [
+            7394,
+            7423
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "path_00172",
+          "clean": "The doctor we saw ran through the",
+          "corrupted": "The doctor we saw ran in the",
+          "labels": [
+            9729,
+            13250
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "path_00291",
+          "clean": "The baker we saw ran through the",
+          "corrupted": "The baker we saw ran in the",
+          "labels": [
+            5603,
+            3906
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "path_00630",
+          "clean": "The driver we saw moved through the",
+          "corrupted": "The driver we saw moved in the",
+          "labels": [
+            9729,
+            8576
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "path_00082",
+          "clean": "The nurse we saw moved through the",
+          "corrupted": "The nurse we saw moved in the",
+          "labels": [
+            9729,
+            5603
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "path_00509",
+          "clean": "The chef we saw walked through the",
+          "corrupted": "The chef we saw walked in the",
+          "labels": [
+            3369,
+            3906
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "path_00294",
+          "clean": "The clerk we saw walked through the",
+          "corrupted": "The clerk we saw walked in the",
+          "labels": [
+            8281,
+            8576
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "path_00000",
+          "clean": "The farmer we saw moved through the",
+          "corrupted": "The farmer we saw moved in the",
+          "labels": [
+            9729,
+            13250
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "path_00514",
+          "clean": "The chef we saw ran through the",
+          "corrupted": "The chef we saw ran in the",
+          "labels": [
+            8281,
+            10329
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "path_00120",
+          "clean": "The teacher we saw drove through the",
+          "corrupted": "The teacher we saw drove in the",
+          "labels": [
+            8281,
+            3906
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "path_00668",
+          "clean": "The doctor we saw ran through the",
+          "corrupted": "The doctor we saw ran in the",
+          "labels": [
+            16583,
+            13250
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          -0.9519014358520508,
+          -1.074988842010498,
+          0.48038768768310547,
+          0.7277183532714844,
+          -0.2887687683105469,
+          0.3236255645751953,
+          1.5295190811157227,
+          -1.2812085151672363,
+          0.12364816665649414,
+          1.7871665954589844,
+          2.264500617980957,
+          -1.2655315399169922,
+          0.7587356567382812,
+          -0.40650272369384766,
+          -1.5000104904174805,
+          0.5005874633789062
+        ],
+        "mean": 0.10793605446815491
+      },
+      "empty": {
+        "values": [
+          -3.3309383392333984,
+          -2.565506935119629,
+          -2.1656980514526367,
+          -1.7225427627563477,
+          -1.0206298828125,
+          -1.1250925064086914,
+          -0.6481342315673828,
+          -1.6301493644714355,
+          -1.6886749267578125,
+          -0.17549514770507812,
+          0.18718719482421875,
+          -2.368320941925049,
+          -0.7426872253417969,
+          -1.0091514587402344,
+          -2.8982677459716797,
+          -0.803349494934082
+        ],
+        "mean": -1.481715738773346
+      },
+      "baseline_seconds": 0.7938499990850687,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.8143086433410645,
+            -0.7308621406555176,
+            -0.1164865493774414,
+            0.39025020599365234,
+            1.4438934326171875,
+            -0.06439399719238281,
+            1.5207796096801758,
+            -1.0607147216796875,
+            0.17731761932373047,
+            1.380152702331543,
+            2.6246793270111084,
+            -1.1609277725219727,
+            1.1676864624023438,
+            -1.030616283416748,
+            -1.0236539840698242,
+            1.3557319641113281
+          ],
+          "mean": 0.2536579519510269,
+          "delta": 1.7353736907243729,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5062390579842031,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.8888940811157227,
+            -3.569782257080078,
+            -0.4217948913574219,
+            -0.03997230529785156,
+            0.47518348693847656,
+            -0.7032537460327148,
+            0.8501062393188477,
+            -2.747950553894043,
+            -0.1864023208618164,
+            1.3884868621826172,
+            1.0315399169921875,
+            -2.121138572692871,
+            0.24762344360351562,
+            -0.7647876739501953,
+            -3.91091251373291,
+            0.06785392761230469
+          ],
+          "mean": -0.7683809399604797,
+          "delta": 0.7133347988128662,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5063495538197458,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -1.194727897644043,
+            -1.6748714447021484,
+            0.7124729156494141,
+            1.0216121673583984,
+            -0.08463859558105469,
+            -0.3903017044067383,
+            0.6252174377441406,
+            -2.259915351867676,
+            -0.0619049072265625,
+            1.7629280090332031,
+            0.8941469192504883,
+            -0.7731952667236328,
+            0.32982635498046875,
+            0.6146469116210938,
+            -1.797086238861084,
+            -0.9233074188232422
+          ],
+          "mean": -0.1999436318874359,
+          "delta": 1.28177210688591,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5038065998815,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.431440830230713,
+            -0.9543633460998535,
+            0.4151620864868164,
+            0.13836193084716797,
+            -0.155426025390625,
+            0.42725181579589844,
+            2.0789337158203125,
+            -1.7108345031738281,
+            -0.039002418518066406,
+            2.0462188720703125,
+            1.4866323471069336,
+            -0.8602151870727539,
+            1.4336395263671875,
+            -0.35274600982666016,
+            -1.55134916305542,
+            2.2294235229492188
+          ],
+          "mean": 0.20001539587974548,
+          "delta": 1.6817311346530914,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5128765958361328,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -1.706456184387207,
+            -1.4775800704956055,
+            0.18874549865722656,
+            0.6418170928955078,
+            -0.1854228973388672,
+            -0.4279308319091797,
+            2.136593818664551,
+            -1.9924077987670898,
+            0.019248008728027344,
+            2.2389354705810547,
+            1.3248205184936523,
+            -1.8993096351623535,
+            1.9048538208007812,
+            -0.4852638244628906,
+            -2.0501441955566406,
+            1.2121124267578125
+          ],
+          "mean": -0.034836798906326294,
+          "delta": 1.4468789398670197,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5058083860203624,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -1.9132051467895508,
+            -0.921534538269043,
+            0.25411510467529297,
+            0.5772008895874023,
+            -0.7522506713867188,
+            -0.39021873474121094,
+            1.7325592041015625,
+            -1.2698407173156738,
+            -0.7234716415405273,
+            1.834075927734375,
+            1.732142448425293,
+            -1.964982032775879,
+            0.8050813674926758,
+            0.03231334686279297,
+            -1.4192285537719727,
+            0.3320884704589844
+          ],
+          "mean": -0.12844720482826233,
+          "delta": 1.3532685339450836,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5046171848662198,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -1.7373337745666504,
+            -1.9643754959106445,
+            0.03297138214111328,
+            0.4018878936767578,
+            -0.04013633728027344,
+            -0.6527299880981445,
+            1.1406917572021484,
+            -2.2812976837158203,
+            0.5013656616210938,
+            2.1775083541870117,
+            1.0003461837768555,
+            -1.2289018630981445,
+            1.163564682006836,
+            0.25894737243652344,
+            -2.3286728858947754,
+            0.6700239181518555
+          ],
+          "mean": -0.1803838014602661,
+          "delta": 1.3013319373130798,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5053181289695203,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -1.3369402885437012,
+            -1.4652929306030273,
+            -0.29818248748779297,
+            1.3235034942626953,
+            -0.39102745056152344,
+            -1.3837471008300781,
+            0.9584121704101562,
+            -1.6347126960754395,
+            0.12668228149414062,
+            1.4253649711608887,
+            0.7275190353393555,
+            -1.407938003540039,
+            0.16460227966308594,
+            0.5473423004150391,
+            -1.8634719848632812,
+            -0.4444093704223633
+          ],
+          "mean": -0.3095184862613678,
+          "delta": 1.1721972525119781,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5085434359498322,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -1.819204330444336,
+            -2.2475051879882812,
+            -0.8346242904663086,
+            0.4682598114013672,
+            -0.3681373596191406,
+            -0.7771883010864258,
+            0.8960933685302734,
+            -1.536818504333496,
+            -0.42388153076171875,
+            1.1060385704040527,
+            1.1558465957641602,
+            -1.8972320556640625,
+            0.17721271514892578,
+            -0.5304555892944336,
+            -2.6300411224365234,
+            -0.20044803619384766
+          ],
+          "mean": -0.5913803279399872,
+          "delta": 0.8903354108333588,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5059241466224194,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -1.5505590438842773,
+            -1.1237783432006836,
+            -0.07769584655761719,
+            0.3669099807739258,
+            -0.5030202865600586,
+            -0.011514663696289062,
+            1.6366100311279297,
+            -0.8417716026306152,
+            0.06108427047729492,
+            1.7002973556518555,
+            2.531665802001953,
+            -1.7321219444274902,
+            1.0053091049194336,
+            0.1957721710205078,
+            -1.3973865509033203,
+            0.5512447357177734
+          ],
+          "mean": 0.05069032311439514,
+          "delta": 1.532406061887741,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.504981285892427,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "source": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "source_01277",
+          "clean": "The chef we saw fetched the letter from the",
+          "corrupted": "The chef we saw fetched the letter in the",
+          "labels": [
+            23584,
+            19476
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "source_01377",
+          "clean": "The teacher we saw brought the letter from the",
+          "corrupted": "The teacher we saw brought the letter of the",
+          "labels": [
+            27134,
+            24272
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "source_01578",
+          "clean": "The artist we saw took the lamp from the",
+          "corrupted": "The artist we saw took the lamp of the",
+          "labels": [
+            46139,
+            25818
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "source_00011",
+          "clean": "The chef we saw carried the list from the",
+          "corrupted": "The chef we saw carried the list of the",
+          "labels": [
+            19476,
+            8805
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "source_00021",
+          "clean": "The clerk we saw carried the shelf from the",
+          "corrupted": "The clerk we saw carried the shelf of the",
+          "labels": [
+            6335,
+            5534
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "source_00687",
+          "clean": "The teacher we saw fetched the tools from the",
+          "corrupted": "The teacher we saw fetched the tools in the",
+          "labels": [
+            13250,
+            19476
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "source_00466",
+          "clean": "The teacher we saw moved the box from the",
+          "corrupted": "The teacher we saw moved the box in the",
+          "labels": [
+            4657,
+            19476
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "source_00845",
+          "clean": "The artist we saw brought the package from the",
+          "corrupted": "The artist we saw brought the package in the",
+          "labels": [
+            2791,
+            10329
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "source_00993",
+          "clean": "The nurse we saw carried the list from the",
+          "corrupted": "The nurse we saw carried the list in the",
+          "labels": [
+            6335,
+            15789
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "source_01167",
+          "clean": "The guard we saw brought the crate from the",
+          "corrupted": "The guard we saw brought the crate of the",
+          "labels": [
+            2791,
+            8013
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "source_01345",
+          "clean": "The clerk we saw took the table from the",
+          "corrupted": "The clerk we saw took the table in the",
+          "labels": [
+            2791,
+            15789
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "source_00780",
+          "clean": "The writer we saw took the cup from the",
+          "corrupted": "The writer we saw took the cup of the",
+          "labels": [
+            13250,
+            24272
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "source_00751",
+          "clean": "The guard we saw retrieved the package from the",
+          "corrupted": "The guard we saw retrieved the package in the",
+          "labels": [
+            4657,
+            8576
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "source_01335",
+          "clean": "The baker we saw took the package from the",
+          "corrupted": "The baker we saw took the package in the",
+          "labels": [
+            27134,
+            19476
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "source_01279",
+          "clean": "The artist we saw moved the cup from the",
+          "corrupted": "The artist we saw moved the cup of the",
+          "labels": [
+            2791,
+            8805
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "source_00835",
+          "clean": "The clerk we saw moved the list from the",
+          "corrupted": "The clerk we saw moved the list in the",
+          "labels": [
+            4657,
+            2316
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.5069332122802734,
+          2.979771614074707,
+          3.046558380126953,
+          0.43314170837402344,
+          1.789738655090332,
+          1.1092782020568848,
+          0.23904132843017578,
+          1.1692051887512207,
+          0.8000907897949219,
+          1.804664134979248,
+          0.5994606018066406,
+          1.3345961570739746,
+          1.0955114364624023,
+          0.8467745780944824,
+          1.5129504203796387,
+          0.7372217178344727
+        ],
+        "mean": 1.250308632850647
+      },
+      "empty": {
+        "values": [
+          -0.4116506576538086,
+          0.20326995849609375,
+          1.0013160705566406,
+          -1.3041696548461914,
+          1.1869096755981445,
+          -0.6145133972167969,
+          -0.8733291625976562,
+          0.7504262924194336,
+          0.1718740463256836,
+          0.563239574432373,
+          -0.6176376342773438,
+          -0.9773359298706055,
+          -0.32456111907958984,
+          -0.2841663360595703,
+          0.4248313903808594,
+          -0.9874429702758789
+        ],
+        "mean": -0.1308087408542633
+      },
+      "baseline_seconds": 0.7858667396940291,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            0.0861663818359375,
+            0.048763275146484375,
+            1.862569808959961,
+            -0.026292800903320312,
+            0.1974020004272461,
+            0.9393630027770996,
+            -0.7677526473999023,
+            1.0969014167785645,
+            -0.3527812957763672,
+            0.5251154899597168,
+            0.8978924751281738,
+            -0.17405223846435547,
+            -0.7847685813903809,
+            -0.4640655517578125,
+            1.0631484985351562,
+            -0.4211893081665039
+          ],
+          "mean": 0.23290124535560608,
+          "delta": 0.3637099862098694,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5102949067950249,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.190328598022461,
+            1.649078369140625,
+            3.2363367080688477,
+            -1.6618595123291016,
+            0.7147560119628906,
+            0.9863901138305664,
+            0.7517685890197754,
+            3.1692299842834473,
+            0.2937355041503906,
+            2.5697717666625977,
+            2.310837745666504,
+            -0.6555986404418945,
+            0.5546426773071289,
+            -0.3945350646972656,
+            0.8012247085571289,
+            -1.3411149978637695
+          ],
+          "mean": 0.7371459603309631,
+          "delta": 0.8679547011852264,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5090169394388795,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            0.31456947326660156,
+            -0.6356668472290039,
+            0.12634754180908203,
+            -1.9350576400756836,
+            1.8034963607788086,
+            -0.007893085479736328,
+            -1.1995978355407715,
+            0.2450265884399414,
+            0.550384521484375,
+            -0.034132957458496094,
+            -0.33635616302490234,
+            0.04115486145019531,
+            -0.2734994888305664,
+            -0.773015022277832,
+            -0.19087982177734375,
+            -1.4221820831298828
+          ],
+          "mean": -0.23295634984970093,
+          "delta": -0.10214760899543762,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5074255899526179,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.13496971130371094,
+            0.20546245574951172,
+            2.7890920639038086,
+            -1.5915164947509766,
+            0.7871685028076172,
+            1.1254329681396484,
+            -0.3823575973510742,
+            1.9990415573120117,
+            0.6550102233886719,
+            -0.09386682510375977,
+            1.0850801467895508,
+            -0.09920597076416016,
+            0.7409849166870117,
+            -0.06862545013427734,
+            1.0104055404663086,
+            0.30641698837280273
+          ],
+          "mean": 0.5377182960510254,
+          "delta": 0.6685270369052887,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5093542230315506,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.8847317695617676,
+            2.286684989929199,
+            2.3306703567504883,
+            -0.6786689758300781,
+            3.162008285522461,
+            -1.0086555480957031,
+            -0.5489349365234375,
+            0.9186267852783203,
+            2.3187756538391113,
+            1.0124897956848145,
+            0.8147673606872559,
+            0.08311080932617188,
+            1.2894172668457031,
+            -0.8880424499511719,
+            1.2940874099731445,
+            1.2197685241699219
+          ],
+          "mean": 0.7950858473777771,
+          "delta": 0.9258945882320404,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.514414569362998,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -0.5762104988098145,
+            3.3496274948120117,
+            1.361358642578125,
+            1.1168642044067383,
+            1.5002703666687012,
+            -1.4902262687683105,
+            -1.1966161727905273,
+            1.1578798294067383,
+            2.1585235595703125,
+            1.4894390106201172,
+            -0.14505577087402344,
+            -1.364389419555664,
+            0.6955146789550781,
+            0.30124568939208984,
+            1.911698341369629,
+            1.1540827751159668
+          ],
+          "mean": 0.714000403881073,
+          "delta": 0.8448091447353363,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5083400756120682,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.7842674255371094,
+            3.037344455718994,
+            4.626409530639648,
+            -0.3089284896850586,
+            1.4095087051391602,
+            1.8747577667236328,
+            1.0481939315795898,
+            1.7743659019470215,
+            0.20793819427490234,
+            3.00570011138916,
+            0.7299356460571289,
+            -0.15828800201416016,
+            0.798492431640625,
+            1.682443618774414,
+            1.2663249969482422,
+            0.1262674331665039
+          ],
+          "mean": 1.2710124254226685,
+          "delta": 1.4018211662769318,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5093622077256441,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.1715259552001953,
+            2.330575942993164,
+            2.5915799140930176,
+            0.23980140686035156,
+            0.6905717849731445,
+            1.6420249938964844,
+            -0.060482025146484375,
+            1.0705509185791016,
+            -0.007953643798828125,
+            1.6883025169372559,
+            0.1147623062133789,
+            0.13573074340820312,
+            0.28966712951660156,
+            0.45372676849365234,
+            1.3663110733032227,
+            -0.43001747131347656
+          ],
+          "mean": 0.7679173946380615,
+          "delta": 0.8987261354923248,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.7579458607360721,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            0.1209554672241211,
+            1.8780517578125,
+            2.1981658935546875,
+            -1.1472854614257812,
+            2.35491943359375,
+            1.7244954109191895,
+            1.5150985717773438,
+            1.1048688888549805,
+            0.34421539306640625,
+            1.7656149864196777,
+            0.24075555801391602,
+            1.3203125,
+            1.7068700790405273,
+            0.6710491180419922,
+            2.2827858924865723,
+            1.3074398040771484
+          ],
+          "mean": 1.2117695808410645,
+          "delta": 1.3425783216953278,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5117771700024605,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -0.1668262481689453,
+            1.736440658569336,
+            -0.24747657775878906,
+            -1.6965961456298828,
+            0.45948219299316406,
+            1.125086784362793,
+            0.16868877410888672,
+            0.3117094039916992,
+            -0.5901613235473633,
+            0.5742945671081543,
+            -0.5648536682128906,
+            1.9670448303222656,
+            -0.175079345703125,
+            -0.9811391830444336,
+            0.8480734825134277,
+            0.9352226257324219
+          ],
+          "mean": 0.23149442672729492,
+          "delta": 0.3623031675815582,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5070736957713962,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "sva": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "sva_v3_0285",
+          "clean": "That adult who don't complain about Julie",
+          "corrupted": "Those adults who don't complain about Julie",
+          "labels": [
+            556,
+            452
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "sva_v3_0777",
+          "clean": "That teenager who is kissing most cashiers",
+          "corrupted": "Those teenagers who is kissing most cashiers",
+          "labels": [
+            13471,
+            2740
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "sva_v3_0502",
+          "clean": "The cashiers who annoys every committee",
+          "corrupted": "The cashier who annoys every committee",
+          "labels": [
+            513,
+            1057
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "sva_v3_0655",
+          "clean": "Some patients that aren't appreciating some actor",
+          "corrupted": "A patient that aren't appreciating some actor",
+          "labels": [
+            497,
+            369
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "sva_v3_0256",
+          "clean": "These universities that talked to some drivers",
+          "corrupted": "This university that talked to some drivers",
+          "labels": [
+            403,
+            310
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "sva_v3_0031",
+          "clean": "That adult that investigates these guests",
+          "corrupted": "Those adults that investigates these guests",
+          "labels": [
+            310,
+            403
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "sva_v3_0597",
+          "clean": "The lady who will impress Connie",
+          "corrupted": "The ladies who will impress Connie",
+          "labels": [
+            1057,
+            513
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "sva_v3_0010",
+          "clean": "The waitresses who was upsetting these associations",
+          "corrupted": "The waitress who was upsetting these associations",
+          "labels": [
+            513,
+            1057
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "sva_v3_0736",
+          "clean": "That doctor who can't embarrass the Impressionists",
+          "corrupted": "Those doctors who can't embarrass the Impressionists",
+          "labels": [
+            369,
+            497
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "sva_v3_0233",
+          "clean": "Every actress that boasted about Margaret",
+          "corrupted": "All actresses that boasted about Margaret",
+          "labels": [
+            1057,
+            513
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "sva_v3_0149",
+          "clean": "The actors who described Laura",
+          "corrupted": "The actor who described Laura",
+          "labels": [
+            452,
+            556
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "sva_v3_0390",
+          "clean": "This senator who didn't respect Valerie",
+          "corrupted": "These senators who didn't respect Valerie",
+          "labels": [
+            310,
+            403
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "sva_v3_0366",
+          "clean": "The guest that isn't talking to most guests",
+          "corrupted": "The guests that isn't talking to most guests",
+          "labels": [
+            310,
+            403
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "sva_v3_0147",
+          "clean": "This girl who isn't leaving those customers",
+          "corrupted": "These girls who isn't leaving those customers",
+          "labels": [
+            556,
+            452
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "sva_v3_0227",
+          "clean": "The guys that stunned a legislature",
+          "corrupted": "The guy that stunned a legislature",
+          "labels": [
+            452,
+            556
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "sva_v3_0046",
+          "clean": "The teenager who haven't left Tara",
+          "corrupted": "The teenagers who haven't left Tara",
+          "labels": [
+            1057,
+            513
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.9127092361450195,
+          -1.3380517959594727,
+          2.063058853149414,
+          0.707359790802002,
+          3.3243067264556885,
+          1.459691047668457,
+          0.1294097900390625,
+          2.5924739837646484,
+          0.84466552734375,
+          0.43582630157470703,
+          0.15835094451904297,
+          1.9746208190917969,
+          1.485239028930664,
+          -0.173370361328125,
+          1.0220451354980469,
+          0.5641498565673828
+        ],
+        "mean": 1.0101553052663803
+      },
+      "empty": {
+        "values": [
+          -0.28127479553222656,
+          -2.3587799072265625,
+          -0.039826393127441406,
+          -0.6303572654724121,
+          -0.10653305053710938,
+          -4.41348934173584,
+          -0.3080902099609375,
+          0.48722362518310547,
+          -3.8477182388305664,
+          -0.08216667175292969,
+          -0.7886314392089844,
+          0.6496191024780273,
+          -1.2291040420532227,
+          -2.481647491455078,
+          -0.9751396179199219,
+          -1.8513927459716797
+        ],
+        "mean": -1.1410817801952362
+      },
+      "baseline_seconds": 0.7877937410958111,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            0.3515186309814453,
+            -1.3404531478881836,
+            0.24429607391357422,
+            0.08456611633300781,
+            0.10531330108642578,
+            -1.8881731033325195,
+            0.16866302490234375,
+            0.7237415313720703,
+            -1.4753799438476562,
+            0.35024547576904297,
+            -0.18778324127197266,
+            1.2583746910095215,
+            0.09077930450439453,
+            -0.7593917846679688,
+            -0.20074844360351562,
+            -0.8706998825073242
+          ],
+          "mean": -0.20907071232795715,
+          "delta": 0.932011067867279,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5089335730299354,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            0.20409393310546875,
+            -1.842320442199707,
+            0.10525703430175781,
+            -0.6660728454589844,
+            -0.45093631744384766,
+            -3.929189920425415,
+            -0.15738201141357422,
+            0.6505441665649414,
+            -2.8423585891723633,
+            0.7743473052978516,
+            -0.7085399627685547,
+            1.0687322616577148,
+            -0.9026632308959961,
+            -2.6467783451080322,
+            -0.8352794647216797,
+            -1.682713508605957
+          ],
+          "mean": -0.8663287460803986,
+          "delta": 0.27475303411483765,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5142925661057234,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            0.05198955535888672,
+            -2.744976043701172,
+            0.18625640869140625,
+            -0.9172401428222656,
+            -0.25347137451171875,
+            -4.723241806030273,
+            -0.024919509887695312,
+            0.41296863555908203,
+            -3.8748698234558105,
+            0.04316902160644531,
+            -0.7348995208740234,
+            1.2034196853637695,
+            -1.2846317291259766,
+            -2.0415897369384766,
+            -1.0182991027832031,
+            -1.4203472137451172
+          ],
+          "mean": -1.071292668581009,
+          "delta": 0.0697891116142273,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5068661668337882,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            0.07294464111328125,
+            -2.338226318359375,
+            0.16916465759277344,
+            -0.5250091552734375,
+            -0.11490535736083984,
+            -4.520173072814941,
+            -0.19968509674072266,
+            0.5574264526367188,
+            -3.8735265731811523,
+            0.14038562774658203,
+            -0.8099126815795898,
+            0.7848849296569824,
+            -1.003312110900879,
+            -2.3235864639282227,
+            -0.9291057586669922,
+            -1.806304931640625
+          ],
+          "mean": -1.0449338257312775,
+          "delta": 0.09614795446395874,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5085959848947823,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            0.8445272445678711,
+            -2.037691116333008,
+            0.049490928649902344,
+            -0.019250869750976562,
+            0.2924947738647461,
+            -2.6576528549194336,
+            -0.002811431884765625,
+            1.1099019050598145,
+            -2.799955368041992,
+            0.25644969940185547,
+            -0.2218761444091797,
+            1.314621925354004,
+            -0.5371465682983398,
+            -1.5309877395629883,
+            -0.8212947845458984,
+            -1.575261116027832
+          ],
+          "mean": -0.5210275948047638,
+          "delta": 0.6200541853904724,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5093211829662323,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            0.7371082305908203,
+            -1.2383441925048828,
+            0.11528968811035156,
+            -0.21428775787353516,
+            0.36911773681640625,
+            -1.0899486541748047,
+            0.2780475616455078,
+            1.7080659866333008,
+            -2.1164703369140625,
+            0.09106636047363281,
+            -0.06598949432373047,
+            1.5373859405517578,
+            2.4245083332061768,
+            0.4441213607788086,
+            -0.5484151840209961,
+            0.8728370666503906
+          ],
+          "mean": 0.20650579035282135,
+          "delta": 1.3475875705480576,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5060980981215835,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.10478878021240234,
+            -2.2158126831054688,
+            0.030429840087890625,
+            -0.5074014663696289,
+            -0.08470535278320312,
+            -5.037996292114258,
+            -0.34728145599365234,
+            0.4689216613769531,
+            -3.8273372650146484,
+            0.24844741821289062,
+            -1.0072393417358398,
+            0.4980735778808594,
+            -1.5303285121917725,
+            -2.307788848876953,
+            -1.1010046005249023,
+            -1.835423469543457
+          ],
+          "mean": -1.1663272231817245,
+          "delta": -0.025245442986488342,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5121482498943806,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            1.4190902709960938,
+            -0.5118379592895508,
+            0.7986984252929688,
+            0.18126964569091797,
+            1.0035314559936523,
+            2.8572909832000732,
+            0.03843498229980469,
+            1.9499707221984863,
+            1.4906730651855469,
+            0.2726287841796875,
+            0.4379911422729492,
+            2.0169429779052734,
+            2.1104791164398193,
+            1.272902488708496,
+            1.2520332336425781,
+            0.644465446472168
+          ],
+          "mean": 1.0771602988243103,
+          "delta": 2.2182420790195465,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5088763241656125,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            1.4278678894042969,
+            -1.6851463317871094,
+            -0.06552696228027344,
+            -0.5146493911743164,
+            0.20568466186523438,
+            -3.6725218296051025,
+            -0.2328014373779297,
+            0.5879545211791992,
+            -3.2086849212646484,
+            -0.3143196105957031,
+            -0.795588493347168,
+            0.5617461204528809,
+            -0.8579397201538086,
+            -2.2702724933624268,
+            -0.9632806777954102,
+            -1.6768474578857422
+          ],
+          "mean": -0.8421453833580017,
+          "delta": 0.2989363968372345,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5105909281410277,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.0360918045043945,
+            -1.9202871322631836,
+            0.3105659484863281,
+            0.013806343078613281,
+            0.34149837493896484,
+            -0.9767971038818359,
+            -0.1669330596923828,
+            0.837742805480957,
+            -2.140702247619629,
+            0.20578289031982422,
+            0.15283775329589844,
+            2.077559471130371,
+            1.8099822998046875,
+            -0.1545085906982422,
+            -0.5771045684814453,
+            -0.020481109619140625
+          ],
+          "mean": 0.05181586742401123,
+          "delta": 1.1928976476192474,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5081781521439552,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "time": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "time_00312",
+          "clean": "The chef we saw started on",
+          "corrupted": "The chef we saw started at",
+          "labels": [
+            7237,
+            47619
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "time_00396",
+          "clean": "The driver we saw worked on",
+          "corrupted": "The driver we saw worked at",
+          "labels": [
+            7237,
+            21811
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "time_00300",
+          "clean": "The clerk we saw stayed on",
+          "corrupted": "The clerk we saw stayed at",
+          "labels": [
+            7237,
+            20632
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "time_00444",
+          "clean": "The guard we saw stayed on",
+          "corrupted": "The guard we saw stayed at",
+          "labels": [
+            7237,
+            47619
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "time_00293",
+          "clean": "The writer we saw stayed on",
+          "corrupted": "The writer we saw stayed at",
+          "labels": [
+            7237,
+            20632
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "time_00384",
+          "clean": "The painter we saw worked on",
+          "corrupted": "The painter we saw worked at",
+          "labels": [
+            4131,
+            20632
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "time_00182",
+          "clean": "The baker we saw worked on",
+          "corrupted": "The baker we saw worked at",
+          "labels": [
+            7237,
+            20632
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "time_00246",
+          "clean": "The doctor we saw arrived on",
+          "corrupted": "The doctor we saw arrived at",
+          "labels": [
+            21811,
+            23483
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "time_00063",
+          "clean": "The painter we saw started on",
+          "corrupted": "The painter we saw started at",
+          "labels": [
+            4131,
+            21811
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "time_00295",
+          "clean": "The builder we saw arrived on",
+          "corrupted": "The builder we saw arrived at",
+          "labels": [
+            2360,
+            4131
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "time_00103",
+          "clean": "The manager we saw started on",
+          "corrupted": "The manager we saw started at",
+          "labels": [
+            7237,
+            20632
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "time_00049",
+          "clean": "The painter we saw stayed on",
+          "corrupted": "The painter we saw stayed at",
+          "labels": [
+            7237,
+            21811
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "time_00079",
+          "clean": "The painter we saw stayed on",
+          "corrupted": "The painter we saw stayed at",
+          "labels": [
+            23483,
+            47619
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "time_00390",
+          "clean": "The nurse we saw started on",
+          "corrupted": "The nurse we saw started at",
+          "labels": [
+            4131,
+            20632
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "time_00354",
+          "clean": "The guard we saw started on",
+          "corrupted": "The guard we saw started at",
+          "labels": [
+            4131,
+            20632
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "time_00198",
+          "clean": "The writer we saw arrived on",
+          "corrupted": "The writer we saw arrived at",
+          "labels": [
+            21811,
+            20632
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 48,
+      "baseline": {
+        "values": [
+          3.2633056640625,
+          3.789212226867676,
+          2.16851806640625,
+          2.9548778533935547,
+          1.3683586120605469,
+          2.7769899368286133,
+          2.0749406814575195,
+          0.6453647613525391,
+          1.2130708694458008,
+          0.9994926452636719,
+          1.0283203125,
+          2.0922632217407227,
+          1.6423320770263672,
+          2.3389625549316406,
+          1.4887447357177734,
+          0.6877336502075195
+        ],
+        "mean": 1.9082804918289185
+      },
+      "empty": {
+        "values": [
+          -1.477132797241211,
+          -0.8909130096435547,
+          -0.5111579895019531,
+          -0.3223543167114258,
+          -1.4106502532958984,
+          -0.5907840728759766,
+          -1.5314340591430664,
+          -0.003612518310546875,
+          -1.8678374290466309,
+          0.16326427459716797,
+          -2.8150691986083984,
+          -1.2116193771362305,
+          1.0478239059448242,
+          -0.9307756423950195,
+          -1.5673608779907227,
+          -1.1108064651489258
+        ],
+        "mean": -0.939401239156723
+      },
+      "baseline_seconds": 0.7871565837413073,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.8982048034667969,
+            1.1439132690429688,
+            3.140657424926758,
+            2.059762954711914,
+            1.8035383224487305,
+            2.7317848205566406,
+            1.5779228210449219,
+            1.150935173034668,
+            0.4449014663696289,
+            4.300080299377441,
+            0.40438365936279297,
+            1.25604248046875,
+            0.3486957550048828,
+            1.801600456237793,
+            0.8702239990234375,
+            -0.31350040435791016
+          ],
+          "mean": 1.5386967062950134,
+          "delta": 2.4780979454517365,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5107388091273606,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            0.34113216400146484,
+            1.5819520950317383,
+            2.0167341232299805,
+            0.2622566223144531,
+            1.7106714248657227,
+            0.5578460693359375,
+            0.6986522674560547,
+            0.62457275390625,
+            -0.7799100875854492,
+            4.066916465759277,
+            -0.5582466125488281,
+            0.6416893005371094,
+            0.44623756408691406,
+            0.45270347595214844,
+            -0.3077859878540039,
+            0.6793422698974609
+          ],
+          "mean": 0.7771727442741394,
+          "delta": 1.7165739834308624,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5076654409058392,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            0.563471794128418,
+            0.39694690704345703,
+            -2.439417839050293,
+            -0.34546852111816406,
+            -3.018850326538086,
+            0.19382476806640625,
+            -2.5612735748291016,
+            -1.6840972900390625,
+            1.4256172180175781,
+            -2.132274627685547,
+            -3.6125926971435547,
+            -0.709930419921875,
+            2.6259765625,
+            -0.8214893341064453,
+            -1.8317680358886719,
+            -2.706087112426758
+          ],
+          "mean": -1.0410882830619812,
+          "delta": -0.10168704390525818,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 0.5066587119363248,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            3.1525211334228516,
+            1.082590103149414,
+            1.4081573486328125,
+            2.24078369140625,
+            0.49536800384521484,
+            2.116392135620117,
+            1.0198297500610352,
+            0.10158443450927734,
+            0.7182121276855469,
+            -0.8630247116088867,
+            0.9024267196655273,
+            -0.36166858673095703,
+            2.53591251373291,
+            2.795063018798828,
+            2.1490836143493652,
+            1.6638708114624023
+          ],
+          "mean": 1.3223188817501068,
+          "delta": 2.26172012090683,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5087915481999516,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            3.3091249465942383,
+            1.012557029724121,
+            1.8519525527954102,
+            3.0863914489746094,
+            1.0400638580322266,
+            3.599837303161621,
+            1.4516983032226562,
+            0.9441995620727539,
+            1.6660761833190918,
+            -2.098609447479248,
+            1.1263351440429688,
+            1.4092388153076172,
+            3.062230110168457,
+            3.602747917175293,
+            3.222599983215332,
+            0.5926523208618164
+          ],
+          "mean": 1.8049435019493103,
+          "delta": 2.7443447411060333,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5087598878890276,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            3.132343292236328,
+            1.3086776733398438,
+            1.300724983215332,
+            2.6032562255859375,
+            -0.18410396575927734,
+            3.2878780364990234,
+            1.6577682495117188,
+            0.3342437744140625,
+            1.378514289855957,
+            -0.44513416290283203,
+            1.303248405456543,
+            0.5067644119262695,
+            1.7494068145751953,
+            2.8952865600585938,
+            2.211848258972168,
+            -1.7118854522705078
+          ],
+          "mean": 1.3330523371696472,
+          "delta": 2.2724535763263702,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5129192620515823,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            3.6653690338134766,
+            4.012798309326172,
+            3.45694637298584,
+            3.3453054428100586,
+            2.328815460205078,
+            2.9641733169555664,
+            3.2335023880004883,
+            0.8141145706176758,
+            0.15027713775634766,
+            5.010464668273926,
+            1.7632713317871094,
+            2.1979293823242188,
+            2.097454071044922,
+            1.5562410354614258,
+            0.7460994720458984,
+            -0.1995248794555664
+          ],
+          "mean": 2.32145231962204,
+          "delta": 3.260853558778763,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5083278859965503,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.6341590881347656,
+            -0.42677974700927734,
+            0.31404685974121094,
+            0.5397853851318359,
+            -0.22380924224853516,
+            0.35305213928222656,
+            -0.04601764678955078,
+            0.9071025848388672,
+            -0.8832197189331055,
+            0.4453859329223633,
+            -0.7582435607910156,
+            -1.6745281219482422,
+            1.7471027374267578,
+            0.7630023956298828,
+            0.22939491271972656,
+            1.5355043411254883
+          ],
+          "mean": 0.2159961462020874,
+          "delta": 1.1553973853588104,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5097053269855678,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            3.34102725982666,
+            2.776871681213379,
+            2.442551612854004,
+            2.5864486694335938,
+            1.222233772277832,
+            3.016895294189453,
+            2.236090660095215,
+            0.23589420318603516,
+            1.9334592819213867,
+            0.09873199462890625,
+            0.46855831146240234,
+            1.4023284912109375,
+            1.8158025741577148,
+            1.9469623565673828,
+            1.3120269775390625,
+            -0.05134868621826172
+          ],
+          "mean": 1.6740334033966064,
+          "delta": 2.6134346425533295,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.510393647942692,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            2.294522285461426,
+            0.42742061614990234,
+            1.269622802734375,
+            0.6922893524169922,
+            0.7830677032470703,
+            2.728550910949707,
+            1.1805086135864258,
+            0.7959966659545898,
+            1.720489501953125,
+            2.681948661804199,
+            1.2196464538574219,
+            0.07601070404052734,
+            -0.27730369567871094,
+            3.359079360961914,
+            2.4179773330688477,
+            0.6325044631958008
+          ],
+          "mean": 1.3751457333564758,
+          "delta": 2.314546972513199,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.50832335697487,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    },
+    "topic": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "topic_00346",
+          "clean": "The builder we saw reported about the",
+          "corrupted": "The builder we saw reported to the",
+          "labels": [
+            7563,
+            15339
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "topic_00697",
+          "clean": "The farmer we saw spoke about the",
+          "corrupted": "The farmer we saw spoke to the",
+          "labels": [
+            4086,
+            6254
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "topic_00722",
+          "clean": "The mover we saw talked about the",
+          "corrupted": "The mover we saw talked to the",
+          "labels": [
+            4736,
+            24718
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "topic_00560",
+          "clean": "The clerk we saw spoke about the",
+          "corrupted": "The clerk we saw spoke in the",
+          "labels": [
+            2968,
+            15789
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "topic_00108",
+          "clean": "The baker we saw reported about the",
+          "corrupted": "The baker we saw reported to the",
+          "labels": [
+            1304,
+            7205
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "topic_00168",
+          "clean": "The guard we saw spoke about the",
+          "corrupted": "The guard we saw spoke in the",
+          "labels": [
+            2934,
+            19476
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "topic_00543",
+          "clean": "The busy we saw spoke about the",
+          "corrupted": "The busy we saw spoke to the",
+          "labels": [
+            4736,
+            9732
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "topic_00353",
+          "clean": "The builder we saw talked about the",
+          "corrupted": "The builder we saw talked to the",
+          "labels": [
+            4086,
+            7345
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "topic_00483",
+          "clean": "The worker we saw wrote about the",
+          "corrupted": "The worker we saw wrote in the",
+          "labels": [
+            4836,
+            10329
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "topic_00296",
+          "clean": "The builder we saw wrote about the",
+          "corrupted": "The builder we saw wrote in the",
+          "labels": [
+            2523,
+            10329
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "topic_00229",
+          "clean": "The manager we saw spoke about the",
+          "corrupted": "The manager we saw spoke to the",
+          "labels": [
+            2523,
+            7205
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "topic_00028",
+          "clean": "The doctor we saw spoke about the",
+          "corrupted": "The doctor we saw spoke in the",
+          "labels": [
+            2968,
+            11803
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "topic_00347",
+          "clean": "The busy we saw wrote about the",
+          "corrupted": "The busy we saw wrote to the",
+          "labels": [
+            2934,
+            12954
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "topic_00040",
+          "clean": "The driver we saw wrote about the",
+          "corrupted": "The driver we saw wrote to the",
+          "labels": [
+            4836,
+            5974
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "topic_00407",
+          "clean": "The painter we saw spoke about the",
+          "corrupted": "The painter we saw spoke to the",
+          "labels": [
+            1569,
+            9732
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "topic_00664",
+          "clean": "The clerk we saw talked about the",
+          "corrupted": "The clerk we saw talked in the",
+          "labels": [
+            2934,
+            8576
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          3.2084808349609375,
+          -0.3428163528442383,
+          1.3129501342773438,
+          2.95119571685791,
+          1.9248542785644531,
+          3.438105583190918,
+          1.3301677703857422,
+          2.122145652770996,
+          3.611666679382324,
+          4.837974548339844,
+          3.7390823364257812,
+          2.979153633117676,
+          3.103074073791504,
+          0.2058725357055664,
+          0.27828216552734375,
+          0.9083065986633301
+        ],
+        "mean": 2.2255310118198395
+      },
+      "empty": {
+        "values": [
+          -2.052994728088379,
+          -2.086178779602051,
+          -2.3227405548095703,
+          0.8959293365478516,
+          -0.906163215637207,
+          -1.2106704711914062,
+          -2.9221997261047363,
+          -1.235346794128418,
+          0.5231876373291016,
+          1.6339302062988281,
+          -1.394150733947754,
+          0.015913963317871094,
+          -0.47693300247192383,
+          -3.064760208129883,
+          -2.1486635208129883,
+          -4.027796745300293
+        ],
+        "mean": -1.2987273335456848
+      },
+      "baseline_seconds": 0.795040424913168,
+      "candidates": {
+        "analysis/v2/pythia14m-k200_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            2.3793087005615234,
+            -0.7364044189453125,
+            1.0571231842041016,
+            4.561456680297852,
+            1.317551612854004,
+            1.706045150756836,
+            0.6114835739135742,
+            0.9838352203369141,
+            3.872112274169922,
+            3.68310546875,
+            1.4491338729858398,
+            3.2202062606811523,
+            1.8163604736328125,
+            -0.069793701171875,
+            0.6671895980834961,
+            0.57958984375
+          ],
+          "mean": 1.6936439871788025,
+          "delta": 2.9923713207244873,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.756597253959626,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            2.2454071044921875,
+            0.3814697265625,
+            1.353785514831543,
+            3.81734561920166,
+            1.3914804458618164,
+            3.187593460083008,
+            1.0942554473876953,
+            2.1670188903808594,
+            4.576615333557129,
+            6.6439080238342285,
+            4.383866310119629,
+            1.7791814804077148,
+            3.2800817489624023,
+            0.17489910125732422,
+            -0.03553199768066406,
+            1.6365604400634766
+          ],
+          "mean": 2.379871040582657,
+          "delta": 3.6785983741283417,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5079456632956862,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 188
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/greaterthan_v1_s0_results.json": {
+          "task": "greaterthan",
+          "values": [
+            -0.6168947219848633,
+            -1.4753713607788086,
+            -0.1557159423828125,
+            1.1835813522338867,
+            0.3212580680847168,
+            -0.24265193939208984,
+            -1.4173994064331055,
+            0.4469947814941406,
+            2.214238166809082,
+            1.81402587890625,
+            1.0403656959533691,
+            0.7109127044677734,
+            0.8287105560302734,
+            -1.8322505950927734,
+            -1.105351448059082,
+            -2.8756189346313477
+          ],
+          "mean": -0.07257294654846191,
+          "delta": 1.226154386997223,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 0.5040927543304861,
+          "before_prune": {
+            "nodes": 30,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 27,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.0847835540771484,
+            -0.8194446563720703,
+            0.7098226547241211,
+            0.25620269775390625,
+            1.6721534729003906,
+            2.0500783920288086,
+            0.6003150939941406,
+            0.6834812164306641,
+            2.493117332458496,
+            3.6213417053222656,
+            2.5084381103515625,
+            0.8592262268066406,
+            2.123469352722168,
+            -0.8637943267822266,
+            -0.6112833023071289,
+            -0.48291492462158203
+          ],
+          "mean": 0.9928120374679565,
+          "delta": 2.2915393710136414,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5076548750512302,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 23,
+            "edges": 183
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            0.12342643737792969,
+            -0.9327297210693359,
+            0.15923023223876953,
+            1.5981683731079102,
+            0.8165044784545898,
+            1.8064384460449219,
+            0.03235816955566406,
+            0.8876714706420898,
+            2.8676881790161133,
+            4.488839149475098,
+            2.053572654724121,
+            2.0405406951904297,
+            2.7173895835876465,
+            -1.3685111999511719,
+            -0.7948055267333984,
+            -0.6234350204467773
+          ],
+          "mean": 0.9920216500759125,
+          "delta": 2.2907489836215973,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5131703489460051,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 197
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            2.5690736770629883,
+            0.2586688995361328,
+            0.9617042541503906,
+            3.030132293701172,
+            1.7074079513549805,
+            4.45589542388916,
+            0.7681436538696289,
+            2.1749372482299805,
+            4.414135932922363,
+            5.2547926902771,
+            2.6142420768737793,
+            3.3285961151123047,
+            3.582576274871826,
+            -0.025725364685058594,
+            -0.0548553466796875,
+            1.8378844261169434
+          ],
+          "mean": 2.3048506379127502,
+          "delta": 3.603577971458435,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5060336799360812,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 26,
+            "edges": 195
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.2520465850830078,
+            -0.06035041809082031,
+            -0.008343696594238281,
+            2.3853559494018555,
+            1.4980640411376953,
+            3.470309257507324,
+            -0.4039592742919922,
+            1.282456398010254,
+            3.1317310333251953,
+            4.224593639373779,
+            2.1606621742248535,
+            2.1876745223999023,
+            2.9633312225341797,
+            -0.2899494171142578,
+            0.039829254150390625,
+            0.6903629302978516
+          ],
+          "mean": 1.5327383875846863,
+          "delta": 2.831465721130371,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5059697641991079,
+          "before_prune": {
+            "nodes": 27,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 22,
+            "edges": 177
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            1.812765121459961,
+            0.3158378601074219,
+            1.0204830169677734,
+            0.440277099609375,
+            1.5781745910644531,
+            0.5879745483398438,
+            0.8550119400024414,
+            2.7768144607543945,
+            3.5314865112304688,
+            3.1840105056762695,
+            3.003316879272461,
+            1.6740264892578125,
+            1.4496335983276367,
+            -0.2979755401611328,
+            0.48323631286621094,
+            -1.5221834182739258
+          ],
+          "mean": 1.3058056235313416,
+          "delta": 2.6045329570770264,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5076226913370192,
+          "before_prune": {
+            "nodes": 29,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 193
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            1.1294689178466797,
+            -0.14706945419311523,
+            0.4569244384765625,
+            3.3728866577148438,
+            1.1928906440734863,
+            3.424253463745117,
+            -0.13531208038330078,
+            2.1066513061523438,
+            3.821626663208008,
+            3.996458053588867,
+            1.697446346282959,
+            2.983839988708496,
+            2.9580936431884766,
+            -0.1563100814819336,
+            -0.10374069213867188,
+            0.9842743873596191
+          ],
+          "mean": 1.7238988876342773,
+          "delta": 3.022626221179962,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5074992100708187,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 25,
+            "edges": 190
+          }
+        },
+        "analysis/v2/pythia14m-k200_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.2230329513549805,
+            0.057781219482421875,
+            2.4165492057800293,
+            2.0067310333251953,
+            0.6914892196655273,
+            3.0124049186706543,
+            1.122574806213379,
+            2.577442169189453,
+            2.6636104583740234,
+            3.6690292358398438,
+            2.981393337249756,
+            1.8289623260498047,
+            3.0662708282470703,
+            -0.4255342483520508,
+            0.6895418167114258,
+            1.023294448852539
+          ],
+          "mean": 1.7877858579158783,
+          "delta": 3.086513191461563,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 0.5066131940111518,
+          "before_prune": {
+            "nodes": 28,
+            "edges": 200
+          },
+          "after_prune": {
+            "nodes": 24,
+            "edges": 185
+          }
+        }
+      }
+    }
+  },
+  "model_load_seconds": 1.2110531418584287,
+  "tokenizer": {
+    "name": "EleutherAI/pythia-14m",
+    "cls": "GPTNeoXTokenizerFast",
+    "vocab_digest": "23b67c08a5f80b6336a6ec4c199516003fa1a3012d2c4463499b3eb74cdea014",
+    "bos_id": 0,
+    "pad_id": 0
+  }
+}

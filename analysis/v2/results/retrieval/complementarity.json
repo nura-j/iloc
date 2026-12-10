@@ -1,0 +1,60 @@
+{
+  "leave_target_family_out": {
+    "queries": 758,
+    "top_ranked": {
+      "CFS": 261,
+      "ILP_bank": 155,
+      "WL_functional": 178
+    },
+    "ILP_bank_not_CFS": 63,
+    "ILP_bank_not_WL_functional": 104,
+    "better_of_CFS_ILP_bank": 324,
+    "combinations": {
+      "CFS": {
+        "mean_auc": 0.7164174728818528,
+        "top_ranked_rate": 0.34432717678100266
+      },
+      "equal_score": {
+        "mean_auc": 0.7175754910583397,
+        "top_ranked_rate": 0.3575197889182058
+      },
+      "mean_rank": {
+        "mean_auc": 0.6983509234828489,
+        "top_ranked_rate": 0.29023746701846964
+      },
+      "tie_break": {
+        "mean_auc": 0.7164174728818528,
+        "top_ranked_rate": 0.34432717678100266
+      }
+    }
+  },
+  "leave_target_model_out": {
+    "queries": 924,
+    "top_ranked": {
+      "CFS": 345,
+      "ILP_bank": 203,
+      "WL_functional": 246
+    },
+    "ILP_bank_not_CFS": 74,
+    "ILP_bank_not_WL_functional": 126,
+    "better_of_CFS_ILP_bank": 419,
+    "combinations": {
+      "CFS": {
+        "mean_auc": 0.7291847041847033,
+        "top_ranked_rate": 0.37337662337662336
+      },
+      "equal_score": {
+        "mean_auc": 0.7381914381914374,
+        "top_ranked_rate": 0.37987012987012986
+      },
+      "mean_rank": {
+        "mean_auc": 0.7144360269360277,
+        "top_ranked_rate": 0.30735930735930733
+      },
+      "tie_break": {
+        "mean_auc": 0.7291847041847033,
+        "top_ranked_rate": 0.37337662337662336
+      }
+    }
+  }
+}

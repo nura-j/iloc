@@ -1,0 +1,5210 @@
+{
+ "settings": {
+  "target": "pythia1b",
+  "rules": {
+   "analysis/v2/results/cross_model_types_val_task/pythia1b/rules.json": "f34e6109ad901425bceb3f355c97b5fa92a3c6cf884eb9251927c003dda5d50d",
+   "analysis/v2/results/cross_model_types_val_operation/pythia1b/rules.json": "15e9e9f4070ad9101cadd3312cb5e27834e72a88772cde260cb99023fcc1c640",
+   "analysis/v2/results/learning/gpt2large/rules.json": "5a66a6b4714799b91039224b04a04a0e6c48b325b3290e4ba628dbc104cbed9f",
+   "analysis/v2/results/learning/gpt2/rules.json": "6bb9b7e3a16e67872f7b59e975862913ef7ec1384e12fd748cd87c136b09520d",
+   "analysis/v2/results/learning/Llama3.21B/rules.json": "b69388d5b837efae8fffd18ebd726955b42fbb44ea6ad38c3d87c5a8681df708",
+   "analysis/v2/results/learning/Llama3.23B/rules.json": "5291ba408acbac9c15be92f585dbaecb7786ffb067b824b482a01523d43bf40c",
+   "analysis/v2/results/learning/pythia14m/rules.json": "2722119f620dcbe628ef398eff8a6a170ea452df0091c77ed91846b4b9021ab6",
+   "analysis/v2/results/learning/pythia1b/rules.json": "680be3d62334e52efa855e614edabcd2b7d79d76fd0b98512a2b09ec43e895b1",
+   "analysis/v2/results/learning/pythia410m/rules.json": "ffce8e0ddec7015bb8805d262674042a7bcdc89bd773ab23ab849c9ae3c1fd8e",
+   "analysis/v2/results/learning/Qwen2.50.5B/rules.json": "c343adc63a2778255af3e0072891f46ce1a73b1c1f47f9672761ff2b558134db",
+   "analysis/v2/results/learning/Qwen2.51.5B/rules.json": "1c0e4372406d7ec39a982b6f80a4262c298984c3a19a19caeabd114529f2d3ee",
+   "analysis/v2/results/learning/Qwen2.53B/rules.json": "90d8be4598002ed4d4a09ddbe26deffa64f091a97d0cca2e374167534711db79",
+   "analysis/v2/results/hierarchy/verification.json": "fe59d148e93b7c47d480c7ca2ed779a7175df64e197ce8a326f500535457a2fe"
+  },
+  "methods": [
+   "B"
+  ],
+  "draws": 10,
+  "cap": 2000,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "circuits": {
+   "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json": "8e6c29040c4d88b4f1186036cbf1d24deeafbd7e062d1bdbc744d4fb6c330298",
+   "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json": "2552bd4939458590bf1a677d8df7530dc96fddfdb494929953be2cd7a66bf710",
+   "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json": "60b37b061a55325276f8f4da0b79568f966db6226f323917b104301efd50e224",
+   "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json": "0fdf669b869b72ebc864e602ba28b7f3e76bee90eb64ac816d7459909474d222",
+   "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json": "0969d76951f0d8d0af99c6b80787037680bcaefccf4d0fa00e00dc6e4662cc74",
+   "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json": "015496310a8af4d0618c5891e217a3bc07d739901e3759a90760de17f13dd324",
+   "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json": "52fc58029ea4e3701790cd7e6abbc71235f6fdb73a5356b82309e5255d755370",
+   "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json": "10e424e08587218d3c8dc8ce43c1893631c909c682ba4d9d81b610417275008d",
+   "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json": "dbacbcc81530f6ca71392f7aa4ed796fcecffa8788f9b065c17101bdd168cd63",
+   "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json": "98a8b2062048b9c83da4bb4b902dcbd64788e1f505bc30b6b5b8c6f7bc5b910b",
+   "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json": "9a2ef30b1446e849c6c0fd8c6b76383f6493591b998cc1a3cba994ef8bc51b78"
+  },
+  "prompt_files": {
+   "beneficiary": "0168fd3d8fff2679674b26c3f20bec393e793b0f68968c1618f344284b95494c",
+   "goal": "9490e522752e5dbd2d29d3b3dfb8a73d574cb49dda26f609674af2e2bd423ff2",
+   "greaterthan": "82fd720b4b511d92b5d7d8c73fd550de8682d4b4651a332b4a1ff139c63515e9",
+   "instrument": "038e4116341b8f484a272c7001f5dfb429b98b4522d1df32c0d9df657fc90f15",
+   "ioi": "5c458c22881abb88229a8eafee09120361e54deeea6da217dfad50e26fb3da0a",
+   "location": "daeb89fce501d1405bea5c0b3787090e36432ac4c1e96c7202981ccddb859df2",
+   "path": "a6873c3a853b4700a2fa79d979e8b72984ce3cfaf60f1a92fd3084f789c0b0f3",
+   "source": "ded6af7f50a4fc1265a528adf2af54e68f2f6b8dee954daf492f3cd7a8326e0d",
+   "sva": "9b9e80140f229f59e86d2eccff225b2620fb10b1bebadb6b466d7ce99156a2bc",
+   "time": "6635114eef29c97ea0b0ed0a8f44f9b0d67907caf8605c1387f93a3b5a72fb5e",
+   "topic": "65b179433b775d826135402ec22cef69ceb9c3e23729b0063ec0d4b5a1ec2044"
+  }
+ },
+ "groups": {
+  "task|B|beneficiary|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, k), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|goal|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|greaterthan|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|instrument|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|ioi|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_le(V1, V0, 0.25), pb_headtype(V1, induction), pb_port(V1, V0, q), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|location|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.25), pb_headtype(V0, previous_token), pb_port(V1, V0, q), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|path|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_gap_ge(V0, V1, 0.25), pb_headtype(V1, previous_token), pb_headtype(V2, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|source|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, current_token), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|time|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V0, mlp), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|topic|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V1, V2, 0.5), pb_gap_le(V1, V2, 0.5), pb_headtype(V2, previous_token), pb_port(V1, V2, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|greaterthan|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|ioi|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_le(V1, V0, 0.25), pb_headtype(V1, induction), pb_port(V1, V0, q), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|time|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "time",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V2, V1, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V0, V1, 0.5), pb_gap_le(V1, V2, 0), pb_headtype(V1, induction), pb_port(V0, V1, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V0, induction), pb_type(V2, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V0, V2, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, current_token), pb_headtype(V2, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, k), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.25), pb_headtype(V1, induction), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.5), pb_depth_le(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V0, previous_token), pb_headtype(V2, duplicate_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_port(V0, V1, q), pb_port(V2, V0, k), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, induction), pb_headtype(V2, duplicate_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_port(V1, V0, q), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_gap_le(V0, V1, 0), pb_headtype(V0, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_port(V1, V2, k), pb_strong(V1, V2).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_headtype(V0, induction), pb_headtype(V2, previous_token), pb_type(V1, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V0, V1, 0.5), pb_gap_ge(V1, V2, 0.25), pb_gap_le(V1, V2, 0.25), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V3, V0), pb_type(V0, mlp), pb_type(V3, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_headtype(V0, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_port(V2, V0, q), pb_strong(V0, V1), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_depth_le(V1, 0.5), pb_edge(C, V1, V0), pb_headtype(V1, previous_token), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_gap_ge(V2, V1, 0.25), pb_headtype(V1, induction), pb_port(V2, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V2, 0.5), pb_edge(C, V0, V2), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V0, V2, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V2, V3), pb_headtype(V1, induction), pb_port(V2, V3, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.5), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V0, V1, 0.25), pb_headtype(V0, duplicate_token), pb_headtype(V2, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_type(V0, mlp), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_type(V0, attn), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, current_token), pb_headtype(V2, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V2, current_token), pb_strong(V0, V1), pb_strong(V1, V2).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, v), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, previous_token), pb_port(V2, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V1, current_token), pb_headtype(V1, duplicate_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V0, V2), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V2, duplicate_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V1, current_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_edge(C, V2, V0), pb_headtype(V0, duplicate_token), pb_port(V2, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_headtype(V1, duplicate_token), pb_headtype(V2, induction), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.25), pb_distinct(V1, V2), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, duplicate_token), pb_strong(V2, V0), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|sva|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.5), pb_edge(C, V0, V2), pb_edge(C, V1, V0), pb_headtype(V1, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a13.h7",
+    "a14.h3",
+    "a15.h2",
+    "a15.h4",
+    "a15.h5",
+    "a15.h7",
+    "a4.h3",
+    "m14",
+    "m15"
+   ],
+   "assignments": 7,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a10.h1",
+      "a12.h2",
+      "a12.h7",
+      "a2.h1",
+      "a2.h2",
+      "a2.h4",
+      "a3.h7",
+      "m5",
+      "m6"
+     ],
+     [
+      "a11.h1",
+      "a11.h3",
+      "a13.h3",
+      "a14.h5",
+      "a2.h1",
+      "a3.h1",
+      "a6.h0",
+      "m0",
+      "m3"
+     ],
+     [
+      "a0.h3",
+      "a0.h7",
+      "a1.h6",
+      "a12.h7",
+      "a15.h0",
+      "a2.h7",
+      "a9.h0",
+      "m11",
+      "m6"
+     ],
+     [
+      "a12.h5",
+      "a2.h1",
+      "a2.h5",
+      "a2.h6",
+      "a5.h0",
+      "a5.h3",
+      "a6.h7",
+      "m2",
+      "m6"
+     ],
+     [
+      "a0.h1",
+      "a1.h4",
+      "a11.h1",
+      "a14.h1",
+      "a14.h4",
+      "a14.h5",
+      "a8.h5",
+      "m10",
+      "m8"
+     ],
+     [
+      "a1.h1",
+      "a12.h5",
+      "a13.h3",
+      "a2.h0",
+      "a7.h4",
+      "a8.h1",
+      "a9.h0",
+      "m2",
+      "m8"
+     ],
+     [
+      "a1.h3",
+      "a10.h3",
+      "a11.h4",
+      "a13.h0",
+      "a5.h0",
+      "a6.h7",
+      "a8.h5",
+      "m0",
+      "m9"
+     ],
+     [
+      "a1.h5",
+      "a12.h4",
+      "a12.h7",
+      "a2.h3",
+      "a4.h0",
+      "a6.h0",
+      "a9.h6",
+      "m6",
+      "m8"
+     ],
+     [
+      "a1.h1",
+      "a14.h1",
+      "a2.h7",
+      "a5.h3",
+      "a6.h7",
+      "a8.h2",
+      "a9.h2",
+      "m13",
+      "m2"
+     ],
+     [
+      "a14.h2",
+      "a14.h6",
+      "a2.h6",
+      "a3.h7",
+      "a8.h7",
+      "a9.h6",
+      "a9.h7",
+      "m4",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h7",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m14",
+      "m2",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5607457160949707,
+   "witness_effect": 4.536728799343109,
+   "control_effects": {
+    "random": [
+     -0.04379527270793915,
+     4.570349305868149,
+     1.0490811467170715,
+     0.5180210024118423,
+     0.8132902830839157,
+     0.748591423034668,
+     4.550758570432663,
+     1.1460408121347427,
+     0.7735332995653152,
+     1.6103978753089905
+    ],
+    "top_attribution": [
+     4.67590469121933
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 20.20129329757765
+  },
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a1.h3",
+    "a3.h5",
+    "m12",
+    "m13",
+    "m14"
+   ],
+   "assignments": 4,
+   "truncated": false,
+   "n_components": 111,
+   "controls": {
+    "random": [
+     [
+      "a14.h3",
+      "a4.h6",
+      "m10",
+      "m7",
+      "m9"
+     ],
+     [
+      "a3.h7",
+      "a9.h4",
+      "m11",
+      "m7",
+      "m8"
+     ],
+     [
+      "a3.h4",
+      "a6.h3",
+      "m10",
+      "m11",
+      "m8"
+     ],
+     [
+      "a1.h0",
+      "a15.h0",
+      "m0",
+      "m1",
+      "m10"
+     ],
+     [
+      "a10.h0",
+      "a10.h7",
+      "m11",
+      "m5",
+      "m9"
+     ],
+     [
+      "a6.h6",
+      "a9.h2",
+      "m1",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h4",
+      "a4.h0",
+      "m11",
+      "m2",
+      "m7"
+     ],
+     [
+      "a1.h1",
+      "a4.h0",
+      "m11",
+      "m2",
+      "m7"
+     ],
+     [
+      "a6.h4",
+      "a6.h6",
+      "m10",
+      "m3",
+      "m5"
+     ],
+     [
+      "a0.h3",
+      "a3.h7",
+      "m10",
+      "m4",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m10",
+      "m11",
+      "m4",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.34444713592529297,
+   "witness_effect": 0.5274539589881897,
+   "control_effects": {
+    "random": [
+     0.027445226907730103,
+     0.2709604799747467,
+     0.45447975397109985,
+     0.9405881464481354,
+     0.7140912115573883,
+     -0.4314607083797455,
+     0.509098470211029,
+     0.5081713199615479,
+     0.4164535403251648,
+     0.2878256142139435
+    ],
+    "top_attribution": [
+     0.9275930523872375
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 19.574163938872516
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a1.h3",
+    "a3.h5",
+    "a6.h3",
+    "m12",
+    "m13",
+    "m15"
+   ],
+   "assignments": 4,
+   "truncated": false,
+   "n_components": 113,
+   "controls": {
+    "random": [
+     [
+      "a1.h1",
+      "a11.h2",
+      "a6.h6",
+      "m11",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "a14.h1",
+      "a8.h2",
+      "m1",
+      "m10",
+      "m9"
+     ],
+     [
+      "a1.h1",
+      "a15.h3",
+      "a8.h3",
+      "m10",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h0",
+      "a11.h5",
+      "a8.h4",
+      "m3",
+      "m7",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a14.h3",
+      "a2.h0",
+      "m0",
+      "m10",
+      "m14"
+     ],
+     [
+      "a1.h7",
+      "a12.h5",
+      "a2.h6",
+      "m1",
+      "m10",
+      "m4"
+     ],
+     [
+      "a11.h7",
+      "a3.h0",
+      "a7.h3",
+      "m1",
+      "m8",
+      "m9"
+     ],
+     [
+      "a10.h7",
+      "a12.h5",
+      "a6.h6",
+      "m1",
+      "m14",
+      "m7"
+     ],
+     [
+      "a11.h5",
+      "a13.h1",
+      "a5.h5",
+      "m2",
+      "m5",
+      "m9"
+     ],
+     [
+      "a1.h6",
+      "a11.h5",
+      "a15.h5",
+      "m0",
+      "m2",
+      "m5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "a14.h5",
+      "m0",
+      "m11",
+      "m4",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9939304888248444,
+   "witness_effect": 0.9399657547473907,
+   "control_effects": {
+    "random": [
+     1.1743884086608887,
+     1.0228752791881561,
+     0.8536435961723328,
+     0.8385582566261292,
+     3.156072348356247,
+     1.1592832505702972,
+     0.7709198296070099,
+     -0.1498643457889557,
+     1.4067782759666443,
+     3.169330447912216
+    ],
+    "top_attribution": [
+     3.173629581928253
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 19.461405786685646
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a1.h3",
+    "a12.h2",
+    "a3.h5",
+    "a6.h3",
+    "m12",
+    "m15"
+   ],
+   "assignments": 5,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a0.h0",
+      "a13.h4",
+      "a4.h7",
+      "a8.h1",
+      "m0",
+      "m2"
+     ],
+     [
+      "a11.h2",
+      "a5.h4",
+      "a7.h6",
+      "a8.h2",
+      "m11",
+      "m3"
+     ],
+     [
+      "a11.h3",
+      "a15.h7",
+      "a5.h1",
+      "a5.h5",
+      "m5",
+      "m6"
+     ],
+     [
+      "a13.h1",
+      "a3.h3",
+      "a7.h3",
+      "a9.h2",
+      "m0",
+      "m6"
+     ],
+     [
+      "a10.h1",
+      "a10.h4",
+      "a5.h1",
+      "a5.h5",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a13.h5",
+      "a4.h7",
+      "a7.h6",
+      "m0",
+      "m8"
+     ],
+     [
+      "a0.h1",
+      "a14.h0",
+      "a15.h7",
+      "a9.h2",
+      "m10",
+      "m8"
+     ],
+     [
+      "a10.h1",
+      "a10.h7",
+      "a11.h2",
+      "a3.h4",
+      "m8",
+      "m9"
+     ],
+     [
+      "a15.h3",
+      "a2.h5",
+      "a4.h1",
+      "a6.h6",
+      "m14",
+      "m2"
+     ],
+     [
+      "a1.h0",
+      "a14.h3",
+      "a15.h0",
+      "a6.h5",
+      "m1",
+      "m2"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a1.h6",
+      "a12.h1",
+      "a3.h6",
+      "a6.h2",
+      "m11",
+      "m14"
+     ],
+     [
+      "a1.h1",
+      "a12.h1",
+      "a3.h4",
+      "a6.h0",
+      "m13",
+      "m14"
+     ],
+     [
+      "a1.h2",
+      "a12.h5",
+      "a3.h1",
+      "a6.h2",
+      "m11",
+      "m14"
+     ],
+     [
+      "a1.h2",
+      "a12.h5",
+      "a3.h1",
+      "a6.h0",
+      "m11",
+      "m14"
+     ],
+     [
+      "a1.h2",
+      "a12.h1",
+      "a3.h1",
+      "a6.h6",
+      "m11",
+      "m14"
+     ],
+     [
+      "a1.h0",
+      "a12.h4",
+      "a3.h7",
+      "a6.h5",
+      "m11",
+      "m14"
+     ],
+     [
+      "a1.h6",
+      "a12.h4",
+      "a3.h6",
+      "a6.h4",
+      "m13",
+      "m14"
+     ],
+     [
+      "a1.h0",
+      "a12.h1",
+      "a3.h7",
+      "a6.h6",
+      "m13",
+      "m14"
+     ],
+     [
+      "a1.h2",
+      "a12.h5",
+      "a3.h6",
+      "a6.h4",
+      "m13",
+      "m14"
+     ],
+     [
+      "a1.h7",
+      "a12.h4",
+      "a3.h0",
+      "a6.h2",
+      "m11",
+      "m14"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m4",
+      "m5",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.2530992180109024,
+   "witness_effect": 2.5084317177534103,
+   "control_effects": {
+    "random": [
+     6.1544284373521805,
+     2.4625642150640488,
+     -0.06321875751018524,
+     6.1272206753492355,
+     0.37795141339302063,
+     6.1708942502737045,
+     1.4084910601377487,
+     0.7822206169366837,
+     0.5370466858148575,
+     1.4126151949167252
+    ],
+    "same_layer": [
+     2.1884642988443375,
+     1.2827976793050766,
+     2.3389757722616196,
+     2.9656409174203873,
+     2.272856429219246,
+     3.3653048425912857,
+     0.5417358428239822,
+     1.8689539581537247,
+     0.632009968161583,
+     2.325799122452736
+    ],
+    "top_attribution": [
+     5.996613338589668
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 34.538756581023335
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a1.h3",
+    "a3.h5",
+    "a6.h3",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 113,
+   "controls": {
+    "random": [
+     [
+      "a2.h7",
+      "a6.h4",
+      "a8.h5",
+      "m0",
+      "m10",
+      "m8"
+     ],
+     [
+      "a0.h6",
+      "a6.h4",
+      "a8.h2",
+      "m1",
+      "m5",
+      "m6"
+     ],
+     [
+      "a2.h3",
+      "a3.h2",
+      "a9.h0",
+      "m12",
+      "m8",
+      "m9"
+     ],
+     [
+      "a10.h2",
+      "a5.h1",
+      "a8.h2",
+      "m0",
+      "m4",
+      "m5"
+     ],
+     [
+      "a4.h6",
+      "a8.h5",
+      "a9.h1",
+      "m3",
+      "m6",
+      "m7"
+     ],
+     [
+      "a13.h1",
+      "a13.h5",
+      "a3.h0",
+      "m0",
+      "m2",
+      "m4"
+     ],
+     [
+      "a0.h1",
+      "a15.h6",
+      "a8.h5",
+      "m11",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h0",
+      "a1.h7",
+      "a6.h1",
+      "m12",
+      "m2",
+      "m7"
+     ],
+     [
+      "a0.h3",
+      "a1.h4",
+      "a9.h2",
+      "m0",
+      "m10",
+      "m12"
+     ],
+     [
+      "a13.h5",
+      "a2.h1",
+      "a2.h3",
+      "m2",
+      "m4",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m4",
+      "m5",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5251543521881104,
+   "witness_effect": 0.667010635137558,
+   "control_effects": {
+    "random": [
+     3.630995899438858,
+     0.31585147976875305,
+     0.7692928612232208,
+     3.663434237241745,
+     0.4880889654159546,
+     3.6539931893348694,
+     1.3810816705226898,
+     0.9491265416145325,
+     3.6349076330661774,
+     0.812517911195755
+    ],
+    "top_attribution": [
+     3.6923517286777496
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 19.33328125765547
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a3.h5",
+    "a6.h3",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "assignments": 5,
+   "truncated": false,
+   "n_components": 108,
+   "controls": {
+    "random": [
+     [
+      "a15.h3",
+      "a2.h0",
+      "m0",
+      "m11",
+      "m3",
+      "m6"
+     ],
+     [
+      "a0.h1",
+      "a4.h6",
+      "m10",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h1",
+      "m0",
+      "m1",
+      "m2",
+      "m3"
+     ],
+     [
+      "a12.h4",
+      "a4.h0",
+      "m2",
+      "m5",
+      "m7",
+      "m9"
+     ],
+     [
+      "a15.h3",
+      "a7.h7",
+      "m1",
+      "m10",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h1",
+      "a3.h4",
+      "m1",
+      "m4",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h3",
+      "a11.h3",
+      "m0",
+      "m1",
+      "m11",
+      "m4"
+     ],
+     [
+      "a3.h6",
+      "a6.h6",
+      "m1",
+      "m10",
+      "m6",
+      "m9"
+     ],
+     [
+      "a14.h0",
+      "a9.h7",
+      "m1",
+      "m3",
+      "m4",
+      "m5"
+     ],
+     [
+      "a1.h3",
+      "a5.h5",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m4",
+      "m6",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.28654778003692627,
+   "witness_effect": 0.10649174451828003,
+   "control_effects": {
+    "random": [
+     0.37640810012817383,
+     -0.12363842129707336,
+     0.40971317887306213,
+     -0.35691753029823303,
+     -0.2786133587360382,
+     0.11646020412445068,
+     0.32983988523483276,
+     0.10108883678913116,
+     -0.10492575168609619,
+     -0.1996157169342041
+    ],
+    "top_attribution": [
+     0.3479956388473511
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 18.828028079122305
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a6.h3",
+    "m14"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a8.h6",
+      "m2"
+     ],
+     [
+      "a8.h2",
+      "m3"
+     ],
+     [
+      "a10.h7",
+      "m7"
+     ],
+     [
+      "a14.h4",
+      "m4"
+     ],
+     [
+      "a15.h3",
+      "m5"
+     ],
+     [
+      "a10.h4",
+      "m2"
+     ],
+     [
+      "a8.h2",
+      "m6"
+     ],
+     [
+      "a9.h0",
+      "m9"
+     ],
+     [
+      "a2.h1",
+      "m0"
+     ],
+     [
+      "a1.h3",
+      "m11"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a6.h6",
+      "m13"
+     ],
+     [
+      "a6.h6",
+      "m13"
+     ],
+     [
+      "a6.h6",
+      "m13"
+     ],
+     [
+      "a6.h4",
+      "m13"
+     ],
+     [
+      "a6.h5",
+      "m13"
+     ],
+     [
+      "a6.h0",
+      "m15"
+     ],
+     [
+      "a6.h0",
+      "m13"
+     ],
+     [
+      "a6.h4",
+      "m13"
+     ],
+     [
+      "a6.h4",
+      "m15"
+     ],
+     [
+      "a6.h0",
+      "m15"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.7337968051433563,
+   "witness_effect": 0.0954313576221466,
+   "control_effects": {
+    "random": [
+     0.2643449008464813,
+     0.0845930278301239,
+     0.04599028825759888,
+     0.4974893033504486,
+     0.45197826623916626,
+     0.26053985953330994,
+     -0.016707122325897217,
+     0.08610355854034424,
+     1.8955928087234497,
+     0.7033790051937103
+    ],
+    "same_layer": [
+     0.21070080995559692,
+     0.21070080995559692,
+     0.21070080995559692,
+     0.20325127243995667,
+     0.20325127243995667,
+     0.40157976746559143,
+     0.3851209878921509,
+     0.20325127243995667,
+     0.25705450773239136,
+     0.40157976746559143
+    ],
+    "top_attribution": [
+     1.911135733127594
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 34.77195932203904
+  },
+  "operation|B|sva|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.5), pb_edge(C, V0, V2), pb_edge(C, V1, V0), pb_headtype(V1, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a13.h7",
+    "a14.h3",
+    "a15.h2",
+    "a15.h4",
+    "a15.h5",
+    "a15.h7",
+    "a4.h3",
+    "m14",
+    "m15"
+   ],
+   "assignments": 7,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a0.h7",
+      "a10.h2",
+      "a10.h3",
+      "a11.h3",
+      "a2.h6",
+      "a5.h0",
+      "a5.h5",
+      "m0",
+      "m3"
+     ],
+     [
+      "a1.h2",
+      "a12.h7",
+      "a13.h0",
+      "a15.h0",
+      "a3.h0",
+      "a6.h7",
+      "a9.h7",
+      "m6",
+      "m8"
+     ],
+     [
+      "a11.h3",
+      "a13.h4",
+      "a15.h0",
+      "a2.h5",
+      "a3.h4",
+      "a6.h0",
+      "a6.h4",
+      "m11",
+      "m13"
+     ],
+     [
+      "a0.h1",
+      "a14.h5",
+      "a3.h1",
+      "a4.h1",
+      "a5.h3",
+      "a6.h3",
+      "a9.h7",
+      "m2",
+      "m6"
+     ],
+     [
+      "a0.h0",
+      "a0.h7",
+      "a1.h4",
+      "a3.h0",
+      "a3.h4",
+      "a3.h5",
+      "a9.h6",
+      "m12",
+      "m4"
+     ],
+     [
+      "a0.h7",
+      "a1.h3",
+      "a12.h5",
+      "a4.h0",
+      "a4.h2",
+      "a6.h1",
+      "a7.h6",
+      "m0",
+      "m9"
+     ],
+     [
+      "a12.h4",
+      "a14.h1",
+      "a14.h6",
+      "a3.h0",
+      "a3.h7",
+      "a6.h1",
+      "a7.h4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a0.h1",
+      "a0.h6",
+      "a2.h1",
+      "a3.h7",
+      "a5.h5",
+      "a6.h0",
+      "a8.h7",
+      "m1",
+      "m5"
+     ],
+     [
+      "a1.h5",
+      "a12.h7",
+      "a15.h0",
+      "a2.h0",
+      "a3.h2",
+      "a4.h1",
+      "a8.h2",
+      "m3",
+      "m5"
+     ],
+     [
+      "a0.h1",
+      "a0.h7",
+      "a1.h3",
+      "a10.h1",
+      "a11.h0",
+      "a2.h2",
+      "a2.h6",
+      "m10",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h7",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m14",
+      "m2",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5607457160949707,
+   "witness_effect": 4.536728799343109,
+   "control_effects": {
+    "random": [
+     4.576621115207672,
+     -0.1456640660762787,
+     1.9504394680261612,
+     0.6870608329772949,
+     2.3312734067440033,
+     4.5350150763988495,
+     0.09934331476688385,
+     1.2896568477153778,
+     0.29212652146816254,
+     1.1142328381538391
+    ],
+    "top_attribution": [
+     4.67590469121933
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 19.332732159178704
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a3.h5",
+    "m12",
+    "m13",
+    "m15"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 114,
+   "controls": {
+    "random": [
+     [
+      "a15.h0",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h4",
+      "m2",
+      "m4",
+      "m5"
+     ],
+     [
+      "a9.h0",
+      "m11",
+      "m3",
+      "m6"
+     ],
+     [
+      "a0.h3",
+      "m0",
+      "m2",
+      "m6"
+     ],
+     [
+      "a3.h3",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h6",
+      "m0",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h5",
+      "m4",
+      "m5",
+      "m8"
+     ],
+     [
+      "a12.h4",
+      "m10",
+      "m4",
+      "m5"
+     ],
+     [
+      "a11.h0",
+      "m1",
+      "m14",
+      "m3"
+     ],
+     [
+      "a5.h2",
+      "m0",
+      "m1",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.63851398229599,
+   "witness_effect": 1.3731155395507812,
+   "control_effects": {
+    "random": [
+     1.9976064562797546,
+     2.2446696162223816,
+     1.6495892107486725,
+     5.1281463503837585,
+     1.1646908223628998,
+     5.2321703135967255,
+     1.5684649050235748,
+     1.9841427505016327,
+     0.24339595437049866,
+     5.0584166049957275
+    ],
+    "top_attribution": [
+     5.312747091054916
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 18.538096718024462
+  },
+  "source|B|greaterthan|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V0, induction).",
+   "components": [
+    "a12.h1",
+    "a12.h5",
+    "a13.h1",
+    "a13.h4",
+    "a14.h2",
+    "a15.h0",
+    "a15.h4",
+    "a15.h7",
+    "a4.h4",
+    "a7.h0",
+    "m12",
+    "m13",
+    "m15"
+   ],
+   "assignments": 12,
+   "truncated": false,
+   "n_components": 107,
+   "controls": {
+    "random": [
+     [
+      "a1.h0",
+      "a10.h5",
+      "a12.h4",
+      "a4.h2",
+      "a4.h3",
+      "a5.h1",
+      "a6.h3",
+      "a6.h7",
+      "a8.h2",
+      "a8.h6",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h5",
+      "a11.h4",
+      "a11.h5",
+      "a12.h3",
+      "a12.h4",
+      "a2.h4",
+      "a4.h0",
+      "a7.h5",
+      "a7.h7",
+      "a8.h0",
+      "m2",
+      "m6",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a10.h1",
+      "a11.h2",
+      "a11.h3",
+      "a12.h0",
+      "a13.h5",
+      "a4.h1",
+      "a6.h6",
+      "a7.h4",
+      "a9.h3",
+      "m1",
+      "m10",
+      "m4"
+     ],
+     [
+      "a0.h4",
+      "a11.h0",
+      "a11.h2",
+      "a11.h3",
+      "a2.h6",
+      "a5.h1",
+      "a5.h6",
+      "a7.h2",
+      "a7.h4",
+      "a7.h6",
+      "m4",
+      "m5",
+      "m9"
+     ],
+     [
+      "a0.h5",
+      "a1.h0",
+      "a1.h5",
+      "a11.h6",
+      "a3.h6",
+      "a4.h0",
+      "a5.h1",
+      "a5.h3",
+      "a5.h7",
+      "a6.h1",
+      "m3",
+      "m4",
+      "m8"
+     ],
+     [
+      "a2.h2",
+      "a2.h6",
+      "a3.h5",
+      "a4.h3",
+      "a5.h1",
+      "a6.h2",
+      "a6.h3",
+      "a7.h3",
+      "a7.h4",
+      "a7.h5",
+      "m1",
+      "m5",
+      "m8"
+     ],
+     [
+      "a0.h5",
+      "a15.h2",
+      "a2.h0",
+      "a2.h3",
+      "a3.h2",
+      "a4.h3",
+      "a7.h4",
+      "a7.h5",
+      "a8.h0",
+      "a9.h2",
+      "m10",
+      "m2",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "a1.h4",
+      "a1.h5",
+      "a11.h2",
+      "a2.h1",
+      "a2.h2",
+      "a3.h3",
+      "a4.h1",
+      "a5.h2",
+      "a6.h3",
+      "m0",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h5",
+      "a11.h2",
+      "a11.h4",
+      "a2.h3",
+      "a3.h5",
+      "a4.h0",
+      "a5.h4",
+      "a7.h1",
+      "a7.h6",
+      "a8.h3",
+      "m10",
+      "m4",
+      "m9"
+     ],
+     [
+      "a1.h4",
+      "a1.h7",
+      "a12.h2",
+      "a3.h3",
+      "a5.h0",
+      "a5.h1",
+      "a5.h7",
+      "a7.h6",
+      "a8.h1",
+      "a9.h1",
+      "m0",
+      "m11",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a11.h6",
+      "a6.h7",
+      "a7.h0",
+      "m0",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.13570617139339447,
+   "witness_effect": 2.1344624757766724,
+   "control_effects": {
+    "random": [
+     1.433419331908226,
+     0.5779490172863007,
+     1.1693084090948105,
+     0.46015168726444244,
+     2.6517340019345284,
+     0.049320563673973083,
+     0.8383804261684418,
+     4.400770261883736,
+     1.1670720279216766,
+     4.345535784959793
+    ],
+    "top_attribution": [
+     4.406001538038254
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 23.35935706924647
+  },
+  "source|B|greaterthan|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_strong(V0, V1).",
+   "components": [
+    "a10.h2",
+    "a11.h6",
+    "a4.h4",
+    "a7.h0",
+    "m11",
+    "m12",
+    "m13",
+    "m6",
+    "m8"
+   ],
+   "assignments": 7,
+   "truncated": false,
+   "n_components": 107,
+   "controls": {
+    "random": [
+     [
+      "a0.h0",
+      "a0.h5",
+      "a1.h0",
+      "a13.h4",
+      "m0",
+      "m1",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h5",
+      "a15.h4",
+      "a5.h0",
+      "a8.h5",
+      "m0",
+      "m15",
+      "m2",
+      "m5",
+      "m9"
+     ],
+     [
+      "a10.h3",
+      "a15.h4",
+      "a15.h7",
+      "a8.h7",
+      "m1",
+      "m10",
+      "m14",
+      "m2",
+      "m4"
+     ],
+     [
+      "a15.h0",
+      "a5.h0",
+      "a5.h4",
+      "a6.h5",
+      "m1",
+      "m2",
+      "m3",
+      "m5",
+      "m9"
+     ],
+     [
+      "a0.h0",
+      "a12.h3",
+      "a3.h1",
+      "a6.h0",
+      "m1",
+      "m15",
+      "m3",
+      "m4",
+      "m5"
+     ],
+     [
+      "a11.h3",
+      "a5.h4",
+      "a6.h0",
+      "a6.h3",
+      "m15",
+      "m2",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a12.h0",
+      "a15.h0",
+      "a5.h1",
+      "m0",
+      "m10",
+      "m14",
+      "m5",
+      "m7"
+     ],
+     [
+      "a3.h2",
+      "a5.h7",
+      "a6.h0",
+      "a8.h1",
+      "m0",
+      "m14",
+      "m15",
+      "m2",
+      "m7"
+     ],
+     [
+      "a12.h5",
+      "a2.h0",
+      "a3.h2",
+      "a4.h2",
+      "m1",
+      "m14",
+      "m15",
+      "m2",
+      "m5"
+     ],
+     [
+      "a0.h4",
+      "a2.h1",
+      "a5.h3",
+      "a7.h1",
+      "m0",
+      "m10",
+      "m14",
+      "m15",
+      "m7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a11.h6",
+      "a7.h0",
+      "m0",
+      "m12",
+      "m13",
+      "m14",
+      "m3",
+      "m5",
+      "m6"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.13570617139339447,
+   "witness_effect": 4.296076610684395,
+   "control_effects": {
+    "random": [
+     4.339372739195824,
+     4.315410375595093,
+     1.256725613027811,
+     1.5889791250228882,
+     1.374126985669136,
+     1.2739411890506744,
+     4.2704683393239975,
+     4.29334856569767,
+     1.037819966673851,
+     4.301495388150215
+    ],
+    "top_attribution": [
+     4.373717054724693
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 23.290023125242442
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V1, V0, q).",
+   "components": [
+    "a0.h0",
+    "a1.h3",
+    "a1.h6",
+    "a13.h4",
+    "a3.h5"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a10.h1",
+      "a10.h2",
+      "a3.h6",
+      "a5.h2",
+      "a7.h6"
+     ],
+     [
+      "a10.h1",
+      "a14.h0",
+      "a4.h0",
+      "a4.h1",
+      "a5.h1"
+     ],
+     [
+      "a11.h4",
+      "a2.h7",
+      "a4.h2",
+      "a8.h1",
+      "a9.h2"
+     ],
+     [
+      "a14.h4",
+      "a15.h1",
+      "a2.h1",
+      "a5.h3",
+      "a6.h5"
+     ],
+     [
+      "a0.h1",
+      "a1.h7",
+      "a2.h7",
+      "a5.h2",
+      "a7.h5"
+     ],
+     [
+      "a0.h5",
+      "a10.h3",
+      "a3.h6",
+      "a5.h2",
+      "a9.h1"
+     ],
+     [
+      "a1.h2",
+      "a1.h7",
+      "a13.h1",
+      "a4.h0",
+      "a5.h1"
+     ],
+     [
+      "a1.h4",
+      "a10.h3",
+      "a15.h5",
+      "a2.h7",
+      "a3.h4"
+     ],
+     [
+      "a11.h3",
+      "a13.h0",
+      "a15.h0",
+      "a3.h4",
+      "a3.h7"
+     ],
+     [
+      "a15.h0",
+      "a3.h4",
+      "a3.h6",
+      "a6.h6",
+      "a8.h3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h6",
+      "a1.h1",
+      "a1.h7",
+      "a13.h1",
+      "a3.h2"
+     ],
+     [
+      "a0.h6",
+      "a1.h0",
+      "a1.h2",
+      "a13.h0",
+      "a3.h4"
+     ],
+     [
+      "a0.h3",
+      "a1.h2",
+      "a1.h7",
+      "a13.h7",
+      "a3.h3"
+     ],
+     [
+      "a0.h1",
+      "a1.h0",
+      "a1.h7",
+      "a13.h1",
+      "a3.h4"
+     ],
+     [
+      "a0.h3",
+      "a1.h1",
+      "a1.h4",
+      "a13.h0",
+      "a3.h2"
+     ],
+     [
+      "a0.h4",
+      "a1.h0",
+      "a1.h2",
+      "a13.h0",
+      "a3.h1"
+     ],
+     [
+      "a0.h6",
+      "a1.h0",
+      "a1.h1",
+      "a13.h7",
+      "a3.h6"
+     ],
+     [
+      "a0.h1",
+      "a1.h1",
+      "a1.h7",
+      "a13.h0",
+      "a3.h4"
+     ],
+     [
+      "a0.h1",
+      "a1.h0",
+      "a1.h2",
+      "a13.h5",
+      "a3.h0"
+     ],
+     [
+      "a0.h4",
+      "a1.h2",
+      "a1.h4",
+      "a13.h5",
+      "a3.h1"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m5",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.2530992180109024,
+   "witness_effect": 0.03354126214981079,
+   "control_effects": {
+    "random": [
+     0.15392111241817474,
+     0.21367640793323517,
+     0.09021525084972382,
+     -0.032322242856025696,
+     -0.0059167444705963135,
+     -0.007905080914497375,
+     -0.002369627356529236,
+     0.22697077691555023,
+     0.4283413738012314,
+     0.07698361575603485
+    ],
+    "same_layer": [
+     -0.03655247390270233,
+     0.7082497626543045,
+     -0.026236489415168762,
+     0.7129204124212265,
+     -0.05115264654159546,
+     0.7236571460962296,
+     0.7002236992120743,
+     -0.025222480297088623,
+     0.4844547063112259,
+     -0.19087772071361542
+    ],
+    "top_attribution": [
+     5.953005418181419
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 34.61130548315123
+  },
+  "source|B|ioi|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_headtype(V0, duplicate_token).",
+   "components": [
+    "a12.h1",
+    "a13.h1",
+    "a4.h3",
+    "a5.h1"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 108,
+   "controls": {
+    "random": [
+     [
+      "a1.h7",
+      "a4.h5",
+      "a7.h3",
+      "a9.h3"
+     ],
+     [
+      "a1.h3",
+      "a14.h4",
+      "a15.h0",
+      "a2.h1"
+     ],
+     [
+      "a11.h4",
+      "a13.h0",
+      "a3.h1",
+      "a6.h7"
+     ],
+     [
+      "a10.h5",
+      "a14.h5",
+      "a5.h5",
+      "a6.h2"
+     ],
+     [
+      "a12.h4",
+      "a4.h6",
+      "a7.h0",
+      "a7.h5"
+     ],
+     [
+      "a10.h3",
+      "a11.h0",
+      "a11.h2",
+      "a12.h0"
+     ],
+     [
+      "a1.h0",
+      "a14.h5",
+      "a8.h4",
+      "a9.h4"
+     ],
+     [
+      "a11.h2",
+      "a2.h3",
+      "a3.h4",
+      "a9.h1"
+     ],
+     [
+      "a4.h1",
+      "a6.h3",
+      "a8.h1",
+      "a8.h5"
+     ],
+     [
+      "a3.h5",
+      "a4.h5",
+      "a8.h7",
+      "a9.h0"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h3",
+      "a13.h2",
+      "a4.h2",
+      "a5.h4"
+     ],
+     [
+      "a12.h3",
+      "a13.h2",
+      "a4.h1",
+      "a5.h0"
+     ],
+     [
+      "a12.h3",
+      "a13.h2",
+      "a4.h2",
+      "a5.h7"
+     ],
+     [
+      "a12.h0",
+      "a13.h0",
+      "a4.h7",
+      "a5.h3"
+     ],
+     [
+      "a12.h4",
+      "a13.h0",
+      "a4.h0",
+      "a5.h5"
+     ],
+     [
+      "a12.h4",
+      "a13.h4",
+      "a4.h6",
+      "a5.h4"
+     ],
+     [
+      "a12.h0",
+      "a13.h2",
+      "a4.h5",
+      "a5.h4"
+     ],
+     [
+      "a12.h3",
+      "a13.h2",
+      "a4.h5",
+      "a5.h0"
+     ],
+     [
+      "a12.h0",
+      "a13.h2",
+      "a4.h7",
+      "a5.h0"
+     ],
+     [
+      "a12.h5",
+      "a13.h4",
+      "a4.h7",
+      "a5.h7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h1",
+      "a8.h7",
+      "a9.h1",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.891613706946373,
+   "witness_effect": 1.0148957408964634,
+   "control_effects": {
+    "random": [
+     -0.030945174396038055,
+     0.027278706431388855,
+     0.01373579353094101,
+     -0.04061567038297653,
+     0.13742416352033615,
+     0.29606185108423233,
+     -0.09924721717834473,
+     0.4213505908846855,
+     0.4475989192724228,
+     0.4705371782183647
+    ],
+    "same_layer": [
+     0.019475728273391724,
+     0.3674859032034874,
+     0.11741591989994049,
+     0.19340228289365768,
+     0.024999238550662994,
+     0.14629647135734558,
+     0.2601173296570778,
+     -0.03823728859424591,
+     0.20107810199260712,
+     0.25315258651971817
+    ],
+    "top_attribution": [
+     1.9076562896370888
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 43.723907297011465
+  },
+  "source|B|ioi|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_edge(C, V0, V1), pb_headtype(V0, duplicate_token), pb_headtype(V1, duplicate_token).",
+   "components": [
+    "a1.h7",
+    "a4.h3",
+    "a5.h1"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 108,
+   "controls": {
+    "random": [
+     [
+      "a10.h5",
+      "a6.h1",
+      "a9.h6"
+     ],
+     [
+      "a12.h0",
+      "a14.h4",
+      "a4.h7"
+     ],
+     [
+      "a10.h1",
+      "a14.h4",
+      "a3.h6"
+     ],
+     [
+      "a15.h7",
+      "a3.h6",
+      "a5.h7"
+     ],
+     [
+      "a14.h4",
+      "a2.h7",
+      "a7.h3"
+     ],
+     [
+      "a14.h4",
+      "a3.h1",
+      "a6.h7"
+     ],
+     [
+      "a12.h3",
+      "a13.h0",
+      "a7.h7"
+     ],
+     [
+      "a12.h3",
+      "a4.h2",
+      "a4.h4"
+     ],
+     [
+      "a4.h4",
+      "a5.h0",
+      "a6.h4"
+     ],
+     [
+      "a1.h3",
+      "a10.h2",
+      "a14.h6"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a1.h3",
+      "a4.h4",
+      "a5.h7"
+     ],
+     [
+      "a1.h0",
+      "a4.h2",
+      "a5.h0"
+     ],
+     [
+      "a1.h0",
+      "a4.h5",
+      "a5.h5"
+     ],
+     [
+      "a1.h3",
+      "a4.h5",
+      "a5.h0"
+     ],
+     [
+      "a1.h0",
+      "a4.h2",
+      "a5.h5"
+     ],
+     [
+      "a1.h0",
+      "a4.h5",
+      "a5.h0"
+     ],
+     [
+      "a1.h0",
+      "a4.h0",
+      "a5.h4"
+     ],
+     [
+      "a1.h3",
+      "a4.h0",
+      "a5.h5"
+     ],
+     [
+      "a1.h0",
+      "a4.h4",
+      "a5.h3"
+     ],
+     [
+      "a1.h0",
+      "a4.h7",
+      "a5.h7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h1",
+      "a9.h1",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.891613706946373,
+   "witness_effect": 0.6194457858800888,
+   "control_effects": {
+    "random": [
+     0.09634063392877579,
+     0.2415408194065094,
+     0.4262430816888809,
+     0.6769500747323036,
+     -0.0458126962184906,
+     0.0,
+     0.09121645241975784,
+     -0.19252657145261765,
+     -0.09978825598955154,
+     -0.4302503615617752
+    ],
+    "same_layer": [
+     0.2647453621029854,
+     -0.056716062128543854,
+     -0.053197309374809265,
+     -0.047309912741184235,
+     -0.1120394617319107,
+     0.0,
+     0.0704626515507698,
+     -0.09756679087877274,
+     -0.11092762649059296,
+     0.25315258651971817
+    ],
+    "top_attribution": [
+     1.9076399207115173
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 43.63630801672116
+  },
+  "source|B|ioi|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_headtype(V1, induction).",
+   "components": [
+    "a10.h5",
+    "a13.h1"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 108,
+   "controls": {
+    "random": [
+     [
+      "a6.h4",
+      "a7.h5"
+     ],
+     [
+      "a1.h0",
+      "a7.h7"
+     ],
+     [
+      "a12.h4",
+      "a5.h5"
+     ],
+     [
+      "a11.h0",
+      "a9.h3"
+     ],
+     [
+      "a14.h4",
+      "a15.h3"
+     ],
+     [
+      "a4.h4",
+      "a8.h3"
+     ],
+     [
+      "a4.h6",
+      "a7.h2"
+     ],
+     [
+      "a3.h6",
+      "a9.h1"
+     ],
+     [
+      "a4.h5",
+      "a9.h6"
+     ],
+     [
+      "a12.h3",
+      "a13.h0"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h1",
+      "a13.h4"
+     ],
+     [
+      "a10.h1",
+      "a13.h4"
+     ],
+     [
+      "a10.h2",
+      "a13.h4"
+     ],
+     [
+      "a10.h4",
+      "a13.h0"
+     ],
+     [
+      "a10.h2",
+      "a13.h2"
+     ],
+     [
+      "a10.h7",
+      "a13.h2"
+     ],
+     [
+      "a10.h4",
+      "a13.h4"
+     ],
+     [
+      "a10.h2",
+      "a13.h4"
+     ],
+     [
+      "a10.h3",
+      "a13.h2"
+     ],
+     [
+      "a10.h3",
+      "a13.h0"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h1",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.891613706946373,
+   "witness_effect": -1.2169055119156837,
+   "control_effects": {
+    "random": [
+     0.015960052609443665,
+     0.09121645241975784,
+     0.024999238550662994,
+     -0.030523180961608887,
+     -0.008191317319869995,
+     -0.10775896161794662,
+     -0.012346364557743073,
+     0.8426448851823807,
+     0.16163991391658783,
+     0.0
+    ],
+    "same_layer": [
+     0.032212212681770325,
+     0.032212212681770325,
+     -0.37758825719356537,
+     0.09233252704143524,
+     -0.4154066741466522,
+     -0.03823728859424591,
+     0.09233252704143524,
+     -0.37758825719356537,
+     0.17784936353564262,
+     0.22530030459165573
+    ],
+    "top_attribution": [
+     1.9078156277537346
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 43.65175403794274
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.25), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [
+    "a12.h2",
+    "m8"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 113,
+   "controls": {
+    "random": [
+     [
+      "a4.h3",
+      "m5"
+     ],
+     [
+      "a3.h1",
+      "m0"
+     ],
+     [
+      "a6.h1",
+      "m6"
+     ],
+     [
+      "a2.h6",
+      "m2"
+     ],
+     [
+      "a10.h1",
+      "m15"
+     ],
+     [
+      "a5.h1",
+      "m1"
+     ],
+     [
+      "a10.h0",
+      "m2"
+     ],
+     [
+      "a7.h4",
+      "m7"
+     ],
+     [
+      "a6.h6",
+      "m11"
+     ],
+     [
+      "a0.h5",
+      "m2"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h5",
+      "m7"
+     ],
+     [
+      "a12.h5",
+      "m9"
+     ],
+     [
+      "a12.h5",
+      "m9"
+     ],
+     [
+      "a12.h5",
+      "m9"
+     ],
+     [
+      "a12.h4",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "m9"
+     ],
+     [
+      "a12.h4",
+      "m9"
+     ],
+     [
+      "a12.h1",
+      "m7"
+     ],
+     [
+      "a12.h4",
+      "m7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5251543521881104,
+   "witness_effect": 0.9947861135005951,
+   "control_effects": {
+    "random": [
+     0.294066846370697,
+     3.6202941834926605,
+     0.05416193604469299,
+     0.35404589772224426,
+     0.4455883800983429,
+     -0.07048231363296509,
+     0.3501947820186615,
+     0.2719237506389618,
+     1.0926114916801453,
+     0.3199498951435089
+    ],
+    "same_layer": [
+     0.2704106867313385,
+     0.583640456199646,
+     0.583640456199646,
+     0.583640456199646,
+     0.2692503035068512,
+     0.2692503035068512,
+     0.577895313501358,
+     0.577895313501358,
+     0.25161221623420715,
+     0.2692503035068512
+    ],
+    "top_attribution": [
+     3.6259072721004486
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 34.698235399089754
+  },
+  "source|B|path|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token), pb_type(V0, mlp).",
+   "components": [
+    "a3.h5",
+    "a6.h3",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "assignments": 5,
+   "truncated": false,
+   "n_components": 108,
+   "controls": {
+    "random": [
+     [
+      "a10.h0",
+      "a2.h5",
+      "m10",
+      "m4",
+      "m5",
+      "m8"
+     ],
+     [
+      "a14.h0",
+      "a6.h5",
+      "m10",
+      "m5",
+      "m7",
+      "m8"
+     ],
+     [
+      "a14.h1",
+      "a15.h2",
+      "m1",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a1.h0",
+      "a2.h4",
+      "m0",
+      "m1",
+      "m10",
+      "m9"
+     ],
+     [
+      "a14.h0",
+      "a3.h6",
+      "m1",
+      "m11",
+      "m8",
+      "m9"
+     ],
+     [
+      "a5.h5",
+      "a8.h3",
+      "m10",
+      "m3",
+      "m7",
+      "m8"
+     ],
+     [
+      "a14.h0",
+      "a9.h3",
+      "m10",
+      "m11",
+      "m2",
+      "m8"
+     ],
+     [
+      "a1.h0",
+      "a5.h4",
+      "m0",
+      "m11",
+      "m5",
+      "m9"
+     ],
+     [
+      "a15.h3",
+      "a8.h1",
+      "m1",
+      "m4",
+      "m8",
+      "m9"
+     ],
+     [
+      "a3.h6",
+      "a9.h0",
+      "m2",
+      "m6",
+      "m8",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a12.h2",
+      "m0",
+      "m11",
+      "m4",
+      "m6",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.28654778003692627,
+   "witness_effect": 0.10649174451828003,
+   "control_effects": {
+    "random": [
+     0.11684557795524597,
+     -0.02829355001449585,
+     0.23135080933570862,
+     0.4236971139907837,
+     0.06652417778968811,
+     -0.0250852108001709,
+     -0.045540183782577515,
+     0.37412750720977783,
+     0.1054372489452362,
+     -0.16415706276893616
+    ],
+    "top_attribution": [
+     0.3479956388473511
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 18.46468663867563
+  },
+  "source|B|sva|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a0.h0",
+    "a0.h1",
+    "a0.h3",
+    "a0.h5",
+    "a0.h6",
+    "a0.h7",
+    "a1.h0",
+    "a1.h1",
+    "a1.h3",
+    "a1.h4",
+    "a1.h5",
+    "a1.h6",
+    "a1.h7",
+    "a2.h2",
+    "a2.h4",
+    "a2.h6",
+    "a2.h7",
+    "a3.h6",
+    "a4.h3",
+    "m0",
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "assignments": 43,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a11.h1",
+      "a13.h7",
+      "a14.h3",
+      "a14.h4",
+      "a14.h6",
+      "a15.h4",
+      "a2.h0",
+      "a2.h5",
+      "a3.h4",
+      "a3.h7",
+      "a4.h2",
+      "a5.h1",
+      "a5.h2",
+      "a5.h3",
+      "a6.h1",
+      "a6.h6",
+      "a8.h1",
+      "a8.h6",
+      "a8.h7",
+      "m15",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h2",
+      "a10.h2",
+      "a10.h4",
+      "a12.h4",
+      "a13.h3",
+      "a13.h5",
+      "a14.h2",
+      "a15.h0",
+      "a2.h0",
+      "a3.h2",
+      "a3.h7",
+      "a4.h0",
+      "a4.h2",
+      "a6.h1",
+      "a6.h7",
+      "a7.h3",
+      "a8.h3",
+      "a9.h3",
+      "a9.h6",
+      "m10",
+      "m12",
+      "m14",
+      "m5"
+     ],
+     [
+      "a1.h2",
+      "a13.h0",
+      "a13.h3",
+      "a13.h5",
+      "a13.h7",
+      "a14.h0",
+      "a14.h2",
+      "a14.h4",
+      "a15.h7",
+      "a3.h2",
+      "a3.h4",
+      "a4.h0",
+      "a4.h1",
+      "a6.h0",
+      "a9.h0",
+      "a9.h2",
+      "a9.h3",
+      "a9.h6",
+      "a9.h7",
+      "m15",
+      "m5",
+      "m7",
+      "m9"
+     ],
+     [
+      "a1.h2",
+      "a10.h1",
+      "a11.h0",
+      "a11.h3",
+      "a12.h2",
+      "a13.h5",
+      "a14.h3",
+      "a15.h4",
+      "a15.h7",
+      "a3.h4",
+      "a3.h7",
+      "a5.h1",
+      "a6.h4",
+      "a6.h5",
+      "a8.h3",
+      "a8.h5",
+      "a8.h7",
+      "a9.h2",
+      "a9.h3",
+      "m10",
+      "m11",
+      "m12",
+      "m8"
+     ],
+     [
+      "a10.h3",
+      "a10.h7",
+      "a11.h3",
+      "a12.h5",
+      "a13.h3",
+      "a14.h5",
+      "a15.h2",
+      "a2.h1",
+      "a2.h3",
+      "a3.h1",
+      "a3.h2",
+      "a4.h1",
+      "a5.h0",
+      "a6.h0",
+      "a6.h5",
+      "a7.h6",
+      "a9.h2",
+      "a9.h6",
+      "a9.h7",
+      "m11",
+      "m13",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a10.h2",
+      "a10.h4",
+      "a10.h7",
+      "a13.h3",
+      "a14.h0",
+      "a14.h5",
+      "a14.h6",
+      "a15.h2",
+      "a2.h1",
+      "a2.h3",
+      "a3.h1",
+      "a3.h3",
+      "a5.h2",
+      "a5.h3",
+      "a6.h1",
+      "a6.h4",
+      "a8.h5",
+      "a9.h2",
+      "m10",
+      "m12",
+      "m13",
+      "m15"
+     ],
+     [
+      "a10.h0",
+      "a10.h1",
+      "a11.h0",
+      "a12.h4",
+      "a13.h4",
+      "a14.h1",
+      "a14.h3",
+      "a2.h0",
+      "a2.h1",
+      "a3.h1",
+      "a3.h7",
+      "a5.h5",
+      "a6.h0",
+      "a6.h1",
+      "a6.h4",
+      "a6.h6",
+      "a7.h4",
+      "a8.h5",
+      "a9.h0",
+      "m13",
+      "m4",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h2",
+      "a10.h0",
+      "a10.h3",
+      "a11.h0",
+      "a12.h4",
+      "a12.h5",
+      "a13.h4",
+      "a15.h0",
+      "a2.h1",
+      "a3.h0",
+      "a4.h0",
+      "a6.h1",
+      "a6.h3",
+      "a6.h5",
+      "a7.h6",
+      "a8.h1",
+      "a8.h6",
+      "a9.h2",
+      "a9.h7",
+      "m15",
+      "m4",
+      "m5",
+      "m7"
+     ],
+     [
+      "a1.h2",
+      "a10.h2",
+      "a10.h3",
+      "a11.h0",
+      "a13.h4",
+      "a13.h5",
+      "a14.h2",
+      "a15.h5",
+      "a2.h0",
+      "a2.h3",
+      "a3.h0",
+      "a3.h1",
+      "a4.h0",
+      "a4.h1",
+      "a6.h3",
+      "a6.h7",
+      "a7.h4",
+      "a9.h0",
+      "a9.h3",
+      "m10",
+      "m14",
+      "m6",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a10.h3",
+      "a10.h4",
+      "a11.h0",
+      "a11.h1",
+      "a12.h5",
+      "a14.h3",
+      "a14.h6",
+      "a2.h3",
+      "a2.h5",
+      "a3.h1",
+      "a4.h0",
+      "a6.h0",
+      "a6.h1",
+      "a6.h7",
+      "a7.h4",
+      "a8.h3",
+      "a9.h3",
+      "a9.h6",
+      "m11",
+      "m14",
+      "m5",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a1.h3",
+      "a13.h4",
+      "a13.h7",
+      "a15.h2",
+      "a15.h7",
+      "a7.h6",
+      "a9.h6",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5607457160949707,
+   "witness_effect": 4.663587838411331,
+   "control_effects": {
+    "random": [
+     3.998454734683037,
+     3.2950800359249115,
+     4.3037943840026855,
+     2.733399972319603,
+     4.121779173612595,
+     1.4891112595796585,
+     1.2731803208589554,
+     1.0340085923671722,
+     2.24691966176033,
+     3.32877941429615
+    ],
+    "top_attribution": [
+     4.64089098572731
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 20.0215646577999
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V1, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a13.h7",
+    "a4.h3"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 109,
+   "controls": {
+    "random": [
+     [
+      "a4.h6",
+      "a6.h7"
+     ],
+     [
+      "a5.h2",
+      "a6.h7"
+     ],
+     [
+      "a2.h1",
+      "a4.h0"
+     ],
+     [
+      "a10.h4",
+      "a12.h4"
+     ],
+     [
+      "a1.h5",
+      "a14.h1"
+     ],
+     [
+      "a1.h0",
+      "a14.h2"
+     ],
+     [
+      "a10.h3",
+      "a14.h5"
+     ],
+     [
+      "a15.h5",
+      "a2.h7"
+     ],
+     [
+      "a11.h0",
+      "a5.h3"
+     ],
+     [
+      "a12.h7",
+      "a8.h3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h5",
+      "a4.h1"
+     ],
+     [
+      "a13.h0",
+      "a4.h1"
+     ],
+     [
+      "a13.h0",
+      "a4.h2"
+     ],
+     [
+      "a13.h0",
+      "a4.h7"
+     ],
+     [
+      "a13.h4",
+      "a4.h2"
+     ],
+     [
+      "a13.h3",
+      "a4.h7"
+     ],
+     [
+      "a13.h0",
+      "a4.h6"
+     ],
+     [
+      "a13.h0",
+      "a4.h0"
+     ],
+     [
+      "a13.h0",
+      "a4.h6"
+     ],
+     [
+      "a13.h5",
+      "a4.h0"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.5607457160949707,
+   "witness_effect": 3.9033491015434265,
+   "control_effects": {
+    "random": [
+     -0.0024056732654571533,
+     0.0,
+     -0.01458856463432312,
+     0.0,
+     0.05440087616443634,
+     -0.001034557819366455,
+     0.0014186948537826538,
+     -0.010695114731788635,
+     0.08909755945205688,
+     0.0
+    ],
+    "same_layer": [
+     -0.0037146806716918945,
+     -0.05999875068664551,
+     -0.08939175307750702,
+     0.07209494709968567,
+     0.07578551769256592,
+     0.12718752026557922,
+     -0.06069968640804291,
+     -0.07493220269680023,
+     -0.06069968640804291,
+     -0.01837855577468872
+    ],
+    "top_attribution": [
+     4.542108982801437
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 34.44430170301348
+  },
+  "source|B|topic|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia1b-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, q).",
+   "components": [
+    "a6.h3",
+    "m5"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 114,
+   "controls": {
+    "random": [
+     [
+      "a15.h5",
+      "m4"
+     ],
+     [
+      "a14.h0",
+      "m15"
+     ],
+     [
+      "a1.h7",
+      "m13"
+     ],
+     [
+      "a1.h2",
+      "m3"
+     ],
+     [
+      "a6.h6",
+      "m6"
+     ],
+     [
+      "a2.h4",
+      "m6"
+     ],
+     [
+      "a10.h0",
+      "m15"
+     ],
+     [
+      "a12.h1",
+      "m1"
+     ],
+     [
+      "a2.h2",
+      "m9"
+     ],
+     [
+      "a11.h6",
+      "m11"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a6.h2",
+      "m4"
+     ],
+     [
+      "a6.h0",
+      "m6"
+     ],
+     [
+      "a6.h2",
+      "m4"
+     ],
+     [
+      "a6.h2",
+      "m4"
+     ],
+     [
+      "a6.h2",
+      "m4"
+     ],
+     [
+      "a6.h2",
+      "m6"
+     ],
+     [
+      "a6.h0",
+      "m6"
+     ],
+     [
+      "a6.h5",
+      "m6"
+     ],
+     [
+      "a6.h0",
+      "m6"
+     ],
+     [
+      "a6.h1",
+      "m4"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.63851398229599,
+   "witness_effect": 0.8970821797847748,
+   "control_effects": {
+    "random": [
+     0.32495826482772827,
+     0.8192783296108246,
+     0.1089688241481781,
+     0.07394769787788391,
+     0.15534868836402893,
+     0.15534868836402893,
+     0.8288664221763611,
+     0.00750422477722168,
+     0.6882551312446594,
+     1.4882278740406036
+    ],
+    "same_layer": [
+     0.2804946303367615,
+     0.7745789885520935,
+     0.2804946303367615,
+     0.2804946303367615,
+     0.2804946303367615,
+     0.15534868836402893,
+     0.7745789885520935,
+     0.1615353524684906,
+     0.7745789885520935,
+     0.2804946303367615
+    ],
+    "top_attribution": [
+     5.2303138971328735
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 33.91041650110856
+  }
+ }
+}

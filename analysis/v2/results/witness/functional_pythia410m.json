@@ -1,0 +1,6666 @@
+{
+ "settings": {
+  "target": "pythia410m",
+  "witness": "f8eeae9c58e0d39a3e700f93e86daacec8c77994bae9db819dc4e46ef099f114",
+  "draws": 10,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "cfs_dir": "analysis/v2/cfs",
+  "controls": [
+   "same_function",
+   "same_function_coarse"
+  ]
+ },
+ "groups": {
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a19.h9",
+    "a21.h7",
+    "a22.h14",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 0.7443926930427551,
+   "circuit_cnp": 1.3785898387432098,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a19.h15",
+    "a20.h4",
+    "a21.h6",
+    "a22.h3",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 1.6756785809993744,
+   "circuit_cnp": 1.2970508635044098,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|greaterthan|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a11.h1",
+    "a11.h14",
+    "a12.h10",
+    "a12.h12",
+    "a12.h8",
+    "a13.h12",
+    "a14.h1",
+    "a14.h6",
+    "a15.h12",
+    "a15.h8",
+    "a16.h9",
+    "a17.h3",
+    "a17.h8",
+    "a18.h4",
+    "a19.h15",
+    "a22.h6",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 3.312491238117218,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a19.h15",
+    "a20.h4",
+    "a21.h7",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 2.635691672563553,
+   "circuit_cnp": 1.509692758321762,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a18.h12",
+    "a18.h2",
+    "a22.h11",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 2.04801481962204,
+   "circuit_cnp": 1.9002337455749512,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a21.h7",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22"
+   ],
+   "witness_effect": -0.06902609765529633,
+   "circuit_cnp": 0.25588734447956085,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 0.9610890299081802,
+   "circuit_cnp": 0.928011417388916,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "operation|B|time|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "time",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a22.h3",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 1.5393085479736328,
+   "circuit_cnp": 1.7585089802742004,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|greaterthan|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a10.h4",
+    "a11.h1",
+    "a11.h14",
+    "a6.h3",
+    "a7.h1",
+    "a8.h6",
+    "m10",
+    "m12",
+    "m13",
+    "m16",
+    "m17",
+    "m18",
+    "m20",
+    "m9"
+   ],
+   "witness_effect": 2.344940721988678,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a0.h4",
+    "a1.h10",
+    "a18.h11",
+    "a18.h2",
+    "a18.h4",
+    "a19.h15",
+    "a19.h3",
+    "a19.h9",
+    "a21.h2",
+    "a21.h7",
+    "a22.h11",
+    "a3.h1",
+    "a3.h9",
+    "a4.h9",
+    "a5.h2",
+    "a5.h4",
+    "a5.h8",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m0",
+    "m2",
+    "m4",
+    "m5",
+    "m6"
+   ],
+   "witness_effect": 5.043369472026825,
+   "circuit_cnp": 1.509692758321762,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|instrument|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a10.h10",
+    "a11.h8",
+    "a12.h14",
+    "a13.h6",
+    "a14.h10",
+    "a14.h11",
+    "a14.h3",
+    "a14.h7",
+    "a15.h2",
+    "a16.h15",
+    "a16.h2",
+    "a2.h7",
+    "a3.h4",
+    "a3.h9",
+    "a5.h2",
+    "a5.h4",
+    "a5.h8",
+    "a5.h9",
+    "a7.h0"
+   ],
+   "witness_effect": 3.092697888612747,
+   "circuit_cnp": 1.509692758321762,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|ioi|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a18.h8",
+    "a19.h12",
+    "a19.h15",
+    "a19.h3",
+    "a20.h13",
+    "a20.h15",
+    "a6.h0",
+    "a7.h8",
+    "a9.h9",
+    "m19"
+   ],
+   "witness_effect": 0.4550647810101509,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|ioi|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a10.h5",
+    "a11.h4",
+    "a11.h8",
+    "a12.h0",
+    "a13.h1",
+    "a13.h5",
+    "a15.h11",
+    "a15.h2",
+    "a15.h8",
+    "a16.h0",
+    "a17.h12",
+    "a17.h2",
+    "a17.h3",
+    "a17.h7",
+    "a18.h8",
+    "a19.h12",
+    "a19.h15",
+    "a20.h13",
+    "a20.h15",
+    "a6.h3",
+    "a9.h3"
+   ],
+   "witness_effect": 3.1319678351283073,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|path|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22"
+   ],
+   "witness_effect": -0.10310210287570953,
+   "circuit_cnp": 0.25588734447956085,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|path|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a5.h5",
+    "a7.h0",
+    "m18",
+    "m19",
+    "m2",
+    "m21",
+    "m22"
+   ],
+   "witness_effect": -0.27949798107147217,
+   "circuit_cnp": 0.25588734447956085,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a6.h13",
+    "a6.h9",
+    "a7.h2",
+    "a8.h0",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m6",
+    "m7",
+    "m8"
+   ],
+   "witness_effect": 0.9346329867839813,
+   "circuit_cnp": 0.928011417388916,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a21.h2",
+    "a6.h0",
+    "a7.h8",
+    "a9.h5",
+    "a9.h9",
+    "m10",
+    "m14",
+    "m7",
+    "m8"
+   ],
+   "witness_effect": 0.2837962210178375,
+   "circuit_cnp": 0.928011417388916,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a22.h11",
+    "a7.h8"
+   ],
+   "witness_effect": 3.3872118294239044,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a22.h11"
+   ],
+   "witness_effect": 3.388413220643997,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|time|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a12.h5",
+    "a14.h11",
+    "a14.h3",
+    "a22.h11",
+    "a7.h0",
+    "a8.h15",
+    "a8.h5",
+    "m0",
+    "m5"
+   ],
+   "witness_effect": 3.16340634226799,
+   "circuit_cnp": 1.7585089802742004,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "task|B|greaterthan|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a11.h1",
+    "a11.h14",
+    "a12.h10",
+    "a12.h12",
+    "a12.h8",
+    "a13.h12",
+    "a14.h1",
+    "a14.h6",
+    "a15.h12",
+    "a15.h8",
+    "a16.h9",
+    "a17.h3",
+    "a17.h8",
+    "a18.h4",
+    "a19.h15",
+    "a22.h6",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 3.312491238117218,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "task|B|source|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "source",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m6",
+    "m7"
+   ],
+   "witness_effect": 0.7021960616111755,
+   "circuit_cnp": 0.928011417388916,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "chain|chain|greaterthan|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "source": "H1",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a11.h1",
+    "a11.h14"
+   ],
+   "witness_effect": 1.1508475989103317,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {
+    "same_function": [
+     [
+      "a15.h8",
+      "a17.h15"
+     ],
+     [
+      "a10.h0",
+      "a15.h8"
+     ],
+     [
+      "a11.h9",
+      "a20.h13"
+     ],
+     [
+      "a11.h2",
+      "a11.h9"
+     ],
+     [
+      "a11.h2",
+      "a8.h6"
+     ],
+     [
+      "a10.h0",
+      "a8.h6"
+     ],
+     [
+      "a10.h0",
+      "a12.h7"
+     ],
+     [
+      "a1.h9",
+      "a17.h15"
+     ],
+     [
+      "a17.h15",
+      "a8.h6"
+     ],
+     [
+      "a10.h0",
+      "a12.h7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a11.h9",
+      "a12.h11"
+     ],
+     [
+      "a1.h2",
+      "a10.h13"
+     ],
+     [
+      "a5.h5",
+      "a6.h0"
+     ],
+     [
+      "a1.h9",
+      "a16.h9"
+     ],
+     [
+      "a1.h9",
+      "a7.h12"
+     ],
+     [
+      "a8.h14",
+      "a8.h7"
+     ],
+     [
+      "a10.h13",
+      "a11.h2"
+     ],
+     [
+      "a10.h0",
+      "a8.h7"
+     ],
+     [
+      "a10.h0",
+      "a8.h6"
+     ],
+     [
+      "a5.h12",
+      "a7.h1"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.6373207718133926,
+   "control_effects": {
+    "same_function": [
+     0.095918208360672,
+     0.09850524365901947,
+     -0.019414469599723816,
+     0.02406221628189087,
+     0.08934266865253448,
+     0.08553910255432129,
+     -0.03629559278488159,
+     0.04112738370895386,
+     0.08380095660686493,
+     -0.03629559278488159
+    ],
+    "same_function_coarse": [
+     -0.025757133960723877,
+     -0.06793293356895447,
+     -0.049413472414016724,
+     0.3075889050960541,
+     -0.022479385137557983,
+     -0.01668141782283783,
+     -0.0047757625579833984,
+     0.040516048669815063,
+     0.08553910255432129,
+     0.2140941023826599
+    ]
+   },
+   "status": "evaluated"
+  },
+  "chain|chain|greaterthan|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "source": "H2",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a11.h1",
+    "a11.h14"
+   ],
+   "witness_effect": 1.1508475989103317,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {
+    "same_function": [
+     [
+      "a15.h8",
+      "a17.h15"
+     ],
+     [
+      "a10.h0",
+      "a12.h7"
+     ],
+     [
+      "a12.h7",
+      "a20.h13"
+     ],
+     [
+      "a1.h9",
+      "a17.h15"
+     ],
+     [
+      "a15.h8",
+      "a17.h15"
+     ],
+     [
+      "a11.h2",
+      "a12.h7"
+     ],
+     [
+      "a10.h0",
+      "a12.h7"
+     ],
+     [
+      "a15.h8",
+      "a20.h13"
+     ],
+     [
+      "a11.h2",
+      "a12.h7"
+     ],
+     [
+      "a20.h13",
+      "a8.h6"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h11",
+      "a5.h12"
+     ],
+     [
+      "a7.h12",
+      "a8.h8"
+     ],
+     [
+      "a10.h0",
+      "a20.h13"
+     ],
+     [
+      "a12.h7",
+      "a20.h13"
+     ],
+     [
+      "a5.h12",
+      "a8.h8"
+     ],
+     [
+      "a10.h13",
+      "a13.h14"
+     ],
+     [
+      "a13.h0",
+      "a7.h12"
+     ],
+     [
+      "a11.h9",
+      "a8.h7"
+     ],
+     [
+      "a17.h4",
+      "a5.h5"
+     ],
+     [
+      "a13.h14",
+      "a8.h7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.6373207718133926,
+   "control_effects": {
+    "same_function": [
+     0.095918208360672,
+     -0.03629559278488159,
+     -0.07547365128993988,
+     0.04112738370895386,
+     0.095918208360672,
+     -0.03235417604446411,
+     -0.03629559278488159,
+     0.05788354575634003,
+     -0.03235417604446411,
+     0.04621011018753052
+    ],
+    "same_function_coarse": [
+     -0.009336292743682861,
+     -0.02029915153980255,
+     0.05074368417263031,
+     -0.07547365128993988,
+     -0.013323649764060974,
+     -0.05174432694911957,
+     -0.01658371090888977,
+     -0.030914127826690674,
+     0.01816573739051819,
+     -0.005423456430435181
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|ioi|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a10.h12",
+    "a10.h7",
+    "a12.h11",
+    "a6.h3",
+    "a7.h1",
+    "a8.h13",
+    "a8.h4",
+    "a8.h6",
+    "a9.h2",
+    "a9.h3",
+    "a9.h9"
+   ],
+   "witness_effect": 1.6387870833277702,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h13",
+      "a11.h0",
+      "a11.h15",
+      "a13.h11",
+      "a13.h13",
+      "a17.h15",
+      "a17.h8",
+      "a21.h5",
+      "a22.h9",
+      "a8.h11",
+      "a9.h11"
+     ],
+     [
+      "a11.h2",
+      "a13.h13",
+      "a18.h6",
+      "a21.h5",
+      "a7.h6",
+      "a7.h7",
+      "a9.h0",
+      "a9.h1",
+      "a9.h11",
+      "a9.h4",
+      "a9.h6"
+     ],
+     [
+      "a10.h11",
+      "a11.h5",
+      "a12.h1",
+      "a12.h15",
+      "a13.h14",
+      "a17.h15",
+      "a18.h2",
+      "a21.h6",
+      "a8.h7",
+      "a9.h6",
+      "a9.h7"
+     ],
+     [
+      "a10.h13",
+      "a10.h6",
+      "a12.h10",
+      "a15.h4",
+      "a16.h12",
+      "a17.h12",
+      "a21.h5",
+      "a7.h5",
+      "a7.h6",
+      "a8.h3",
+      "a8.h9"
+     ],
+     [
+      "a11.h0",
+      "a16.h5",
+      "a17.h11",
+      "a17.h12",
+      "a17.h8",
+      "a18.h9",
+      "a21.h4",
+      "a21.h6",
+      "a8.h9",
+      "a9.h11",
+      "a9.h8"
+     ],
+     [
+      "a1.h15",
+      "a10.h11",
+      "a11.h5",
+      "a12.h1",
+      "a13.h2",
+      "a16.h12",
+      "a18.h2",
+      "a6.h14",
+      "a7.h7",
+      "a8.h12",
+      "a9.h8"
+     ],
+     [
+      "a10.h11",
+      "a10.h13",
+      "a15.h6",
+      "a16.h5",
+      "a17.h11",
+      "a17.h15",
+      "a6.h0",
+      "a6.h14",
+      "a7.h4",
+      "a8.h7",
+      "a9.h6"
+     ],
+     [
+      "a11.h2",
+      "a13.h11",
+      "a16.h1",
+      "a17.h11",
+      "a21.h6",
+      "a22.h9",
+      "a6.h0",
+      "a6.h14",
+      "a7.h7",
+      "a8.h9",
+      "a9.h11"
+     ],
+     [
+      "a10.h11",
+      "a10.h6",
+      "a11.h0",
+      "a12.h0",
+      "a12.h10",
+      "a13.h11",
+      "a15.h6",
+      "a18.h14",
+      "a7.h15",
+      "a8.h11",
+      "a9.h0"
+     ],
+     [
+      "a1.h15",
+      "a10.h11",
+      "a10.h6",
+      "a12.h0",
+      "a17.h9",
+      "a18.h14",
+      "a21.h6",
+      "a7.h3",
+      "a8.h11",
+      "a8.h7",
+      "a9.h0"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h5",
+      "a11.h4",
+      "a16.h12",
+      "a19.h9",
+      "a20.h1",
+      "a21.h6",
+      "a4.h15",
+      "a5.h7",
+      "a7.h11",
+      "a7.h6",
+      "a8.h14"
+     ],
+     [
+      "a0.h0",
+      "a10.h5",
+      "a11.h7",
+      "a15.h6",
+      "a15.h7",
+      "a17.h8",
+      "a21.h10",
+      "a3.h6",
+      "a6.h9",
+      "a7.h2",
+      "a8.h2"
+     ],
+     [
+      "a1.h15",
+      "a10.h9",
+      "a11.h10",
+      "a11.h4",
+      "a12.h3",
+      "a13.h3",
+      "a17.h9",
+      "a19.h3",
+      "a2.h10",
+      "a22.h9",
+      "a6.h1"
+     ],
+     [
+      "a12.h3",
+      "a14.h12",
+      "a14.h3",
+      "a15.h7",
+      "a16.h0",
+      "a19.h9",
+      "a22.h10",
+      "a3.h2",
+      "a6.h11",
+      "a6.h12",
+      "a9.h13"
+     ],
+     [
+      "a0.h0",
+      "a1.h14",
+      "a10.h15",
+      "a11.h13",
+      "a11.h14",
+      "a11.h2",
+      "a14.h11",
+      "a15.h7",
+      "a19.h12",
+      "a21.h13",
+      "a22.h10"
+     ],
+     [
+      "a0.h5",
+      "a10.h5",
+      "a12.h13",
+      "a12.h4",
+      "a13.h11",
+      "a21.h13",
+      "a5.h14",
+      "a5.h2",
+      "a7.h12",
+      "a8.h9",
+      "a9.h4"
+     ],
+     [
+      "a10.h9",
+      "a11.h15",
+      "a13.h12",
+      "a15.h5",
+      "a15.h7",
+      "a19.h3",
+      "a21.h6",
+      "a5.h7",
+      "a7.h10",
+      "a7.h3",
+      "a7.h4"
+     ],
+     [
+      "a1.h4",
+      "a10.h11",
+      "a10.h15",
+      "a11.h7",
+      "a13.h11",
+      "a13.h2",
+      "a13.h6",
+      "a14.h7",
+      "a23.h12",
+      "a7.h4",
+      "a8.h1"
+     ],
+     [
+      "a10.h14",
+      "a11.h4",
+      "a11.h5",
+      "a14.h12",
+      "a20.h4",
+      "a21.h1",
+      "a6.h10",
+      "a6.h15",
+      "a7.h11",
+      "a8.h9",
+      "a9.h10"
+     ],
+     [
+      "a0.h5",
+      "a1.h2",
+      "a12.h3",
+      "a14.h1",
+      "a16.h12",
+      "a21.h7",
+      "a3.h11",
+      "a4.h15",
+      "a6.h10",
+      "a6.h11",
+      "a6.h15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.7069584056735039,
+   "control_effects": {
+    "same_function": [
+     0.08605878800153732,
+     0.18253210932016373,
+     0.04489963501691818,
+     0.00162457674741745,
+     0.881785124540329,
+     0.8337201103568077,
+     0.28612595051527023,
+     0.46730733662843704,
+     0.274045392870903,
+     0.3237922340631485
+    ],
+    "same_function_coarse": [
+     1.0518491938710213,
+     0.4644193947315216,
+     0.9636441245675087,
+     0.9142399579286575,
+     -0.038941383361816406,
+     0.3547419533133507,
+     0.2707415372133255,
+     0.31530532985925674,
+     0.8351899310946465,
+     -0.05469788610935211
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a22.h11",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h9",
+    "a7.h2",
+    "a9.h5",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 2.1412231028079987,
+   "circuit_cnp": 1.2412984073162079,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h6",
+      "a13.h0",
+      "a20.h4",
+      "a21.h10",
+      "a22.h6",
+      "a23.h1",
+      "a23.h12",
+      "a3.h5",
+      "m11",
+      "m17",
+      "m3",
+      "m4",
+      "m6",
+      "m8"
+     ],
+     [
+      "a1.h13",
+      "a12.h5",
+      "a17.h4",
+      "a19.h2",
+      "a21.h10",
+      "a3.h9",
+      "a4.h8",
+      "a7.h12",
+      "m12",
+      "m17",
+      "m3",
+      "m4",
+      "m6",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a1.h14",
+      "a1.h2",
+      "a12.h5",
+      "a16.h15",
+      "a17.h4",
+      "a3.h8",
+      "a5.h3",
+      "m11",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "a1.h13",
+      "a1.h14",
+      "a1.h6",
+      "a16.h15",
+      "a17.h4",
+      "a2.h3",
+      "a4.h7",
+      "m14",
+      "m17",
+      "m3",
+      "m4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a2.h0",
+      "a2.h5",
+      "a20.h4",
+      "a22.h3",
+      "a3.h8",
+      "a4.h4",
+      "a5.h4",
+      "a7.h10",
+      "m12",
+      "m17",
+      "m3",
+      "m4",
+      "m6",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a12.h5",
+      "a17.h4",
+      "a20.h4",
+      "a21.h10",
+      "a3.h3",
+      "a7.h10",
+      "a7.h5",
+      "m15",
+      "m16",
+      "m17",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h13",
+      "a17.h4",
+      "a19.h2",
+      "a2.h3",
+      "a21.h10",
+      "a23.h11",
+      "a4.h6",
+      "a7.h12",
+      "m12",
+      "m17",
+      "m3",
+      "m4",
+      "m5",
+      "m9"
+     ],
+     [
+      "a0.h0",
+      "a13.h10",
+      "a17.h4",
+      "a20.h12",
+      "a21.h10",
+      "a5.h12",
+      "a5.h4",
+      "a7.h10",
+      "m12",
+      "m16",
+      "m17",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h0",
+      "a1.h14",
+      "a2.h14",
+      "a21.h0",
+      "a23.h12",
+      "a3.h8",
+      "a5.h12",
+      "a7.h12",
+      "m13",
+      "m14",
+      "m17",
+      "m3",
+      "m4",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a1.h0",
+      "a1.h14",
+      "a1.h5",
+      "a12.h2",
+      "a19.h2",
+      "a2.h15",
+      "a3.h11",
+      "m12",
+      "m17",
+      "m3",
+      "m4",
+      "m6",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h0",
+      "a1.h9",
+      "a10.h2",
+      "a13.h0",
+      "a17.h0",
+      "a8.h10",
+      "a8.h15",
+      "a9.h12",
+      "m13",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m8"
+     ],
+     [
+      "a10.h1",
+      "a13.h10",
+      "a15.h13",
+      "a23.h1",
+      "a4.h15",
+      "a5.h8",
+      "a7.h0",
+      "a9.h1",
+      "m12",
+      "m13",
+      "m17",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h10",
+      "a10.h13",
+      "a11.h9",
+      "a15.h3",
+      "a16.h0",
+      "a16.h5",
+      "a17.h4",
+      "a5.h1",
+      "m12",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h11",
+      "a10.h2",
+      "a17.h4",
+      "a19.h2",
+      "a3.h0",
+      "a4.h4",
+      "a4.h8",
+      "a9.h7",
+      "m15",
+      "m16",
+      "m17",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a12.h0",
+      "a16.h15",
+      "a2.h0",
+      "a2.h1",
+      "a3.h10",
+      "a4.h4",
+      "a5.h8",
+      "a9.h13",
+      "m11",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h2",
+      "a1.h3",
+      "a17.h13",
+      "a18.h12",
+      "a19.h3",
+      "a3.h5",
+      "a5.h6",
+      "a7.h12",
+      "m14",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h5",
+      "a11.h9",
+      "a13.h10",
+      "a2.h2",
+      "a3.h8",
+      "a8.h12",
+      "a8.h4",
+      "a9.h13",
+      "m11",
+      "m13",
+      "m17",
+      "m3",
+      "m4",
+      "m8"
+     ],
+     [
+      "a1.h12",
+      "a11.h4",
+      "a12.h14",
+      "a14.h3",
+      "a16.h3",
+      "a19.h3",
+      "a7.h11",
+      "a9.h12",
+      "m14",
+      "m17",
+      "m3",
+      "m4",
+      "m5",
+      "m8"
+     ],
+     [
+      "a1.h12",
+      "a10.h10",
+      "a10.h13",
+      "a10.h15",
+      "a11.h11",
+      "a3.h5",
+      "a8.h15",
+      "a8.h5",
+      "m12",
+      "m16",
+      "m17",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a1.h0",
+      "a1.h13",
+      "a2.h13",
+      "a3.h14",
+      "a4.h13",
+      "a4.h6",
+      "a5.h10",
+      "a7.h5",
+      "m14",
+      "m15",
+      "m17",
+      "m3",
+      "m4",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.2412984073162079,
+   "control_effects": {
+    "same_function": [
+     1.248843014240265,
+     1.8385255336761475,
+     1.4636861681938171,
+     1.993255615234375,
+     0.9349599480628967,
+     1.4470459520816803,
+     0.7770763337612152,
+     1.464868426322937,
+     1.2284999787807465,
+     0.9652856886386871
+    ],
+    "same_function_coarse": [
+     1.1090905368328094,
+     0.14646482467651367,
+     0.8914767205715179,
+     1.4151836037635803,
+     1.1057191491127014,
+     0.8324755728244781,
+     0.9172334671020508,
+     1.1632274985313416,
+     0.19408854842185974,
+     1.0411796867847443
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a16.h2",
+    "m12",
+    "m15"
+   ],
+   "witness_effect": 0.2696152925491333,
+   "circuit_cnp": 1.3785898387432098,
+   "controls": {
+    "same_function": [
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m11",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a17.h4",
+      "m14",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m2",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a17.h4",
+      "m2",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a17.h4",
+      "m14",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m11",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m2",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m13",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m14",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m14",
+      "m7"
+     ],
+     [
+      "a17.h4",
+      "m11",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3785898387432098,
+   "control_effects": {
+    "same_function": [
+     0.014654546976089478,
+     0.014654546976089478,
+     0.014654546976089478,
+     -0.0360853374004364,
+     0.48260509967803955,
+     0.014654546976089478,
+     0.48260509967803955,
+     0.20903447270393372,
+     0.19608250260353088,
+     0.014654546976089478
+    ],
+    "same_function_coarse": [
+     0.19608250260353088,
+     0.48260509967803955,
+     0.20903447270393372,
+     -0.0360853374004364,
+     0.014654546976089478,
+     0.19608250260353088,
+     0.014654546976089478,
+     0.20903447270393372,
+     0.20903447270393372,
+     -0.0360853374004364
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a10.h3",
+    "a6.h3",
+    "m11",
+    "m14",
+    "m15",
+    "m16"
+   ],
+   "witness_effect": 0.2617981433868408,
+   "circuit_cnp": 1.3785898387432098,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h12",
+      "a6.h0",
+      "m12",
+      "m2",
+      "m22",
+      "m7"
+     ],
+     [
+      "a20.h5",
+      "a7.h1",
+      "m12",
+      "m2",
+      "m23",
+      "m7"
+     ],
+     [
+      "a14.h2",
+      "a9.h1",
+      "m13",
+      "m2",
+      "m22",
+      "m7"
+     ],
+     [
+      "a14.h10",
+      "a7.h1",
+      "m2",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h8",
+      "a7.h4",
+      "m13",
+      "m19",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h1",
+      "a17.h14",
+      "m2",
+      "m23",
+      "m7",
+      "m9"
+     ],
+     [
+      "a10.h11",
+      "a18.h2",
+      "m2",
+      "m22",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h5",
+      "a20.h15",
+      "m12",
+      "m13",
+      "m19",
+      "m7"
+     ],
+     [
+      "a12.h9",
+      "a20.h5",
+      "m12",
+      "m13",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h0",
+      "a18.h2",
+      "m13",
+      "m18",
+      "m7",
+      "m9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a19.h15",
+      "a6.h14",
+      "m13",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a13.h5",
+      "a4.h0",
+      "m12",
+      "m18",
+      "m2",
+      "m7"
+     ],
+     [
+      "a3.h13",
+      "a6.h15",
+      "m13",
+      "m18",
+      "m2",
+      "m7"
+     ],
+     [
+      "a13.h3",
+      "a8.h12",
+      "m12",
+      "m13",
+      "m18",
+      "m7"
+     ],
+     [
+      "a16.h9",
+      "a5.h6",
+      "m18",
+      "m2",
+      "m7",
+      "m9"
+     ],
+     [
+      "a19.h15",
+      "a4.h3",
+      "m13",
+      "m18",
+      "m2",
+      "m7"
+     ],
+     [
+      "a17.h2",
+      "a5.h3",
+      "m13",
+      "m18",
+      "m2",
+      "m7"
+     ],
+     [
+      "a15.h9",
+      "a16.h12",
+      "m13",
+      "m2",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h9",
+      "a16.h3",
+      "m19",
+      "m2",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h10",
+      "a12.h4",
+      "m2",
+      "m22",
+      "m7",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3785898387432098,
+   "control_effects": {
+    "same_function": [
+     0.6080698370933533,
+     0.2635682225227356,
+     0.4522245526313782,
+     0.1745178997516632,
+     0.3766687512397766,
+     0.6127005815505981,
+     0.9532569944858551,
+     -0.03219619393348694,
+     -0.1559258997440338,
+     0.3479226231575012
+    ],
+    "same_function_coarse": [
+     0.27187588810920715,
+     0.15297150611877441,
+     -0.20035818219184875,
+     -0.16101235151290894,
+     0.21728479862213135,
+     -0.1648184359073639,
+     -0.1823599934577942,
+     -0.15566083788871765,
+     0.3598739802837372,
+     0.8384667932987213
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|goal|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a7.h2",
+    "a9.h5",
+    "m6"
+   ],
+   "witness_effect": 0.33624690771102905,
+   "circuit_cnp": 1.2970508635044098,
+   "controls": {
+    "same_function": [
+     [
+      "a20.h4",
+      "a3.h3",
+      "m7"
+     ],
+     [
+      "a23.h11",
+      "a4.h0",
+      "m14"
+     ],
+     [
+      "a19.h2",
+      "a5.h14",
+      "m14"
+     ],
+     [
+      "a23.h11",
+      "a3.h13",
+      "m21"
+     ],
+     [
+      "a0.h0",
+      "a3.h4",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "a9.h13",
+      "m21"
+     ],
+     [
+      "a12.h14",
+      "a20.h4",
+      "m7"
+     ],
+     [
+      "a14.h3",
+      "a23.h11",
+      "m14"
+     ],
+     [
+      "a21.h2",
+      "a7.h10",
+      "m21"
+     ],
+     [
+      "a20.h4",
+      "a4.h0",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "a9.h12",
+      "m14"
+     ],
+     [
+      "a1.h14",
+      "a12.h13",
+      "m14"
+     ],
+     [
+      "a11.h7",
+      "a5.h10",
+      "m7"
+     ],
+     [
+      "a14.h15",
+      "a5.h10",
+      "m21"
+     ],
+     [
+      "a3.h12",
+      "a9.h15",
+      "m21"
+     ],
+     [
+      "a13.h1",
+      "a3.h6",
+      "m7"
+     ],
+     [
+      "a14.h9",
+      "a16.h3",
+      "m14"
+     ],
+     [
+      "a0.h7",
+      "a9.h15",
+      "m21"
+     ],
+     [
+      "a6.h5",
+      "a7.h9",
+      "m14"
+     ],
+     [
+      "a14.h7",
+      "a21.h1",
+      "m21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.2970508635044098,
+   "control_effects": {
+    "same_function": [
+     0.14239415526390076,
+     0.12914976477622986,
+     0.09619191288948059,
+     0.36268800497055054,
+     0.12062358856201172,
+     0.3996143639087677,
+     0.14172208309173584,
+     0.1412634551525116,
+     0.3836447298526764,
+     0.12195494771003723
+    ],
+    "same_function_coarse": [
+     0.11931520700454712,
+     0.12618499994277954,
+     0.053737252950668335,
+     0.32585608959198,
+     0.3691968619823456,
+     0.00805768370628357,
+     0.10005861520767212,
+     0.3668091595172882,
+     0.1213688850402832,
+     0.3140236735343933
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|goal|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a7.h2",
+    "a9.h5",
+    "m6"
+   ],
+   "witness_effect": 0.33624690771102905,
+   "circuit_cnp": 1.2970508635044098,
+   "controls": {
+    "same_function": [
+     [
+      "a20.h4",
+      "a7.h10",
+      "m21"
+     ],
+     [
+      "a10.h1",
+      "a5.h12",
+      "m14"
+     ],
+     [
+      "a23.h12",
+      "a4.h15",
+      "m7"
+     ],
+     [
+      "a21.h2",
+      "a5.h9",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "a1.h3",
+      "m21"
+     ],
+     [
+      "a3.h12",
+      "a5.h12",
+      "m14"
+     ],
+     [
+      "a20.h4",
+      "a4.h15",
+      "m14"
+     ],
+     [
+      "a5.h4",
+      "a7.h10",
+      "m21"
+     ],
+     [
+      "a19.h2",
+      "a3.h3",
+      "m14"
+     ],
+     [
+      "a19.h2",
+      "a3.h11",
+      "m14"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a15.h15",
+      "a2.h5",
+      "m21"
+     ],
+     [
+      "a20.h1",
+      "a9.h2",
+      "m14"
+     ],
+     [
+      "a13.h10",
+      "a23.h12",
+      "m14"
+     ],
+     [
+      "a1.h11",
+      "a9.h15",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "a15.h7",
+      "m7"
+     ],
+     [
+      "a13.h0",
+      "a9.h10",
+      "m14"
+     ],
+     [
+      "a13.h1",
+      "a2.h7",
+      "m21"
+     ],
+     [
+      "a0.h10",
+      "a19.h6",
+      "m21"
+     ],
+     [
+      "a11.h15",
+      "a2.h13",
+      "m7"
+     ],
+     [
+      "a13.h7",
+      "a22.h11",
+      "m21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.2970508635044098,
+   "control_effects": {
+    "same_function": [
+     0.44572535157203674,
+     0.20051780343055725,
+     0.06969857215881348,
+     0.07124784588813782,
+     0.4117644429206848,
+     0.19602349400520325,
+     0.1935676634311676,
+     0.5497080087661743,
+     0.09619191288948059,
+     0.11083844304084778
+    ],
+    "same_function_coarse": [
+     0.2623010575771332,
+     0.1228090226650238,
+     0.16289782524108887,
+     0.08675283193588257,
+     0.026644468307495117,
+     0.12978529930114746,
+     0.33615773916244507,
+     0.3382197320461273,
+     0.039929330348968506,
+     0.2862674593925476
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a10.h0",
+    "a10.h4",
+    "a11.h1",
+    "a11.h14",
+    "a6.h3",
+    "a7.h1",
+    "a8.h6",
+    "a8.h7",
+    "a8.h9",
+    "m18",
+    "m20",
+    "m22",
+    "m23"
+   ],
+   "witness_effect": 2.2174989134073257,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h2",
+      "a1.h9",
+      "a12.h7",
+      "a12.h8",
+      "a13.h14",
+      "a15.h11",
+      "a16.h9",
+      "a20.h13",
+      "a7.h4",
+      "m0",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a10.h13",
+      "a11.h2",
+      "a11.h7",
+      "a11.h9",
+      "a12.h7",
+      "a12.h9",
+      "a13.h14",
+      "a21.h2",
+      "a7.h12",
+      "m12",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a0.h14",
+      "a10.h13",
+      "a11.h2",
+      "a11.h9",
+      "a12.h8",
+      "a13.h14",
+      "a15.h8",
+      "a8.h3",
+      "a9.h13",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ],
+     [
+      "a0.h15",
+      "a1.h2",
+      "a10.h8",
+      "a11.h2",
+      "a12.h7",
+      "a12.h9",
+      "a15.h8",
+      "a16.h9",
+      "a17.h15",
+      "m12",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a0.h14",
+      "a10.h8",
+      "a11.h2",
+      "a11.h9",
+      "a15.h8",
+      "a17.h15",
+      "a17.h4",
+      "a18.h6",
+      "a2.h2",
+      "m0",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a11.h9",
+      "a12.h7",
+      "a12.h8",
+      "a13.h0",
+      "a13.h14",
+      "a14.h1",
+      "a2.h9",
+      "a20.h13",
+      "a6.h0",
+      "m0",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a0.h14",
+      "a10.h2",
+      "a11.h9",
+      "a12.h15",
+      "a13.h14",
+      "a15.h8",
+      "a17.h15",
+      "a17.h4",
+      "a21.h2",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ],
+     [
+      "a0.h8",
+      "a11.h2",
+      "a11.h9",
+      "a12.h5",
+      "a12.h7",
+      "a12.h8",
+      "a13.h0",
+      "a17.h15",
+      "a9.h13",
+      "m0",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a1.h9",
+      "a10.h12",
+      "a10.h13",
+      "a12.h7",
+      "a12.h8",
+      "a17.h15",
+      "a18.h4",
+      "a20.h13",
+      "a6.h0",
+      "m0",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a11.h2",
+      "a12.h5",
+      "a12.h7",
+      "a13.h0",
+      "a13.h14",
+      "a15.h8",
+      "a18.h9",
+      "a21.h2",
+      "a9.h2",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h14",
+      "a0.h8",
+      "a1.h2",
+      "a10.h1",
+      "a11.h2",
+      "a13.h14",
+      "a13.h5",
+      "a20.h13",
+      "a6.h13",
+      "m0",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a0.h14",
+      "a1.h5",
+      "a12.h11",
+      "a12.h5",
+      "a12.h7",
+      "a2.h6",
+      "a21.h2",
+      "a6.h13",
+      "a7.h12",
+      "m0",
+      "m12",
+      "m14",
+      "m17"
+     ],
+     [
+      "a0.h14",
+      "a10.h13",
+      "a11.h2",
+      "a12.h9",
+      "a13.h5",
+      "a17.h15",
+      "a4.h6",
+      "a6.h0",
+      "a6.h13",
+      "m12",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a0.h14",
+      "a1.h2",
+      "a10.h8",
+      "a13.h0",
+      "a16.h0",
+      "a16.h9",
+      "a20.h13",
+      "a5.h3",
+      "a5.h5",
+      "m0",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a11.h8",
+      "a11.h9",
+      "a12.h8",
+      "a13.h0",
+      "a15.h11",
+      "a20.h13",
+      "a3.h10",
+      "a5.h5",
+      "a8.h14",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ],
+     [
+      "a10.h13",
+      "a12.h5",
+      "a13.h0",
+      "a13.h14",
+      "a15.h11",
+      "a20.h13",
+      "a5.h3",
+      "a7.h2",
+      "a9.h0",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ],
+     [
+      "a1.h2",
+      "a10.h8",
+      "a11.h2",
+      "a13.h0",
+      "a17.h4",
+      "a3.h10",
+      "a5.h4",
+      "a5.h5",
+      "a8.h8",
+      "m12",
+      "m14",
+      "m17",
+      "m21"
+     ],
+     [
+      "a1.h9",
+      "a11.h9",
+      "a13.h0",
+      "a13.h5",
+      "a14.h0",
+      "a16.h9",
+      "a6.h13",
+      "a6.h7",
+      "a8.h8",
+      "m0",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a11.h9",
+      "a12.h5",
+      "a13.h0",
+      "a13.h7",
+      "a15.h11",
+      "a20.h13",
+      "a4.h9",
+      "a8.h8",
+      "a9.h0",
+      "m0",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a1.h2",
+      "a11.h2",
+      "a12.h11",
+      "a12.h4",
+      "a12.h5",
+      "a12.h8",
+      "a15.h11",
+      "a5.h5",
+      "a7.h5",
+      "m0",
+      "m12",
+      "m14",
+      "m21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.6373207718133926,
+   "control_effects": {
+    "same_function": [
+     3.9981821179389954,
+     1.488759621977806,
+     3.897131100296974,
+     2.430483177304268,
+     4.05915392935276,
+     3.990903064608574,
+     3.827375203371048,
+     3.9493719190359116,
+     3.9904038161039352,
+     3.8302149325609207
+    ],
+    "same_function_coarse": [
+     3.9320091903209686,
+     3.867879644036293,
+     2.0166098326444626,
+     4.063544437289238,
+     3.8726153522729874,
+     3.8479706943035126,
+     2.1357632875442505,
+     3.9548900425434113,
+     3.9338470101356506,
+     3.8844064474105835
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a11.h1",
+    "a11.h14"
+   ],
+   "witness_effect": 1.1508475989103317,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h7",
+      "a17.h15"
+     ],
+     [
+      "a10.h0",
+      "a11.h9"
+     ],
+     [
+      "a10.h0",
+      "a11.h9"
+     ],
+     [
+      "a12.h7",
+      "a17.h15"
+     ],
+     [
+      "a11.h2",
+      "a12.h7"
+     ],
+     [
+      "a10.h0",
+      "a12.h7"
+     ],
+     [
+      "a1.h9",
+      "a10.h0"
+     ],
+     [
+      "a10.h0",
+      "a8.h6"
+     ],
+     [
+      "a1.h9",
+      "a10.h0"
+     ],
+     [
+      "a1.h9",
+      "a17.h15"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h11",
+      "a7.h12"
+     ],
+     [
+      "a0.h14",
+      "a15.h8"
+     ],
+     [
+      "a1.h9",
+      "a7.h1"
+     ],
+     [
+      "a20.h13",
+      "a7.h1"
+     ],
+     [
+      "a12.h7",
+      "a20.h13"
+     ],
+     [
+      "a10.h13",
+      "a11.h2"
+     ],
+     [
+      "a1.h9",
+      "a10.h13"
+     ],
+     [
+      "a10.h0",
+      "a8.h7"
+     ],
+     [
+      "a16.h9",
+      "a6.h0"
+     ],
+     [
+      "a13.h14",
+      "a8.h14"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.6373207718133926,
+   "control_effects": {
+    "same_function": [
+     -0.03762957453727722,
+     0.01904110610485077,
+     0.01904110610485077,
+     -0.03762957453727722,
+     -0.03235417604446411,
+     -0.03629559278488159,
+     0.04202927649021149,
+     0.08553910255432129,
+     0.04202927649021149,
+     0.04112738370895386
+    ],
+    "same_function_coarse": [
+     -0.020967185497283936,
+     0.08477994799613953,
+     0.21492590010166168,
+     0.22741104662418365,
+     -0.07547365128993988,
+     -0.0047757625579833984,
+     -0.05630543828010559,
+     0.040516048669815063,
+     0.25682567059993744,
+     -0.008202776312828064
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a6.h3",
+    "a7.h1",
+    "a9.h9"
+   ],
+   "witness_effect": 0.29852551221847534,
+   "circuit_cnp": 2.6373207718133926,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h8",
+      "a15.h9",
+      "a17.h4"
+     ],
+     [
+      "a12.h8",
+      "a17.h4",
+      "a9.h10"
+     ],
+     [
+      "a17.h4",
+      "a18.h0",
+      "a21.h2"
+     ],
+     [
+      "a0.h14",
+      "a10.h8",
+      "a8.h1"
+     ],
+     [
+      "a1.h7",
+      "a15.h11",
+      "a21.h2"
+     ],
+     [
+      "a10.h5",
+      "a12.h8",
+      "a16.h9"
+     ],
+     [
+      "a12.h8",
+      "a17.h4",
+      "a17.h7"
+     ],
+     [
+      "a1.h2",
+      "a12.h8",
+      "a21.h7"
+     ],
+     [
+      "a12.h8",
+      "a22.h2",
+      "a8.h8"
+     ],
+     [
+      "a21.h2",
+      "a23.h2",
+      "a8.h8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h8",
+      "a7.h2",
+      "a8.h14"
+     ],
+     [
+      "a12.h8",
+      "a4.h2",
+      "a5.h12"
+     ],
+     [
+      "a17.h15",
+      "a21.h2",
+      "a3.h3"
+     ],
+     [
+      "a13.h5",
+      "a8.h2",
+      "a8.h6"
+     ],
+     [
+      "a10.h1",
+      "a11.h2",
+      "a12.h8"
+     ],
+     [
+      "a10.h13",
+      "a7.h7",
+      "a9.h0"
+     ],
+     [
+      "a1.h4",
+      "a10.h8",
+      "a20.h13"
+     ],
+     [
+      "a6.h10",
+      "a8.h14",
+      "a9.h0"
+     ],
+     [
+      "a10.h8",
+      "a11.h14",
+      "a12.h15"
+     ],
+     [
+      "a11.h1",
+      "a13.h5",
+      "a15.h5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.6373207718133926,
+   "control_effects": {
+    "same_function": [
+     1.1653548032045364,
+     1.4239565432071686,
+     0.031066447496414185,
+     1.1782711893320084,
+     0.04499568045139313,
+     1.548601821064949,
+     1.4055107980966568,
+     1.3903688490390778,
+     1.4038967341184616,
+     0.03607119619846344
+    ],
+    "same_function_coarse": [
+     1.4116110801696777,
+     1.414447620511055,
+     0.07649986445903778,
+     0.8857820779085159,
+     1.467384934425354,
+     1.0148842483758926,
+     1.1460284143686295,
+     0.9883727431297302,
+     1.8653204590082169,
+     1.2625416815280914
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a0.h5",
+    "a1.h15",
+    "a6.h0",
+    "a7.h8",
+    "a9.h9"
+   ],
+   "witness_effect": 1.0079135075211525,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h2",
+      "a12.h4",
+      "a18.h6",
+      "a21.h6",
+      "a8.h7"
+     ],
+     [
+      "a10.h6",
+      "a12.h14",
+      "a13.h11",
+      "a15.h4",
+      "a17.h15"
+     ],
+     [
+      "a12.h4",
+      "a16.h12",
+      "a21.h4",
+      "a4.h5",
+      "a7.h6"
+     ],
+     [
+      "a11.h6",
+      "a12.h4",
+      "a16.h5",
+      "a6.h13",
+      "a8.h13"
+     ],
+     [
+      "a11.h6",
+      "a12.h5",
+      "a17.h8",
+      "a17.h9",
+      "a9.h8"
+     ],
+     [
+      "a10.h13",
+      "a17.h8",
+      "a18.h6",
+      "a5.h8",
+      "a9.h0"
+     ],
+     [
+      "a10.h6",
+      "a16.h5",
+      "a21.h9",
+      "a7.h1",
+      "a7.h3"
+     ],
+     [
+      "a10.h9",
+      "a12.h1",
+      "a12.h5",
+      "a13.h2",
+      "a8.h13"
+     ],
+     [
+      "a10.h11",
+      "a21.h6",
+      "a6.h14",
+      "a7.h6",
+      "a8.h0"
+     ],
+     [
+      "a0.h3",
+      "a11.h0",
+      "a13.h14",
+      "a17.h9",
+      "a8.h6"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "a10.h2",
+      "a11.h0",
+      "a3.h12",
+      "a9.h11"
+     ],
+     [
+      "a10.h11",
+      "a10.h5",
+      "a3.h7",
+      "a5.h9",
+      "a7.h10"
+     ],
+     [
+      "a10.h2",
+      "a13.h15",
+      "a7.h4",
+      "a8.h1",
+      "a9.h6"
+     ],
+     [
+      "a1.h2",
+      "a10.h12",
+      "a3.h2",
+      "a4.h15",
+      "a8.h12"
+     ],
+     [
+      "a1.h14",
+      "a15.h13",
+      "a20.h4",
+      "a21.h6",
+      "a9.h0"
+     ],
+     [
+      "a10.h7",
+      "a14.h3",
+      "a15.h11",
+      "a17.h15",
+      "a9.h4"
+     ],
+     [
+      "a13.h13",
+      "a16.h0",
+      "a6.h14",
+      "a7.h1",
+      "a7.h5"
+     ],
+     [
+      "a15.h13",
+      "a15.h7",
+      "a2.h10",
+      "a5.h9",
+      "a8.h12"
+     ],
+     [
+      "a0.h0",
+      "a12.h10",
+      "a12.h4",
+      "a14.h7",
+      "a6.h3"
+     ],
+     [
+      "a10.h7",
+      "a13.h0",
+      "a15.h13",
+      "a16.h5",
+      "a23.h6"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.7069584056735039,
+   "control_effects": {
+    "same_function": [
+     0.030523568391799927,
+     0.03094244748353958,
+     0.025203444063663483,
+     -0.09647194296121597,
+     0.771637313067913,
+     -0.04379007965326309,
+     0.9987352266907692,
+     -0.2126713991165161,
+     0.05521555244922638,
+     0.04420797526836395
+    ],
+    "same_function_coarse": [
+     0.026514142751693726,
+     0.40327251702547073,
+     -0.12241742759943008,
+     0.4948396012187004,
+     -0.0011979490518569946,
+     -0.3644663915038109,
+     1.8827527686953545,
+     0.21167515963315964,
+     0.03163175284862518,
+     -0.07220835983753204
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a0.h5",
+    "a5.h5",
+    "a6.h0",
+    "a7.h0",
+    "a9.h9"
+   ],
+   "witness_effect": 0.957826241850853,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h6",
+      "a22.h2",
+      "a4.h5",
+      "a6.h3",
+      "a9.h11"
+     ],
+     [
+      "a17.h8",
+      "a4.h11",
+      "a5.h2",
+      "a5.h8",
+      "a8.h9"
+     ],
+     [
+      "a22.h10",
+      "a23.h12",
+      "a5.h8",
+      "a8.h3",
+      "a8.h7"
+     ],
+     [
+      "a1.h3",
+      "a21.h10",
+      "a21.h9",
+      "a22.h9",
+      "a9.h6"
+     ],
+     [
+      "a10.h7",
+      "a17.h8",
+      "a23.h12",
+      "a3.h12",
+      "a6.h13"
+     ],
+     [
+      "a13.h13",
+      "a17.h3",
+      "a23.h14",
+      "a4.h9",
+      "a7.h15"
+     ],
+     [
+      "a0.h3",
+      "a16.h12",
+      "a23.h14",
+      "a4.h5",
+      "a9.h0"
+     ],
+     [
+      "a1.h15",
+      "a17.h12",
+      "a4.h11",
+      "a5.h14",
+      "a5.h2"
+     ],
+     [
+      "a11.h0",
+      "a22.h9",
+      "a23.h14",
+      "a4.h9",
+      "a5.h12"
+     ],
+     [
+      "a10.h9",
+      "a11.h2",
+      "a22.h14",
+      "a22.h3",
+      "a4.h15"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h1",
+      "a12.h12",
+      "a21.h7",
+      "a8.h13",
+      "a9.h8"
+     ],
+     [
+      "a10.h7",
+      "a14.h1",
+      "a15.h11",
+      "a22.h11",
+      "a8.h5"
+     ],
+     [
+      "a13.h7",
+      "a14.h11",
+      "a21.h9",
+      "a22.h14",
+      "a8.h7"
+     ],
+     [
+      "a11.h7",
+      "a12.h11",
+      "a12.h13",
+      "a2.h13",
+      "a21.h4"
+     ],
+     [
+      "a16.h5",
+      "a20.h4",
+      "a21.h5",
+      "a4.h13",
+      "a5.h8"
+     ],
+     [
+      "a10.h11",
+      "a17.h4",
+      "a6.h14",
+      "a8.h13",
+      "a9.h7"
+     ],
+     [
+      "a10.h11",
+      "a17.h9",
+      "a21.h8",
+      "a8.h1",
+      "a8.h9"
+     ],
+     [
+      "a11.h6",
+      "a14.h7",
+      "a5.h2",
+      "a6.h14",
+      "a6.h15"
+     ],
+     [
+      "a17.h4",
+      "a22.h10",
+      "a5.h9",
+      "a6.h11",
+      "a8.h8"
+     ],
+     [
+      "a22.h2",
+      "a4.h3",
+      "a6.h1",
+      "a7.h5",
+      "a7.h8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.7069584056735039,
+   "control_effects": {
+    "same_function": [
+     0.039681874215602875,
+     -0.002342917025089264,
+     0.0656239315867424,
+     0.1634945273399353,
+     -0.08361195027828217,
+     -0.019626036286354065,
+     -0.009571634232997894,
+     0.026685364544391632,
+     0.0024197399616241455,
+     0.06564750522375107
+    ],
+    "same_function_coarse": [
+     0.5668711587786674,
+     -0.22077623009681702,
+     0.06966995447874069,
+     0.11288503557443619,
+     0.047690249979496,
+     -0.21365639567375183,
+     -0.005436822772026062,
+     0.1266907975077629,
+     0.10280685871839523,
+     0.019086845219135284
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a19.h15",
+    "a21.h2",
+    "a3.h1",
+    "m22"
+   ],
+   "witness_effect": 0.44107577204704285,
+   "circuit_cnp": 1.9002337455749512,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h14",
+      "a0.h9",
+      "a1.h6",
+      "a16.h3",
+      "m20"
+     ],
+     [
+      "a23.h10",
+      "a4.h6",
+      "a5.h0",
+      "a5.h2",
+      "m20"
+     ],
+     [
+      "a13.h1",
+      "a3.h4",
+      "a4.h6",
+      "a5.h5",
+      "m17"
+     ],
+     [
+      "a1.h1",
+      "a1.h12",
+      "a15.h4",
+      "a2.h7",
+      "m18"
+     ],
+     [
+      "a1.h2",
+      "a18.h12",
+      "a23.h12",
+      "a5.h0",
+      "m18"
+     ],
+     [
+      "a3.h10",
+      "a4.h6",
+      "a6.h13",
+      "a7.h15",
+      "m20"
+     ],
+     [
+      "a4.h11",
+      "a5.h4",
+      "a5.h5",
+      "a6.h4",
+      "m20"
+     ],
+     [
+      "a11.h4",
+      "a3.h8",
+      "a3.h9",
+      "a5.h5",
+      "m18"
+     ],
+     [
+      "a1.h11",
+      "a10.h9",
+      "a4.h11",
+      "a4.h9",
+      "m18"
+     ],
+     [
+      "a0.h14",
+      "a1.h1",
+      "a16.h3",
+      "a19.h2",
+      "m19"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a15.h6",
+      "a22.h14",
+      "a4.h5",
+      "a5.h2",
+      "m17"
+     ],
+     [
+      "a0.h11",
+      "a11.h5",
+      "a13.h13",
+      "a15.h2",
+      "m23"
+     ],
+     [
+      "a11.h4",
+      "a12.h5",
+      "a20.h10",
+      "a4.h10",
+      "m20"
+     ],
+     [
+      "a15.h0",
+      "a15.h11",
+      "a18.h13",
+      "a19.h5",
+      "m18"
+     ],
+     [
+      "a0.h6",
+      "a20.h1",
+      "a22.h12",
+      "a23.h8",
+      "m23"
+     ],
+     [
+      "a19.h6",
+      "a2.h6",
+      "a23.h5",
+      "a7.h2",
+      "m23"
+     ],
+     [
+      "a14.h5",
+      "a16.h3",
+      "a4.h11",
+      "a7.h9",
+      "m17"
+     ],
+     [
+      "a3.h6",
+      "a4.h15",
+      "a4.h3",
+      "a6.h7",
+      "m18"
+     ],
+     [
+      "a11.h3",
+      "a12.h0",
+      "a12.h4",
+      "a3.h6",
+      "m19"
+     ],
+     [
+      "a13.h2",
+      "a2.h5",
+      "a22.h3",
+      "a3.h14",
+      "m19"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.9002337455749512,
+   "control_effects": {
+    "same_function": [
+     0.18792936205863953,
+     0.3713575005531311,
+     0.2672985792160034,
+     0.8561156094074249,
+     0.7487897574901581,
+     0.26672831177711487,
+     0.2565211057662964,
+     0.9360162019729614,
+     0.7517911791801453,
+     0.9996472895145416
+    ],
+    "same_function_coarse": [
+     0.3553294539451599,
+     -0.09085497260093689,
+     0.34214770793914795,
+     0.8086303174495697,
+     -0.10506922006607056,
+     -0.15959274768829346,
+     0.21113640069961548,
+     0.7571696639060974,
+     0.9185972809791565,
+     0.9128577411174774
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a5.h2",
+    "a6.h0",
+    "m5"
+   ],
+   "witness_effect": -0.10381209850311279,
+   "circuit_cnp": 1.9002337455749512,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h10",
+      "a18.h12",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a9.h7",
+      "m8"
+     ],
+     [
+      "a20.h15",
+      "a21.h2",
+      "m8"
+     ],
+     [
+      "a18.h8",
+      "a5.h11",
+      "m8"
+     ],
+     [
+      "a1.h12",
+      "a20.h10",
+      "m8"
+     ],
+     [
+      "a14.h8",
+      "a5.h11",
+      "m8"
+     ],
+     [
+      "a3.h9",
+      "a7.h7",
+      "m8"
+     ],
+     [
+      "a15.h6",
+      "a7.h2",
+      "m8"
+     ],
+     [
+      "a15.h9",
+      "a22.h3",
+      "m8"
+     ],
+     [
+      "a11.h0",
+      "a19.h2",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a11.h13",
+      "a21.h2",
+      "m8"
+     ],
+     [
+      "a19.h15",
+      "a7.h2",
+      "m8"
+     ],
+     [
+      "a12.h14",
+      "a4.h9",
+      "m8"
+     ],
+     [
+      "a11.h3",
+      "a8.h0",
+      "m8"
+     ],
+     [
+      "a13.h12",
+      "a5.h13",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "a2.h0",
+      "m8"
+     ],
+     [
+      "a19.h1",
+      "a5.h14",
+      "m8"
+     ],
+     [
+      "a19.h2",
+      "a4.h10",
+      "m8"
+     ],
+     [
+      "a15.h15",
+      "a16.h5",
+      "m8"
+     ],
+     [
+      "a12.h15",
+      "a21.h7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.9002337455749512,
+   "control_effects": {
+    "same_function": [
+     0.1025623083114624,
+     0.05685240030288696,
+     0.12509718537330627,
+     0.11069601774215698,
+     0.09093376994132996,
+     0.10578423738479614,
+     0.3103465437889099,
+     0.09871271252632141,
+     0.11536478996276855,
+     0.11069601774215698
+    ],
+    "same_function_coarse": [
+     0.127201646566391,
+     0.14326941967010498,
+     0.16247773170471191,
+     0.11565887928009033,
+     0.1138647198677063,
+     0.09527468681335449,
+     0.11069601774215698,
+     0.11590743064880371,
+     0.1710602045059204,
+     0.17428714036941528
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a19.h3",
+    "a22.h6",
+    "m13",
+    "m15",
+    "m16"
+   ],
+   "witness_effect": 1.0833682119846344,
+   "circuit_cnp": 1.9002337455749512,
+   "controls": {
+    "same_function": [
+     [
+      "a4.h5",
+      "a7.h9",
+      "m1",
+      "m21",
+      "m4"
+     ],
+     [
+      "a12.h13",
+      "a6.h9",
+      "m1",
+      "m14",
+      "m4"
+     ],
+     [
+      "a0.h6",
+      "a16.h15",
+      "m1",
+      "m21",
+      "m4"
+     ],
+     [
+      "a6.h1",
+      "a6.h10",
+      "m14",
+      "m2",
+      "m4"
+     ],
+     [
+      "a12.h13",
+      "a6.h10",
+      "m14",
+      "m21",
+      "m4"
+     ],
+     [
+      "a3.h13",
+      "a7.h9",
+      "m1",
+      "m2",
+      "m4"
+     ],
+     [
+      "a16.h15",
+      "a6.h10",
+      "m14",
+      "m2",
+      "m21"
+     ],
+     [
+      "a7.h12",
+      "a7.h9",
+      "m1",
+      "m14",
+      "m2"
+     ],
+     [
+      "a16.h15",
+      "a3.h12",
+      "m14",
+      "m21",
+      "m4"
+     ],
+     [
+      "a12.h13",
+      "a12.h2",
+      "m14",
+      "m2",
+      "m21"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h10",
+      "a6.h5",
+      "m14",
+      "m2",
+      "m21"
+     ],
+     [
+      "a2.h1",
+      "a4.h4",
+      "m1",
+      "m2",
+      "m21"
+     ],
+     [
+      "a12.h13",
+      "a9.h7",
+      "m1",
+      "m21",
+      "m4"
+     ],
+     [
+      "a2.h15",
+      "a21.h7",
+      "m1",
+      "m21",
+      "m4"
+     ],
+     [
+      "a13.h11",
+      "a5.h2",
+      "m14",
+      "m2",
+      "m4"
+     ],
+     [
+      "a17.h0",
+      "a19.h6",
+      "m1",
+      "m14",
+      "m2"
+     ],
+     [
+      "a12.h2",
+      "a2.h11",
+      "m2",
+      "m21",
+      "m4"
+     ],
+     [
+      "a3.h4",
+      "a9.h2",
+      "m1",
+      "m2",
+      "m4"
+     ],
+     [
+      "a12.h14",
+      "a16.h1",
+      "m1",
+      "m14",
+      "m4"
+     ],
+     [
+      "a22.h3",
+      "a7.h12",
+      "m1",
+      "m2",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.9002337455749512,
+   "control_effects": {
+    "same_function": [
+     -0.20840051770210266,
+     0.17254334688186646,
+     -0.204085111618042,
+     0.1718788743019104,
+     -0.47247210144996643,
+     0.4598906636238098,
+     -0.5454867482185364,
+     0.0458623468875885,
+     -0.45954808592796326,
+     -0.49012428522109985
+    ],
+    "same_function_coarse": [
+     -0.6564449965953827,
+     -0.2927539348602295,
+     -0.22826865315437317,
+     -0.16524738073349,
+     0.2562115788459778,
+     0.10739880800247192,
+     -0.12751123309135437,
+     0.420179545879364,
+     0.2607938349246979,
+     0.4335106909275055
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a7.h0",
+    "a9.h5"
+   ],
+   "witness_effect": 0.06186717748641968,
+   "circuit_cnp": 1.9002337455749512,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h4",
+      "a5.h14"
+     ],
+     [
+      "a0.h4",
+      "a5.h9"
+     ],
+     [
+      "a0.h4",
+      "a4.h15"
+     ],
+     [
+      "a0.h4",
+      "a12.h14"
+     ],
+     [
+      "a0.h4",
+      "a12.h14"
+     ],
+     [
+      "a0.h4",
+      "a17.h0"
+     ],
+     [
+      "a0.h4",
+      "a9.h13"
+     ],
+     [
+      "a0.h4",
+      "a12.h14"
+     ],
+     [
+      "a0.h4",
+      "a5.h14"
+     ],
+     [
+      "a0.h3",
+      "a0.h4"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h4",
+      "a17.h14"
+     ],
+     [
+      "a16.h15",
+      "a6.h12"
+     ],
+     [
+      "a0.h4",
+      "a10.h2"
+     ],
+     [
+      "a0.h4",
+      "a8.h12"
+     ],
+     [
+      "a6.h12",
+      "a7.h9"
+     ],
+     [
+      "a0.h4",
+      "a20.h4"
+     ],
+     [
+      "a5.h8",
+      "a6.h12"
+     ],
+     [
+      "a0.h4",
+      "a8.h12"
+     ],
+     [
+      "a0.h4",
+      "a3.h9"
+     ],
+     [
+      "a5.h12",
+      "a6.h12"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.9002337455749512,
+   "control_effects": {
+    "same_function": [
+     -0.05646154284477234,
+     -0.05775707960128784,
+     -0.10018059611320496,
+     -0.05617222189903259,
+     -0.05617222189903259,
+     -0.046357542276382446,
+     -0.07951891422271729,
+     -0.05617222189903259,
+     -0.05646154284477234,
+     -0.05646154284477234
+    ],
+    "same_function_coarse": [
+     -0.05423903465270996,
+     0.009821325540542603,
+     -0.04272592067718506,
+     -0.0474105179309845,
+     0.011335700750350952,
+     -0.04994884133338928,
+     -0.003132849931716919,
+     -0.0474105179309845,
+     0.2530748248100281,
+     0.0467602014541626
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|path|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a5.h2",
+    "m18"
+   ],
+   "witness_effect": -0.10779328644275665,
+   "circuit_cnp": 0.25588734447956085,
+   "controls": {
+    "same_function": [
+     [
+      "a5.h4",
+      "m17"
+     ],
+     [
+      "a20.h4",
+      "m15"
+     ],
+     [
+      "a23.h12",
+      "m20"
+     ],
+     [
+      "a23.h12",
+      "m15"
+     ],
+     [
+      "a5.h12",
+      "m20"
+     ],
+     [
+      "a23.h12",
+      "m16"
+     ],
+     [
+      "a20.h4",
+      "m21"
+     ],
+     [
+      "a1.h14",
+      "m16"
+     ],
+     [
+      "a20.h4",
+      "m16"
+     ],
+     [
+      "a23.h12",
+      "m19"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a7.h2",
+      "m16"
+     ],
+     [
+      "a1.h12",
+      "m19"
+     ],
+     [
+      "a4.h0",
+      "m15"
+     ],
+     [
+      "a23.h11",
+      "m17"
+     ],
+     [
+      "a1.h14",
+      "m20"
+     ],
+     [
+      "a13.h0",
+      "m21"
+     ],
+     [
+      "a9.h5",
+      "m21"
+     ],
+     [
+      "a15.h11",
+      "m16"
+     ],
+     [
+      "a0.h6",
+      "m17"
+     ],
+     [
+      "a0.h10",
+      "m19"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.25588734447956085,
+   "control_effects": {
+    "same_function": [
+     0.15240027010440826,
+     0.1668882519006729,
+     0.12328265607357025,
+     0.09211885929107666,
+     0.24230767786502838,
+     -0.25270290672779083,
+     -0.20157061517238617,
+     -0.21394918859004974,
+     -0.14681558310985565,
+     0.45674915611743927
+    ],
+    "same_function_coarse": [
+     -0.29115869104862213,
+     0.4361187368631363,
+     0.14521759748458862,
+     0.005318358540534973,
+     0.12752364575862885,
+     -0.339349627494812,
+     -0.5310125201940536,
+     -0.2220841497182846,
+     0.01049397885799408,
+     0.4489039480686188
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|path|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a21.h2",
+    "m0"
+   ],
+   "witness_effect": 1.6131691336631775,
+   "circuit_cnp": 0.25588734447956085,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h12",
+      "m3"
+     ],
+     [
+      "a1.h12",
+      "m11"
+     ],
+     [
+      "a4.h0",
+      "m12"
+     ],
+     [
+      "a19.h2",
+      "m4"
+     ],
+     [
+      "a19.h2",
+      "m11"
+     ],
+     [
+      "a4.h0",
+      "m4"
+     ],
+     [
+      "a12.h14",
+      "m10"
+     ],
+     [
+      "a5.h0",
+      "m8"
+     ],
+     [
+      "a5.h3",
+      "m4"
+     ],
+     [
+      "a4.h0",
+      "m12"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a8.h15",
+      "m22"
+     ],
+     [
+      "a6.h13",
+      "m4"
+     ],
+     [
+      "a13.h12",
+      "m12"
+     ],
+     [
+      "a19.h2",
+      "m4"
+     ],
+     [
+      "a18.h2",
+      "m4"
+     ],
+     [
+      "a5.h9",
+      "m4"
+     ],
+     [
+      "a15.h15",
+      "m12"
+     ],
+     [
+      "a5.h12",
+      "m22"
+     ],
+     [
+      "a6.h11",
+      "m12"
+     ],
+     [
+      "a14.h7",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.25588734447956085,
+   "control_effects": {
+    "same_function": [
+     0.046894803643226624,
+     0.03541277348995209,
+     0.05034103989601135,
+     -0.15610872209072113,
+     0.035970404744148254,
+     -0.1515960842370987,
+     -0.2393130213022232,
+     0.06539128720760345,
+     -0.09718912839889526,
+     0.05034103989601135
+    ],
+    "same_function_coarse": [
+     0.0034992247819900513,
+     -0.15731066465377808,
+     0.09041762351989746,
+     -0.15610872209072113,
+     -0.12873096764087677,
+     -0.17984043061733246,
+     0.06479090452194214,
+     0.08752883970737457,
+     0.0336490124464035,
+     -0.1469779908657074
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a0.h0",
+    "a0.h10",
+    "a0.h11",
+    "a0.h12",
+    "a0.h14",
+    "a0.h3",
+    "a0.h4",
+    "a0.h5",
+    "a0.h6",
+    "a0.h7",
+    "a0.h8",
+    "a0.h9",
+    "a1.h1",
+    "a1.h10",
+    "a1.h11",
+    "a1.h12",
+    "a1.h13",
+    "a1.h14",
+    "a1.h15",
+    "a1.h2",
+    "a1.h3",
+    "a1.h5",
+    "a1.h6",
+    "a1.h8",
+    "a1.h9",
+    "a2.h0",
+    "a2.h10",
+    "a2.h12",
+    "a2.h13",
+    "a2.h14",
+    "a2.h15",
+    "a2.h2",
+    "a2.h3",
+    "a2.h4",
+    "a2.h7",
+    "a2.h8",
+    "a3.h0",
+    "a3.h1",
+    "a3.h10",
+    "a3.h11",
+    "a3.h12",
+    "a3.h13",
+    "a3.h14",
+    "a3.h15",
+    "a3.h2",
+    "a3.h3",
+    "a3.h4",
+    "a3.h5",
+    "a3.h6",
+    "a3.h7",
+    "a3.h8",
+    "a3.h9",
+    "a6.h0",
+    "m0",
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+   ],
+   "witness_effect": 4.838231489062309,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h7",
+      "a12.h4",
+      "a14.h11",
+      "a14.h15",
+      "a14.h3",
+      "a14.h6",
+      "a15.h10",
+      "a15.h3",
+      "a16.h1",
+      "a16.h15",
+      "a16.h7",
+      "a17.h4",
+      "a17.h5",
+      "a18.h9",
+      "a19.h2",
+      "a19.h3",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h1",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h15",
+      "a4.h6",
+      "a4.h7",
+      "a4.h9",
+      "a5.h0",
+      "a5.h1",
+      "a5.h12",
+      "a5.h2",
+      "a5.h4",
+      "a5.h5",
+      "a5.h6",
+      "a5.h9",
+      "a6.h10",
+      "a6.h11",
+      "a6.h12",
+      "a6.h13",
+      "a6.h7",
+      "a7.h0",
+      "a7.h10",
+      "a7.h11",
+      "a8.h15",
+      "a8.h2",
+      "a8.h5",
+      "a9.h10",
+      "a9.h5",
+      "a9.h7",
+      "m10",
+      "m14",
+      "m17",
+      "m23",
+      "m9"
+     ],
+     [
+      "a1.h7",
+      "a10.h10",
+      "a10.h2",
+      "a12.h4",
+      "a14.h11",
+      "a14.h13",
+      "a14.h3",
+      "a14.h8",
+      "a14.h9",
+      "a15.h12",
+      "a15.h4",
+      "a16.h12",
+      "a16.h15",
+      "a19.h2",
+      "a20.h12",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h14",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h15",
+      "a4.h5",
+      "a4.h8",
+      "a4.h9",
+      "a5.h0",
+      "a5.h1",
+      "a5.h11",
+      "a5.h12",
+      "a5.h13",
+      "a5.h2",
+      "a5.h4",
+      "a5.h5",
+      "a5.h9",
+      "a6.h1",
+      "a6.h10",
+      "a6.h4",
+      "a6.h7",
+      "a7.h0",
+      "a7.h11",
+      "a7.h4",
+      "a7.h5",
+      "a8.h15",
+      "a8.h2",
+      "a8.h5",
+      "a9.h2",
+      "a9.h3",
+      "m13",
+      "m14",
+      "m5",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h7",
+      "a10.h1",
+      "a10.h10",
+      "a10.h11",
+      "a10.h12",
+      "a10.h14",
+      "a14.h11",
+      "a14.h13",
+      "a14.h3",
+      "a14.h5",
+      "a14.h8",
+      "a15.h10",
+      "a15.h12",
+      "a15.h3",
+      "a16.h12",
+      "a17.h4",
+      "a17.h7",
+      "a19.h2",
+      "a2.h9",
+      "a20.h2",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h14",
+      "a22.h6",
+      "a23.h12",
+      "a4.h0",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h15",
+      "a4.h5",
+      "a4.h6",
+      "a4.h8",
+      "a5.h0",
+      "a5.h1",
+      "a5.h10",
+      "a5.h12",
+      "a5.h13",
+      "a5.h14",
+      "a5.h15",
+      "a5.h2",
+      "a5.h5",
+      "a5.h6",
+      "a6.h1",
+      "a6.h10",
+      "a6.h11",
+      "a7.h0",
+      "a7.h11",
+      "a8.h15",
+      "a8.h2",
+      "a9.h5",
+      "m13",
+      "m20",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h15",
+      "a1.h4",
+      "a1.h7",
+      "a10.h2",
+      "a10.h5",
+      "a12.h14",
+      "a12.h4",
+      "a12.h5",
+      "a14.h11",
+      "a14.h6",
+      "a14.h8",
+      "a16.h1",
+      "a17.h0",
+      "a17.h4",
+      "a18.h9",
+      "a19.h2",
+      "a20.h12",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h2",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h0",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h15",
+      "a4.h5",
+      "a4.h8",
+      "a4.h9",
+      "a5.h0",
+      "a5.h1",
+      "a5.h10",
+      "a5.h13",
+      "a5.h15",
+      "a5.h2",
+      "a5.h5",
+      "a5.h9",
+      "a6.h1",
+      "a6.h10",
+      "a6.h11",
+      "a6.h12",
+      "a6.h13",
+      "a6.h8",
+      "a7.h0",
+      "a7.h2",
+      "a7.h5",
+      "a8.h15",
+      "a8.h5",
+      "m10",
+      "m11",
+      "m20",
+      "m6",
+      "m7"
+     ],
+     [
+      "a10.h2",
+      "a12.h14",
+      "a13.h11",
+      "a13.h6",
+      "a13.h7",
+      "a14.h11",
+      "a14.h13",
+      "a15.h12",
+      "a15.h3",
+      "a17.h0",
+      "a17.h5",
+      "a19.h2",
+      "a20.h12",
+      "a21.h2",
+      "a22.h1",
+      "a22.h3",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h1",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h2",
+      "a4.h3",
+      "a4.h7",
+      "a4.h8",
+      "a4.h9",
+      "a5.h0",
+      "a5.h1",
+      "a5.h11",
+      "a5.h12",
+      "a5.h15",
+      "a5.h2",
+      "a5.h5",
+      "a5.h6",
+      "a5.h7",
+      "a5.h9",
+      "a6.h1",
+      "a6.h10",
+      "a6.h11",
+      "a6.h13",
+      "a6.h4",
+      "a6.h6",
+      "a6.h7",
+      "a7.h0",
+      "a7.h2",
+      "a8.h15",
+      "a8.h2",
+      "a8.h5",
+      "a9.h5",
+      "m11",
+      "m13",
+      "m17",
+      "m23",
+      "m9"
+     ],
+     [
+      "a1.h7",
+      "a10.h10",
+      "a10.h2",
+      "a11.h8",
+      "a12.h4",
+      "a13.h2",
+      "a13.h7",
+      "a14.h13",
+      "a14.h3",
+      "a15.h12",
+      "a15.h3",
+      "a16.h1",
+      "a16.h12",
+      "a17.h0",
+      "a17.h7",
+      "a18.h9",
+      "a19.h2",
+      "a2.h9",
+      "a20.h12",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h6",
+      "a23.h12",
+      "a23.h13",
+      "a4.h0",
+      "a4.h1",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h15",
+      "a4.h6",
+      "a4.h7",
+      "a4.h8",
+      "a5.h0",
+      "a5.h1",
+      "a5.h10",
+      "a5.h14",
+      "a5.h2",
+      "a5.h4",
+      "a5.h5",
+      "a5.h6",
+      "a5.h7",
+      "a6.h10",
+      "a6.h11",
+      "a6.h13",
+      "a6.h7",
+      "a6.h9",
+      "a7.h0",
+      "a7.h2",
+      "a7.h4",
+      "m13",
+      "m15",
+      "m21",
+      "m5",
+      "m7"
+     ],
+     [
+      "a1.h4",
+      "a1.h7",
+      "a10.h14",
+      "a10.h15",
+      "a10.h2",
+      "a11.h11",
+      "a13.h6",
+      "a13.h7",
+      "a14.h11",
+      "a14.h15",
+      "a14.h3",
+      "a15.h3",
+      "a16.h12",
+      "a16.h15",
+      "a16.h2",
+      "a18.h4",
+      "a19.h2",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h14",
+      "a22.h2",
+      "a22.h6",
+      "a23.h12",
+      "a4.h0",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h15",
+      "a4.h6",
+      "a4.h8",
+      "a4.h9",
+      "a5.h1",
+      "a5.h11",
+      "a5.h15",
+      "a5.h2",
+      "a5.h4",
+      "a5.h5",
+      "a5.h6",
+      "a5.h9",
+      "a6.h1",
+      "a6.h10",
+      "a6.h12",
+      "a6.h13",
+      "a7.h0",
+      "a7.h10",
+      "a7.h5",
+      "a8.h11",
+      "a8.h15",
+      "a8.h2",
+      "a8.h5",
+      "a9.h5",
+      "m11",
+      "m20",
+      "m21",
+      "m23",
+      "m7"
+     ],
+     [
+      "a10.h14",
+      "a10.h15",
+      "a12.h14",
+      "a12.h4",
+      "a13.h7",
+      "a14.h1",
+      "a14.h11",
+      "a14.h15",
+      "a14.h3",
+      "a16.h1",
+      "a17.h4",
+      "a17.h5",
+      "a17.h7",
+      "a18.h2",
+      "a18.h9",
+      "a19.h2",
+      "a2.h9",
+      "a20.h12",
+      "a21.h2",
+      "a22.h1",
+      "a22.h14",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h0",
+      "a4.h10",
+      "a4.h11",
+      "a4.h13",
+      "a4.h14",
+      "a4.h15",
+      "a4.h5",
+      "a4.h6",
+      "a4.h7",
+      "a4.h9",
+      "a5.h0",
+      "a5.h1",
+      "a5.h12",
+      "a5.h15",
+      "a5.h2",
+      "a5.h5",
+      "a5.h6",
+      "a6.h1",
+      "a6.h10",
+      "a6.h11",
+      "a6.h2",
+      "a6.h7",
+      "a7.h0",
+      "a7.h10",
+      "a7.h5",
+      "a7.h8",
+      "a8.h14",
+      "a8.h15",
+      "a9.h5",
+      "m13",
+      "m15",
+      "m21",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h2",
+      "a11.h9",
+      "a12.h1",
+      "a12.h14",
+      "a12.h4",
+      "a13.h7",
+      "a14.h11",
+      "a14.h13",
+      "a14.h3",
+      "a14.h4",
+      "a16.h1",
+      "a17.h0",
+      "a18.h9",
+      "a19.h2",
+      "a20.h12",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h14",
+      "a22.h2",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h1",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h15",
+      "a4.h6",
+      "a4.h7",
+      "a4.h8",
+      "a5.h0",
+      "a5.h10",
+      "a5.h14",
+      "a5.h15",
+      "a5.h2",
+      "a5.h5",
+      "a5.h6",
+      "a5.h9",
+      "a6.h1",
+      "a6.h11",
+      "a6.h12",
+      "a6.h7",
+      "a7.h0",
+      "a7.h10",
+      "a7.h11",
+      "a7.h2",
+      "a8.h13",
+      "a8.h5",
+      "a9.h8",
+      "a9.h9",
+      "m13",
+      "m15",
+      "m21",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h7",
+      "a11.h7",
+      "a12.h4",
+      "a13.h6",
+      "a14.h13",
+      "a14.h15",
+      "a14.h3",
+      "a15.h11",
+      "a15.h12",
+      "a15.h3",
+      "a17.h4",
+      "a17.h5",
+      "a17.h7",
+      "a18.h5",
+      "a19.h2",
+      "a20.h12",
+      "a21.h2",
+      "a22.h1",
+      "a22.h14",
+      "a22.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h10",
+      "a4.h11",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h3",
+      "a4.h6",
+      "a4.h7",
+      "a4.h8",
+      "a4.h9",
+      "a5.h0",
+      "a5.h13",
+      "a5.h2",
+      "a5.h5",
+      "a5.h8",
+      "a5.h9",
+      "a6.h10",
+      "a6.h11",
+      "a6.h12",
+      "a6.h13",
+      "a6.h7",
+      "a7.h0",
+      "a7.h10",
+      "a7.h4",
+      "a7.h5",
+      "a7.h8",
+      "a8.h15",
+      "a8.h2",
+      "a8.h5",
+      "a9.h10",
+      "a9.h5",
+      "m17",
+      "m20",
+      "m21",
+      "m5",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a1.h0",
+      "a1.h4",
+      "a10.h6",
+      "a11.h11",
+      "a12.h0",
+      "a12.h10",
+      "a12.h12",
+      "a12.h9",
+      "a13.h11",
+      "a13.h12",
+      "a13.h13",
+      "a13.h6",
+      "a14.h13",
+      "a14.h2",
+      "a14.h4",
+      "a14.h8",
+      "a14.h9",
+      "a15.h10",
+      "a15.h12",
+      "a15.h2",
+      "a15.h3",
+      "a15.h6",
+      "a16.h0",
+      "a16.h15",
+      "a16.h6",
+      "a18.h9",
+      "a19.h3",
+      "a19.h9",
+      "a2.h6",
+      "a21.h12",
+      "a23.h6",
+      "a4.h0",
+      "a4.h12",
+      "a4.h13",
+      "a4.h14",
+      "a4.h6",
+      "a4.h8",
+      "a5.h0",
+      "a5.h12",
+      "a5.h13",
+      "a5.h2",
+      "a5.h3",
+      "a5.h6",
+      "a6.h10",
+      "a6.h12",
+      "a6.h6",
+      "a6.h8",
+      "a6.h9",
+      "a7.h10",
+      "a7.h5",
+      "a8.h1",
+      "a8.h11",
+      "a8.h15",
+      "m13",
+      "m15",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h2",
+      "a1.h4",
+      "a10.h11",
+      "a10.h12",
+      "a10.h14",
+      "a10.h2",
+      "a11.h0",
+      "a11.h7",
+      "a12.h1",
+      "a12.h13",
+      "a12.h4",
+      "a13.h12",
+      "a13.h6",
+      "a14.h11",
+      "a14.h5",
+      "a15.h10",
+      "a15.h13",
+      "a15.h15",
+      "a15.h3",
+      "a15.h4",
+      "a15.h9",
+      "a16.h0",
+      "a16.h1",
+      "a16.h10",
+      "a16.h15",
+      "a16.h6",
+      "a17.h12",
+      "a17.h14",
+      "a17.h7",
+      "a18.h2",
+      "a18.h5",
+      "a18.h9",
+      "a2.h6",
+      "a20.h12",
+      "a21.h12",
+      "a21.h7",
+      "a22.h1",
+      "a23.h12",
+      "a4.h0",
+      "a4.h11",
+      "a4.h12",
+      "a4.h6",
+      "a5.h10",
+      "a5.h2",
+      "a5.h7",
+      "a6.h12",
+      "a6.h8",
+      "a6.h9",
+      "a7.h8",
+      "a8.h1",
+      "a8.h14",
+      "a8.h15",
+      "a8.h2",
+      "m13",
+      "m20",
+      "m23",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h15",
+      "a1.h4",
+      "a11.h11",
+      "a11.h12",
+      "a11.h13",
+      "a11.h7",
+      "a12.h0",
+      "a12.h1",
+      "a12.h10",
+      "a12.h12",
+      "a12.h14",
+      "a12.h2",
+      "a12.h9",
+      "a13.h0",
+      "a13.h7",
+      "a14.h1",
+      "a14.h15",
+      "a14.h2",
+      "a14.h4",
+      "a14.h7",
+      "a14.h9",
+      "a15.h10",
+      "a15.h2",
+      "a15.h7",
+      "a16.h10",
+      "a17.h11",
+      "a17.h13",
+      "a18.h9",
+      "a19.h9",
+      "a2.h11",
+      "a2.h5",
+      "a2.h6",
+      "a20.h2",
+      "a21.h7",
+      "a22.h14",
+      "a23.h12",
+      "a4.h0",
+      "a4.h1",
+      "a4.h11",
+      "a4.h2",
+      "a5.h4",
+      "a5.h6",
+      "a6.h1",
+      "a6.h11",
+      "a6.h2",
+      "a6.h7",
+      "a8.h2",
+      "a8.h5",
+      "a9.h1",
+      "a9.h11",
+      "a9.h13",
+      "a9.h2",
+      "a9.h3",
+      "m10",
+      "m15",
+      "m17",
+      "m21",
+      "m8"
+     ],
+     [
+      "a0.h15",
+      "a10.h2",
+      "a10.h6",
+      "a10.h7",
+      "a11.h10",
+      "a11.h11",
+      "a11.h13",
+      "a11.h8",
+      "a12.h0",
+      "a12.h9",
+      "a13.h10",
+      "a13.h11",
+      "a14.h7",
+      "a14.h8",
+      "a15.h10",
+      "a15.h2",
+      "a15.h4",
+      "a15.h6",
+      "a15.h7",
+      "a16.h1",
+      "a16.h7",
+      "a17.h11",
+      "a17.h13",
+      "a17.h14",
+      "a17.h7",
+      "a18.h2",
+      "a18.h4",
+      "a19.h9",
+      "a2.h6",
+      "a2.h9",
+      "a22.h1",
+      "a22.h14",
+      "a22.h3",
+      "a23.h6",
+      "a4.h0",
+      "a4.h2",
+      "a4.h7",
+      "a5.h11",
+      "a5.h13",
+      "a5.h14",
+      "a6.h11",
+      "a6.h12",
+      "a6.h15",
+      "a6.h6",
+      "a6.h9",
+      "a7.h0",
+      "a8.h11",
+      "a8.h15",
+      "a9.h1",
+      "a9.h11",
+      "a9.h7",
+      "a9.h8",
+      "a9.h9",
+      "m10",
+      "m11",
+      "m5",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h2",
+      "a10.h11",
+      "a10.h14",
+      "a11.h10",
+      "a11.h13",
+      "a11.h7",
+      "a12.h0",
+      "a12.h10",
+      "a12.h11",
+      "a12.h12",
+      "a12.h9",
+      "a13.h2",
+      "a13.h8",
+      "a14.h11",
+      "a14.h15",
+      "a14.h7",
+      "a14.h9",
+      "a15.h10",
+      "a15.h13",
+      "a15.h2",
+      "a15.h3",
+      "a15.h4",
+      "a15.h9",
+      "a16.h1",
+      "a17.h11",
+      "a18.h2",
+      "a18.h9",
+      "a19.h2",
+      "a2.h11",
+      "a2.h6",
+      "a2.h9",
+      "a20.h2",
+      "a21.h12",
+      "a21.h7",
+      "a23.h13",
+      "a4.h10",
+      "a4.h11",
+      "a4.h8",
+      "a5.h0",
+      "a5.h13",
+      "a5.h2",
+      "a5.h8",
+      "a5.h9",
+      "a6.h11",
+      "a6.h4",
+      "a6.h5",
+      "a6.h9",
+      "a7.h13",
+      "a8.h0",
+      "a8.h14",
+      "a8.h8",
+      "a9.h15",
+      "a9.h5",
+      "m10",
+      "m17",
+      "m21",
+      "m23",
+      "m8"
+     ],
+     [
+      "a0.h15",
+      "a0.h2",
+      "a1.h7",
+      "a10.h14",
+      "a10.h5",
+      "a11.h11",
+      "a11.h3",
+      "a12.h0",
+      "a12.h12",
+      "a13.h11",
+      "a13.h2",
+      "a13.h7",
+      "a14.h15",
+      "a14.h2",
+      "a14.h3",
+      "a14.h7",
+      "a14.h8",
+      "a15.h10",
+      "a15.h11",
+      "a15.h12",
+      "a15.h6",
+      "a16.h9",
+      "a17.h0",
+      "a17.h11",
+      "a18.h4",
+      "a18.h5",
+      "a2.h5",
+      "a2.h9",
+      "a20.h2",
+      "a21.h2",
+      "a21.h7",
+      "a22.h3",
+      "a22.h6",
+      "a23.h13",
+      "a4.h1",
+      "a4.h11",
+      "a4.h14",
+      "a4.h5",
+      "a4.h6",
+      "a5.h2",
+      "a5.h3",
+      "a6.h11",
+      "a6.h12",
+      "a6.h6",
+      "a7.h10",
+      "a7.h5",
+      "a8.h14",
+      "a8.h15",
+      "a9.h2",
+      "a9.h3",
+      "a9.h4",
+      "a9.h5",
+      "a9.h8",
+      "m10",
+      "m14",
+      "m5",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h15",
+      "a1.h4",
+      "a1.h7",
+      "a10.h2",
+      "a10.h5",
+      "a11.h0",
+      "a11.h10",
+      "a12.h0",
+      "a12.h10",
+      "a12.h2",
+      "a13.h13",
+      "a13.h6",
+      "a14.h11",
+      "a14.h4",
+      "a14.h6",
+      "a14.h8",
+      "a14.h9",
+      "a15.h4",
+      "a15.h7",
+      "a16.h1",
+      "a16.h12",
+      "a16.h15",
+      "a16.h7",
+      "a17.h12",
+      "a18.h4",
+      "a18.h9",
+      "a19.h2",
+      "a19.h9",
+      "a2.h5",
+      "a2.h9",
+      "a20.h2",
+      "a22.h14",
+      "a22.h2",
+      "a23.h13",
+      "a4.h1",
+      "a4.h10",
+      "a4.h3",
+      "a4.h5",
+      "a4.h7",
+      "a5.h14",
+      "a5.h15",
+      "a5.h4",
+      "a5.h6",
+      "a6.h4",
+      "a6.h9",
+      "a7.h13",
+      "a7.h4",
+      "a8.h13",
+      "a8.h15",
+      "a9.h10",
+      "a9.h12",
+      "a9.h13",
+      "a9.h7",
+      "m13",
+      "m15",
+      "m17",
+      "m20",
+      "m21"
+     ],
+     [
+      "a0.h15",
+      "a1.h7",
+      "a10.h7",
+      "a11.h10",
+      "a11.h13",
+      "a12.h1",
+      "a12.h4",
+      "a13.h11",
+      "a13.h13",
+      "a13.h7",
+      "a14.h13",
+      "a14.h15",
+      "a14.h3",
+      "a14.h6",
+      "a15.h4",
+      "a15.h6",
+      "a15.h7",
+      "a16.h1",
+      "a16.h7",
+      "a16.h9",
+      "a17.h11",
+      "a17.h12",
+      "a17.h13",
+      "a17.h14",
+      "a18.h9",
+      "a19.h11",
+      "a19.h2",
+      "a19.h9",
+      "a20.h2",
+      "a20.h6",
+      "a23.h12",
+      "a23.h6",
+      "a4.h1",
+      "a4.h13",
+      "a4.h15",
+      "a4.h3",
+      "a4.h8",
+      "a5.h4",
+      "a5.h6",
+      "a6.h10",
+      "a6.h11",
+      "a6.h4",
+      "a6.h9",
+      "a7.h12",
+      "a8.h0",
+      "a8.h11",
+      "a8.h15",
+      "a9.h12",
+      "a9.h14",
+      "a9.h2",
+      "a9.h4",
+      "a9.h5",
+      "a9.h8",
+      "m10",
+      "m14",
+      "m5",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h2",
+      "a11.h0",
+      "a11.h11",
+      "a12.h0",
+      "a12.h12",
+      "a12.h14",
+      "a13.h11",
+      "a13.h13",
+      "a13.h8",
+      "a14.h1",
+      "a14.h4",
+      "a14.h5",
+      "a15.h10",
+      "a15.h11",
+      "a15.h12",
+      "a15.h15",
+      "a15.h7",
+      "a16.h1",
+      "a17.h12",
+      "a17.h13",
+      "a17.h14",
+      "a18.h4",
+      "a18.h5",
+      "a2.h6",
+      "a2.h9",
+      "a20.h6",
+      "a23.h6",
+      "a4.h15",
+      "a4.h2",
+      "a4.h6",
+      "a4.h7",
+      "a5.h1",
+      "a5.h13",
+      "a5.h3",
+      "a6.h11",
+      "a6.h12",
+      "a6.h13",
+      "a6.h4",
+      "a6.h7",
+      "a6.h8",
+      "a7.h0",
+      "a7.h2",
+      "a7.h4",
+      "a7.h5",
+      "a7.h8",
+      "a8.h0",
+      "a8.h13",
+      "a8.h8",
+      "a9.h1",
+      "a9.h12",
+      "a9.h4",
+      "a9.h7",
+      "a9.h9",
+      "m17",
+      "m20",
+      "m23",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h15",
+      "a10.h5",
+      "a11.h11",
+      "a11.h13",
+      "a11.h5",
+      "a11.h7",
+      "a11.h8",
+      "a12.h0",
+      "a12.h1",
+      "a12.h12",
+      "a13.h10",
+      "a13.h13",
+      "a13.h15",
+      "a13.h6",
+      "a14.h13",
+      "a14.h4",
+      "a14.h5",
+      "a15.h10",
+      "a15.h2",
+      "a15.h4",
+      "a16.h0",
+      "a16.h1",
+      "a16.h7",
+      "a17.h13",
+      "a17.h14",
+      "a18.h4",
+      "a19.h11",
+      "a19.h2",
+      "a2.h11",
+      "a2.h5",
+      "a2.h9",
+      "a20.h12",
+      "a20.h2",
+      "a21.h2",
+      "a21.h7",
+      "a22.h1",
+      "a22.h2",
+      "a4.h10",
+      "a5.h0",
+      "a5.h5",
+      "a5.h9",
+      "a6.h10",
+      "a6.h7",
+      "a7.h0",
+      "a7.h2",
+      "a7.h8",
+      "a8.h14",
+      "a8.h15",
+      "a9.h12",
+      "a9.h13",
+      "a9.h2",
+      "a9.h5",
+      "a9.h9",
+      "m11",
+      "m17",
+      "m23",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.4244842529296875,
+   "control_effects": {
+    "same_function": [
+     0.5169802308082581,
+     0.32702040672302246,
+     1.5869815200567245,
+     1.2773975729942322,
+     0.45952627062797546,
+     2.2097222059965134,
+     0.8957878351211548,
+     0.7027223408222198,
+     1.0051901936531067,
+     0.6656616479158401
+    ],
+    "same_function_coarse": [
+     0.7020365595817566,
+     0.6407998502254486,
+     -0.5610097944736481,
+     -0.48842066526412964,
+     2.0969495475292206,
+     1.833026111125946,
+     -0.2968415170907974,
+     -0.2661059498786926,
+     0.03638570010662079,
+     -0.06699497997760773
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a0.h5"
+   ],
+   "witness_effect": -0.002799808979034424,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {
+    "same_function": [
+     [
+      "a21.h2"
+     ],
+     [
+      "a22.h6"
+     ],
+     [
+      "a7.h0"
+     ],
+     [
+      "a22.h6"
+     ],
+     [
+      "a23.h12"
+     ],
+     [
+      "a3.h1"
+     ],
+     [
+      "a1.h12"
+     ],
+     [
+      "a1.h12"
+     ],
+     [
+      "a7.h0"
+     ],
+     [
+      "a1.h2"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h2"
+     ],
+     [
+      "a16.h1"
+     ],
+     [
+      "a2.h5"
+     ],
+     [
+      "a1.h9"
+     ],
+     [
+      "a8.h14"
+     ],
+     [
+      "a8.h5"
+     ],
+     [
+      "a9.h8"
+     ],
+     [
+      "a16.h0"
+     ],
+     [
+      "a0.h4"
+     ],
+     [
+      "a5.h9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.4244842529296875,
+   "control_effects": {
+    "same_function": [
+     -0.007667362689971924,
+     -0.0021349191665649414,
+     -0.039303988218307495,
+     -0.0021349191665649414,
+     0.004698723554611206,
+     0.006007134914398193,
+     -0.03437298536300659,
+     -0.03437298536300659,
+     -0.039303988218307495,
+     -0.005960971117019653
+    ],
+    "same_function_coarse": [
+     0.0016174912452697754,
+     0.00030815601348876953,
+     0.026330947875976562,
+     -0.008555471897125244,
+     0.0,
+     -0.010269403457641602,
+     0.0,
+     -0.026158899068832397,
+     -2.726912498474121e-05,
+     0.16360625624656677
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a6.h10",
+    "a6.h11",
+    "a6.h2",
+    "a7.h2",
+    "m0",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ],
+   "witness_effect": 4.806580916047096,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {
+    "same_function": [
+     [
+      "a16.h2",
+      "a3.h11",
+      "a5.h6",
+      "a6.h13",
+      "m11",
+      "m14",
+      "m15",
+      "m23",
+      "m7"
+     ],
+     [
+      "a10.h10",
+      "a12.h2",
+      "a14.h3",
+      "a5.h0",
+      "m11",
+      "m13",
+      "m15",
+      "m17",
+      "m8"
+     ],
+     [
+      "a1.h3",
+      "a12.h13",
+      "a5.h11",
+      "a5.h6",
+      "m10",
+      "m11",
+      "m14",
+      "m15",
+      "m7"
+     ],
+     [
+      "a12.h13",
+      "a17.h4",
+      "a3.h5",
+      "a5.h1",
+      "m14",
+      "m17",
+      "m20",
+      "m23",
+      "m8"
+     ],
+     [
+      "a20.h6",
+      "a5.h1",
+      "a5.h8",
+      "a5.h9",
+      "m10",
+      "m11",
+      "m14",
+      "m15",
+      "m17"
+     ],
+     [
+      "a10.h10",
+      "a12.h2",
+      "a3.h5",
+      "a4.h14",
+      "m10",
+      "m11",
+      "m14",
+      "m17",
+      "m8"
+     ],
+     [
+      "a1.h13",
+      "a3.h3",
+      "a5.h1",
+      "a9.h13",
+      "m11",
+      "m13",
+      "m20",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h13",
+      "a13.h2",
+      "a4.h12",
+      "a5.h1",
+      "m10",
+      "m11",
+      "m15",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h14",
+      "a10.h10",
+      "a19.h3",
+      "a4.h12",
+      "m13",
+      "m14",
+      "m20",
+      "m7",
+      "m8"
+     ],
+     [
+      "a20.h12",
+      "a22.h3",
+      "a4.h15",
+      "a6.h1",
+      "m10",
+      "m14",
+      "m15",
+      "m17",
+      "m23"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h5",
+      "a3.h7",
+      "a4.h3",
+      "a8.h8",
+      "m10",
+      "m13",
+      "m15",
+      "m23",
+      "m7"
+     ],
+     [
+      "a1.h12",
+      "a10.h10",
+      "a12.h9",
+      "a4.h9",
+      "m13",
+      "m14",
+      "m15",
+      "m17",
+      "m20"
+     ],
+     [
+      "a12.h13",
+      "a4.h12",
+      "a5.h6",
+      "a6.h15",
+      "m10",
+      "m11",
+      "m20",
+      "m23",
+      "m7"
+     ],
+     [
+      "a1.h7",
+      "a13.h13",
+      "a22.h3",
+      "a3.h7",
+      "m10",
+      "m13",
+      "m14",
+      "m15",
+      "m17"
+     ],
+     [
+      "a11.h5",
+      "a15.h7",
+      "a3.h7",
+      "a7.h13",
+      "m15",
+      "m20",
+      "m23",
+      "m7",
+      "m8"
+     ],
+     [
+      "a11.h11",
+      "a11.h5",
+      "a2.h3",
+      "a5.h11",
+      "m10",
+      "m15",
+      "m23",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h13",
+      "a10.h5",
+      "a15.h15",
+      "a5.h8",
+      "m10",
+      "m11",
+      "m13",
+      "m20",
+      "m7"
+     ],
+     [
+      "a11.h9",
+      "a13.h12",
+      "a3.h8",
+      "a5.h5",
+      "m10",
+      "m11",
+      "m14",
+      "m23",
+      "m7"
+     ],
+     [
+      "a12.h2",
+      "a16.h1",
+      "a16.h7",
+      "a22.h3",
+      "m10",
+      "m11",
+      "m14",
+      "m7",
+      "m8"
+     ],
+     [
+      "a11.h7",
+      "a17.h5",
+      "a4.h1",
+      "a4.h4",
+      "m10",
+      "m11",
+      "m14",
+      "m17",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.4244842529296875,
+   "control_effects": {
+    "same_function": [
+     -0.1391107439994812,
+     -1.4054311662912369,
+     -0.452347993850708,
+     0.03833654522895813,
+     -1.4658064544200897,
+     -1.3524577021598816,
+     0.22424867749214172,
+     1.4778017699718475,
+     0.8275309056043625,
+     -0.6583045125007629
+    ],
+    "same_function_coarse": [
+     0.22652709484100342,
+     -0.5950616598129272,
+     0.5013544708490372,
+     -1.016412228345871,
+     0.6467700749635696,
+     0.257798969745636,
+     0.1889873445034027,
+     0.048985838890075684,
+     -0.2528121769428253,
+     -1.372714877128601
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a1.h10",
+    "a3.h1",
+    "a4.h9",
+    "a5.h2",
+    "a5.h5",
+    "a5.h9",
+    "a7.h0"
+   ],
+   "witness_effect": 0.5120390057563782,
+   "circuit_cnp": 2.4244842529296875,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h0",
+      "a19.h2",
+      "a21.h2",
+      "a22.h1",
+      "a4.h11",
+      "a4.h12",
+      "a5.h14"
+     ],
+     [
+      "a1.h11",
+      "a1.h12",
+      "a1.h6",
+      "a19.h2",
+      "a22.h1",
+      "a4.h10",
+      "a4.h12"
+     ],
+     [
+      "a0.h0",
+      "a1.h11",
+      "a19.h2",
+      "a2.h7",
+      "a23.h12",
+      "a4.h10",
+      "a5.h0"
+     ],
+     [
+      "a0.h5",
+      "a1.h14",
+      "a1.h6",
+      "a19.h2",
+      "a3.h9",
+      "a4.h11",
+      "a5.h14"
+     ],
+     [
+      "a0.h0",
+      "a1.h11",
+      "a1.h5",
+      "a1.h6",
+      "a22.h6",
+      "a23.h12",
+      "a3.h4"
+     ],
+     [
+      "a1.h11",
+      "a1.h5",
+      "a19.h2",
+      "a2.h7",
+      "a22.h6",
+      "a23.h12",
+      "a6.h10"
+     ],
+     [
+      "a1.h11",
+      "a1.h12",
+      "a19.h2",
+      "a21.h2",
+      "a23.h12",
+      "a3.h5",
+      "a4.h10"
+     ],
+     [
+      "a0.h0",
+      "a0.h5",
+      "a1.h12",
+      "a1.h2",
+      "a3.h3",
+      "a4.h11",
+      "a5.h14"
+     ],
+     [
+      "a0.h9",
+      "a1.h2",
+      "a1.h5",
+      "a2.h7",
+      "a22.h1",
+      "a4.h11",
+      "a5.h14"
+     ],
+     [
+      "a0.h0",
+      "a0.h3",
+      "a0.h5",
+      "a23.h12",
+      "a4.h10",
+      "a4.h11",
+      "a5.h14"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h7",
+      "a10.h5",
+      "a15.h10",
+      "a23.h6",
+      "a3.h12",
+      "a5.h11",
+      "a5.h13"
+     ],
+     [
+      "a1.h7",
+      "a11.h9",
+      "a14.h7",
+      "a16.h6",
+      "a19.h10",
+      "a2.h9",
+      "a9.h4"
+     ],
+     [
+      "a0.h15",
+      "a1.h11",
+      "a1.h15",
+      "a2.h13",
+      "a8.h13",
+      "a8.h2",
+      "a9.h11"
+     ],
+     [
+      "a0.h8",
+      "a1.h4",
+      "a1.h9",
+      "a17.h5",
+      "a4.h10",
+      "a6.h9",
+      "a8.h11"
+     ],
+     [
+      "a0.h9",
+      "a1.h4",
+      "a18.h4",
+      "a4.h0",
+      "a4.h4",
+      "a7.h5",
+      "a9.h1"
+     ],
+     [
+      "a13.h6",
+      "a14.h8",
+      "a19.h3",
+      "a20.h2",
+      "a22.h14",
+      "a5.h7",
+      "a6.h5"
+     ],
+     [
+      "a1.h15",
+      "a11.h8",
+      "a12.h14",
+      "a14.h9",
+      "a17.h11",
+      "a20.h6",
+      "a6.h4"
+     ],
+     [
+      "a1.h3",
+      "a13.h12",
+      "a14.h6",
+      "a18.h4",
+      "a2.h2",
+      "a4.h7",
+      "a7.h11"
+     ],
+     [
+      "a0.h6",
+      "a10.h15",
+      "a13.h7",
+      "a14.h13",
+      "a15.h1",
+      "a22.h14",
+      "a8.h5"
+     ],
+     [
+      "a0.h14",
+      "a0.h4",
+      "a1.h4",
+      "a10.h12",
+      "a2.h5",
+      "a7.h9",
+      "a9.h4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 2.4244842529296875,
+   "control_effects": {
+    "same_function": [
+     -0.01114034652709961,
+     -0.05885818600654602,
+     0.05546772480010986,
+     0.07160249352455139,
+     -0.039484113454818726,
+     -0.010389238595962524,
+     -0.06115669012069702,
+     0.02302795648574829,
+     0.002143353223800659,
+     -0.018607795238494873
+    ],
+    "same_function_coarse": [
+     0.006965607404708862,
+     0.005688488483428955,
+     0.026865124702453613,
+     0.034202784299850464,
+     0.008231788873672485,
+     0.4870385229587555,
+     0.022377490997314453,
+     0.021029412746429443,
+     -0.008078843355178833,
+     -0.025436192750930786
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|topic|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "source": "gpt2",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a21.h2",
+    "m18",
+    "m9"
+   ],
+   "witness_effect": 0.694611668586731,
+   "circuit_cnp": 1.2412984073162079,
+   "controls": {
+    "same_function": [
+     [
+      "a23.h1",
+      "m23",
+      "m7"
+     ],
+     [
+      "a1.h5",
+      "m21",
+      "m23"
+     ],
+     [
+      "a23.h11",
+      "m17",
+      "m7"
+     ],
+     [
+      "a2.h0",
+      "m17",
+      "m7"
+     ],
+     [
+      "a2.h0",
+      "m19",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "m17",
+      "m7"
+     ],
+     [
+      "a23.h1",
+      "m19",
+      "m7"
+     ],
+     [
+      "a2.h0",
+      "m21",
+      "m23"
+     ],
+     [
+      "a22.h14",
+      "m4",
+      "m8"
+     ],
+     [
+      "a22.h6",
+      "m17",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a2.h1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a15.h6",
+      "m17",
+      "m7"
+     ],
+     [
+      "a12.h13",
+      "m17",
+      "m21"
+     ],
+     [
+      "a11.h7",
+      "m19",
+      "m8"
+     ],
+     [
+      "a8.h4",
+      "m23",
+      "m8"
+     ],
+     [
+      "a10.h12",
+      "m21",
+      "m23"
+     ],
+     [
+      "a2.h14",
+      "m21",
+      "m4"
+     ],
+     [
+      "a16.h1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a2.h0",
+      "m21",
+      "m3"
+     ],
+     [
+      "a7.h2",
+      "m3",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.2412984073162079,
+   "control_effects": {
+    "same_function": [
+     0.18526366353034973,
+     0.27918311953544617,
+     0.2402048408985138,
+     0.10420995950698853,
+     1.1757275760173798,
+     0.0899980366230011,
+     1.1686885356903076,
+     0.3301975727081299,
+     0.5940049886703491,
+     0.20052841305732727
+    ],
+    "same_function_coarse": [
+     0.6087342500686646,
+     0.10733029246330261,
+     0.20635226368904114,
+     1.4778974652290344,
+     0.46305471658706665,
+     0.32134944200515747,
+     0.7604358494281769,
+     0.5945086181163788,
+     0.16839289665222168,
+     0.19482260942459106
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|topic|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a0.h5",
+    "a7.h0",
+    "m5"
+   ],
+   "witness_effect": -0.0514126718044281,
+   "circuit_cnp": 1.2412984073162079,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h2",
+      "a23.h11",
+      "m12"
+     ],
+     [
+      "a22.h3",
+      "a22.h6",
+      "m12"
+     ],
+     [
+      "a14.h3",
+      "a7.h2",
+      "m16"
+     ],
+     [
+      "a2.h15",
+      "a22.h6",
+      "m22"
+     ],
+     [
+      "a1.h1",
+      "a1.h11",
+      "m12"
+     ],
+     [
+      "a14.h3",
+      "a5.h8",
+      "m11"
+     ],
+     [
+      "a12.h2",
+      "a2.h3",
+      "m16"
+     ],
+     [
+      "a23.h1",
+      "a4.h6",
+      "m22"
+     ],
+     [
+      "a22.h6",
+      "a4.h6",
+      "m16"
+     ],
+     [
+      "a3.h9",
+      "a9.h5",
+      "m22"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h7",
+      "a11.h11",
+      "m15"
+     ],
+     [
+      "a15.h0",
+      "a21.h6",
+      "m13"
+     ],
+     [
+      "a1.h2",
+      "a12.h5",
+      "m12"
+     ],
+     [
+      "a2.h6",
+      "a4.h1",
+      "m15"
+     ],
+     [
+      "a1.h5",
+      "a5.h15",
+      "m6"
+     ],
+     [
+      "a15.h10",
+      "a6.h11",
+      "m20"
+     ],
+     [
+      "a21.h11",
+      "a3.h8",
+      "m20"
+     ],
+     [
+      "a10.h2",
+      "a5.h0",
+      "m13"
+     ],
+     [
+      "a10.h5",
+      "a21.h2",
+      "m11"
+     ],
+     [
+      "a11.h10",
+      "a12.h1",
+      "m15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.2412984073162079,
+   "control_effects": {
+    "same_function": [
+     0.0252535343170166,
+     -0.09572777152061462,
+     0.06121772527694702,
+     0.15355271100997925,
+     -0.12879395484924316,
+     0.46531206369400024,
+     0.01695084571838379,
+     0.12286460399627686,
+     -0.016364991664886475,
+     0.06814742088317871
+    ],
+    "same_function_coarse": [
+     0.029794543981552124,
+     0.03868597745895386,
+     0.034928858280181885,
+     0.04504713416099548,
+     -0.32190021872520447,
+     0.2469826340675354,
+     0.25327929854393005,
+     -0.07054820656776428,
+     0.07194262742996216,
+     -0.032044410705566406
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|ioi|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/pythia410m-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a10.h12",
+    "a10.h7",
+    "a12.h11",
+    "a6.h3",
+    "a7.h1",
+    "a8.h13",
+    "a8.h4",
+    "a8.h6",
+    "a9.h2",
+    "a9.h3",
+    "a9.h9"
+   ],
+   "witness_effect": 1.6387870833277702,
+   "circuit_cnp": 1.7069584056735039,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h14",
+      "a11.h6",
+      "a15.h6",
+      "a16.h12",
+      "a18.h14",
+      "a18.h6",
+      "a6.h14",
+      "a7.h15",
+      "a7.h6",
+      "a8.h9",
+      "a9.h7"
+     ],
+     [
+      "a1.h15",
+      "a11.h5",
+      "a13.h14",
+      "a17.h11",
+      "a17.h12",
+      "a17.h9",
+      "a18.h9",
+      "a21.h6",
+      "a7.h8",
+      "a8.h11",
+      "a9.h6"
+     ],
+     [
+      "a11.h0",
+      "a11.h6",
+      "a13.h11",
+      "a17.h12",
+      "a17.h13",
+      "a17.h9",
+      "a18.h14",
+      "a21.h4",
+      "a7.h8",
+      "a8.h9",
+      "a9.h0"
+     ],
+     [
+      "a10.h6",
+      "a10.h9",
+      "a12.h10",
+      "a13.h11",
+      "a16.h1",
+      "a17.h8",
+      "a21.h1",
+      "a7.h15",
+      "a7.h8",
+      "a8.h3",
+      "a8.h9"
+     ],
+     [
+      "a11.h13",
+      "a11.h2",
+      "a11.h6",
+      "a17.h11",
+      "a21.h6",
+      "a22.h9",
+      "a6.h0",
+      "a6.h14",
+      "a8.h14",
+      "a9.h11",
+      "a9.h4"
+     ],
+     [
+      "a10.h6",
+      "a11.h5",
+      "a11.h6",
+      "a13.h14",
+      "a16.h12",
+      "a17.h13",
+      "a17.h15",
+      "a18.h14",
+      "a6.h0",
+      "a9.h0",
+      "a9.h4"
+     ],
+     [
+      "a1.h15",
+      "a11.h0",
+      "a12.h10",
+      "a18.h2",
+      "a21.h4",
+      "a7.h5",
+      "a7.h6",
+      "a8.h3",
+      "a8.h7",
+      "a8.h9",
+      "a9.h4"
+     ],
+     [
+      "a11.h5",
+      "a12.h4",
+      "a13.h11",
+      "a13.h14",
+      "a14.h11",
+      "a21.h4",
+      "a21.h5",
+      "a22.h9",
+      "a6.h14",
+      "a8.h7",
+      "a9.h6"
+     ],
+     [
+      "a10.h9",
+      "a11.h2",
+      "a12.h13",
+      "a13.h11",
+      "a16.h12",
+      "a18.h6",
+      "a21.h5",
+      "a7.h15",
+      "a7.h8",
+      "a8.h11",
+      "a9.h6"
+     ],
+     [
+      "a1.h15",
+      "a10.h11",
+      "a11.h13",
+      "a11.h14",
+      "a12.h10",
+      "a12.h4",
+      "a12.h9",
+      "a13.h14",
+      "a18.h2",
+      "a6.h0",
+      "a8.h11"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a11.h13",
+      "a12.h14",
+      "a14.h11",
+      "a14.h12",
+      "a21.h4",
+      "a4.h2",
+      "a5.h2",
+      "a5.h5",
+      "a6.h10",
+      "a9.h1",
+      "a9.h4"
+     ],
+     [
+      "a10.h10",
+      "a12.h1",
+      "a12.h4",
+      "a13.h15",
+      "a14.h11",
+      "a19.h3",
+      "a21.h5",
+      "a3.h12",
+      "a5.h15",
+      "a8.h15",
+      "a9.h8"
+     ],
+     [
+      "a10.h10",
+      "a11.h13",
+      "a15.h11",
+      "a15.h8",
+      "a16.h0",
+      "a17.h15",
+      "a18.h9",
+      "a22.h10",
+      "a5.h9",
+      "a8.h11",
+      "a9.h12"
+     ],
+     [
+      "a10.h6",
+      "a14.h1",
+      "a18.h4",
+      "a21.h10",
+      "a4.h13",
+      "a5.h5",
+      "a8.h2",
+      "a8.h3",
+      "a8.h9",
+      "a9.h1",
+      "a9.h6"
+     ],
+     [
+      "a10.h5",
+      "a11.h12",
+      "a13.h14",
+      "a15.h13",
+      "a18.h4",
+      "a19.h3",
+      "a21.h13",
+      "a21.h8",
+      "a22.h3",
+      "a5.h14",
+      "a7.h9"
+     ],
+     [
+      "a0.h6",
+      "a11.h8",
+      "a12.h4",
+      "a15.h8",
+      "a5.h1",
+      "a7.h10",
+      "a7.h15",
+      "a8.h12",
+      "a9.h13",
+      "a9.h14",
+      "a9.h6"
+     ],
+     [
+      "a1.h15",
+      "a10.h2",
+      "a10.h9",
+      "a11.h14",
+      "a13.h1",
+      "a20.h4",
+      "a3.h2",
+      "a4.h5",
+      "a5.h5",
+      "a6.h13",
+      "a9.h7"
+     ],
+     [
+      "a10.h2",
+      "a11.h0",
+      "a12.h0",
+      "a12.h12",
+      "a13.h15",
+      "a16.h12",
+      "a17.h12",
+      "a17.h3",
+      "a18.h11",
+      "a4.h11",
+      "a8.h14"
+     ],
+     [
+      "a0.h0",
+      "a11.h0",
+      "a11.h5",
+      "a12.h0",
+      "a12.h15",
+      "a12.h3",
+      "a21.h5",
+      "a6.h13",
+      "a7.h2",
+      "a7.h4",
+      "a8.h8"
+     ],
+     [
+      "a0.h5",
+      "a1.h14",
+      "a1.h15",
+      "a13.h3",
+      "a13.h6",
+      "a15.h11",
+      "a4.h11",
+      "a4.h15",
+      "a6.h1",
+      "a7.h12",
+      "a8.h8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.7069584056735039,
+   "control_effects": {
+    "same_function": [
+     0.16565300524234772,
+     0.2978568598628044,
+     0.17930211871862411,
+     0.11286501586437225,
+     0.392665296792984,
+     0.299843430519104,
+     0.030302390456199646,
+     0.01240760087966919,
+     0.1497826650738716,
+     0.2541959807276726
+    ],
+    "same_function_coarse": [
+     -0.0006663501262664795,
+     0.5908013954758644,
+     1.0732269883155823,
+     0.24652151763439178,
+     0.4497649297118187,
+     0.15960557758808136,
+     0.6321139708161354,
+     0.07800616323947906,
+     0.17884771525859833,
+     -0.1590062603354454
+    ]
+   },
+   "status": "evaluated"
+  }
+ }
+}

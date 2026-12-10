@@ -1,0 +1,31 @@
+leave_target_family_out
+  CFS                            0.7164 [0.698, 0.736]
+  ILP_bank                       0.6249 [0.603, 0.643]
+  structural_profile             0.5920 [0.578, 0.609]
+  WL_depth                       0.5862 [0.558, 0.613]
+  WL_functional                  0.6345 [0.612, 0.659]
+  CFS_ILP_equal                  0.7176 [0.698, 0.738]
+  tree_CFS                       0.6899 [0.648, 0.734]
+  CFS_plus_WL_depth              0.7196 [0.701, 0.739]
+  CFS_plus_WL_functional         0.7201 [0.700, 0.741]
+  CFS_plus_structural_profile    0.7031 [0.692, 0.715]
+  CFS_ILP_equal minus CFS                            +0.0012 [-0.0111, +0.0121]
+  CFS_plus_WL_functional minus CFS_ILP_equal         +0.0025 [-0.0079, +0.0160]
+  CFS_plus_WL_depth minus CFS_ILP_equal              +0.0020 [-0.0095, +0.0142]
+  top-ranked: {'CFS': 261, 'ILP_bank': 155, 'WL_functional': 178}; membership only: 63 (not CFS), 104 (not functional WL); better of CFS and membership: 324
+leave_target_model_out
+  CFS                            0.7292 [0.714, 0.744]
+  ILP_bank                       0.6338 [0.617, 0.648]
+  structural_profile             0.5998 [0.587, 0.615]
+  WL_depth                       0.5924 [0.567, 0.614]
+  WL_functional                  0.6597 [0.638, 0.685]
+  CFS_ILP_equal                  0.7382 [0.723, 0.753]
+  tree_CFS                       0.7531 [0.702, 0.812]
+  CFS_plus_WL_depth              0.7335 [0.716, 0.749]
+  CFS_plus_WL_functional         0.7358 [0.718, 0.753]
+  CFS_plus_structural_profile    0.7077 [0.693, 0.719]
+  CFS_ILP_equal minus CFS                            +0.0090 [+0.0021, +0.0158]
+  CFS_plus_WL_functional minus CFS_ILP_equal         -0.0024 [-0.0095, +0.0051]
+  CFS_plus_WL_depth minus CFS_ILP_equal              -0.0047 [-0.0113, +0.0026]
+  top-ranked: {'CFS': 345, 'ILP_bank': 203, 'WL_functional': 246}; membership only: 74 (not CFS), 126 (not functional WL); better of CFS and membership: 419
+-> analysis/v2/results/retrieval/bootstrap.json, complementarity.json

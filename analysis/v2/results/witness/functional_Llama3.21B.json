@@ -1,0 +1,6805 @@
+{
+ "settings": {
+  "target": "Llama3.21B",
+  "witness": "12994a0a795f0409ed3c57989b6e1d7eb82fef349d652275e8f44e90fc3ec07b",
+  "draws": 10,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "cfs_dir": "analysis/v2/cfs",
+  "controls": [
+   "same_function",
+   "same_function_coarse"
+  ]
+ },
+ "groups": {
+  "source|B|goal|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a8.h26",
+    "m7"
+   ],
+   "witness_effect": 0.4617065489292145,
+   "circuit_cnp": 1.425633192062378,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|goal|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a15.h2",
+    "a9.h12",
+    "m11",
+    "m4",
+    "m8"
+   ],
+   "witness_effect": 1.6051658391952515,
+   "circuit_cnp": 1.425633192062378,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|greaterthan|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a10.h1",
+    "a12.h13",
+    "a14.h24",
+    "a14.h25",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 0.3597474694252014,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a12.h24",
+    "a12.h25",
+    "a12.h27",
+    "a12.h9",
+    "a13.h30",
+    "a13.h31",
+    "a15.h0",
+    "a15.h2",
+    "a8.h26",
+    "a9.h28",
+    "m0",
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+   ],
+   "witness_effect": 5.419709771871567,
+   "circuit_cnp": 1.4580601155757904,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|location|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a4.h16",
+    "m0",
+    "m3"
+   ],
+   "witness_effect": 3.7831495851278305,
+   "circuit_cnp": 1.868203654885292,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a12.h25",
+    "a12.h27",
+    "a13.h30",
+    "a13.h31",
+    "a14.h1",
+    "a14.h10",
+    "a14.h13",
+    "a14.h22",
+    "a14.h24",
+    "a14.h7",
+    "a14.h8",
+    "a15.h0",
+    "a15.h10",
+    "a15.h15",
+    "a15.h17",
+    "a15.h2",
+    "a15.h24",
+    "m10",
+    "m11",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 3.7119848132133484,
+   "circuit_cnp": 1.868203654885292,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|location|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a13.h10",
+    "a13.h28",
+    "a13.h29",
+    "a13.h30",
+    "a13.h31",
+    "a13.h5",
+    "a13.h8",
+    "a14.h1",
+    "a14.h10",
+    "a14.h18",
+    "a14.h24",
+    "a14.h25",
+    "a14.h4",
+    "a14.h5",
+    "a14.h6",
+    "a14.h7",
+    "a15.h0",
+    "a15.h1",
+    "a15.h10",
+    "a15.h11",
+    "a15.h14",
+    "a15.h15",
+    "a15.h17",
+    "a15.h2",
+    "a15.h24",
+    "a15.h6",
+    "a15.h8",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 2.4080863147974014,
+   "circuit_cnp": 1.868203654885292,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|path|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a9.h12",
+    "m12",
+    "m13",
+    "m15",
+    "m4",
+    "m6",
+    "m8"
+   ],
+   "witness_effect": 0.8040909171104431,
+   "circuit_cnp": 0.627536952495575,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a10.h17",
+    "a15.h2",
+    "a9.h12",
+    "m11",
+    "m4",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 2.1029504537582397,
+   "circuit_cnp": 1.3558691143989563,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|source|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a9.h28",
+    "m4"
+   ],
+   "witness_effect": -0.03556281328201294,
+   "circuit_cnp": 1.3558691143989563,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h20",
+    "a12.h22",
+    "a12.h23",
+    "a13.h8",
+    "a15.h0",
+    "a15.h1",
+    "a15.h14",
+    "a15.h2"
+   ],
+   "witness_effect": 2.24986033141613,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a10.h0",
+    "a10.h29",
+    "a10.h3",
+    "a10.h4",
+    "a10.h7",
+    "a11.h16",
+    "a11.h17",
+    "a11.h9",
+    "a12.h20",
+    "a12.h22",
+    "a12.h23",
+    "a14.h25",
+    "a15.h14",
+    "a15.h2",
+    "a15.h25",
+    "a8.h16",
+    "a9.h11",
+    "a9.h12",
+    "a9.h14",
+    "a9.h19",
+    "a9.h29",
+    "a9.h5",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 3.174908146262169,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|sva|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h22",
+    "a12.h23",
+    "a9.h28"
+   ],
+   "witness_effect": 2.0968914180994034,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|time|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h17",
+    "a14.h24",
+    "a14.h25",
+    "a14.h4",
+    "a15.h1",
+    "a15.h11",
+    "a15.h14",
+    "a15.h2",
+    "a15.h3",
+    "a9.h12",
+    "m1",
+    "m10",
+    "m11",
+    "m13",
+    "m2",
+    "m3",
+    "m4",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 3.5396625101566315,
+   "circuit_cnp": 1.40877765417099,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "source|B|topic|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a10.h17",
+    "a11.h11",
+    "a11.h8",
+    "a12.h3",
+    "a15.h14",
+    "a15.h2",
+    "a9.h12",
+    "m10",
+    "m11",
+    "m12",
+    "m2",
+    "m3",
+    "m4",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 3.897467866539955,
+   "circuit_cnp": 1.587301954627037,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "task|B|goal|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a8.h26",
+    "m7"
+   ],
+   "witness_effect": 0.4617065489292145,
+   "circuit_cnp": 1.425633192062378,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "task|B|time|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "time",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h0",
+    "a10.h1",
+    "a10.h10",
+    "a10.h11",
+    "a10.h12",
+    "a10.h13",
+    "a10.h15",
+    "a10.h16",
+    "a10.h17",
+    "a10.h24",
+    "a10.h26",
+    "a10.h27",
+    "a10.h29",
+    "a10.h3",
+    "a10.h4",
+    "a10.h7",
+    "a10.h8",
+    "a10.h9",
+    "a11.h0",
+    "a11.h1",
+    "a11.h10",
+    "a11.h16",
+    "a11.h17",
+    "a11.h19",
+    "a11.h20",
+    "a11.h21",
+    "a11.h22",
+    "a11.h23",
+    "a11.h24",
+    "a11.h27",
+    "a11.h28",
+    "a11.h29",
+    "a11.h3",
+    "a11.h30",
+    "a11.h31",
+    "a11.h8",
+    "a11.h9",
+    "a12.h0",
+    "a12.h1",
+    "a12.h16",
+    "a12.h17",
+    "a12.h19",
+    "a12.h20",
+    "a12.h21",
+    "a12.h22",
+    "a12.h23",
+    "a12.h24",
+    "a12.h25",
+    "a12.h26",
+    "a12.h27",
+    "a12.h3",
+    "a13.h10",
+    "a13.h11",
+    "a13.h14",
+    "a13.h15",
+    "a13.h17",
+    "a13.h24",
+    "a13.h25",
+    "a13.h26",
+    "a13.h28",
+    "a13.h29",
+    "a13.h30",
+    "a13.h31",
+    "a13.h5",
+    "a13.h7",
+    "a13.h8",
+    "a13.h9",
+    "a14.h1",
+    "a14.h10",
+    "a14.h18",
+    "a14.h19",
+    "a14.h24",
+    "a14.h25",
+    "a14.h26",
+    "a14.h27",
+    "a14.h4",
+    "a14.h5",
+    "a14.h6",
+    "a14.h7",
+    "a15.h0",
+    "a15.h1",
+    "a15.h11",
+    "a15.h14",
+    "a15.h15",
+    "a15.h18",
+    "a15.h2",
+    "a15.h23",
+    "a15.h24",
+    "a15.h25",
+    "a15.h26",
+    "a15.h3",
+    "a15.h5",
+    "a15.h6",
+    "a15.h8",
+    "a15.h9",
+    "a9.h12",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m9"
+   ],
+   "witness_effect": 2.818360686302185,
+   "circuit_cnp": 1.40877765417099,
+   "controls": {},
+   "status": "no functional match"
+  },
+  "chain|chain|greaterthan|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a2.h26",
+    "a5.h10"
+   ],
+   "witness_effect": 0.009979963302612305,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a6.h1",
+      "a6.h28"
+     ],
+     [
+      "a1.h17",
+      "a6.h13"
+     ],
+     [
+      "a13.h29",
+      "a8.h28"
+     ],
+     [
+      "a13.h26",
+      "a15.h31"
+     ],
+     [
+      "a0.h26",
+      "a12.h8"
+     ],
+     [
+      "a1.h27",
+      "a4.h6"
+     ],
+     [
+      "a11.h1",
+      "a6.h15"
+     ],
+     [
+      "a6.h19",
+      "a9.h5"
+     ],
+     [
+      "a10.h19",
+      "a3.h22"
+     ],
+     [
+      "a15.h15",
+      "a15.h21"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a1.h31",
+      "a12.h12"
+     ],
+     [
+      "a10.h31",
+      "a5.h25"
+     ],
+     [
+      "a10.h16",
+      "a12.h2"
+     ],
+     [
+      "a12.h0",
+      "a12.h12"
+     ],
+     [
+      "a10.h23",
+      "a11.h1"
+     ],
+     [
+      "a10.h3",
+      "a3.h21"
+     ],
+     [
+      "a3.h23",
+      "a5.h24"
+     ],
+     [
+      "a13.h1",
+      "a2.h5"
+     ],
+     [
+      "a2.h1",
+      "a2.h5"
+     ],
+     [
+      "a0.h5",
+      "a14.h26"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     -0.027861177921295166,
+     -0.004218101501464844,
+     0.0023471713066101074,
+     -0.024042248725891113,
+     0.0019246339797973633,
+     0.0,
+     -0.007901191711425781,
+     -0.0031598806381225586,
+     -0.018742024898529053,
+     0.013973593711853027
+    ],
+    "same_function_coarse": [
+     0.0,
+     0.010953783988952637,
+     0.0005881190299987793,
+     0.0,
+     0.013841986656188965,
+     0.02898961305618286,
+     -0.030134141445159912,
+     -0.003467082977294922,
+     -0.0039403438568115234,
+     0.10682964324951172
+    ]
+   },
+   "status": "evaluated"
+  },
+  "chain|chain|greaterthan|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a5.h10"
+   ],
+   "witness_effect": 0.009979963302612305,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a5.h19"
+     ],
+     [
+      "a6.h15"
+     ],
+     [
+      "a3.h14"
+     ],
+     [
+      "a11.h9"
+     ],
+     [
+      "a4.h13"
+     ],
+     [
+      "a11.h26"
+     ],
+     [
+      "a6.h23"
+     ],
+     [
+      "a5.h28"
+     ],
+     [
+      "a5.h0"
+     ],
+     [
+      "a3.h17"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a2.h1"
+     ],
+     [
+      "a4.h15"
+     ],
+     [
+      "a0.h5"
+     ],
+     [
+      "a6.h5"
+     ],
+     [
+      "a9.h21"
+     ],
+     [
+      "a3.h13"
+     ],
+     [
+      "a14.h30"
+     ],
+     [
+      "a2.h13"
+     ],
+     [
+      "a11.h5"
+     ],
+     [
+      "a7.h5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.004622340202331543,
+     -0.005471229553222656,
+     0.014167845249176025,
+     -0.023615539073944092,
+     -0.0013760924339294434,
+     0.05685371160507202,
+     -0.01488947868347168,
+     -0.03686702251434326,
+     0.0,
+     0.0
+    ],
+    "same_function_coarse": [
+     -0.0004718899726867676,
+     0.0,
+     0.11155837774276733,
+     0.006544947624206543,
+     0.0036295056343078613,
+     -0.005243778228759766,
+     0.009218692779541016,
+     0.0,
+     0.020896613597869873,
+     0.010022282600402832
+    ]
+   },
+   "status": "evaluated"
+  },
+  "chain|chain|ioi|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a2.h26",
+    "a5.h10"
+   ],
+   "witness_effect": 0.04090765118598938,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h20",
+      "a9.h28"
+     ],
+     [
+      "a4.h10",
+      "a6.h31"
+     ],
+     [
+      "a11.h21",
+      "a6.h31"
+     ],
+     [
+      "a6.h0",
+      "a8.h2"
+     ],
+     [
+      "a5.h27",
+      "a8.h17"
+     ],
+     [
+      "a5.h29",
+      "a5.h5"
+     ],
+     [
+      "a8.h22",
+      "a9.h2"
+     ],
+     [
+      "a3.h19",
+      "a9.h27"
+     ],
+     [
+      "a5.h23",
+      "a6.h25"
+     ],
+     [
+      "a0.h26",
+      "a7.h31"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a7.h15",
+      "a8.h10"
+     ],
+     [
+      "a12.h3",
+      "a9.h5"
+     ],
+     [
+      "a14.h8",
+      "a9.h22"
+     ],
+     [
+      "a0.h0",
+      "a6.h2"
+     ],
+     [
+      "a10.h23",
+      "a4.h10"
+     ],
+     [
+      "a3.h17",
+      "a6.h24"
+     ],
+     [
+      "a11.h21",
+      "a5.h27"
+     ],
+     [
+      "a5.h12",
+      "a9.h4"
+     ],
+     [
+      "a3.h21",
+      "a4.h13"
+     ],
+     [
+      "a6.h29",
+      "a7.h23"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     0.0,
+     -0.0022427737712860107,
+     -0.007736220955848694,
+     0.0,
+     0.2615470588207245,
+     -0.032206907868385315,
+     -0.06398948282003403,
+     1.572295531630516,
+     0.0,
+     0.022155500948429108
+    ],
+    "same_function_coarse": [
+     0.001908525824546814,
+     0.08839577436447144,
+     0.009978264570236206,
+     0.040861524641513824,
+     0.0,
+     0.0,
+     -0.00440225750207901,
+     -0.010097973048686981,
+     0.08174043148756027,
+     0.0018301308155059814
+    ]
+   },
+   "status": "evaluated"
+  },
+  "chain|chain|ioi|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a5.h10"
+   ],
+   "witness_effect": 0.09827639162540436,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a6.h6"
+     ],
+     [
+      "a8.h28"
+     ],
+     [
+      "a6.h20"
+     ],
+     [
+      "a9.h2"
+     ],
+     [
+      "a8.h7"
+     ],
+     [
+      "a4.h13"
+     ],
+     [
+      "a7.h28"
+     ],
+     [
+      "a10.h15"
+     ],
+     [
+      "a0.h11"
+     ],
+     [
+      "a10.h14"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h17"
+     ],
+     [
+      "a5.h28"
+     ],
+     [
+      "a6.h27"
+     ],
+     [
+      "a11.h21"
+     ],
+     [
+      "a2.h6"
+     ],
+     [
+      "a7.h1"
+     ],
+     [
+      "a6.h2"
+     ],
+     [
+      "a5.h9"
+     ],
+     [
+      "a10.h22"
+     ],
+     [
+      "a11.h10"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     0.2900315746665001,
+     0.00858105719089508,
+     0.021841377019882202,
+     0.0,
+     0.04390530288219452,
+     0.08174043148756027,
+     0.0,
+     0.29965563118457794,
+     -0.0036539584398269653,
+     -0.4832564666867256
+    ],
+    "same_function_coarse": [
+     -0.5937679633498192,
+     0.009814426302909851,
+     0.0,
+     -0.00440225750207901,
+     0.031773000955581665,
+     0.16925570368766785,
+     0.040861524641513824,
+     0.5353085249662399,
+     -0.0021371468901634216,
+     -0.5428240224719048
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "a14.h10",
+    "m13",
+    "m15"
+   ],
+   "witness_effect": 1.1077513098716736,
+   "circuit_cnp": 0.85466068983078,
+   "controls": {
+    "same_function": [
+     [
+      "a13.h31",
+      "a6.h7",
+      "m11",
+      "m7"
+     ],
+     [
+      "a13.h29",
+      "a8.h19",
+      "m14",
+      "m7"
+     ],
+     [
+      "a11.h23",
+      "a13.h26",
+      "m10",
+      "m14"
+     ],
+     [
+      "a10.h16",
+      "a10.h28",
+      "m10",
+      "m11"
+     ],
+     [
+      "a11.h10",
+      "a12.h24",
+      "m10",
+      "m14"
+     ],
+     [
+      "a10.h16",
+      "a6.h30",
+      "m11",
+      "m14"
+     ],
+     [
+      "a10.h17",
+      "a6.h30",
+      "m11",
+      "m12"
+     ],
+     [
+      "a7.h0",
+      "a7.h3",
+      "m14",
+      "m7"
+     ],
+     [
+      "a10.h16",
+      "a12.h1",
+      "m11",
+      "m14"
+     ],
+     [
+      "a4.h24",
+      "a9.h16",
+      "m14",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a4.h13",
+      "a7.h0",
+      "m14",
+      "m7"
+     ],
+     [
+      "a10.h16",
+      "a11.h2",
+      "m10",
+      "m11"
+     ],
+     [
+      "a12.h24",
+      "a13.h7",
+      "m10",
+      "m7"
+     ],
+     [
+      "a6.h6",
+      "a7.h0",
+      "m12",
+      "m14"
+     ],
+     [
+      "a4.h1",
+      "a5.h20",
+      "m11",
+      "m7"
+     ],
+     [
+      "a11.h23",
+      "a6.h7",
+      "m10",
+      "m7"
+     ],
+     [
+      "a11.h10",
+      "a9.h4",
+      "m14",
+      "m7"
+     ],
+     [
+      "a10.h19",
+      "a9.h6",
+      "m14",
+      "m7"
+     ],
+     [
+      "a10.h29",
+      "a7.h24",
+      "m11",
+      "m14"
+     ],
+     [
+      "a13.h7",
+      "a9.h4",
+      "m11",
+      "m12"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.85466068983078,
+   "control_effects": {
+    "same_function": [
+     0.5370622277259827,
+     0.2988668978214264,
+     -0.4801861345767975,
+     -0.3093268871307373,
+     -0.5202216506004333,
+     0.4046527147293091,
+     0.40130138397216797,
+     0.3738180100917816,
+     0.40690064430236816,
+     0.34378960728645325
+    ],
+    "same_function_coarse": [
+     0.3738180100917816,
+     -0.3098481595516205,
+     -0.5168034434318542,
+     0.26648271083831787,
+     0.5294141173362732,
+     -0.48920580744743347,
+     0.36934059858322144,
+     0.3159359395503998,
+     0.44615638256073,
+     0.4319719076156616
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/goal_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m15"
+   ],
+   "witness_effect": 0.7423830032348633,
+   "circuit_cnp": 1.425633192062378,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h27",
+      "m14"
+     ],
+     [
+      "a11.h17",
+      "m14"
+     ],
+     [
+      "a2.h28",
+      "m9"
+     ],
+     [
+      "a3.h11",
+      "m11"
+     ],
+     [
+      "a12.h21",
+      "m10"
+     ],
+     [
+      "a1.h27",
+      "m12"
+     ],
+     [
+      "a12.h28",
+      "m13"
+     ],
+     [
+      "a9.h19",
+      "m10"
+     ],
+     [
+      "a11.h30",
+      "m9"
+     ],
+     [
+      "a6.h13",
+      "m9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h10",
+      "m12"
+     ],
+     [
+      "a3.h13",
+      "m11"
+     ],
+     [
+      "a1.h30",
+      "m11"
+     ],
+     [
+      "a6.h16",
+      "m11"
+     ],
+     [
+      "a10.h0",
+      "m11"
+     ],
+     [
+      "a7.h2",
+      "m10"
+     ],
+     [
+      "a12.h22",
+      "m14"
+     ],
+     [
+      "a6.h2",
+      "m9"
+     ],
+     [
+      "a10.h13",
+      "m10"
+     ],
+     [
+      "a13.h27",
+      "m14"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.425633192062378,
+   "control_effects": {
+    "same_function": [
+     0.32742905616760254,
+     0.31709998846054077,
+     1.1566499471664429,
+     1.3432537913322449,
+     0.6788860559463501,
+     0.6649440228939056,
+     0.48038598895072937,
+     0.6718255877494812,
+     1.0589489340782166,
+     1.0306176841259003
+    ],
+    "same_function_coarse": [
+     0.6409372091293335,
+     1.2520392537117004,
+     1.2361469864845276,
+     1.2375856637954712,
+     1.2144104540348053,
+     0.6697307229042053,
+     0.3139665424823761,
+     0.9790472984313965,
+     0.6684490740299225,
+     0.32351863384246826
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|greaterthan|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a5.h10",
+    "a8.h18",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 0.32073020935058594,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h26",
+      "a15.h7",
+      "m11",
+      "m2",
+      "m4",
+      "m9"
+     ],
+     [
+      "a1.h19",
+      "a4.h14",
+      "m3",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h24",
+      "a14.h11",
+      "m10",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h28",
+      "a2.h15",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h1",
+      "a14.h1",
+      "m0",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h30",
+      "a9.h21",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a1.h31",
+      "a11.h24",
+      "m10",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a2.h15",
+      "a7.h31",
+      "m0",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h20",
+      "a7.h20",
+      "m0",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h0",
+      "a12.h29",
+      "m1",
+      "m4",
+      "m7",
+      "m9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h17",
+      "a12.h24",
+      "m3",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h14",
+      "a6.h16",
+      "m2",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h24",
+      "a3.h21",
+      "m10",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h1",
+      "a1.h26",
+      "m1",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a11.h22",
+      "a12.h28",
+      "m11",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a15.h17",
+      "a9.h21",
+      "m1",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a1.h24",
+      "a12.h17",
+      "m1",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a1.h25",
+      "a11.h2",
+      "m0",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a1.h31",
+      "a8.h0",
+      "m11",
+      "m2",
+      "m4",
+      "m9"
+     ],
+     [
+      "a8.h12",
+      "a8.h19",
+      "m10",
+      "m11",
+      "m4",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.15173101425170898,
+     0.16685569286346436,
+     0.13077330589294434,
+     0.12323564291000366,
+     0.24829387664794922,
+     0.130487859249115,
+     0.09345293045043945,
+     0.3559539318084717,
+     0.3619433045387268,
+     0.22069638967514038
+    ],
+    "same_function_coarse": [
+     0.15970689058303833,
+     0.16417354345321655,
+     0.12540841102600098,
+     0.23000961542129517,
+     0.10348230600357056,
+     0.2312246561050415,
+     0.23206281661987305,
+     0.306979775428772,
+     0.15043306350708008,
+     0.1326412558555603
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m13",
+    "m14"
+   ],
+   "witness_effect": 1.0241491496562958,
+   "circuit_cnp": 1.4580601155757904,
+   "controls": {
+    "same_function": [
+     [
+      "a9.h13",
+      "m7",
+      "m9"
+     ],
+     [
+      "a2.h30",
+      "m10",
+      "m11"
+     ],
+     [
+      "a5.h20",
+      "m11",
+      "m8"
+     ],
+     [
+      "a8.h9",
+      "m11",
+      "m12"
+     ],
+     [
+      "a5.h18",
+      "m15",
+      "m8"
+     ],
+     [
+      "a2.h22",
+      "m15",
+      "m7"
+     ],
+     [
+      "a0.h25",
+      "m7",
+      "m9"
+     ],
+     [
+      "a9.h22",
+      "m10",
+      "m9"
+     ],
+     [
+      "a11.h4",
+      "m8",
+      "m9"
+     ],
+     [
+      "a2.h7",
+      "m10",
+      "m15"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h25",
+      "m10",
+      "m8"
+     ],
+     [
+      "a3.h0",
+      "m11",
+      "m12"
+     ],
+     [
+      "a12.h20",
+      "m10",
+      "m12"
+     ],
+     [
+      "a6.h9",
+      "m15",
+      "m9"
+     ],
+     [
+      "a4.h9",
+      "m12",
+      "m7"
+     ],
+     [
+      "a6.h20",
+      "m12",
+      "m8"
+     ],
+     [
+      "a4.h18",
+      "m10",
+      "m8"
+     ],
+     [
+      "a3.h22",
+      "m10",
+      "m15"
+     ],
+     [
+      "a12.h0",
+      "m11",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "m12",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.4580601155757904,
+   "control_effects": {
+    "same_function": [
+     2.665288358926773,
+     3.1908746659755707,
+     3.6499725580215454,
+     2.537358343601227,
+     2.0956630408763885,
+     1.2713883519172668,
+     2.6659578382968903,
+     2.795163720846176,
+     3.5008017122745514,
+     1.561898559331894
+    ],
+    "same_function_coarse": [
+     2.6675705313682556,
+     2.539955735206604,
+     1.8207294344902039,
+     1.9793948531150818,
+     1.5689005851745605,
+     2.517074942588806,
+     2.666184723377228,
+     1.5686375796794891,
+     3.6441894471645355,
+     2.5084496438503265
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|ioi|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a5.h10",
+    "a8.h18",
+    "a8.h19"
+   ],
+   "witness_effect": 0.5952012836933136,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h9",
+      "a7.h14",
+      "a7.h16"
+     ],
+     [
+      "a1.h20",
+      "a15.h31",
+      "a9.h20"
+     ],
+     [
+      "a10.h11",
+      "a4.h14",
+      "a6.h9"
+     ],
+     [
+      "a14.h20",
+      "a7.h21",
+      "a8.h6"
+     ],
+     [
+      "a6.h13",
+      "a7.h5",
+      "a8.h31"
+     ],
+     [
+      "a2.h20",
+      "a9.h15",
+      "a9.h18"
+     ],
+     [
+      "a6.h30",
+      "a6.h5",
+      "a7.h27"
+     ],
+     [
+      "a13.h8",
+      "a5.h22",
+      "a6.h17"
+     ],
+     [
+      "a11.h22",
+      "a4.h19",
+      "a8.h7"
+     ],
+     [
+      "a0.h24",
+      "a13.h14",
+      "a5.h23"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a3.h31",
+      "a7.h23",
+      "a7.h24"
+     ],
+     [
+      "a14.h8",
+      "a5.h7",
+      "a6.h16"
+     ],
+     [
+      "a13.h14",
+      "a7.h11",
+      "a9.h20"
+     ],
+     [
+      "a10.h17",
+      "a2.h27",
+      "a6.h22"
+     ],
+     [
+      "a7.h6",
+      "a8.h25",
+      "a9.h26"
+     ],
+     [
+      "a1.h20",
+      "a3.h11",
+      "a8.h21"
+     ],
+     [
+      "a2.h20",
+      "a5.h26",
+      "a6.h0"
+     ],
+     [
+      "a7.h12",
+      "a7.h20",
+      "a9.h20"
+     ],
+     [
+      "a0.h17",
+      "a8.h3",
+      "a9.h25"
+     ],
+     [
+      "a10.h28",
+      "a3.h8",
+      "a9.h24"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     -0.011897183954715729,
+     0.03669174015522003,
+     0.0967431515455246,
+     0.04638025164604187,
+     -0.0025983229279518127,
+     0.7198755368590355,
+     -0.027634166181087494,
+     0.012601464986801147,
+     0.24053528904914856,
+     0.0
+    ],
+    "same_function_coarse": [
+     0.01807810366153717,
+     -0.03947409987449646,
+     0.03669174015522003,
+     -0.572599746286869,
+     -0.11590633541345596,
+     -0.013391628861427307,
+     -0.0021188557147979736,
+     0.24611198157072067,
+     0.18055783957242966,
+     0.03625711798667908
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 1.9047596156597137,
+   "circuit_cnp": 1.868203654885292,
+   "controls": {
+    "same_function": [
+     [
+      "a7.h0",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h1",
+      "m10",
+      "m7",
+      "m8"
+     ],
+     [
+      "a9.h29",
+      "m10",
+      "m4",
+      "m6"
+     ],
+     [
+      "a8.h31",
+      "m12",
+      "m4",
+      "m7"
+     ],
+     [
+      "a8.h26",
+      "m10",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h1",
+      "m4",
+      "m6",
+      "m8"
+     ],
+     [
+      "a6.h9",
+      "m4",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h25",
+      "m10",
+      "m11",
+      "m4"
+     ],
+     [
+      "a14.h13",
+      "m10",
+      "m4",
+      "m7"
+     ],
+     [
+      "a6.h0",
+      "m11",
+      "m7",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h7",
+      "m10",
+      "m4",
+      "m8"
+     ],
+     [
+      "a13.h7",
+      "m10",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h5",
+      "m10",
+      "m11",
+      "m12"
+     ],
+     [
+      "a8.h14",
+      "m12",
+      "m4",
+      "m6"
+     ],
+     [
+      "a7.h2",
+      "m12",
+      "m6",
+      "m8"
+     ],
+     [
+      "a6.h9",
+      "m11",
+      "m6",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h0",
+      "m12",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "m10",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h25",
+      "m10",
+      "m4",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.868203654885292,
+   "control_effects": {
+    "same_function": [
+     1.947798565030098,
+     2.369225651025772,
+     1.0680167376995087,
+     1.087246298789978,
+     1.4780954420566559,
+     2.2705220878124237,
+     0.9477926194667816,
+     2.444818928837776,
+     1.1205763071775436,
+     2.8996738344430923
+    ],
+    "same_function_coarse": [
+     1.8885550200939178,
+     2.2014888525009155,
+     2.766391083598137,
+     1.105768471956253,
+     1.7019456177949905,
+     2.479883909225464,
+     1.9546578973531723,
+     1.079466924071312,
+     1.1226852238178253,
+     1.0370570868253708
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m12"
+   ],
+   "witness_effect": -0.027554363012313843,
+   "circuit_cnp": 0.627536952495575,
+   "controls": {
+    "same_function": [
+     [
+      "a4.h24",
+      "m2"
+     ],
+     [
+      "a8.h4",
+      "m10"
+     ],
+     [
+      "a3.h29",
+      "m13"
+     ],
+     [
+      "a8.h16",
+      "m10"
+     ],
+     [
+      "a8.h31",
+      "m9"
+     ],
+     [
+      "a8.h2",
+      "m7"
+     ],
+     [
+      "a10.h5",
+      "m3"
+     ],
+     [
+      "a5.h3",
+      "m15"
+     ],
+     [
+      "a0.h22",
+      "m10"
+     ],
+     [
+      "a11.h28",
+      "m14"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a7.h24",
+      "m7"
+     ],
+     [
+      "a7.h25",
+      "m9"
+     ],
+     [
+      "a3.h22",
+      "m2"
+     ],
+     [
+      "a9.h19",
+      "m11"
+     ],
+     [
+      "a1.h27",
+      "m15"
+     ],
+     [
+      "a7.h16",
+      "m11"
+     ],
+     [
+      "a4.h22",
+      "m10"
+     ],
+     [
+      "a12.h16",
+      "m11"
+     ],
+     [
+      "a5.h25",
+      "m13"
+     ],
+     [
+      "a0.h0",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.627536952495575,
+   "control_effects": {
+    "same_function": [
+     0.47826510667800903,
+     -0.12709596753120422,
+     0.2912653684616089,
+     -0.12594515085220337,
+     0.34960323572158813,
+     0.3415108025074005,
+     0.28379130363464355,
+     0.0804688036441803,
+     -0.12709596753120422,
+     -0.12770313024520874
+    ],
+    "same_function_coarse": [
+     0.3245927095413208,
+     0.3606165051460266,
+     0.47204262018203735,
+     0.27372851967811584,
+     0.07684662938117981,
+     0.25916624069213867,
+     -0.12709596753120422,
+     0.27195969223976135,
+     0.289189875125885,
+     0.45813581347465515
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m12",
+    "m15"
+   ],
+   "witness_effect": 0.7268941104412079,
+   "circuit_cnp": 1.3558691143989563,
+   "controls": {
+    "same_function": [
+     [
+      "a7.h14",
+      "m11",
+      "m5"
+     ],
+     [
+      "a3.h20",
+      "m13",
+      "m5"
+     ],
+     [
+      "a11.h11",
+      "m13",
+      "m14"
+     ],
+     [
+      "a0.h6",
+      "m10",
+      "m13"
+     ],
+     [
+      "a6.h23",
+      "m10",
+      "m5"
+     ],
+     [
+      "a12.h20",
+      "m11",
+      "m14"
+     ],
+     [
+      "a2.h19",
+      "m11",
+      "m14"
+     ],
+     [
+      "a10.h31",
+      "m10",
+      "m14"
+     ],
+     [
+      "a10.h22",
+      "m11",
+      "m13"
+     ],
+     [
+      "a11.h11",
+      "m11",
+      "m5"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h19",
+      "m13",
+      "m14"
+     ],
+     [
+      "a2.h4",
+      "m13",
+      "m14"
+     ],
+     [
+      "a8.h6",
+      "m10",
+      "m13"
+     ],
+     [
+      "a8.h12",
+      "m10",
+      "m5"
+     ],
+     [
+      "a14.h13",
+      "m13",
+      "m14"
+     ],
+     [
+      "a0.h11",
+      "m10",
+      "m14"
+     ],
+     [
+      "a5.h2",
+      "m13",
+      "m14"
+     ],
+     [
+      "a8.h29",
+      "m10",
+      "m5"
+     ],
+     [
+      "a11.h21",
+      "m14",
+      "m5"
+     ],
+     [
+      "a6.h22",
+      "m10",
+      "m14"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3558691143989563,
+   "control_effects": {
+    "same_function": [
+     0.8252097964286804,
+     0.8907716572284698,
+     0.6121009886264801,
+     1.349842220544815,
+     1.3137587308883667,
+     0.4710427522659302,
+     0.4627106487751007,
+     1.0106605291366577,
+     1.0196430385112762,
+     0.8347202837467194
+    ],
+    "same_function_coarse": [
+     0.6210321187973022,
+     0.6182161271572113,
+     1.3331589698791504,
+     1.357865810394287,
+     0.6157945394515991,
+     1.0106605291366577,
+     0.6437820494174957,
+     1.3360261917114258,
+     0.45909857749938965,
+     1.031858891248703
+    ]
+   },
+   "status": "evaluated"
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/topic_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m12",
+    "m15"
+   ],
+   "witness_effect": 1.55369471013546,
+   "circuit_cnp": 1.587301954627037,
+   "controls": {
+    "same_function": [
+     [
+      "a4.h15",
+      "m11",
+      "m14"
+     ],
+     [
+      "a7.h31",
+      "m13",
+      "m9"
+     ],
+     [
+      "a12.h24",
+      "m13",
+      "m9"
+     ],
+     [
+      "a10.h12",
+      "m10",
+      "m13"
+     ],
+     [
+      "a6.h4",
+      "m13",
+      "m14"
+     ],
+     [
+      "a8.h11",
+      "m10",
+      "m13"
+     ],
+     [
+      "a10.h12",
+      "m14",
+      "m9"
+     ],
+     [
+      "a8.h6",
+      "m11",
+      "m9"
+     ],
+     [
+      "a6.h4",
+      "m11",
+      "m13"
+     ],
+     [
+      "a10.h27",
+      "m11",
+      "m13"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a8.h12",
+      "m10",
+      "m9"
+     ],
+     [
+      "a10.h15",
+      "m11",
+      "m14"
+     ],
+     [
+      "a8.h21",
+      "m11",
+      "m9"
+     ],
+     [
+      "a10.h15",
+      "m10",
+      "m9"
+     ],
+     [
+      "a6.h4",
+      "m10",
+      "m14"
+     ],
+     [
+      "a11.h29",
+      "m10",
+      "m11"
+     ],
+     [
+      "a10.h12",
+      "m11",
+      "m9"
+     ],
+     [
+      "a7.h31",
+      "m10",
+      "m9"
+     ],
+     [
+      "a8.h21",
+      "m13",
+      "m14"
+     ],
+     [
+      "a12.h1",
+      "m14",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.587301954627037,
+   "control_effects": {
+    "same_function": [
+     0.8289581686258316,
+     1.0054420977830887,
+     0.9941983669996262,
+     0.8934538811445236,
+     0.43167896568775177,
+     0.872729554772377,
+     0.5684360414743423,
+     1.6093670278787613,
+     1.2676512151956558,
+     1.2564954608678818
+    ],
+    "same_function_coarse": [
+     1.5797433704137802,
+     0.8270684331655502,
+     1.6016476601362228,
+     1.535206452012062,
+     0.6121966689825058,
+     1.541129782795906,
+     1.5989624708890915,
+     1.5552778393030167,
+     0.41650865972042084,
+     0.5496998578310013
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "components": [
+    "a10.h29",
+    "a10.h8",
+    "a11.h16",
+    "a12.h20",
+    "a8.h11",
+    "a8.h26",
+    "a9.h30",
+    "a9.h4",
+    "a9.h5",
+    "a9.h6",
+    "m10",
+    "m11",
+    "m12",
+    "m8",
+    "m9"
+   ],
+   "witness_effect": 1.025583028793335,
+   "circuit_cnp": 0.85466068983078,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h18",
+      "a13.h15",
+      "a13.h25",
+      "a15.h8",
+      "a4.h12",
+      "a6.h16",
+      "a6.h22",
+      "a6.h9",
+      "a9.h16",
+      "a9.h7",
+      "m1",
+      "m14",
+      "m15",
+      "m5",
+      "m7"
+     ],
+     [
+      "a10.h12",
+      "a10.h26",
+      "a13.h31",
+      "a15.h8",
+      "a5.h16",
+      "a6.h27",
+      "a6.h30",
+      "a8.h14",
+      "a9.h20",
+      "a9.h25",
+      "m13",
+      "m14",
+      "m15",
+      "m2",
+      "m5"
+     ],
+     [
+      "a10.h11",
+      "a12.h0",
+      "a14.h5",
+      "a15.h8",
+      "a3.h21",
+      "a5.h18",
+      "a5.h28",
+      "a6.h6",
+      "a6.h9",
+      "a7.h3",
+      "m1",
+      "m13",
+      "m14",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h26",
+      "a10.h11",
+      "a10.h7",
+      "a12.h0",
+      "a12.h24",
+      "a14.h10",
+      "a15.h8",
+      "a3.h21",
+      "a3.h7",
+      "a8.h6",
+      "m1",
+      "m13",
+      "m14",
+      "m5",
+      "m7"
+     ],
+     [
+      "a10.h7",
+      "a11.h31",
+      "a13.h14",
+      "a13.h30",
+      "a14.h22",
+      "a15.h11",
+      "a3.h10",
+      "a3.h21",
+      "a3.h28",
+      "a5.h0",
+      "m0",
+      "m1",
+      "m14",
+      "m15",
+      "m7"
+     ],
+     [
+      "a10.h26",
+      "a13.h13",
+      "a15.h8",
+      "a2.h5",
+      "a4.h13",
+      "a5.h13",
+      "a6.h30",
+      "a7.h14",
+      "a8.h14",
+      "a9.h7",
+      "m1",
+      "m13",
+      "m14",
+      "m15",
+      "m5"
+     ],
+     [
+      "a11.h23",
+      "a11.h9",
+      "a14.h26",
+      "a15.h11",
+      "a3.h24",
+      "a5.h1",
+      "a6.h23",
+      "a7.h0",
+      "a8.h12",
+      "a9.h25",
+      "m1",
+      "m14",
+      "m15",
+      "m5",
+      "m7"
+     ],
+     [
+      "a10.h16",
+      "a10.h28",
+      "a13.h30",
+      "a15.h11",
+      "a2.h22",
+      "a3.h20",
+      "a3.h31",
+      "a4.h12",
+      "a4.h5",
+      "a7.h19",
+      "m0",
+      "m1",
+      "m13",
+      "m15",
+      "m7"
+     ],
+     [
+      "a11.h5",
+      "a12.h9",
+      "a13.h31",
+      "a15.h8",
+      "a3.h15",
+      "a6.h13",
+      "a6.h16",
+      "a7.h13",
+      "a7.h19",
+      "a9.h14",
+      "m0",
+      "m13",
+      "m14",
+      "m15",
+      "m2"
+     ],
+     [
+      "a10.h19",
+      "a11.h19",
+      "a12.h10",
+      "a13.h13",
+      "a14.h12",
+      "a15.h8",
+      "a2.h7",
+      "a4.h12",
+      "a6.h23",
+      "a7.h24",
+      "m0",
+      "m14",
+      "m15",
+      "m2",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h21",
+      "a10.h28",
+      "a12.h24",
+      "a14.h5",
+      "a15.h0",
+      "a3.h18",
+      "a6.h1",
+      "a7.h16",
+      "a7.h3",
+      "a7.h5",
+      "m1",
+      "m13",
+      "m15",
+      "m5",
+      "m7"
+     ],
+     [
+      "a1.h31",
+      "a10.h19",
+      "a12.h3",
+      "a12.h30",
+      "a13.h23",
+      "a13.h8",
+      "a2.h7",
+      "a4.h4",
+      "a7.h26",
+      "a8.h10",
+      "m1",
+      "m14",
+      "m15",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a11.h31",
+      "a11.h5",
+      "a14.h22",
+      "a15.h1",
+      "a2.h8",
+      "a3.h28",
+      "a6.h2",
+      "a9.h14",
+      "a9.h28",
+      "m1",
+      "m13",
+      "m15",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h12",
+      "a10.h28",
+      "a11.h31",
+      "a14.h4",
+      "a15.h24",
+      "a4.h17",
+      "a4.h23",
+      "a7.h6",
+      "a8.h0",
+      "a9.h9",
+      "m1",
+      "m13",
+      "m14",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h21",
+      "a10.h25",
+      "a11.h22",
+      "a11.h31",
+      "a11.h4",
+      "a13.h26",
+      "a15.h24",
+      "a5.h16",
+      "a7.h3",
+      "a8.h29",
+      "m0",
+      "m14",
+      "m15",
+      "m2",
+      "m7"
+     ],
+     [
+      "a0.h24",
+      "a1.h1",
+      "a10.h12",
+      "a10.h28",
+      "a11.h20",
+      "a11.h23",
+      "a11.h9",
+      "a15.h24",
+      "a7.h7",
+      "a9.h14",
+      "m0",
+      "m1",
+      "m13",
+      "m14",
+      "m15"
+     ],
+     [
+      "a11.h29",
+      "a11.h31",
+      "a12.h10",
+      "a15.h24",
+      "a15.h6",
+      "a3.h8",
+      "a6.h7",
+      "a7.h1",
+      "a7.h19",
+      "a9.h16",
+      "m14",
+      "m15",
+      "m2",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h3",
+      "a1.h5",
+      "a11.h24",
+      "a11.h25",
+      "a13.h14",
+      "a14.h10",
+      "a15.h11",
+      "a4.h13",
+      "a6.h28",
+      "a6.h7",
+      "m0",
+      "m13",
+      "m14",
+      "m15",
+      "m2"
+     ],
+     [
+      "a0.h8",
+      "a10.h15",
+      "a11.h27",
+      "a12.h1",
+      "a15.h14",
+      "a5.h16",
+      "a5.h30",
+      "a6.h6",
+      "a8.h19",
+      "a8.h28",
+      "m0",
+      "m1",
+      "m13",
+      "m15",
+      "m7"
+     ],
+     [
+      "a10.h28",
+      "a12.h24",
+      "a12.h3",
+      "a13.h24",
+      "a15.h0",
+      "a3.h15",
+      "a4.h4",
+      "a7.h20",
+      "a8.h28",
+      "a9.h20",
+      "m0",
+      "m1",
+      "m14",
+      "m15",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.85466068983078,
+   "control_effects": {
+    "same_function": [
+     1.4934048652648926,
+     1.6934127509593964,
+     1.3966222405433655,
+     1.7082791328430176,
+     1.9819938242435455,
+     1.8022220134735107,
+     1.6728653609752655,
+     2.1090817153453827,
+     1.915116786956787,
+     1.920540601015091
+    ],
+    "same_function_coarse": [
+     2.0767970979213715,
+     1.4214980006217957,
+     1.7453142404556274,
+     1.4119089245796204,
+     1.930862158536911,
+     1.9396729469299316,
+     1.3761419653892517,
+     2.063721686601639,
+     2.001482844352722,
+     1.9334916472434998
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a5.h10",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 0.20644301176071167,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a14.h30",
+      "m11",
+      "m3",
+      "m9"
+     ],
+     [
+      "a6.h24",
+      "m10",
+      "m4",
+      "m7"
+     ],
+     [
+      "a1.h24",
+      "m12",
+      "m2",
+      "m7"
+     ],
+     [
+      "a8.h7",
+      "m10",
+      "m11",
+      "m9"
+     ],
+     [
+      "a2.h11",
+      "m1",
+      "m12",
+      "m9"
+     ],
+     [
+      "a12.h29",
+      "m1",
+      "m4",
+      "m9"
+     ],
+     [
+      "a8.h11",
+      "m10",
+      "m12",
+      "m4"
+     ],
+     [
+      "a12.h20",
+      "m11",
+      "m12",
+      "m2"
+     ],
+     [
+      "a9.h23",
+      "m0",
+      "m11",
+      "m12"
+     ],
+     [
+      "a3.h17",
+      "m0",
+      "m12",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h19",
+      "m0",
+      "m4",
+      "m9"
+     ],
+     [
+      "a15.h5",
+      "m2",
+      "m7",
+      "m9"
+     ],
+     [
+      "a8.h11",
+      "m2",
+      "m4",
+      "m9"
+     ],
+     [
+      "a5.h9",
+      "m0",
+      "m11",
+      "m12"
+     ],
+     [
+      "a3.h0",
+      "m11",
+      "m2",
+      "m4"
+     ],
+     [
+      "a7.h26",
+      "m2",
+      "m7",
+      "m9"
+     ],
+     [
+      "a7.h29",
+      "m10",
+      "m12",
+      "m7"
+     ],
+     [
+      "a7.h19",
+      "m10",
+      "m7",
+      "m9"
+     ],
+     [
+      "a5.h24",
+      "m0",
+      "m4",
+      "m7"
+     ],
+     [
+      "a8.h7",
+      "m10",
+      "m12",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.11088782548904419,
+     0.1553964614868164,
+     0.13946151733398438,
+     0.17086797952651978,
+     0.18697041273117065,
+     0.15623480081558228,
+     0.2808406949043274,
+     0.22555917501449585,
+     0.42983126640319824,
+     0.5244718790054321
+    ],
+    "same_function_coarse": [
+     0.33787935972213745,
+     0.07543808221817017,
+     0.11322569847106934,
+     0.4073530435562134,
+     0.014842033386230469,
+     0.07754909992218018,
+     0.28131985664367676,
+     0.19116491079330444,
+     0.3049929738044739,
+     0.2722422480583191
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a2.h26",
+    "a5.h10"
+   ],
+   "witness_effect": 0.009979963302612305,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a4.h23",
+      "a7.h14"
+     ],
+     [
+      "a0.h26",
+      "a3.h18"
+     ],
+     [
+      "a1.h27",
+      "a12.h21"
+     ],
+     [
+      "a4.h1",
+      "a5.h19"
+     ],
+     [
+      "a15.h30",
+      "a5.h6"
+     ],
+     [
+      "a10.h8",
+      "a3.h4"
+     ],
+     [
+      "a0.h1",
+      "a10.h31"
+     ],
+     [
+      "a1.h11",
+      "a1.h5"
+     ],
+     [
+      "a1.h27",
+      "a10.h31"
+     ],
+     [
+      "a15.h6",
+      "a8.h18"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h1",
+      "a8.h12"
+     ],
+     [
+      "a10.h16",
+      "a9.h21"
+     ],
+     [
+      "a4.h10",
+      "a8.h15"
+     ],
+     [
+      "a12.h19",
+      "a12.h4"
+     ],
+     [
+      "a10.h7",
+      "a12.h28"
+     ],
+     [
+      "a11.h12",
+      "a6.h19"
+     ],
+     [
+      "a2.h23",
+      "a5.h31"
+     ],
+     [
+      "a5.h28",
+      "a6.h29"
+     ],
+     [
+      "a1.h14",
+      "a13.h28"
+     ],
+     [
+      "a12.h23",
+      "a2.h22"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.0006242990493774414,
+     0.013688206672668457,
+     0.0,
+     0.005088865756988525,
+     -0.008447229862213135,
+     -0.0027486085891723633,
+     -0.0005224347114562988,
+     -0.004277408123016357,
+     -0.000283658504486084,
+     0.009899139404296875
+    ],
+    "same_function_coarse": [
+     -0.008018732070922852,
+     0.00422590970993042,
+     0.0006906986236572266,
+     4.1604042053222656e-05,
+     -0.002095460891723633,
+     0.008881807327270508,
+     -0.002483665943145752,
+     -0.03694188594818115,
+     -0.003836333751678467,
+     -0.0025522708892822266
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|greaterthan|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a2.h26",
+    "a5.h10"
+   ],
+   "witness_effect": 0.009979963302612305,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a5.h21",
+      "a9.h29"
+     ],
+     [
+      "a12.h28",
+      "a12.h7"
+     ],
+     [
+      "a15.h4",
+      "a2.h23"
+     ],
+     [
+      "a2.h21",
+      "a3.h21"
+     ],
+     [
+      "a13.h14",
+      "a3.h27"
+     ],
+     [
+      "a11.h24",
+      "a13.h4"
+     ],
+     [
+      "a10.h25",
+      "a15.h30"
+     ],
+     [
+      "a0.h26",
+      "a13.h15"
+     ],
+     [
+      "a12.h24",
+      "a7.h1"
+     ],
+     [
+      "a1.h24",
+      "a8.h25"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h5",
+      "a10.h8"
+     ],
+     [
+      "a12.h12",
+      "a9.h24"
+     ],
+     [
+      "a3.h20",
+      "a6.h10"
+     ],
+     [
+      "a0.h15",
+      "a1.h17"
+     ],
+     [
+      "a1.h12",
+      "a3.h10"
+     ],
+     [
+      "a3.h4",
+      "a6.h21"
+     ],
+     [
+      "a0.h15",
+      "a7.h21"
+     ],
+     [
+      "a1.h28",
+      "a3.h22"
+     ],
+     [
+      "a12.h0",
+      "a13.h18"
+     ],
+     [
+      "a14.h11",
+      "a14.h15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.003735959529876709,
+     -0.008068561553955078,
+     -0.002483665943145752,
+     -0.0012453794479370117,
+     0.0002745985984802246,
+     -0.009457170963287354,
+     0.0010784268379211426,
+     0.004312694072723389,
+     -0.05063515901565552,
+     -0.002357304096221924
+    ],
+    "same_function_coarse": [
+     -0.003195047378540039,
+     -0.0070378780364990234,
+     0.0038297176361083984,
+     -0.008651673793792725,
+     0.004185676574707031,
+     0.007188916206359863,
+     0.01878303289413452,
+     -0.03961598873138428,
+     0.0,
+     -0.0028960108757019043
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|instrument|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/instrument_v1_s0_results.json",
+   "components": [
+    "a0.h1",
+    "a10.h11",
+    "a10.h17",
+    "a11.h21",
+    "a11.h27",
+    "a2.h31",
+    "a4.h17",
+    "a5.h17",
+    "a5.h19",
+    "a6.h25",
+    "a7.h13",
+    "a7.h14",
+    "a7.h24",
+    "a7.h25",
+    "a7.h27",
+    "a8.h13",
+    "a8.h14",
+    "a8.h22",
+    "a8.h29",
+    "a9.h12",
+    "a9.h28",
+    "a9.h29"
+   ],
+   "witness_effect": 0.6401005387306213,
+   "circuit_cnp": 1.4580601155757904,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h11",
+      "a0.h23",
+      "a0.h4",
+      "a1.h3",
+      "a10.h12",
+      "a13.h26",
+      "a14.h31",
+      "a15.h1",
+      "a2.h13",
+      "a2.h16",
+      "a3.h10",
+      "a3.h30",
+      "a4.h10",
+      "a4.h11",
+      "a5.h13",
+      "a5.h2",
+      "a5.h29",
+      "a6.h8",
+      "a7.h20",
+      "a7.h6",
+      "a8.h8",
+      "a9.h6"
+     ],
+     [
+      "a1.h6",
+      "a10.h10",
+      "a10.h13",
+      "a10.h16",
+      "a11.h24",
+      "a11.h25",
+      "a13.h10",
+      "a14.h24",
+      "a14.h5",
+      "a15.h10",
+      "a15.h12",
+      "a2.h18",
+      "a2.h2",
+      "a2.h5",
+      "a3.h8",
+      "a5.h24",
+      "a5.h27",
+      "a5.h5",
+      "a7.h20",
+      "a7.h21",
+      "a7.h23",
+      "a9.h6"
+     ],
+     [
+      "a1.h8",
+      "a10.h16",
+      "a10.h27",
+      "a12.h16",
+      "a12.h27",
+      "a12.h9",
+      "a13.h10",
+      "a13.h13",
+      "a2.h9",
+      "a3.h17",
+      "a3.h27",
+      "a4.h14",
+      "a5.h2",
+      "a5.h29",
+      "a6.h15",
+      "a6.h16",
+      "a6.h8",
+      "a7.h26",
+      "a8.h2",
+      "a8.h9",
+      "a9.h1",
+      "a9.h11"
+     ],
+     [
+      "a0.h20",
+      "a0.h5",
+      "a10.h15",
+      "a11.h25",
+      "a13.h14",
+      "a13.h15",
+      "a13.h26",
+      "a15.h0",
+      "a15.h22",
+      "a3.h27",
+      "a3.h31",
+      "a3.h6",
+      "a4.h23",
+      "a5.h18",
+      "a6.h16",
+      "a6.h22",
+      "a6.h23",
+      "a8.h11",
+      "a8.h16",
+      "a8.h5",
+      "a9.h30",
+      "a9.h7"
+     ],
+     [
+      "a0.h26",
+      "a0.h28",
+      "a1.h11",
+      "a1.h3",
+      "a1.h5",
+      "a10.h10",
+      "a10.h12",
+      "a11.h16",
+      "a11.h8",
+      "a13.h26",
+      "a14.h0",
+      "a15.h10",
+      "a2.h24",
+      "a3.h31",
+      "a4.h19",
+      "a5.h14",
+      "a5.h16",
+      "a6.h24",
+      "a6.h7",
+      "a8.h11",
+      "a8.h20",
+      "a8.h6"
+     ],
+     [
+      "a0.h23",
+      "a1.h2",
+      "a1.h25",
+      "a10.h15",
+      "a10.h27",
+      "a13.h14",
+      "a13.h30",
+      "a15.h3",
+      "a3.h17",
+      "a3.h20",
+      "a4.h10",
+      "a4.h14",
+      "a4.h2",
+      "a4.h8",
+      "a5.h29",
+      "a6.h18",
+      "a7.h23",
+      "a8.h15",
+      "a8.h24",
+      "a9.h0",
+      "a9.h26",
+      "a9.h27"
+     ],
+     [
+      "a1.h27",
+      "a10.h14",
+      "a10.h16",
+      "a10.h22",
+      "a10.h3",
+      "a11.h16",
+      "a11.h24",
+      "a12.h22",
+      "a13.h10",
+      "a13.h8",
+      "a14.h31",
+      "a15.h10",
+      "a3.h7",
+      "a4.h10",
+      "a4.h14",
+      "a4.h21",
+      "a4.h8",
+      "a5.h29",
+      "a7.h17",
+      "a7.h19",
+      "a8.h23",
+      "a9.h0"
+     ],
+     [
+      "a0.h0",
+      "a1.h10",
+      "a1.h6",
+      "a11.h16",
+      "a11.h25",
+      "a12.h0",
+      "a12.h9",
+      "a13.h10",
+      "a13.h15",
+      "a15.h1",
+      "a2.h11",
+      "a3.h14",
+      "a4.h18",
+      "a4.h27",
+      "a5.h18",
+      "a5.h20",
+      "a6.h16",
+      "a8.h10",
+      "a8.h26",
+      "a8.h6",
+      "a9.h1",
+      "a9.h30"
+     ],
+     [
+      "a0.h23",
+      "a1.h11",
+      "a10.h16",
+      "a10.h9",
+      "a12.h23",
+      "a12.h27",
+      "a12.h9",
+      "a14.h0",
+      "a14.h18",
+      "a15.h12",
+      "a3.h31",
+      "a4.h19",
+      "a4.h2",
+      "a5.h0",
+      "a5.h2",
+      "a6.h16",
+      "a6.h22",
+      "a7.h17",
+      "a8.h9",
+      "a9.h1",
+      "a9.h16",
+      "a9.h19"
+     ],
+     [
+      "a0.h9",
+      "a1.h17",
+      "a1.h30",
+      "a11.h16",
+      "a11.h9",
+      "a12.h20",
+      "a14.h18",
+      "a15.h13",
+      "a15.h3",
+      "a2.h2",
+      "a2.h24",
+      "a3.h13",
+      "a4.h11",
+      "a4.h25",
+      "a5.h2",
+      "a5.h29",
+      "a5.h4",
+      "a6.h16",
+      "a6.h19",
+      "a8.h11",
+      "a8.h31",
+      "a8.h6"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.4580601155757904,
+   "control_effects": {
+    "same_function_coarse": [
+     0.014626830816268921,
+     -0.11963510513305664,
+     -0.16475161910057068,
+     1.0570507943630219,
+     0.7849565148353577,
+     0.25158241391181946,
+     0.5132538676261902,
+     1.2927243411540985,
+     0.0037452280521392822,
+     1.1642260253429413
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a1.h23",
+    "a4.h16",
+    "a6.h11",
+    "a6.h8",
+    "a8.h19"
+   ],
+   "witness_effect": 1.3811534643173218,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h22",
+      "a11.h22",
+      "a4.h5",
+      "a5.h12",
+      "a8.h27"
+     ],
+     [
+      "a1.h20",
+      "a14.h9",
+      "a4.h19",
+      "a5.h4",
+      "a7.h11"
+     ],
+     [
+      "a5.h12",
+      "a6.h29",
+      "a8.h16",
+      "a8.h5",
+      "a8.h6"
+     ],
+     [
+      "a2.h26",
+      "a3.h8",
+      "a5.h10",
+      "a6.h15",
+      "a9.h3"
+     ],
+     [
+      "a2.h26",
+      "a2.h6",
+      "a4.h26",
+      "a7.h27",
+      "a8.h21"
+     ],
+     [
+      "a0.h8",
+      "a7.h28",
+      "a8.h1",
+      "a8.h5",
+      "a9.h2"
+     ],
+     [
+      "a1.h20",
+      "a3.h9",
+      "a5.h14",
+      "a9.h22",
+      "a9.h23"
+     ],
+     [
+      "a10.h27",
+      "a3.h15",
+      "a3.h17",
+      "a6.h17",
+      "a9.h28"
+     ],
+     [
+      "a0.h11",
+      "a2.h26",
+      "a5.h15",
+      "a6.h21",
+      "a9.h15"
+     ],
+     [
+      "a0.h26",
+      "a11.h21",
+      "a4.h26",
+      "a5.h3",
+      "a6.h26"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a1.h22",
+      "a10.h13",
+      "a10.h19",
+      "a6.h26",
+      "a7.h19"
+     ],
+     [
+      "a1.h28",
+      "a10.h22",
+      "a4.h26",
+      "a5.h22",
+      "a8.h27"
+     ],
+     [
+      "a0.h26",
+      "a10.h19",
+      "a4.h13",
+      "a6.h13",
+      "a8.h26"
+     ],
+     [
+      "a1.h28",
+      "a4.h11",
+      "a7.h2",
+      "a7.h3",
+      "a9.h25"
+     ],
+     [
+      "a0.h20",
+      "a10.h13",
+      "a15.h31",
+      "a5.h23",
+      "a7.h0"
+     ],
+     [
+      "a2.h27",
+      "a3.h23",
+      "a5.h12",
+      "a5.h2",
+      "a6.h0"
+     ],
+     [
+      "a5.h16",
+      "a5.h24",
+      "a8.h18",
+      "a9.h2",
+      "a9.h6"
+     ],
+     [
+      "a0.h2",
+      "a12.h0",
+      "a5.h29",
+      "a6.h29",
+      "a9.h22"
+     ],
+     [
+      "a10.h13",
+      "a14.h8",
+      "a5.h12",
+      "a6.h18",
+      "a9.h7"
+     ],
+     [
+      "a12.h0",
+      "a2.h26",
+      "a4.h5",
+      "a5.h23",
+      "a7.h15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     -0.006272211670875549,
+     0.1716819331049919,
+     -0.2500189319252968,
+     0.03883453458547592,
+     -0.07388867437839508,
+     0.0426458865404129,
+     0.0,
+     0.021760322153568268,
+     -0.07240661233663559,
+     -0.011350907385349274
+    ],
+    "same_function_coarse": [
+     0.33322009444236755,
+     0.004002466797828674,
+     0.08125802874565125,
+     0.19340796768665314,
+     0.13913501054048538,
+     -0.020756788551807404,
+     0.058023013174533844,
+     -0.028646424412727356,
+     0.1409221813082695,
+     -0.08684564381837845
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a8.h19",
+    "m0"
+   ],
+   "witness_effect": 3.9898787401616573,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a8.h25",
+      "m10"
+     ],
+     [
+      "a15.h18",
+      "m6"
+     ],
+     [
+      "a9.h1",
+      "m6"
+     ],
+     [
+      "a8.h18",
+      "m6"
+     ],
+     [
+      "a13.h1",
+      "m10"
+     ],
+     [
+      "a3.h31",
+      "m3"
+     ],
+     [
+      "a4.h4",
+      "m6"
+     ],
+     [
+      "a9.h25",
+      "m10"
+     ],
+     [
+      "a13.h14",
+      "m6"
+     ],
+     [
+      "a4.h9",
+      "m10"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a4.h11",
+      "m6"
+     ],
+     [
+      "a7.h24",
+      "m10"
+     ],
+     [
+      "a8.h3",
+      "m3"
+     ],
+     [
+      "a6.h22",
+      "m10"
+     ],
+     [
+      "a9.h18",
+      "m3"
+     ],
+     [
+      "a7.h26",
+      "m3"
+     ],
+     [
+      "a1.h27",
+      "m10"
+     ],
+     [
+      "a1.h27",
+      "m3"
+     ],
+     [
+      "a7.h12",
+      "m10"
+     ],
+     [
+      "a7.h12",
+      "m6"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     0.8547395840287209,
+     -0.07597667723894119,
+     -0.07585081458091736,
+     -0.27416805922985077,
+     0.848903626203537,
+     1.5979852601885796,
+     -0.07597667723894119,
+     0.9604342877864838,
+     -0.07597667723894119,
+     0.848903626203537
+    ],
+    "same_function_coarse": [
+     -0.07597667723894119,
+     0.8504485338926315,
+     1.6336180493235588,
+     0.8643241822719574,
+     2.1291361302137375,
+     1.6228441447019577,
+     0.848903626203537,
+     1.6304053738713264,
+     0.848903626203537,
+     -0.07597667723894119
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a8.h17",
+    "a8.h19",
+    "a8.h20"
+   ],
+   "witness_effect": 0.9028929695487022,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h11",
+      "a2.h24",
+      "a8.h18"
+     ],
+     [
+      "a2.h24",
+      "a5.h28",
+      "a9.h0"
+     ],
+     [
+      "a5.h20",
+      "a5.h25",
+      "a6.h8"
+     ],
+     [
+      "a14.h8",
+      "a5.h1",
+      "a9.h11"
+     ],
+     [
+      "a11.h11",
+      "a2.h5",
+      "a5.h28"
+     ],
+     [
+      "a14.h8",
+      "a6.h5",
+      "a7.h0"
+     ],
+     [
+      "a2.h19",
+      "a5.h1",
+      "a7.h14"
+     ],
+     [
+      "a10.h28",
+      "a2.h13",
+      "a5.h6"
+     ],
+     [
+      "a2.h24",
+      "a7.h1",
+      "a7.h6"
+     ],
+     [
+      "a14.h9",
+      "a4.h24",
+      "a7.h5"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h17",
+      "a0.h20",
+      "a15.h18"
+     ],
+     [
+      "a7.h13",
+      "a7.h20",
+      "a8.h4"
+     ],
+     [
+      "a6.h28",
+      "a8.h30",
+      "a9.h0"
+     ],
+     [
+      "a7.h15",
+      "a8.h0",
+      "a8.h9"
+     ],
+     [
+      "a10.h14",
+      "a5.h7",
+      "a8.h13"
+     ],
+     [
+      "a4.h3",
+      "a7.h23",
+      "a8.h1"
+     ],
+     [
+      "a5.h4",
+      "a6.h12",
+      "a7.h2"
+     ],
+     [
+      "a12.h2",
+      "a13.h27",
+      "a4.h24"
+     ],
+     [
+      "a6.h25",
+      "a8.h16",
+      "a8.h6"
+     ],
+     [
+      "a3.h28",
+      "a6.h6",
+      "a8.h1"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     -0.10634692013263702,
+     0.00514887273311615,
+     0.08908329904079437,
+     0.009978264570236206,
+     -0.04513901472091675,
+     -0.08748325705528259,
+     -0.0034059062600135803,
+     0.04834161698818207,
+     0.08837983757257462,
+     0.026926040649414062
+    ],
+    "same_function_coarse": [
+     0.0,
+     0.37939639389514923,
+     -0.06412389129400253,
+     -0.008860528469085693,
+     -0.5374732241034508,
+     0.030964694917201996,
+     0.0005405470728874207,
+     -0.6607357189059258,
+     -0.2731468603014946,
+     0.2900315746665001
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a12.h1",
+    "a12.h2",
+    "a13.h23",
+    "a14.h13",
+    "a15.h28",
+    "a6.h8",
+    "a8.h19",
+    "m13"
+   ],
+   "witness_effect": 0.8260098695755005,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a1.h20",
+      "a11.h4",
+      "a13.h10",
+      "a5.h13",
+      "a7.h14",
+      "a7.h27",
+      "a9.h14",
+      "a9.h20",
+      "m14"
+     ],
+     [
+      "a10.h13",
+      "a13.h10",
+      "a13.h8",
+      "a14.h11",
+      "a15.h23",
+      "a8.h17",
+      "a8.h6",
+      "a9.h27",
+      "m12"
+     ],
+     [
+      "a11.h10",
+      "a11.h11",
+      "a11.h4",
+      "a13.h10",
+      "a2.h5",
+      "a3.h30",
+      "a6.h12",
+      "a9.h3",
+      "m11"
+     ],
+     [
+      "a11.h29",
+      "a13.h10",
+      "a14.h19",
+      "a15.h18",
+      "a15.h5",
+      "a6.h5",
+      "a6.h7",
+      "a7.h11",
+      "m15"
+     ],
+     [
+      "a14.h19",
+      "a14.h3",
+      "a15.h23",
+      "a15.h5",
+      "a2.h24",
+      "a4.h5",
+      "a5.h27",
+      "a7.h29",
+      "m12"
+     ],
+     [
+      "a0.h22",
+      "a1.h23",
+      "a12.h3",
+      "a15.h23",
+      "a15.h5",
+      "a2.h13",
+      "a3.h30",
+      "a7.h29",
+      "m12"
+     ],
+     [
+      "a11.h4",
+      "a14.h11",
+      "a15.h23",
+      "a5.h5",
+      "a6.h30",
+      "a7.h1",
+      "a9.h20",
+      "a9.h4",
+      "m14"
+     ],
+     [
+      "a11.h29",
+      "a11.h4",
+      "a15.h23",
+      "a5.h3",
+      "a6.h10",
+      "a6.h15",
+      "a6.h4",
+      "a8.h8",
+      "m11"
+     ],
+     [
+      "a0.h17",
+      "a0.h24",
+      "a10.h4",
+      "a11.h22",
+      "a11.h4",
+      "a15.h5",
+      "a3.h30",
+      "a7.h7",
+      "m12"
+     ],
+     [
+      "a0.h15",
+      "a10.h13",
+      "a10.h22",
+      "a13.h10",
+      "a15.h23",
+      "a2.h20",
+      "a5.h3",
+      "a6.h4",
+      "m14"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function_coarse": [
+     1.1689988151192665,
+     2.110625121742487,
+     0.9810352250933647,
+     -1.3780038580298424,
+     0.41271671652793884,
+     0.40619802474975586,
+     1.2620610371232033,
+     1.629706971347332,
+     1.5761552825570107,
+     -0.2895289584994316
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a11.h4",
+    "a15.h28",
+    "a2.h26",
+    "a9.h27"
+   ],
+   "witness_effect": 3.0491868779063225,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a1.h20",
+      "a10.h19",
+      "a15.h23",
+      "a15.h5"
+     ],
+     [
+      "a13.h10",
+      "a15.h23",
+      "a5.h25",
+      "a7.h3"
+     ],
+     [
+      "a13.h10",
+      "a15.h5",
+      "a8.h16",
+      "a9.h26"
+     ],
+     [
+      "a10.h4",
+      "a13.h10",
+      "a15.h5",
+      "a7.h15"
+     ],
+     [
+      "a0.h9",
+      "a14.h13",
+      "a15.h5",
+      "a8.h4"
+     ],
+     [
+      "a12.h2",
+      "a13.h10",
+      "a14.h13",
+      "a2.h6"
+     ],
+     [
+      "a13.h10",
+      "a14.h13",
+      "a5.h29",
+      "a6.h20"
+     ],
+     [
+      "a12.h1",
+      "a14.h13",
+      "a15.h5",
+      "a3.h17"
+     ],
+     [
+      "a10.h14",
+      "a14.h13",
+      "a15.h5",
+      "a7.h23"
+     ],
+     [
+      "a1.h22",
+      "a14.h13",
+      "a15.h23",
+      "a2.h24"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function_coarse": [
+     0.15201187133789062,
+     -0.1526111140847206,
+     -0.37954068928956985,
+     -0.018514811992645264,
+     0.6875257194042206,
+     -0.3447665199637413,
+     0.2669460400938988,
+     0.5872888788580894,
+     0.15463773906230927,
+     0.5866211131215096
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|ioi|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a10.h20",
+    "a12.h13",
+    "a12.h15",
+    "a12.h2"
+   ],
+   "witness_effect": -0.9144080206751823,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h21",
+      "a15.h3",
+      "a2.h5",
+      "a9.h12"
+     ],
+     [
+      "a14.h14",
+      "a14.h25",
+      "a15.h1",
+      "a5.h14"
+     ],
+     [
+      "a13.h20",
+      "a15.h2",
+      "a15.h7",
+      "a7.h0"
+     ],
+     [
+      "a0.h11",
+      "a13.h20",
+      "a14.h21",
+      "a14.h25"
+     ],
+     [
+      "a14.h14",
+      "a14.h25",
+      "a8.h15",
+      "a9.h12"
+     ],
+     [
+      "a11.h25",
+      "a14.h27",
+      "a15.h2",
+      "a9.h26"
+     ],
+     [
+      "a12.h14",
+      "a14.h25",
+      "a15.h14",
+      "a6.h31"
+     ],
+     [
+      "a12.h12",
+      "a14.h25",
+      "a14.h28",
+      "a5.h12"
+     ],
+     [
+      "a10.h12",
+      "a14.h31",
+      "a15.h12",
+      "a6.h25"
+     ],
+     [
+      "a0.h21",
+      "a10.h12",
+      "a14.h30",
+      "a8.h30"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function_coarse": [
+     0.013184770941734314,
+     -0.5437430664896965,
+     -0.008683554828166962,
+     -0.7862917557358742,
+     -0.6490736827254295,
+     -0.08968731015920639,
+     -0.7661257013678551,
+     -0.7106682136654854,
+     -0.6995261684060097,
+     -0.2282344549894333
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|location|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/location_v1_s0_results.json",
+   "components": [
+    "a12.h1",
+    "a12.h16",
+    "a12.h19",
+    "a12.h2",
+    "a12.h20",
+    "a12.h21",
+    "a12.h22",
+    "a12.h23",
+    "a12.h24",
+    "a12.h25",
+    "a12.h26",
+    "a12.h27",
+    "a12.h3",
+    "a12.h9",
+    "a13.h10",
+    "a13.h11",
+    "a13.h15",
+    "a13.h26",
+    "a13.h27",
+    "a13.h28",
+    "a13.h29",
+    "a13.h30",
+    "a13.h8",
+    "a14.h10",
+    "a15.h0",
+    "m12",
+    "m13"
+   ],
+   "witness_effect": 2.084399864077568,
+   "circuit_cnp": 1.868203654885292,
+   "controls": {
+    "same_function": [
+     [
+      "a0.h0",
+      "a0.h23",
+      "a0.h26",
+      "a1.h1",
+      "a10.h11",
+      "a11.h10",
+      "a11.h28",
+      "a11.h9",
+      "a13.h7",
+      "a14.h25",
+      "a14.h4",
+      "a14.h5",
+      "a15.h11",
+      "a15.h8",
+      "a2.h28",
+      "a2.h4",
+      "a3.h18",
+      "a4.h6",
+      "a5.h16",
+      "a6.h12",
+      "a6.h27",
+      "a6.h8",
+      "a9.h26",
+      "a9.h28",
+      "a9.h30",
+      "m14",
+      "m8"
+     ],
+     [
+      "a0.h5",
+      "a1.h5",
+      "a10.h11",
+      "a11.h10",
+      "a11.h16",
+      "a11.h31",
+      "a11.h9",
+      "a13.h14",
+      "a13.h5",
+      "a14.h25",
+      "a14.h4",
+      "a15.h11",
+      "a15.h8",
+      "a2.h31",
+      "a3.h3",
+      "a4.h14",
+      "a5.h14",
+      "a6.h12",
+      "a7.h30",
+      "a8.h14",
+      "a9.h0",
+      "a9.h27",
+      "a9.h3",
+      "a9.h30",
+      "a9.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a0.h17",
+      "a1.h26",
+      "a1.h4",
+      "a11.h16",
+      "a11.h9",
+      "a14.h24",
+      "a14.h25",
+      "a14.h4",
+      "a14.h5",
+      "a15.h11",
+      "a15.h8",
+      "a2.h17",
+      "a4.h1",
+      "a6.h0",
+      "a6.h11",
+      "a6.h13",
+      "a6.h4",
+      "a8.h0",
+      "a8.h11",
+      "a8.h13",
+      "a9.h18",
+      "a9.h20",
+      "a9.h24",
+      "a9.h30",
+      "a9.h6",
+      "m4",
+      "m6"
+     ],
+     [
+      "a0.h26",
+      "a1.h31",
+      "a10.h11",
+      "a10.h19",
+      "a10.h26",
+      "a10.h8",
+      "a10.h9",
+      "a11.h10",
+      "a11.h11",
+      "a11.h16",
+      "a11.h2",
+      "a11.h9",
+      "a14.h13",
+      "a14.h25",
+      "a14.h4",
+      "a15.h11",
+      "a15.h8",
+      "a2.h22",
+      "a4.h22",
+      "a6.h24",
+      "a6.h31",
+      "a8.h2",
+      "a9.h18",
+      "a9.h30",
+      "a9.h6",
+      "m15",
+      "m6"
+     ],
+     [
+      "a0.h1",
+      "a0.h23",
+      "a0.h8",
+      "a1.h16",
+      "a10.h11",
+      "a10.h8",
+      "a11.h10",
+      "a11.h22",
+      "a11.h28",
+      "a11.h9",
+      "a14.h4",
+      "a15.h11",
+      "a15.h8",
+      "a2.h22",
+      "a4.h1",
+      "a4.h4",
+      "a5.h16",
+      "a5.h24",
+      "a6.h20",
+      "a6.h4",
+      "a6.h7",
+      "a7.h24",
+      "a7.h30",
+      "a9.h14",
+      "a9.h30",
+      "m14",
+      "m15"
+     ],
+     [
+      "a0.h23",
+      "a0.h30",
+      "a10.h11",
+      "a10.h8",
+      "a11.h10",
+      "a11.h2",
+      "a11.h21",
+      "a11.h25",
+      "a11.h9",
+      "a13.h9",
+      "a14.h25",
+      "a14.h4",
+      "a15.h11",
+      "a15.h8",
+      "a2.h26",
+      "a2.h27",
+      "a3.h17",
+      "a4.h22",
+      "a5.h16",
+      "a5.h17",
+      "a7.h10",
+      "a7.h31",
+      "a7.h4",
+      "a8.h11",
+      "a9.h30",
+      "m15",
+      "m6"
+     ],
+     [
+      "a1.h27",
+      "a10.h11",
+      "a10.h9",
+      "a11.h21",
+      "a11.h9",
+      "a13.h25",
+      "a14.h19",
+      "a14.h25",
+      "a14.h4",
+      "a14.h5",
+      "a15.h11",
+      "a15.h8",
+      "a3.h11",
+      "a3.h30",
+      "a4.h1",
+      "a4.h16",
+      "a4.h18",
+      "a5.h24",
+      "a5.h8",
+      "a6.h11",
+      "a8.h11",
+      "a8.h7",
+      "a9.h3",
+      "a9.h30",
+      "a9.h6",
+      "m10",
+      "m15"
+     ],
+     [
+      "a0.h2",
+      "a0.h23",
+      "a1.h29",
+      "a10.h11",
+      "a11.h10",
+      "a11.h16",
+      "a11.h25",
+      "a11.h8",
+      "a11.h9",
+      "a14.h25",
+      "a14.h4",
+      "a14.h5",
+      "a15.h11",
+      "a15.h8",
+      "a3.h27",
+      "a4.h4",
+      "a4.h5",
+      "a4.h9",
+      "a5.h27",
+      "a7.h13",
+      "a7.h20",
+      "a7.h21",
+      "a8.h15",
+      "a9.h14",
+      "a9.h30",
+      "m15",
+      "m7"
+     ],
+     [
+      "a0.h23",
+      "a0.h5",
+      "a1.h8",
+      "a10.h19",
+      "a11.h16",
+      "a11.h9",
+      "a14.h4",
+      "a14.h5",
+      "a15.h11",
+      "a15.h8",
+      "a4.h1",
+      "a4.h15",
+      "a4.h2",
+      "a5.h19",
+      "a5.h20",
+      "a5.h29",
+      "a5.h30",
+      "a6.h11",
+      "a6.h22",
+      "a6.h4",
+      "a8.h31",
+      "a9.h15",
+      "a9.h22",
+      "a9.h30",
+      "a9.h6",
+      "m11",
+      "m15"
+     ],
+     [
+      "a0.h23",
+      "a10.h11",
+      "a10.h15",
+      "a11.h1",
+      "a11.h10",
+      "a11.h28",
+      "a11.h29",
+      "a11.h31",
+      "a11.h9",
+      "a14.h4",
+      "a15.h11",
+      "a15.h3",
+      "a15.h8",
+      "a2.h19",
+      "a2.h31",
+      "a3.h7",
+      "a4.h21",
+      "a5.h16",
+      "a5.h2",
+      "a5.h24",
+      "a7.h1",
+      "a8.h14",
+      "a9.h3",
+      "a9.h30",
+      "a9.h6",
+      "m14",
+      "m8"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h23",
+      "a0.h4",
+      "a10.h1",
+      "a10.h14",
+      "a10.h27",
+      "a11.h10",
+      "a11.h16",
+      "a14.h5",
+      "a15.h10",
+      "a15.h11",
+      "a15.h14",
+      "a15.h24",
+      "a2.h24",
+      "a4.h6",
+      "a5.h20",
+      "a5.h29",
+      "a6.h11",
+      "a6.h4",
+      "a6.h9",
+      "a7.h22",
+      "a7.h25",
+      "a8.h13",
+      "a8.h8",
+      "a9.h0",
+      "a9.h30",
+      "m4",
+      "m6"
+     ],
+     [
+      "a10.h11",
+      "a10.h12",
+      "a10.h8",
+      "a11.h10",
+      "a11.h23",
+      "a13.h7",
+      "a14.h1",
+      "a14.h25",
+      "a15.h1",
+      "a15.h11",
+      "a15.h14",
+      "a15.h8",
+      "a2.h17",
+      "a4.h3",
+      "a4.h6",
+      "a5.h3",
+      "a6.h17",
+      "a6.h4",
+      "a8.h25",
+      "a8.h29",
+      "a8.h3",
+      "a9.h11",
+      "a9.h27",
+      "a9.h3",
+      "a9.h30",
+      "m10",
+      "m4"
+     ],
+     [
+      "a0.h23",
+      "a11.h16",
+      "a11.h23",
+      "a11.h9",
+      "a13.h5",
+      "a14.h13",
+      "a14.h25",
+      "a14.h5",
+      "a15.h1",
+      "a15.h10",
+      "a15.h14",
+      "a15.h3",
+      "a2.h5",
+      "a3.h18",
+      "a3.h23",
+      "a3.h3",
+      "a5.h20",
+      "a5.h25",
+      "a6.h11",
+      "a6.h4",
+      "a7.h26",
+      "a8.h14",
+      "a9.h15",
+      "a9.h17",
+      "a9.h30",
+      "m11",
+      "m4"
+     ],
+     [
+      "a0.h26",
+      "a1.h6",
+      "a10.h11",
+      "a11.h10",
+      "a11.h16",
+      "a11.h21",
+      "a14.h25",
+      "a15.h1",
+      "a15.h10",
+      "a15.h11",
+      "a15.h14",
+      "a2.h19",
+      "a2.h30",
+      "a2.h7",
+      "a5.h14",
+      "a5.h16",
+      "a5.h31",
+      "a6.h5",
+      "a7.h1",
+      "a8.h26",
+      "a9.h2",
+      "a9.h28",
+      "a9.h29",
+      "a9.h30",
+      "a9.h6",
+      "m11",
+      "m4"
+     ],
+     [
+      "a0.h17",
+      "a0.h23",
+      "a1.h1",
+      "a1.h23",
+      "a10.h7",
+      "a10.h8",
+      "a10.h9",
+      "a11.h10",
+      "a13.h1",
+      "a13.h31",
+      "a14.h25",
+      "a14.h4",
+      "a15.h10",
+      "a15.h11",
+      "a15.h3",
+      "a15.h8",
+      "a3.h21",
+      "a4.h10",
+      "a5.h14",
+      "a5.h16",
+      "a5.h27",
+      "a6.h11",
+      "a6.h17",
+      "a9.h29",
+      "a9.h30",
+      "m14",
+      "m6"
+     ],
+     [
+      "a0.h23",
+      "a1.h0",
+      "a1.h20",
+      "a1.h23",
+      "a10.h8",
+      "a11.h10",
+      "a11.h9",
+      "a13.h17",
+      "a14.h1",
+      "a14.h4",
+      "a15.h1",
+      "a15.h11",
+      "a15.h8",
+      "a2.h18",
+      "a3.h27",
+      "a3.h7",
+      "a4.h1",
+      "a5.h0",
+      "a5.h16",
+      "a6.h18",
+      "a6.h4",
+      "a6.h9",
+      "a7.h11",
+      "a8.h9",
+      "a9.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a0.h23",
+      "a10.h8",
+      "a13.h31",
+      "a14.h24",
+      "a15.h1",
+      "a15.h11",
+      "a15.h14",
+      "a15.h24",
+      "a15.h8",
+      "a2.h31",
+      "a3.h0",
+      "a4.h1",
+      "a4.h11",
+      "a4.h12",
+      "a4.h22",
+      "a4.h9",
+      "a5.h16",
+      "a5.h2",
+      "a6.h11",
+      "a6.h16",
+      "a6.h4",
+      "a8.h3",
+      "a9.h14",
+      "a9.h5",
+      "a9.h6",
+      "m10",
+      "m7"
+     ],
+     [
+      "a0.h1",
+      "a0.h2",
+      "a0.h23",
+      "a0.h5",
+      "a10.h11",
+      "a10.h21",
+      "a10.h8",
+      "a11.h1",
+      "a11.h10",
+      "a11.h16",
+      "a11.h9",
+      "a15.h10",
+      "a15.h14",
+      "a15.h24",
+      "a15.h8",
+      "a3.h4",
+      "a4.h10",
+      "a4.h24",
+      "a4.h4",
+      "a6.h11",
+      "a7.h27",
+      "a7.h4",
+      "a8.h22",
+      "a9.h29",
+      "a9.h9",
+      "m10",
+      "m15"
+     ],
+     [
+      "a10.h11",
+      "a11.h16",
+      "a11.h9",
+      "a14.h12",
+      "a14.h25",
+      "a14.h7",
+      "a15.h1",
+      "a15.h11",
+      "a15.h15",
+      "a15.h18",
+      "a15.h3",
+      "a15.h8",
+      "a2.h24",
+      "a4.h25",
+      "a5.h24",
+      "a5.h4",
+      "a5.h6",
+      "a6.h4",
+      "a6.h6",
+      "a7.h4",
+      "a8.h14",
+      "a9.h3",
+      "a9.h30",
+      "a9.h6",
+      "a9.h9",
+      "m4",
+      "m6"
+     ],
+     [
+      "a0.h10",
+      "a0.h23",
+      "a0.h28",
+      "a0.h5",
+      "a1.h2",
+      "a10.h11",
+      "a11.h10",
+      "a11.h16",
+      "a11.h4",
+      "a13.h25",
+      "a14.h25",
+      "a14.h4",
+      "a15.h11",
+      "a15.h18",
+      "a15.h24",
+      "a15.h8",
+      "a2.h22",
+      "a3.h29",
+      "a5.h16",
+      "a5.h18",
+      "a5.h2",
+      "a6.h0",
+      "a7.h0",
+      "a9.h24",
+      "a9.h30",
+      "m11",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.868203654885292,
+   "control_effects": {
+    "same_function": [
+     1.7297759801149368,
+     2.731850653886795,
+     2.0418479591608047,
+     1.9988514184951782,
+     1.7746647000312805,
+     2.0093017369508743,
+     2.5005994588136673,
+     2.011954516172409,
+     2.97473905980587,
+     1.8287669867277145
+    ],
+    "same_function_coarse": [
+     0.9092285633087158,
+     1.1075061112642288,
+     2.610673189163208,
+     1.5548536628484726,
+     0.5437086075544357,
+     1.7875766605138779,
+     1.0000414699316025,
+     2.118684694170952,
+     1.9415663331747055,
+     2.058687150478363
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|path|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a0.h2",
+    "m12"
+   ],
+   "witness_effect": -0.027554363012313843,
+   "circuit_cnp": 0.627536952495575,
+   "controls": {
+    "same_function": [
+     [
+      "a6.h19",
+      "m11"
+     ],
+     [
+      "a11.h28",
+      "m2"
+     ],
+     [
+      "a8.h5",
+      "m2"
+     ],
+     [
+      "a3.h22",
+      "m6"
+     ],
+     [
+      "a8.h14",
+      "m13"
+     ],
+     [
+      "a8.h16",
+      "m9"
+     ],
+     [
+      "a7.h25",
+      "m2"
+     ],
+     [
+      "a3.h27",
+      "m11"
+     ],
+     [
+      "a9.h15",
+      "m7"
+     ],
+     [
+      "a8.h4",
+      "m10"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a5.h3",
+      "m13"
+     ],
+     [
+      "a0.h22",
+      "m7"
+     ],
+     [
+      "a0.h27",
+      "m5"
+     ],
+     [
+      "a3.h22",
+      "m11"
+     ],
+     [
+      "a10.h3",
+      "m6"
+     ],
+     [
+      "a8.h26",
+      "m9"
+     ],
+     [
+      "a8.h31",
+      "m2"
+     ],
+     [
+      "a8.h5",
+      "m6"
+     ],
+     [
+      "a11.h28",
+      "m9"
+     ],
+     [
+      "a3.h24",
+      "m15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.627536952495575,
+   "control_effects": {
+    "same_function": [
+     0.2543982267379761,
+     0.46789833903312683,
+     0.4663698673248291,
+     0.07462722063064575,
+     0.26178549230098724,
+     0.3196462392807007,
+     0.4501383602619171,
+     0.27372851967811584,
+     0.34861284494400024,
+     -0.12709596753120422
+    ],
+    "same_function_coarse": [
+     0.2877933382987976,
+     0.33783847093582153,
+     0.45290130376815796,
+     0.2598496377468109,
+     0.0980260968208313,
+     0.34932780265808105,
+     0.4772728979587555,
+     0.10986679792404175,
+     0.3472849726676941,
+     0.08047327399253845
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|path|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/path_v1_s0_results.json",
+   "components": [
+    "a12.h21",
+    "a12.h22",
+    "a12.h25",
+    "a12.h27",
+    "a12.h3"
+   ],
+   "witness_effect": 0.04945778846740723,
+   "circuit_cnp": 0.627536952495575,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h26",
+      "a11.h29",
+      "a11.h31",
+      "a13.h29",
+      "a6.h17"
+     ],
+     [
+      "a14.h15",
+      "a15.h26",
+      "a2.h30",
+      "a2.h9",
+      "a4.h5"
+     ],
+     [
+      "a10.h4",
+      "a13.h10",
+      "a13.h8",
+      "a14.h1",
+      "a9.h27"
+     ],
+     [
+      "a10.h7",
+      "a13.h8",
+      "a3.h15",
+      "a3.h7",
+      "a5.h18"
+     ],
+     [
+      "a11.h23",
+      "a11.h29",
+      "a3.h15",
+      "a4.h5",
+      "a8.h3"
+     ],
+     [
+      "a2.h30",
+      "a3.h11",
+      "a5.h17",
+      "a9.h4",
+      "a9.h6"
+     ],
+     [
+      "a13.h29",
+      "a13.h8",
+      "a15.h20",
+      "a3.h12",
+      "a9.h4"
+     ],
+     [
+      "a11.h31",
+      "a14.h0",
+      "a5.h16",
+      "a9.h1",
+      "a9.h16"
+     ],
+     [
+      "a0.h26",
+      "a10.h7",
+      "a11.h29",
+      "a2.h0",
+      "a2.h9"
+     ],
+     [
+      "a10.h7",
+      "a11.h31",
+      "a13.h8",
+      "a15.h26",
+      "a9.h29"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h11",
+      "a11.h29",
+      "a2.h30",
+      "a6.h8",
+      "a9.h20"
+     ],
+     [
+      "a10.h11",
+      "a10.h25",
+      "a12.h24",
+      "a3.h15",
+      "a9.h4"
+     ],
+     [
+      "a10.h11",
+      "a11.h31",
+      "a13.h31",
+      "a14.h1",
+      "a2.h29"
+     ],
+     [
+      "a0.h8",
+      "a10.h11",
+      "a12.h9",
+      "a14.h1",
+      "a5.h17"
+     ],
+     [
+      "a1.h4",
+      "a10.h11",
+      "a11.h31",
+      "a13.h8",
+      "a15.h23"
+     ],
+     [
+      "a0.h26",
+      "a2.h6",
+      "a2.h9",
+      "a9.h1",
+      "a9.h4"
+     ],
+     [
+      "a0.h26",
+      "a13.h29",
+      "a3.h15",
+      "a9.h27",
+      "a9.h3"
+     ],
+     [
+      "a12.h9",
+      "a14.h1",
+      "a4.h5",
+      "a6.h15",
+      "a8.h7"
+     ],
+     [
+      "a0.h6",
+      "a11.h29",
+      "a2.h9",
+      "a3.h17",
+      "a9.h1"
+     ],
+     [
+      "a11.h10",
+      "a13.h8",
+      "a2.h9",
+      "a5.h6",
+      "a5.h9"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.627536952495575,
+   "control_effects": {
+    "same_function": [
+     -0.10283216834068298,
+     -0.05612996220588684,
+     0.016156256198883057,
+     0.059836387634277344,
+     0.02829834818840027,
+     0.09864276647567749,
+     -0.012431085109710693,
+     -0.12000411748886108,
+     -0.029895752668380737,
+     0.01825791597366333
+    ],
+    "same_function_coarse": [
+     -0.06882524490356445,
+     0.03790804743766785,
+     -0.08664381504058838,
+     -0.05077281594276428,
+     -0.08277660608291626,
+     -0.11449578404426575,
+     0.10030171275138855,
+     0.03107506036758423,
+     -0.07800135016441345,
+     -0.06990247964859009
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|source|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a8.h26"
+   ],
+   "witness_effect": 0.035869330167770386,
+   "circuit_cnp": 1.3558691143989563,
+   "controls": {
+    "same_function": [
+     [
+      "a5.h26"
+     ],
+     [
+      "a4.h31"
+     ],
+     [
+      "a5.h18"
+     ],
+     [
+      "a1.h16"
+     ],
+     [
+      "a7.h23"
+     ],
+     [
+      "a12.h24"
+     ],
+     [
+      "a7.h22"
+     ],
+     [
+      "a10.h27"
+     ],
+     [
+      "a9.h5"
+     ],
+     [
+      "a7.h15"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a9.h26"
+     ],
+     [
+      "a1.h25"
+     ],
+     [
+      "a3.h26"
+     ],
+     [
+      "a0.h24"
+     ],
+     [
+      "a3.h14"
+     ],
+     [
+      "a0.h24"
+     ],
+     [
+      "a4.h25"
+     ],
+     [
+      "a5.h27"
+     ],
+     [
+      "a4.h7"
+     ],
+     [
+      "a9.h21"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3558691143989563,
+   "control_effects": {
+    "same_function": [
+     -0.014555215835571289,
+     -0.028573662042617798,
+     0.016235947608947754,
+     0.005109190940856934,
+     0.0,
+     0.01037365198135376,
+     -0.004232257604598999,
+     0.017093420028686523,
+     0.026216953992843628,
+     -0.0008001029491424561
+    ],
+    "same_function_coarse": [
+     -0.00875025987625122,
+     -0.0006192028522491455,
+     0.0,
+     0.012281298637390137,
+     -0.018347054719924927,
+     0.012281298637390137,
+     0.0,
+     0.002739429473876953,
+     0.006348729133605957,
+     0.0
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/source_v1_s0_results.json",
+   "components": [
+    "a6.h8",
+    "a8.h26",
+    "m6"
+   ],
+   "witness_effect": 0.04687431454658508,
+   "circuit_cnp": 1.3558691143989563,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h16",
+      "a9.h3",
+      "m7"
+     ],
+     [
+      "a11.h25",
+      "a14.h5",
+      "m7"
+     ],
+     [
+      "a11.h3",
+      "a9.h3",
+      "m7"
+     ],
+     [
+      "a2.h16",
+      "a8.h13",
+      "m7"
+     ],
+     [
+      "a12.h9",
+      "a13.h25",
+      "m7"
+     ],
+     [
+      "a4.h2",
+      "a9.h3",
+      "m7"
+     ],
+     [
+      "a11.h29",
+      "a7.h26",
+      "m7"
+     ],
+     [
+      "a11.h29",
+      "a14.h19",
+      "m7"
+     ],
+     [
+      "a6.h0",
+      "a9.h3",
+      "m7"
+     ],
+     [
+      "a9.h3",
+      "a9.h8",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h16",
+      "a14.h5",
+      "m7"
+     ],
+     [
+      "a11.h29",
+      "a5.h18",
+      "m7"
+     ],
+     [
+      "a12.h3",
+      "a6.h15",
+      "m7"
+     ],
+     [
+      "a3.h2",
+      "a9.h4",
+      "m7"
+     ],
+     [
+      "a6.h7",
+      "a8.h13",
+      "m7"
+     ],
+     [
+      "a10.h8",
+      "a4.h2",
+      "m7"
+     ],
+     [
+      "a12.h9",
+      "a4.h4",
+      "m7"
+     ],
+     [
+      "a14.h5",
+      "a6.h12",
+      "m7"
+     ],
+     [
+      "a11.h29",
+      "a13.h5",
+      "m7"
+     ],
+     [
+      "a12.h9",
+      "a5.h17",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.3558691143989563,
+   "control_effects": {
+    "same_function": [
+     0.5439192652702332,
+     0.5172092914581299,
+     0.4988899827003479,
+     0.5065834522247314,
+     0.5031866133213043,
+     0.49974778294563293,
+     0.5386009812355042,
+     0.5439862608909607,
+     0.7732259929180145,
+     0.49974778294563293
+    ],
+    "same_function_coarse": [
+     0.5177700519561768,
+     0.5516224801540375,
+     0.5356711447238922,
+     0.7335110306739807,
+     0.5226231217384338,
+     0.6011857092380524,
+     0.5276826620101929,
+     0.5177700519561768,
+     0.5358242094516754,
+     0.5086002051830292
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a14.h24",
+    "a14.h25",
+    "a15.h14",
+    "a15.h23",
+    "a15.h25",
+    "m12"
+   ],
+   "witness_effect": 0.8755358159542084,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a0.h28",
+      "a11.h2",
+      "a14.h7",
+      "a15.h26",
+      "a3.h0",
+      "a6.h9",
+      "m11"
+     ],
+     [
+      "a11.h2",
+      "a12.h11",
+      "a14.h7",
+      "a15.h8",
+      "a6.h29",
+      "a6.h30",
+      "m0"
+     ],
+     [
+      "a0.h30",
+      "a13.h23",
+      "a14.h4",
+      "a15.h1",
+      "a15.h2",
+      "a3.h19",
+      "m3"
+     ],
+     [
+      "a10.h21",
+      "a11.h2",
+      "a14.h7",
+      "a15.h0",
+      "a15.h27",
+      "a15.h9",
+      "m0"
+     ],
+     [
+      "a11.h2",
+      "a11.h8",
+      "a14.h4",
+      "a2.h7",
+      "a3.h19",
+      "a8.h8",
+      "m4"
+     ],
+     [
+      "a10.h19",
+      "a13.h24",
+      "a14.h5",
+      "a2.h17",
+      "a7.h13",
+      "a9.h12",
+      "m10"
+     ],
+     [
+      "a0.h10",
+      "a11.h9",
+      "a13.h24",
+      "a14.h7",
+      "a15.h2",
+      "a15.h8",
+      "m14"
+     ],
+     [
+      "a11.h2",
+      "a15.h9",
+      "a6.h29",
+      "a7.h21",
+      "a9.h12",
+      "a9.h19",
+      "m10"
+     ],
+     [
+      "a0.h3",
+      "a14.h4",
+      "a14.h7",
+      "a15.h2",
+      "a2.h15",
+      "a6.h30",
+      "m11"
+     ],
+     [
+      "a0.h23",
+      "a11.h2",
+      "a15.h11",
+      "a6.h0",
+      "a6.h18",
+      "a7.h15",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8652038425207138,
+   "control_effects": {
+    "same_function_coarse": [
+     0.36452242732048035,
+     2.789522349834442,
+     -0.037546366453170776,
+     2.7818455696105957,
+     -0.08265228569507599,
+     0.8646774888038635,
+     0.2985563725233078,
+     1.3931957632303238,
+     0.1748184859752655,
+     0.7909516543149948
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a1.h23",
+    "m0"
+   ],
+   "witness_effect": 2.7774660885334015,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {
+    "same_function": [
+     [
+      "a3.h16",
+      "m15"
+     ],
+     [
+      "a9.h18",
+      "m15"
+     ],
+     [
+      "a5.h20",
+      "m3"
+     ],
+     [
+      "a1.h22",
+      "m11"
+     ],
+     [
+      "a9.h1",
+      "m12"
+     ],
+     [
+      "a0.h2",
+      "m14"
+     ],
+     [
+      "a5.h31",
+      "m11"
+     ],
+     [
+      "a3.h18",
+      "m10"
+     ],
+     [
+      "a9.h26",
+      "m14"
+     ],
+     [
+      "a2.h11",
+      "m11"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a7.h0",
+      "m13"
+     ],
+     [
+      "a4.h4",
+      "m15"
+     ],
+     [
+      "a4.h15",
+      "m13"
+     ],
+     [
+      "a5.h29",
+      "m13"
+     ],
+     [
+      "a5.h2",
+      "m10"
+     ],
+     [
+      "a9.h13",
+      "m3"
+     ],
+     [
+      "a8.h22",
+      "m10"
+     ],
+     [
+      "a3.h18",
+      "m4"
+     ],
+     [
+      "a5.h13",
+      "m14"
+     ],
+     [
+      "a5.h31",
+      "m15"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8652038425207138,
+   "control_effects": {
+    "same_function": [
+     1.0490535497665405,
+     0.971099853515625,
+     -0.01480083167552948,
+     0.18841111660003662,
+     0.9671170264482498,
+     0.20177282392978668,
+     0.1903390884399414,
+     0.8040547966957092,
+     0.230636328458786,
+     0.1903390884399414
+    ],
+    "same_function_coarse": [
+     0.8310872465372086,
+     0.9706668704748154,
+     0.8269691914319992,
+     0.8295930325984955,
+     0.774689793586731,
+     -0.035500913858413696,
+     0.7973180264234543,
+     -0.05998709797859192,
+     0.23513692617416382,
+     0.971099853515625
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/sva_v1_s0_results.json",
+   "components": [
+    "a12.h0",
+    "a15.h14"
+   ],
+   "witness_effect": -0.003257453441619873,
+   "circuit_cnp": 0.8652038425207138,
+   "controls": {
+    "same_function_coarse": [
+     [
+      "a15.h9",
+      "a7.h15"
+     ],
+     [
+      "a15.h9",
+      "a6.h30"
+     ],
+     [
+      "a14.h18",
+      "a15.h11"
+     ],
+     [
+      "a0.h30",
+      "a14.h4"
+     ],
+     [
+      "a13.h24",
+      "a15.h24"
+     ],
+     [
+      "a0.h1",
+      "a14.h5"
+     ],
+     [
+      "a15.h24",
+      "a9.h11"
+     ],
+     [
+      "a15.h0",
+      "a15.h26"
+     ],
+     [
+      "a0.h30",
+      "a15.h11"
+     ],
+     [
+      "a15.h9",
+      "a9.h29"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 0.8652038425207138,
+   "control_effects": {
+    "same_function_coarse": [
+     0.0038552433252334595,
+     0.04850269854068756,
+     0.001164078712463379,
+     0.0,
+     0.14261111617088318,
+     -0.003066450357437134,
+     0.3887259364128113,
+     0.23017551004886627,
+     -0.0003719031810760498,
+     0.07738012075424194
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|time|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a12.h21",
+    "a12.h22",
+    "a15.h24",
+    "a15.h25",
+    "m14"
+   ],
+   "witness_effect": -0.05973789095878601,
+   "circuit_cnp": 1.40877765417099,
+   "controls": {
+    "same_function": [
+     [
+      "a10.h13",
+      "a10.h29",
+      "a11.h10",
+      "a5.h0",
+      "m15"
+     ],
+     [
+      "a0.h2",
+      "a5.h26",
+      "a9.h1",
+      "a9.h28",
+      "m4"
+     ],
+     [
+      "a11.h4",
+      "a13.h14",
+      "a5.h6",
+      "a9.h14",
+      "m4"
+     ],
+     [
+      "a11.h10",
+      "a15.h23",
+      "a2.h1",
+      "a6.h15",
+      "m11"
+     ],
+     [
+      "a10.h29",
+      "a5.h3",
+      "a6.h13",
+      "a7.h7",
+      "m13"
+     ],
+     [
+      "a10.h9",
+      "a14.h8",
+      "a3.h30",
+      "a9.h14",
+      "m8"
+     ],
+     [
+      "a0.h13",
+      "a15.h11",
+      "a6.h14",
+      "a9.h9",
+      "m15"
+     ],
+     [
+      "a10.h29",
+      "a12.h23",
+      "a5.h12",
+      "a6.h24",
+      "m4"
+     ],
+     [
+      "a0.h2",
+      "a15.h11",
+      "a2.h9",
+      "a8.h5",
+      "m10"
+     ],
+     [
+      "a11.h29",
+      "a15.h8",
+      "a2.h21",
+      "a3.h2",
+      "m6"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a0.h5",
+      "a10.h4",
+      "a10.h8",
+      "a3.h22",
+      "m8"
+     ],
+     [
+      "a10.h29",
+      "a12.h24",
+      "a14.h8",
+      "a9.h20",
+      "m4"
+     ],
+     [
+      "a10.h19",
+      "a14.h6",
+      "a6.h12",
+      "a9.h2",
+      "m15"
+     ],
+     [
+      "a1.h27",
+      "a14.h5",
+      "a3.h1",
+      "a6.h14",
+      "m6"
+     ],
+     [
+      "a10.h4",
+      "a11.h10",
+      "a14.h10",
+      "a4.h6",
+      "m8"
+     ],
+     [
+      "a3.h29",
+      "a4.h2",
+      "a6.h14",
+      "a9.h28",
+      "m4"
+     ],
+     [
+      "a14.h4",
+      "a2.h1",
+      "a5.h16",
+      "a6.h12",
+      "m10"
+     ],
+     [
+      "a1.h28",
+      "a11.h2",
+      "a11.h31",
+      "a13.h24",
+      "m8"
+     ],
+     [
+      "a0.h13",
+      "a11.h2",
+      "a13.h30",
+      "a2.h23",
+      "m13"
+     ],
+     [
+      "a15.h23",
+      "a5.h6",
+      "a6.h18",
+      "a9.h7",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.40877765417099,
+   "control_effects": {
+    "same_function": [
+     0.3892040252685547,
+     0.0477621853351593,
+     0.07529670000076294,
+     1.351194679737091,
+     0.16308587789535522,
+     2.015701562166214,
+     0.474450945854187,
+     0.11967405676841736,
+     0.41975244879722595,
+     0.3226480782032013
+    ],
+    "same_function_coarse": [
+     1.9943963885307312,
+     0.06674471497535706,
+     0.47880369424819946,
+     0.3208311200141907,
+     2.103722333908081,
+     0.04640659689903259,
+     0.43083664774894714,
+     1.9513520002365112,
+     0.20418301224708557,
+     0.3655772805213928
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|time|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a10.h17",
+    "a14.h24",
+    "a15.h11",
+    "a15.h14",
+    "a15.h25",
+    "a9.h12"
+   ],
+   "witness_effect": 0.05758443474769592,
+   "circuit_cnp": 1.40877765417099,
+   "controls": {
+    "same_function": [
+     [
+      "a11.h24",
+      "a13.h27",
+      "a15.h24",
+      "a15.h9",
+      "a2.h18",
+      "a8.h9"
+     ],
+     [
+      "a0.h9",
+      "a12.h27",
+      "a14.h4",
+      "a15.h26",
+      "a7.h10",
+      "a8.h9"
+     ],
+     [
+      "a0.h20",
+      "a15.h2",
+      "a15.h23",
+      "a6.h31",
+      "a8.h9",
+      "a9.h4"
+     ],
+     [
+      "a1.h11",
+      "a1.h6",
+      "a11.h31",
+      "a15.h26",
+      "a7.h19",
+      "a8.h9"
+     ],
+     [
+      "a13.h27",
+      "a5.h25",
+      "a6.h18",
+      "a6.h4",
+      "a8.h9",
+      "a9.h28"
+     ],
+     [
+      "a0.h27",
+      "a1.h4",
+      "a13.h24",
+      "a15.h8",
+      "a7.h10",
+      "a8.h9"
+     ],
+     [
+      "a0.h21",
+      "a0.h4",
+      "a13.h30",
+      "a2.h8",
+      "a7.h14",
+      "a8.h9"
+     ],
+     [
+      "a10.h15",
+      "a13.h11",
+      "a13.h30",
+      "a3.h10",
+      "a7.h19",
+      "a8.h9"
+     ],
+     [
+      "a10.h11",
+      "a14.h10",
+      "a3.h6",
+      "a7.h23",
+      "a8.h9",
+      "a9.h13"
+     ],
+     [
+      "a1.h4",
+      "a11.h22",
+      "a15.h24",
+      "a4.h22",
+      "a7.h19",
+      "a8.h9"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a12.h3",
+      "a13.h27",
+      "a3.h11",
+      "a7.h16",
+      "a8.h26",
+      "a8.h9"
+     ],
+     [
+      "a10.h10",
+      "a14.h1",
+      "a15.h9",
+      "a8.h1",
+      "a8.h9",
+      "a9.h14"
+     ],
+     [
+      "a0.h7",
+      "a12.h20",
+      "a15.h8",
+      "a15.h9",
+      "a6.h28",
+      "a8.h9"
+     ],
+     [
+      "a0.h2",
+      "a10.h8",
+      "a3.h16",
+      "a7.h10",
+      "a7.h14",
+      "a8.h9"
+     ],
+     [
+      "a10.h11",
+      "a10.h12",
+      "a14.h10",
+      "a6.h31",
+      "a8.h9",
+      "a9.h27"
+     ],
+     [
+      "a10.h4",
+      "a12.h16",
+      "a14.h4",
+      "a3.h31",
+      "a8.h11",
+      "a8.h9"
+     ],
+     [
+      "a0.h17",
+      "a10.h27",
+      "a14.h4",
+      "a15.h10",
+      "a7.h27",
+      "a8.h9"
+     ],
+     [
+      "a10.h11",
+      "a15.h1",
+      "a15.h10",
+      "a5.h1",
+      "a6.h19",
+      "a8.h9"
+     ],
+     [
+      "a1.h25",
+      "a12.h20",
+      "a13.h11",
+      "a14.h10",
+      "a5.h18",
+      "a8.h9"
+     ],
+     [
+      "a11.h11",
+      "a12.h0",
+      "a15.h8",
+      "a8.h22",
+      "a8.h9",
+      "a9.h11"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.40877765417099,
+   "control_effects": {
+    "same_function": [
+     0.08159691095352173,
+     0.1140897274017334,
+     -0.04432821273803711,
+     0.002351909875869751,
+     0.00411495566368103,
+     0.034505605697631836,
+     0.03624698519706726,
+     0.049926966428756714,
+     0.25582829117774963,
+     0.07528403401374817
+    ],
+    "same_function_coarse": [
+     0.0768250823020935,
+     0.021593034267425537,
+     0.07003632187843323,
+     0.021663904190063477,
+     0.27003875374794006,
+     0.07456651329994202,
+     0.09981390833854675,
+     0.04033690690994263,
+     0.29673415422439575,
+     0.03864625096321106
+    ]
+   },
+   "status": "evaluated"
+  },
+  "source|B|time|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/time_v1_s0_results.json",
+   "components": [
+    "a12.h21",
+    "a12.h22",
+    "a15.h24",
+    "a15.h25",
+    "m14"
+   ],
+   "witness_effect": -0.05973789095878601,
+   "circuit_cnp": 1.40877765417099,
+   "controls": {
+    "same_function": [
+     [
+      "a1.h0",
+      "a10.h29",
+      "a14.h8",
+      "a8.h19",
+      "m11"
+     ],
+     [
+      "a0.h13",
+      "a1.h28",
+      "a15.h1",
+      "a5.h28",
+      "m13"
+     ],
+     [
+      "a13.h26",
+      "a13.h5",
+      "a14.h25",
+      "a9.h0",
+      "m5"
+     ],
+     [
+      "a10.h21",
+      "a14.h4",
+      "a5.h12",
+      "a9.h11",
+      "m11"
+     ],
+     [
+      "a1.h30",
+      "a12.h5",
+      "a14.h4",
+      "a5.h13",
+      "m15"
+     ],
+     [
+      "a13.h23",
+      "a14.h26",
+      "a6.h12",
+      "a9.h14",
+      "m11"
+     ],
+     [
+      "a14.h6",
+      "a4.h12",
+      "a4.h4",
+      "a5.h28",
+      "m4"
+     ],
+     [
+      "a15.h23",
+      "a3.h30",
+      "a6.h5",
+      "a8.h13",
+      "m4"
+     ],
+     [
+      "a1.h30",
+      "a11.h21",
+      "a9.h14",
+      "a9.h7",
+      "m15"
+     ],
+     [
+      "a10.h29",
+      "a14.h8",
+      "a2.h16",
+      "a7.h26",
+      "m13"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a11.h18",
+      "a12.h11",
+      "a14.h26",
+      "a14.h4",
+      "m8"
+     ],
+     [
+      "a11.h2",
+      "a12.h27",
+      "a4.h12",
+      "a8.h26",
+      "m15"
+     ],
+     [
+      "a10.h29",
+      "a12.h24",
+      "a15.h13",
+      "a5.h2",
+      "m6"
+     ],
+     [
+      "a1.h28",
+      "a15.h1",
+      "a6.h15",
+      "a6.h5",
+      "m15"
+     ],
+     [
+      "a1.h0",
+      "a13.h23",
+      "a13.h7",
+      "a14.h10",
+      "m8"
+     ],
+     [
+      "a0.h23",
+      "a14.h10",
+      "a6.h15",
+      "a8.h16",
+      "m8"
+     ],
+     [
+      "a12.h26",
+      "a4.h2",
+      "a6.h14",
+      "a9.h28",
+      "m4"
+     ],
+     [
+      "a10.h31",
+      "a15.h23",
+      "a3.h0",
+      "a8.h5",
+      "m11"
+     ],
+     [
+      "a10.h9",
+      "a5.h2",
+      "a8.h2",
+      "a8.h26",
+      "m10"
+     ],
+     [
+      "a1.h16",
+      "a9.h1",
+      "a9.h14",
+      "a9.h30",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 1.40877765417099,
+   "control_effects": {
+    "same_function": [
+     1.4447561502456665,
+     0.20134663581848145,
+     0.2403920292854309,
+     1.475052297115326,
+     0.522406280040741,
+     1.4243572354316711,
+     0.06809252500534058,
+     0.049909353256225586,
+     0.4703046679496765,
+     0.1690359115600586
+    ],
+    "same_function_coarse": [
+     2.0287933945655823,
+     0.50039142370224,
+     0.3101130723953247,
+     0.47156471014022827,
+     2.17089581489563,
+     2.1856145560741425,
+     0.04556471109390259,
+     1.384327232837677,
+     0.39862385392189026,
+     0.21343368291854858
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|greaterthan|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "components": [
+    "a5.h10",
+    "a8.h18",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "witness_effect": 0.32073020935058594,
+   "circuit_cnp": -1.690410852432251,
+   "controls": {
+    "same_function": [
+     [
+      "a12.h19",
+      "a8.h10",
+      "m11",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a5.h18",
+      "a5.h9",
+      "m0",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h29",
+      "a12.h4",
+      "m11",
+      "m3",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h20",
+      "a4.h10",
+      "m0",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a15.h21",
+      "a5.h6",
+      "m0",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a10.h16",
+      "a8.h19",
+      "m2",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h0",
+      "a7.h31",
+      "m1",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a3.h18",
+      "a5.h24",
+      "m2",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h11",
+      "a13.h24",
+      "m10",
+      "m11",
+      "m7",
+      "m9"
+     ],
+     [
+      "a2.h11",
+      "a4.h2",
+      "m1",
+      "m11",
+      "m4",
+      "m7"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a11.h26",
+      "a4.h24",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a14.h26",
+      "a3.h10",
+      "m11",
+      "m3",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h17",
+      "a5.h17",
+      "m2",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a4.h16",
+      "a4.h23",
+      "m1",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a10.h18",
+      "a5.h8",
+      "m1",
+      "m4",
+      "m7",
+      "m9"
+     ],
+     [
+      "a2.h19",
+      "a3.h10",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h2",
+      "a6.h19",
+      "m1",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h31",
+      "a9.h12",
+      "m1",
+      "m11",
+      "m4",
+      "m7"
+     ],
+     [
+      "a11.h26",
+      "a4.h27",
+      "m0",
+      "m11",
+      "m4",
+      "m9"
+     ],
+     [
+      "a3.h24",
+      "a6.h19",
+      "m1",
+      "m11",
+      "m4",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": -1.690410852432251,
+   "control_effects": {
+    "same_function": [
+     0.10680937767028809,
+     0.216059148311615,
+     0.12815064191818237,
+     0.3619433045387268,
+     0.2580724358558655,
+     0.15339595079421997,
+     0.2295657992362976,
+     0.16257703304290771,
+     0.2503271698951721,
+     -0.004659473896026611
+    ],
+    "same_function_coarse": [
+     0.15039998292922974,
+     0.11640763282775879,
+     0.15910983085632324,
+     0.24446237087249756,
+     0.22639822959899902,
+     0.1255468726158142,
+     0.12961041927337646,
+     -0.005346894264221191,
+     0.35886532068252563,
+     0.004359245300292969
+    ]
+   },
+   "status": "evaluated"
+  },
+  "task|B|ioi|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.21B-k4000_multi/results/ioi_v1_s0_results.json",
+   "components": [
+    "a5.h10",
+    "a8.h18",
+    "a8.h19"
+   ],
+   "witness_effect": 0.5952012836933136,
+   "circuit_cnp": 3.1408013477921486,
+   "controls": {
+    "same_function": [
+     [
+      "a14.h20",
+      "a3.h29",
+      "a8.h8"
+     ],
+     [
+      "a10.h3",
+      "a8.h24",
+      "a8.h8"
+     ],
+     [
+      "a5.h19",
+      "a9.h0",
+      "a9.h22"
+     ],
+     [
+      "a6.h2",
+      "a7.h13",
+      "a8.h31"
+     ],
+     [
+      "a14.h8",
+      "a2.h20",
+      "a4.h19"
+     ],
+     [
+      "a0.h22",
+      "a6.h16",
+      "a8.h16"
+     ],
+     [
+      "a5.h29",
+      "a6.h10",
+      "a7.h13"
+     ],
+     [
+      "a0.h15",
+      "a11.h16",
+      "a3.h8"
+     ],
+     [
+      "a15.h18",
+      "a6.h8",
+      "a8.h5"
+     ],
+     [
+      "a11.h9",
+      "a14.h20",
+      "a7.h0"
+     ]
+    ],
+    "same_function_coarse": [
+     [
+      "a10.h28",
+      "a4.h26",
+      "a6.h17"
+     ],
+     [
+      "a4.h13",
+      "a5.h22",
+      "a7.h14"
+     ],
+     [
+      "a13.h9",
+      "a2.h17",
+      "a6.h7"
+     ],
+     [
+      "a1.h27",
+      "a5.h26",
+      "a7.h20"
+     ],
+     [
+      "a2.h6",
+      "a6.h11",
+      "a6.h15"
+     ],
+     [
+      "a1.h27",
+      "a3.h9",
+      "a9.h27"
+     ],
+     [
+      "a10.h16",
+      "a5.h22",
+      "a7.h2"
+     ],
+     [
+      "a2.h24",
+      "a9.h20",
+      "a9.h7"
+     ],
+     [
+      "a12.h1",
+      "a4.h9",
+      "a8.h26"
+     ],
+     [
+      "a12.h3",
+      "a6.h16",
+      "a8.h25"
+     ]
+    ]
+   },
+   "circuit_cnp_recomputed": 3.1408013477921486,
+   "control_effects": {
+    "same_function": [
+     -0.001372411847114563,
+     0.0029606595635414124,
+     0.02086959034204483,
+     0.0209464430809021,
+     0.18129517138004303,
+     -0.3051594868302345,
+     -0.007615499198436737,
+     -0.002499587833881378,
+     0.14642754197120667,
+     0.1490064114332199
+    ],
+    "same_function_coarse": [
+     0.035024747252464294,
+     0.08752782642841339,
+     0.0,
+     0.2090206816792488,
+     0.1577882543206215,
+     1.572295531630516,
+     0.2501872405409813,
+     0.03016011416912079,
+     0.09929659217596054,
+     -0.017521873116493225
+    ]
+   },
+   "status": "evaluated"
+  }
+ }
+}

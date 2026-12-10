@@ -1,0 +1,5997 @@
+{
+ "epsilon_dla": 0.05,
+ "num_examples": 50,
+ "linguistic_level": "simple",
+ "components": {
+  "a15.h2": {
+   "dla_score": 0.36503197997808456,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.20145801744671632,
+    "verb": 0.07395082754874506,
+    "function": 0.7020365919731639,
+    "entity": 0.0,
+    "other": 0.02255456303137468
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05932047139881076,
+    "scaffold_det": 0.023838490398163447,
+    "predicate_verb": 0.7180179195166079,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.19882311868641778
+   }
+  },
+  "a8.h5": {
+   "dla_score": 0.3789033642411232,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.42516720475063297,
+    "verb": 0.09515042532304338,
+    "function": 0.4681672713911103,
+    "entity": 0.0,
+    "other": 0.011515098535213241
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.007732092544124392,
+    "scaffold_det": 0.025807868313765563,
+    "predicate_verb": 0.5459364797899707,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.42052355935213925
+   }
+  },
+  "m5": {
+   "dla_score": 0.8939180082082748,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a15.h0": {
+   "dla_score": 0.4552616873383522,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04032290736192054,
+    "verb": 0.036865973755723785,
+    "function": 0.9093311790210004,
+    "entity": 0.0,
+    "other": 0.013479939861355325
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.025410030864626596,
+    "scaffold_det": 0.014472768738332538,
+    "predicate_verb": 0.9211332149591296,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.038983985437911296
+   }
+  },
+  "a12.h10": {
+   "dla_score": 0.407391619682312,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.05925582533548163,
+    "verb": 0.030143593015689762,
+    "function": 0.9032262530037546,
+    "entity": 0.0,
+    "other": 0.007374328645074019
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.008070955534627208,
+    "scaffold_det": 0.0119913006295437,
+    "predicate_verb": 0.9223687959975102,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.057568947838318944
+   }
+  },
+  "a4.h2": {
+   "dla_score": 0.45141825675964353,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.21916623971144297,
+    "verb": 0.1353870809109134,
+    "function": 0.6367491048415561,
+    "entity": 0.0,
+    "other": 0.008697574536087506
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.008419520186197687,
+    "scaffold_det": 0.013755811206832344,
+    "predicate_verb": 0.7603123450288423,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.21751232357812775
+   }
+  },
+  "a15.h12": {
+   "dla_score": 0.36706514582037925,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.24045011846647985,
+    "verb": 0.06938839473915093,
+    "function": 0.6603099727027296,
+    "entity": 0.0,
+    "other": 0.02985151409163955
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02023261795674956,
+    "scaffold_det": 0.07077377035317375,
+    "predicate_verb": 0.6782697889489943,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.23072382274108236
+   }
+  },
+  "a3.h4": {
+   "dla_score": 0.3958712035417557,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.45596090391679744,
+    "verb": 0.18060829302550782,
+    "function": 0.2955009490390066,
+    "entity": 0.0,
+    "other": 0.06792985401868817
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.020905696068034257,
+    "scaffold_det": 0.17781124004490234,
+    "predicate_verb": 0.3692461123156177,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4320369515714458
+   }
+  },
+  "a9.h14": {
+   "dla_score": 0.43979394555091855,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04427419243958885,
+    "verb": 0.0751553627289659,
+    "function": 0.8555684604704902,
+    "entity": 0.0,
+    "other": 0.02500198436095507
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05572765129610751,
+    "scaffold_det": 0.017574163798267144,
+    "predicate_verb": 0.884231885609686,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04246629929593949
+   }
+  },
+  "a16.h12": {
+   "dla_score": 0.4309915977716446,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.09262745857299004,
+    "verb": 0.03637203475986035,
+    "function": 0.843025665327075,
+    "entity": 0.0,
+    "other": 0.027974841340074486
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02350670264217196,
+    "scaffold_det": 0.03832490246079409,
+    "predicate_verb": 0.8517436125974265,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0864247822996075
+   }
+  },
+  "a3.h8": {
+   "dla_score": 0.35792441517114637,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.4092040758573411,
+    "verb": 0.11913985178200658,
+    "function": 0.3245681408132509,
+    "entity": 0.0,
+    "other": 0.1470879315474015
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03658985355236166,
+    "scaffold_det": 0.3876922190833755,
+    "predicate_verb": 0.2117771315179378,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.36394079584632505
+   }
+  },
+  "a4.h5": {
+   "dla_score": 0.30750142693519594,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2754538487696231,
+    "verb": 0.09034478708247526,
+    "function": 0.4782376579682165,
+    "entity": 0.0,
+    "other": 0.15596370617968527
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012439568524604133,
+    "scaffold_det": 0.3689854787696465,
+    "predicate_verb": 0.4007207669161374,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.21785418578961205
+   }
+  },
+  "a11.h7": {
+   "dla_score": 0.3264036479592323,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0206673912786174,
+    "verb": 0.03182741745811584,
+    "function": 0.93721103696783,
+    "entity": 0.0,
+    "other": 0.010294154295436677
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.020145956421829737,
+    "scaffold_det": 0.005434201713239033,
+    "predicate_verb": 0.9542819259724628,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.020137915892468564
+   }
+  },
+  "a15.h11": {
+   "dla_score": 0.4421397557854652,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.31259581649813983,
+    "verb": 0.11982617734740562,
+    "function": 0.4828777925388239,
+    "entity": 0.0,
+    "other": 0.0847002136156306
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06699127844709828,
+    "scaffold_det": 0.15801605167598368,
+    "predicate_verb": 0.48839739139380617,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.28659527848311184
+   }
+  },
+  "a23.h1": {
+   "dla_score": 0.4044351005554199,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9021194099624372,
+    "verb": 0.0017560296354616875,
+    "function": 0.0960667294138489,
+    "entity": 0.0,
+    "other": 5.7830988252092865e-05
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 4.885772622208169e-05,
+    "scaffold_det": 0.011157759083032548,
+    "predicate_verb": 0.08864662893692592,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9001467542538194
+   }
+  },
+  "a1.h1": {
+   "dla_score": 0.432192300260067,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5972030634372559,
+    "verb": 0.0967804886117932,
+    "function": 0.2778499204178526,
+    "entity": 0.0,
+    "other": 0.0281665275330983
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0030401331115024917,
+    "scaffold_det": 0.057317692565690616,
+    "predicate_verb": 0.3511382836598429,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5885038906629639
+   }
+  },
+  "a10.h15": {
+   "dla_score": 0.44957403719425204,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.07604710230268605,
+    "verb": 0.04282979460501506,
+    "function": 0.8570261853806295,
+    "entity": 0.0,
+    "other": 0.024096917711669566
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.021343841787657983,
+    "scaffold_det": 0.07039153475555954,
+    "predicate_verb": 0.8383711403800533,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.069893483076729
+   }
+  },
+  "a21.h0": {
+   "dla_score": 0.4209392604231834,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5230404693901217,
+    "verb": 0.23337092137443058,
+    "function": 0.20900819323535116,
+    "entity": 0.0,
+    "other": 0.03458041600009663
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05853210403675671,
+    "scaffold_det": 0.0190559538480862,
+    "predicate_verb": 0.4025663047624994,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5198456373526578
+   }
+  },
+  "a1.h6": {
+   "dla_score": 0.3860565549135208,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7092019280199077,
+    "verb": 0.12487312264344348,
+    "function": 0.1283060340379736,
+    "entity": 0.0,
+    "other": 0.03761891529867523
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011225208962700357,
+    "scaffold_det": 0.07657606663484758,
+    "predicate_verb": 0.21347002662339168,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6987286977790604
+   }
+  },
+  "a5.h8": {
+   "dla_score": 0.43291484922170637,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6467143457083574,
+    "verb": 0.029090527218832114,
+    "function": 0.26268347947402393,
+    "entity": 0.0,
+    "other": 0.0615116475987864
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011815634661794408,
+    "scaffold_det": 0.22163225979035425,
+    "predicate_verb": 0.1527956445521095,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6137564609957418
+   }
+  },
+  "a2.h6": {
+   "dla_score": 0.4088127216696739,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.23845095096394434,
+    "verb": 0.18891548010761988,
+    "function": 0.5464718745519278,
+    "entity": 0.0,
+    "other": 0.02616169437650804
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027783264202954506,
+    "scaffold_det": 0.041318557657098465,
+    "predicate_verb": 0.6978843835416694,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.23301379459827767
+   }
+  },
+  "a8.h10": {
+   "dla_score": 0.4348512029647827,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04177023409814897,
+    "verb": 0.01432762453380717,
+    "function": 0.9326613455454464,
+    "entity": 0.0,
+    "other": 0.011240795822597304
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011395074396952174,
+    "scaffold_det": 0.025986762707605894,
+    "predicate_verb": 0.9240224246885823,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.03859573820685946
+   }
+  },
+  "m8": {
+   "dla_score": 0.4512746113538742,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a9.h2": {
+   "dla_score": 0.37567555606365205,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.08349613502230588,
+    "verb": 0.0687187423284621,
+    "function": 0.7989823677648892,
+    "entity": 0.0,
+    "other": 0.04880275488434283
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05018082256643495,
+    "scaffold_det": 0.07373328188286328,
+    "predicate_verb": 0.8053973642765822,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.07068853127411971
+   }
+  },
+  "a13.h7": {
+   "dla_score": 0.37188267439603806,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3333228604533221,
+    "verb": 0.054312117941501314,
+    "function": 0.5716060288226875,
+    "entity": 0.0,
+    "other": 0.04075899278248899
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015455540739961866,
+    "scaffold_det": 0.09276067912142208,
+    "predicate_verb": 0.5723898914481249,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3193938886904912
+   }
+  },
+  "a11.h12": {
+   "dla_score": 0.42678973853588104,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.029809425606388485,
+    "verb": 0.022539336072245706,
+    "function": 0.9359533865691425,
+    "entity": 0.0,
+    "other": 0.011697851752223272
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.017571616181669546,
+    "scaffold_det": 0.018247670275117624,
+    "predicate_verb": 0.9354345821717027,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.028746131371510154
+   }
+  },
+  "a6.h13": {
+   "dla_score": 0.32261734932661057,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.35949600197129006,
+    "verb": 0.05293517708580385,
+    "function": 0.5002665177683663,
+    "entity": 0.0,
+    "other": 0.08730230317453973
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02577662782486501,
+    "scaffold_det": 0.2177139112306953,
+    "predicate_verb": 0.42907465111538556,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3274348098290541
+   }
+  },
+  "a3.h7": {
+   "dla_score": 0.45776970267295836,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.23099631941823395,
+    "verb": 0.28925064426857466,
+    "function": 0.41895002535832376,
+    "entity": 0.0,
+    "other": 0.06080301095486753
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.08061577287765115,
+    "scaffold_det": 0.0651252053320746,
+    "predicate_verb": 0.6299582272407277,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.22430079454954643
+   }
+  },
+  "a3.h13": {
+   "dla_score": 0.366817010641098,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.40450254974455385,
+    "verb": 0.05138655585383576,
+    "function": 0.5242583525248837,
+    "entity": 0.0,
+    "other": 0.01985254187672667
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.007845487814480112,
+    "scaffold_det": 0.04917822206367447,
+    "predicate_verb": 0.5450253711398549,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3979509189819904
+   }
+  },
+  "a23.h10": {
+   "dla_score": 0.41053026258945463,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.950370286970148,
+    "verb": 0.0003460108066123521,
+    "function": 0.04928346065126288,
+    "entity": 0.0,
+    "other": 2.4157197671843093e-07
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 2.9595477376837733e-08,
+    "scaffold_det": 0.0027435623954499876,
+    "predicate_verb": 0.04690003969881559,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9503563683102569
+   }
+  },
+  "a4.h1": {
+   "dla_score": 0.4483519899845123,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.28724173087953025,
+    "verb": 0.20966666208023668,
+    "function": 0.4928669291396801,
+    "entity": 0.0,
+    "other": 0.01022467790055293
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.014691485114380327,
+    "scaffold_det": 0.019501839020801843,
+    "predicate_verb": 0.680336280445282,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2854703954195359
+   }
+  },
+  "a23.h7": {
+   "dla_score": 0.42155724406242373,
+   "causally_marginal": false,
+   "dominant_role": "verb",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2040351525159469,
+    "verb": 0.7953229410612168,
+    "function": 0.0006403049841498562,
+    "entity": 0.0,
+    "other": 1.6014386862482253e-06
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 2.341675299527629e-06,
+    "scaffold_det": 0.0006396171357908726,
+    "predicate_verb": 0.7953229426791498,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.20403509850975965
+   }
+  },
+  "a6.h9": {
+   "dla_score": 0.40512427270412443,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.033034152067084016,
+    "verb": 0.036589450943640564,
+    "function": 0.9156490263138657,
+    "entity": 0.0,
+    "other": 0.014727370675409666
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0135479183547962,
+    "scaffold_det": 0.028464798527691317,
+    "predicate_verb": 0.9291141016716378,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.02887318144587467
+   }
+  },
+  "a1.h14": {
+   "dla_score": 0.462227323949337,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8408452064148154,
+    "verb": 0.0046299001430189805,
+    "function": 0.09614354068663031,
+    "entity": 0.0,
+    "other": 0.05838135275553524
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0024390194775016616,
+    "scaffold_det": 0.14973067973009482,
+    "predicate_verb": 0.02793900304713867,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8198912977452649
+   }
+  },
+  "a5.h7": {
+   "dla_score": 0.4053502255678177,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.1737479586371559,
+    "verb": 0.1162643922443093,
+    "function": 0.6760380903111118,
+    "entity": 0.0,
+    "other": 0.03394955880742303
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03446989731547782,
+    "scaffold_det": 0.0634845975021228,
+    "predicate_verb": 0.7369149115888353,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.16513059359356422
+   }
+  },
+  "a6.h1": {
+   "dla_score": 0.4355653500556946,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.25193941107538326,
+    "verb": 0.1987873600517845,
+    "function": 0.5042928710671711,
+    "entity": 0.0,
+    "other": 0.044980357805661175
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03105735014793237,
+    "scaffold_det": 0.09621074996708211,
+    "predicate_verb": 0.6364768085570557,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.23625509132792985
+   }
+  },
+  "a15.h15": {
+   "dla_score": 0.4603462135791779,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3993417371750448,
+    "verb": 0.10310867683019531,
+    "function": 0.44674530168510174,
+    "entity": 0.0,
+    "other": 0.05080428430965824
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.028235607566537473,
+    "scaffold_det": 0.12984153546235386,
+    "predicate_verb": 0.4578157358838569,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.38410712108725176
+   }
+  },
+  "a11.h3": {
+   "dla_score": 0.4886560735106468,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.1870032462979939,
+    "verb": 0.08385560172964258,
+    "function": 0.6647366199722776,
+    "entity": 0.0,
+    "other": 0.06440453200008577
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0471255274283598,
+    "scaffold_det": 0.13802636981641198,
+    "predicate_verb": 0.6439163735695943,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.17093172918563396
+   }
+  },
+  "a4.h13": {
+   "dla_score": 0.3918804410099983,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3433315091143663,
+    "verb": 0.1694413824855134,
+    "function": 0.46746122742422036,
+    "entity": 0.0,
+    "other": 0.01976588097589999
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.038105279081579124,
+    "scaffold_det": 0.02099651225596866,
+    "predicate_verb": 0.5983637069543168,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3425345017081354
+   }
+  },
+  "a11.h11": {
+   "dla_score": 0.4229417327046394,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.02353002878914166,
+    "verb": 0.01809413072638575,
+    "function": 0.952428851531344,
+    "entity": 0.0,
+    "other": 0.005946988953128369
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.007665456378523707,
+    "scaffold_det": 0.012897720911444675,
+    "predicate_verb": 0.9570891011732605,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.022347721536771063
+   }
+  },
+  "a18.h11": {
+   "dla_score": 0.458977062702179,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.12629853276879804,
+    "verb": 0.04597403565840255,
+    "function": 0.8048683155877289,
+    "entity": 0.0,
+    "other": 0.02285911598507048
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04624220673607364,
+    "scaffold_det": 0.014513985060135032,
+    "predicate_verb": 0.8149261612341313,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.12431764696966006
+   }
+  },
+  "m0": {
+   "dla_score": -0.9260856354236603,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a0.h7": {
+   "dla_score": 0.4046249943971634,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.40523201786067786,
+    "verb": 0.1305283754532722,
+    "function": 0.4589232078025765,
+    "entity": 0.0,
+    "other": 0.005316398883473323
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0019570658089088236,
+    "scaffold_det": 0.013366569130916746,
+    "predicate_verb": 0.5814289434807443,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.40324742157943017
+   }
+  },
+  "a12.h9": {
+   "dla_score": 0.4133134546875954,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.09241531273226561,
+    "verb": 0.05760925796834166,
+    "function": 0.8379172804857535,
+    "entity": 0.0,
+    "other": 0.012058148813639152
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03299158027638366,
+    "scaffold_det": 0.004555879995503856,
+    "predicate_verb": 0.8694086661688659,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.09304387355924644
+   }
+  },
+  "a14.h7": {
+   "dla_score": 0.4290310689806938,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.09675004581611266,
+    "verb": 0.10413782807274645,
+    "function": 0.7668675301864779,
+    "entity": 0.0,
+    "other": 0.03224459592466294
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06024091599814087,
+    "scaffold_det": 0.02229950390941311,
+    "predicate_verb": 0.8237304244417105,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.09372915565073547
+   }
+  },
+  "a19.h2": {
+   "dla_score": 0.514806295633316,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7536439689283577,
+    "verb": 0.03839988427727055,
+    "function": 0.16761829160918032,
+    "entity": 0.0,
+    "other": 0.04033785518519146
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015625147155637658,
+    "scaffold_det": 0.21044328735691312,
+    "predicate_verb": 0.04765996732536412,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7262715981620851
+   }
+  },
+  "a14.h2": {
+   "dla_score": 0.4312226033210754,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.025530701551926587,
+    "verb": 0.00253003394433637,
+    "function": 0.9703022494278641,
+    "entity": 0.0,
+    "other": 0.0016370150758728947
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.006534812643658286,
+    "scaffold_det": 0.003265408677829853,
+    "predicate_verb": 0.9650380183811552,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.025161760297356558
+   }
+  },
+  "m20": {
+   "dla_score": 0.9127805614471436,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a5.h10": {
+   "dla_score": 0.47943274974822997,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.4183466751472523,
+    "verb": 0.14558199108489941,
+    "function": 0.3397248199809596,
+    "entity": 0.0,
+    "other": 0.09634651378688855
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.11354117007266684,
+    "scaffold_det": 0.15268169498629136,
+    "predicate_verb": 0.3390581376576508,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3947189972833909
+   }
+  },
+  "a22.h14": {
+   "dla_score": 0.42442453175783157,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9601015736062838,
+    "verb": 0.0031915260661481938,
+    "function": 0.03478226701127923,
+    "entity": 0.0,
+    "other": 0.0019246333162887875
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0015242985473521448,
+    "scaffold_det": 0.0022619676851438446,
+    "predicate_verb": 0.03612577635944939,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9600879574080545
+   }
+  },
+  "a20.h1": {
+   "dla_score": 0.4211028039455414,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.22070629121170499,
+    "verb": 0.09299096279748915,
+    "function": 0.6454685609477485,
+    "entity": 0.0,
+    "other": 0.04083418504305736
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04896469722714498,
+    "scaffold_det": 0.06055668018405708,
+    "predicate_verb": 0.6802226501727836,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.21025597241601446
+   }
+  },
+  "a0.h6": {
+   "dla_score": 0.5308557748794556,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.42497881409037513,
+    "verb": 0.2882533587776429,
+    "function": 0.20841373926477474,
+    "entity": 0.0,
+    "other": 0.07835408786720734
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.07052437785582785,
+    "scaffold_det": 0.1442221269084412,
+    "predicate_verb": 0.377852841256403,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.407400653979328
+   }
+  },
+  "a3.h6": {
+   "dla_score": 0.36141413524746896,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.38911974368025315,
+    "verb": 0.16895032871510962,
+    "function": 0.31819328061157826,
+    "entity": 0.0,
+    "other": 0.123736646993059
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.07204148243571902,
+    "scaffold_det": 0.25241075056684364,
+    "predicate_verb": 0.3205964909939313,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.35495127600350607
+   }
+  },
+  "a7.h2": {
+   "dla_score": 0.3414624658226967,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5533682356994678,
+    "verb": 0.003008256794525328,
+    "function": 0.4259072139330536,
+    "entity": 0.0,
+    "other": 0.017716293572953346
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0013998810801133582,
+    "scaffold_det": 0.05797247156007179,
+    "predicate_verb": 0.39420782342911365,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5464198239307013
+   }
+  },
+  "a14.h12": {
+   "dla_score": 0.4517997488379478,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.17875547209145054,
+    "verb": 0.0666909249202322,
+    "function": 0.7118104550753057,
+    "entity": 0.0,
+    "other": 0.0427431479130116
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.020097861553861646,
+    "scaffold_det": 0.10162038802154734,
+    "predicate_verb": 0.7156950112319196,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1625867391926714
+   }
+  },
+  "a11.h9": {
+   "dla_score": 0.5025633698701859,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.4601746189325586,
+    "verb": 0.015423646785488082,
+    "function": 0.4353444479471007,
+    "entity": 0.0,
+    "other": 0.08905728633485274
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.005889283615458904,
+    "scaffold_det": 0.3003266517290164,
+    "predicate_verb": 0.2784019317488952,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4153821329066296
+   }
+  },
+  "a5.h13": {
+   "dla_score": 0.3988423132896423,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.18825794626464312,
+    "verb": 0.1426264929802268,
+    "function": 0.6402133006720158,
+    "entity": 0.0,
+    "other": 0.028902260083114396
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02687712747618506,
+    "scaffold_det": 0.056412094646894916,
+    "predicate_verb": 0.7362126414897152,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1804981363872049
+   }
+  },
+  "a20.h12": {
+   "dla_score": 0.38283694684505465,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.49558354942764526,
+    "verb": 0.0459960105389912,
+    "function": 0.44919646845746186,
+    "entity": 0.0,
+    "other": 0.009223971575901673
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0034533815441207837,
+    "scaffold_det": 0.023188382948044574,
+    "predicate_verb": 0.47938493146967076,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4939733040381638
+   }
+  },
+  "a2.h9": {
+   "dla_score": 0.38278325244784356,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3768727361508677,
+    "verb": 0.1821433858370525,
+    "function": 0.4132923711034342,
+    "entity": 0.0,
+    "other": 0.027691506908645604
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.019367093338781248,
+    "scaffold_det": 0.04389028874633626,
+    "predicate_verb": 0.5670971117684774,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.36964550614640485
+   }
+  },
+  "a4.h9": {
+   "dla_score": 0.36337469071149825,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8859692285807381,
+    "verb": 0.005199919246463255,
+    "function": 0.06655778911362215,
+    "entity": 0.0,
+    "other": 0.04227306305917653
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.006211184443888473,
+    "scaffold_det": 0.11354883355716286,
+    "predicate_verb": 0.008055158747218186,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8721848232517304
+   }
+  },
+  "a0.h11": {
+   "dla_score": 0.35986227691173556,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.24840813793684507,
+    "verb": 0.1161234062573141,
+    "function": 0.6232817378976833,
+    "entity": 0.0,
+    "other": 0.01218671790815749
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.009900874518149538,
+    "scaffold_det": 0.034812725410514805,
+    "predicate_verb": 0.7106799107284241,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.24460648934291168
+   }
+  },
+  "a14.h13": {
+   "dla_score": 0.41933864802122117,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.07566930464877228,
+    "verb": 0.061420604245963385,
+    "function": 0.8270665355157005,
+    "entity": 0.0,
+    "other": 0.03584355558956392
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06512987407909863,
+    "scaffold_det": 0.04197124717867722,
+    "predicate_verb": 0.8238859419043937,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.06901293683783061
+   }
+  },
+  "a4.h14": {
+   "dla_score": 0.3605385068058968,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.45365296549762696,
+    "verb": 0.14676896483756985,
+    "function": 0.3090345844268379,
+    "entity": 0.0,
+    "other": 0.09054348523796531
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06773076956686831,
+    "scaffold_det": 0.18810889090558983,
+    "predicate_verb": 0.31178396328580255,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4323763762417393
+   }
+  },
+  "a19.h3": {
+   "dla_score": 0.4950919187068939,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.36814555623288703,
+    "verb": 0.14130212098326614,
+    "function": 0.40186842520676946,
+    "entity": 0.0,
+    "other": 0.0886838975770775
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0935815978869271,
+    "scaffold_det": 0.1255735497558626,
+    "predicate_verb": 0.4305752038941522,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3502696484630581
+   }
+  },
+  "a17.h2": {
+   "dla_score": 0.4338319361209869,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.10067204028947435,
+    "verb": 0.07336737941299906,
+    "function": 0.7904260706966296,
+    "entity": 0.0,
+    "other": 0.0355345096008969
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0837168064747213,
+    "scaffold_det": 0.033300463106432726,
+    "predicate_verb": 0.7878442081945565,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.09513852222428959
+   }
+  },
+  "a12.h3": {
+   "dla_score": 0.40993729889392855,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03754131752150893,
+    "verb": 0.10987675836688451,
+    "function": 0.8442909732599239,
+    "entity": 0.0,
+    "other": 0.00829095085168265
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012116449043800213,
+    "scaffold_det": 0.012253542540024578,
+    "predicate_verb": 0.9390535868976952,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.036576421518480104
+   }
+  },
+  "a13.h11": {
+   "dla_score": 0.40633378028869627,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16184763697389346,
+    "verb": 0.05484072159565203,
+    "function": 0.7737853016701842,
+    "entity": 0.0,
+    "other": 0.00952633976027024
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.009832455613280649,
+    "scaffold_det": 0.020753638704251648,
+    "predicate_verb": 0.8107971808227538,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.15861672485971393
+   }
+  },
+  "a2.h11": {
+   "dla_score": 0.4209035962820053,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2667764887990059,
+    "verb": 0.20890966493246005,
+    "function": 0.4954292214826665,
+    "entity": 0.0,
+    "other": 0.028884624785867598
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04424203618582993,
+    "scaffold_det": 0.0368361528912589,
+    "predicate_verb": 0.6557499291346568,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.26317188178825446
+   }
+  },
+  "a11.h13": {
+   "dla_score": 0.3948755419254303,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03054964224257223,
+    "verb": 0.006839471293378222,
+    "function": 0.954405979600688,
+    "entity": 0.0,
+    "other": 0.008204906863361455
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.002492776559377287,
+    "scaffold_det": 0.021229078585038814,
+    "predicate_verb": 0.9479366121058816,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.02834153274970211
+   }
+  },
+  "a0.h8": {
+   "dla_score": 0.20402438342571258,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.4020759309320073,
+    "verb": 0.027885947300246867,
+    "function": 0.5542152376309009,
+    "entity": 0.0,
+    "other": 0.015822884136845
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010494851583466396,
+    "scaffold_det": 0.024615912471581854,
+    "predicate_verb": 0.566117712446708,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3987715234982437
+   }
+  },
+  "a9.h15": {
+   "dla_score": 0.4093203288316727,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.14824726575758748,
+    "verb": 0.06523773464645999,
+    "function": 0.6987703294982225,
+    "entity": 0.0,
+    "other": 0.0877446700977301
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0661027050314065,
+    "scaffold_det": 0.14908140776337797,
+    "predicate_verb": 0.664577210552633,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.12023867665258262
+   }
+  },
+  "a3.h1": {
+   "dla_score": 0.4678533524274826,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8898317150080441,
+    "verb": 0.004022166332184085,
+    "function": 0.06629140801833078,
+    "entity": 0.0,
+    "other": 0.03985471064144087
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.006529720126658755,
+    "scaffold_det": 0.10610593820754095,
+    "predicate_verb": 0.011954830197877544,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8754095114679226
+   }
+  },
+  "a8.h8": {
+   "dla_score": 0.4308278626203537,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2435881243344002,
+    "verb": 0.06814588214572762,
+    "function": 0.5967931712859105,
+    "entity": 0.0,
+    "other": 0.09147282223396164
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.026659315120982196,
+    "scaffold_det": 0.25393616639625305,
+    "predicate_verb": 0.5081092436429072,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.21129527483985755
+   }
+  },
+  "a11.h4": {
+   "dla_score": 0.4292033651471138,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.006582605144651964,
+    "verb": 0.020944399490038738,
+    "function": 0.9618705934851276,
+    "entity": 0.0,
+    "other": 0.010602401880181783
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01945953061858648,
+    "scaffold_det": 0.005391721301300346,
+    "predicate_verb": 0.9686397077063611,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.006509040373751905
+   }
+  },
+  "a10.h1": {
+   "dla_score": 0.48913060456514357,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.198468855386797,
+    "verb": 0.08686529794630612,
+    "function": 0.592877320423951,
+    "entity": 0.0,
+    "other": 0.12178852624294588
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.12405924971682973,
+    "scaffold_det": 0.16287927813789085,
+    "predicate_verb": 0.5339279695188595,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.17913350262641997
+   }
+  },
+  "a6.h11": {
+   "dla_score": 0.4154599817097187,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2169492044544555,
+    "verb": 0.22095143163938505,
+    "function": 0.5170183254807912,
+    "entity": 0.0,
+    "other": 0.0450810384253683
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.08024000632604583,
+    "scaffold_det": 0.04179208052966038,
+    "predicate_verb": 0.6647381996441806,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2132297135001132
+   }
+  },
+  "a13.h12": {
+   "dla_score": 0.4413037416338921,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.11622780580324203,
+    "verb": 0.014380797116940004,
+    "function": 0.848722118059936,
+    "entity": 0.0,
+    "other": 0.020669279019881918
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01044308993758589,
+    "scaffold_det": 0.05675912260126579,
+    "predicate_verb": 0.8320812354118695,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1007165520492789
+   }
+  },
+  "a2.h15": {
+   "dla_score": 0.4335348027944565,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6386128143664972,
+    "verb": 0.21784810834172053,
+    "function": 0.11971621712396102,
+    "entity": 0.0,
+    "other": 0.023822860167821282
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02021915020484223,
+    "scaffold_det": 0.05808777391213006,
+    "predicate_verb": 0.29029131209888454,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6314017637841431
+   }
+  },
+  "a8.h11": {
+   "dla_score": 0.39252620965242385,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.025244882582180706,
+    "verb": 0.065288417070873,
+    "function": 0.8955126138072815,
+    "entity": 0.0,
+    "other": 0.013954086539664894
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0183192681925749,
+    "scaffold_det": 0.017708668507803896,
+    "predicate_verb": 0.9406495778071489,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.023322485492472293
+   }
+  },
+  "a11.h8": {
+   "dla_score": 0.4103621816635132,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0232665746459352,
+    "verb": 0.022338828565909612,
+    "function": 0.9420058085417361,
+    "entity": 0.0,
+    "other": 0.01238878824641924
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.023881193023411913,
+    "scaffold_det": 0.015066959466660762,
+    "predicate_verb": 0.9388903492564783,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.022161498253448934
+   }
+  },
+  "a0.h2": {
+   "dla_score": 0.4128867101669311,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.14560948566687867,
+    "verb": 0.21210560705745,
+    "function": 0.6001711224192396,
+    "entity": 0.0,
+    "other": 0.04211378485643175
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01767025347181569,
+    "scaffold_det": 0.07796788341351003,
+    "predicate_verb": 0.7719411527661438,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.13242071034853034
+   }
+  },
+  "a11.h10": {
+   "dla_score": 0.3502513480186462,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04962897809383298,
+    "verb": 0.12678955895657051,
+    "function": 0.7894679208953755,
+    "entity": 0.0,
+    "other": 0.03411354205422097
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06452511021224946,
+    "scaffold_det": 0.02677549178374369,
+    "predicate_verb": 0.8611929784466703,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04750641955733639
+   }
+  },
+  "a22.h3": {
+   "dla_score": 0.3693318128585815,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7168433716296312,
+    "verb": 0.08669602084931353,
+    "function": 0.181549547880864,
+    "entity": 0.0,
+    "other": 0.01491105964019134
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01769227027804494,
+    "scaffold_det": 0.03351174396839399,
+    "predicate_verb": 0.23561421661091406,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7131817691426471
+   }
+  },
+  "a1.h11": {
+   "dla_score": 0.42946643859148026,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7718972053794408,
+    "verb": 0.06194513608895873,
+    "function": 0.14773925508594338,
+    "entity": 0.0,
+    "other": 0.018418403445657146
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004828552658345673,
+    "scaffold_det": 0.036978692230990685,
+    "predicate_verb": 0.19192285547783913,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7662698996328245
+   }
+  },
+  "a15.h3": {
+   "dla_score": 0.5782025641202927,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6079838877634284,
+    "verb": 0.028818220026809453,
+    "function": 0.31060444913423635,
+    "entity": 0.0,
+    "other": 0.05259344307552587
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.021608575779670982,
+    "scaffold_det": 0.19433157423207031,
+    "predicate_verb": 0.20474657580903158,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5793132741792272
+   }
+  },
+  "a2.h10": {
+   "dla_score": 0.4163467875123024,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3501353498298837,
+    "verb": 0.10211619703918108,
+    "function": 0.5476706996768469,
+    "entity": 0.0,
+    "other": 7.775345408829533e-05
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00022579244581324724,
+    "scaffold_det": 0.00012347951937364748,
+    "predicate_verb": 0.6495273968791366,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.35012333115567634
+   }
+  },
+  "a10.h12": {
+   "dla_score": 0.35713544696569444,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.24761980953598056,
+    "verb": 0.027287317533924212,
+    "function": 0.7093096856628205,
+    "entity": 0.0,
+    "other": 0.015783187267274828
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012327421993122529,
+    "scaffold_det": 0.03635486347531391,
+    "predicate_verb": 0.7083612577619189,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.24295645676964464
+   }
+  },
+  "a0.h0": {
+   "dla_score": 0.4172501692175865,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7760577030415508,
+    "verb": 0.03990018116008148,
+    "function": 0.13258450504174613,
+    "entity": 0.0,
+    "other": 0.051457610756621606
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01266900401808367,
+    "scaffold_det": 0.12147779911635621,
+    "predicate_verb": 0.10749616693150948,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7583570299340507
+   }
+  },
+  "m9": {
+   "dla_score": 0.4273266732692719,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a14.h4": {
+   "dla_score": 0.41046087831258776,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04915717504964574,
+    "verb": 0.014890124362996733,
+    "function": 0.930915009400873,
+    "entity": 0.0,
+    "other": 0.005037691186484529
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0059143485485495355,
+    "scaffold_det": 0.009144083515085213,
+    "predicate_verb": 0.9370660031801674,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04787556475619795
+   }
+  },
+  "a19.h15": {
+   "dla_score": 0.4052366191148758,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04500666455620911,
+    "verb": 0.044110946627108814,
+    "function": 0.8937230303544973,
+    "entity": 0.0,
+    "other": 0.017159358462184637
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.033937541884249384,
+    "scaffold_det": 0.011447616989543037,
+    "predicate_verb": 0.9109833148293572,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04363152629685034
+   }
+  },
+  "a5.h14": {
+   "dla_score": 0.4373320320248604,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3089845925868727,
+    "verb": 0.17149502964463917,
+    "function": 0.36576865730130054,
+    "entity": 0.0,
+    "other": 0.1537517204671876
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03827900100098657,
+    "scaffold_det": 0.3978317433726334,
+    "predicate_verb": 0.3126749594933804,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2512142961329995
+   }
+  },
+  "a13.h2": {
+   "dla_score": 0.4116952779889107,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0326954958373037,
+    "verb": 0.005230684702713365,
+    "function": 0.9580165470376261,
+    "entity": 0.0,
+    "other": 0.004057272422356903
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0035921542596664604,
+    "scaffold_det": 0.012701302170998985,
+    "predicate_verb": 0.95238140761235,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.03132513595698439
+   }
+  },
+  "a14.h1": {
+   "dla_score": 0.4026992678642273,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.1895360734161577,
+    "verb": 0.051042136946082825,
+    "function": 0.7320390292992542,
+    "entity": 0.0,
+    "other": 0.027382760338505285
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.029675351541831298,
+    "scaffold_det": 0.05024668785719731,
+    "predicate_verb": 0.7400731186504295,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1800048419505418
+   }
+  },
+  "a21.h2": {
+   "dla_score": 0.40432229548692705,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7725894414754818,
+    "verb": 0.0019355382306475875,
+    "function": 0.20923985244390436,
+    "entity": 0.0,
+    "other": 0.01623516784996638
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.001017663575864713,
+    "scaffold_det": 0.0334162116772052,
+    "predicate_verb": 0.19808676616700102,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7674793585799291
+   }
+  },
+  "a12.h12": {
+   "dla_score": 0.35344549000263215,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04180938714936576,
+    "verb": 0.033831274835309955,
+    "function": 0.9187348954214631,
+    "entity": 0.0,
+    "other": 0.005624442593861234
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012063667653331228,
+    "scaffold_det": 0.004626048444096305,
+    "predicate_verb": 0.9418382707777033,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04147201312486915
+   }
+  },
+  "a2.h8": {
+   "dla_score": 0.42150196850299837,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.404163174785926,
+    "verb": 0.3299542515022945,
+    "function": 0.25156893547864134,
+    "entity": 0.0,
+    "other": 0.014313638233138191
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.017880535122417055,
+    "scaffold_det": 0.02448214676559887,
+    "predicate_verb": 0.5560515860030931,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.40158573210889087
+   }
+  },
+  "a17.h0": {
+   "dla_score": 0.6214505457878112,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5807255102932405,
+    "verb": 0.05893251234523959,
+    "function": 0.3103571534812177,
+    "entity": 0.0,
+    "other": 0.049984823880302204
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027590716386285366,
+    "scaffold_det": 0.16542270920801017,
+    "predicate_verb": 0.249991754153723,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5569948202519814
+   }
+  },
+  "a21.h7": {
+   "dla_score": 0.4537609425187111,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.4678176541133082,
+    "verb": 0.03976611107818662,
+    "function": 0.4740119711320143,
+    "entity": 0.0,
+    "other": 0.018404263676490763
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.039444482017866794,
+    "scaffold_det": 0.02507035256110533,
+    "predicate_verb": 0.47078132432468583,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.46470384109634205
+   }
+  },
+  "a5.h9": {
+   "dla_score": 0.40462212443351747,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.42446312955559845,
+    "verb": 0.08131569736619779,
+    "function": 0.41782915627198636,
+    "entity": 0.0,
+    "other": 0.07639201680621738
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.045132994191008094,
+    "scaffold_det": 0.19076893702256317,
+    "predicate_verb": 0.36477822966516243,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.39931983912126623
+   }
+  },
+  "a13.h13": {
+   "dla_score": 0.39491392344236376,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.037322582291852556,
+    "verb": 0.02243177123041201,
+    "function": 0.9306845503365508,
+    "entity": 0.0,
+    "other": 0.009561096141184692
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0137750879512198,
+    "scaffold_det": 0.0054930640600148375,
+    "predicate_verb": 0.9440995164475078,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.036632331541257585
+   }
+  },
+  "a4.h12": {
+   "dla_score": 0.43337689876556396,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.268961717877062,
+    "verb": 0.19312526077683823,
+    "function": 0.43317056551260164,
+    "entity": 0.0,
+    "other": 0.10474245583349802
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.10683660729547359,
+    "scaffold_det": 0.1831332782543217,
+    "predicate_verb": 0.4628034223122854,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.24722669213791928
+   }
+  },
+  "a9.h11": {
+   "dla_score": 0.38357577711343765,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.12014903472652573,
+    "verb": 0.04830496932053005,
+    "function": 0.8058298699339168,
+    "entity": 0.0,
+    "other": 0.025716126019027428
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011263391620089616,
+    "scaffold_det": 0.053686754854124566,
+    "predicate_verb": 0.8216079045116312,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.11344194901415464
+   }
+  },
+  "m13": {
+   "dla_score": 0.6648163548111916,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a12.h0": {
+   "dla_score": 0.3572482517361641,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.06955321223648032,
+    "verb": 0.03613969038098865,
+    "function": 0.8681238447204714,
+    "entity": 0.0,
+    "other": 0.02618325266205975
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.033372547063320754,
+    "scaffold_det": 0.04065418759039687,
+    "predicate_verb": 0.8624540213447566,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.06351924400152584
+   }
+  },
+  "a13.h1": {
+   "dla_score": 0.4358477258682251,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.028139784023671,
+    "verb": 0.015312466632035632,
+    "function": 0.9506527310217335,
+    "entity": 0.0,
+    "other": 0.005895018322559759
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.016008675910188203,
+    "scaffold_det": 0.009030834809348093,
+    "predicate_verb": 0.9481776063905827,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.026782882889880934
+   }
+  },
+  "a10.h5": {
+   "dla_score": 0.43250286936759946,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16077894715674823,
+    "verb": 0.07430371973816699,
+    "function": 0.6751794243430098,
+    "entity": 0.0,
+    "other": 0.08973790876207499
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05929158239968069,
+    "scaffold_det": 0.1965315207723965,
+    "predicate_verb": 0.6161531586921318,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.12802373813579102
+   }
+  },
+  "a1.h2": {
+   "dla_score": 0.4239667570590973,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5392238611734798,
+    "verb": 0.1682498446987017,
+    "function": 0.22460601062208632,
+    "entity": 0.0,
+    "other": 0.06792028350573216
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.053340698463345805,
+    "scaffold_det": 0.16528523386442584,
+    "predicate_verb": 0.26634090125227877,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5150331664199495
+   }
+  },
+  "a5.h4": {
+   "dla_score": 0.4831868952512741,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9566695885455029,
+    "verb": 0.007967765980623754,
+    "function": 0.029973821169058324,
+    "entity": 0.0,
+    "other": 0.005388824304814998
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.003524115749343692,
+    "scaffold_det": 0.018885665416486817,
+    "predicate_verb": 0.02317911977353068,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9544110990606387
+   }
+  },
+  "a1.h12": {
+   "dla_score": 0.5454130047559738,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5594662036824414,
+    "verb": 0.22706961248767857,
+    "function": 0.17709212086529816,
+    "entity": 0.0,
+    "other": 0.036372062964581946
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02790594808384174,
+    "scaffold_det": 0.06903205326874887,
+    "predicate_verb": 0.35237751617385427,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5506844824735552
+   }
+  },
+  "a18.h12": {
+   "dla_score": 0.48435347676277163,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.02425455822834634,
+    "verb": 0.04498652638088955,
+    "function": 0.9192224579312555,
+    "entity": 0.0,
+    "other": 0.011536457459508811
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.017277738254605452,
+    "scaffold_det": 0.011419874685141693,
+    "predicate_verb": 0.9485402628108985,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.02276212424935435
+   }
+  },
+  "a5.h5": {
+   "dla_score": 0.37670382678508757,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.687604133558979,
+    "verb": 0.04879028570885309,
+    "function": 0.21716868271906356,
+    "entity": 0.0,
+    "other": 0.046436898013104265
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.021445913145272978,
+    "scaffold_det": 0.150330174483266,
+    "predicate_verb": 0.1583875390151454,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6698363733563155
+   }
+  },
+  "a0.h10": {
+   "dla_score": 0.37438131600618363,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6595636837642301,
+    "verb": 0.11323424469814838,
+    "function": 0.20150350058680316,
+    "entity": 0.0,
+    "other": 0.02569857095081833
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.028105566023590045,
+    "scaffold_det": 0.029981689296772966,
+    "predicate_verb": 0.2852582014457432,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6566545432338938
+   }
+  },
+  "m4": {
+   "dla_score": 1.4940638208389283,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a16.h15": {
+   "dla_score": 0.5116468647122383,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.19509028596653274,
+    "verb": 0.17287200522240545,
+    "function": 0.5723659035848648,
+    "entity": 0.0,
+    "other": 0.059671805226196896
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.12716891203584754,
+    "scaffold_det": 0.03214462153154121,
+    "predicate_verb": 0.6497628228264696,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.19092364360614153
+   }
+  },
+  "a18.h6": {
+   "dla_score": 0.4391103357076645,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.02997805522272667,
+    "verb": 0.0112556118432975,
+    "function": 0.9574744491807352,
+    "entity": 0.0,
+    "other": 0.0012918837532405274
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00186150114002341,
+    "scaffold_det": 0.0031575491960782894,
+    "predicate_verb": 0.965287359471699,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.029693590192199224
+   }
+  },
+  "m18": {
+   "dla_score": 1.7938681650161743,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a4.h8": {
+   "dla_score": 0.4132702302932739,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5551258125055023,
+    "verb": 0.22538027014249043,
+    "function": 0.21330644222175674,
+    "entity": 0.0,
+    "other": 0.006187475130250596
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010299183868353767,
+    "scaffold_det": 0.00676941736524605,
+    "predicate_verb": 0.4275240490309672,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.555407349735433
+   }
+  },
+  "m14": {
+   "dla_score": 0.8773251914978027,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "m1": {
+   "dla_score": -0.26697239696979524,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a15.h4": {
+   "dla_score": 0.3319160372018814,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.08909455785433786,
+    "verb": 0.0011826207785506431,
+    "function": 0.9042087031546789,
+    "entity": 0.0,
+    "other": 0.005514118212432606
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0005108708609620663,
+    "scaffold_det": 0.01954871626870422,
+    "predicate_verb": 0.8942695335955797,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.08567087927475402
+   }
+  },
+  "a6.h7": {
+   "dla_score": 0.3990246719121933,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.1880413279698855,
+    "verb": 0.12012408544234102,
+    "function": 0.6261885904903294,
+    "entity": 0.0,
+    "other": 0.06564599609744412
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03708839739224151,
+    "scaffold_det": 0.10802927799571185,
+    "predicate_verb": 0.6820498077475591,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1728325168644875
+   }
+  },
+  "a8.h0": {
+   "dla_score": 0.4450892210006714,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0623015330267655,
+    "verb": 0.08435597411330101,
+    "function": 0.8214102662056096,
+    "entity": 0.0,
+    "other": 0.03193222665432388
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0594750440437582,
+    "scaffold_det": 0.03643818970385429,
+    "predicate_verb": 0.8481023197690759,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0559844464833116
+   }
+  },
+  "a8.h15": {
+   "dla_score": 0.5222187715768815,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.49993411171986624,
+    "verb": 0.06416383324736563,
+    "function": 0.340837094046949,
+    "entity": 0.0,
+    "other": 0.0950649609858191
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.034219743346066145,
+    "scaffold_det": 0.23268247988213045,
+    "predicate_verb": 0.26830759421326805,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4647901825585353
+   }
+  },
+  "a8.h1": {
+   "dla_score": 0.42384079545736314,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.11611768554743819,
+    "verb": 0.012295949794657268,
+    "function": 0.8595612185615643,
+    "entity": 0.0,
+    "other": 0.012025146096340287
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0037845702542795056,
+    "scaffold_det": 0.03308478172080482,
+    "predicate_verb": 0.8509587563009252,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.11217189172399021
+   }
+  },
+  "a12.h5": {
+   "dla_score": 0.3848034971952438,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7785977954141293,
+    "verb": 0.005399096164285042,
+    "function": 0.18538635640068402,
+    "entity": 0.0,
+    "other": 0.03061675202090162
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004780046754739876,
+    "scaffold_det": 0.08912890514270626,
+    "predicate_verb": 0.14090072724855415,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7651903208539997
+   }
+  },
+  "a0.h3": {
+   "dla_score": 0.5973078638315201,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5649615712530135,
+    "verb": 0.3200902725720917,
+    "function": 0.08581843760307568,
+    "entity": 0.0,
+    "other": 0.02912971857181913
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02428030412647737,
+    "scaffold_det": 0.049565412600572956,
+    "predicate_verb": 0.366367276950489,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5597870063224607
+   }
+  },
+  "a0.h9": {
+   "dla_score": 0.5038308256864548,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5478911855614784,
+    "verb": 0.06789156480478481,
+    "function": 0.30928060763268805,
+    "entity": 0.0,
+    "other": 0.0749366420010488
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.028357639060695695,
+    "scaffold_det": 0.1446632963257899,
+    "predicate_verb": 0.3002830651993529,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5266959994141616
+   }
+  },
+  "a6.h8": {
+   "dla_score": 0.4325553119182587,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0662509164268555,
+    "verb": 0.052959429336417375,
+    "function": 0.8751645468514277,
+    "entity": 0.0,
+    "other": 0.005625107385299319
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.008159582100136047,
+    "scaffold_det": 0.006274351954973955,
+    "predicate_verb": 0.9202993413328826,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.06526672461200737
+   }
+  },
+  "a14.h9": {
+   "dla_score": 0.4280790260434151,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.10759409809686898,
+    "verb": 0.06649920332817955,
+    "function": 0.7974633108084426,
+    "entity": 0.0,
+    "other": 0.028443387766508964
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03992143705463419,
+    "scaffold_det": 0.04854006177880248,
+    "predicate_verb": 0.8096789344725142,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.10185956669404922
+   }
+  },
+  "a6.h15": {
+   "dla_score": 0.5037568914890289,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03252062234084971,
+    "verb": 0.008656648481935739,
+    "function": 0.9547501852339154,
+    "entity": 0.0,
+    "other": 0.004072543943299126
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0070079804335684585,
+    "scaffold_det": 0.010149242597628423,
+    "predicate_verb": 0.9521024431809526,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.030740333787850432
+   }
+  },
+  "a4.h6": {
+   "dla_score": 0.44737414926290514,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.635657688084222,
+    "verb": 0.282074965387186,
+    "function": 0.07594992800182962,
+    "entity": 0.0,
+    "other": 0.006317418526762343
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00416744361264471,
+    "scaffold_det": 0.012332096836067724,
+    "predicate_verb": 0.349921083401654,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6335793761496336
+   }
+  },
+  "a11.h5": {
+   "dla_score": 0.4972594904899597,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.008115654429561768,
+    "verb": 0.004142553412951721,
+    "function": 0.9828809891112151,
+    "entity": 0.0,
+    "other": 0.0048608030462714115
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0038295484832239924,
+    "scaffold_det": 0.006909681954461912,
+    "predicate_verb": 0.9815343057175993,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.007726463844714745
+   }
+  },
+  "a12.h2": {
+   "dla_score": 0.3860497093200684,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5242082780499743,
+    "verb": 0.039281644123381525,
+    "function": 0.34802761349623745,
+    "entity": 0.0,
+    "other": 0.08848246433040671
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010041067004053238,
+    "scaffold_det": 0.22588702999292903,
+    "predicate_verb": 0.26737178782768156,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.49670011517533624
+   }
+  },
+  "a7.h0": {
+   "dla_score": 0.34840060740709305,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7779977271013421,
+    "verb": 0.09552790148687502,
+    "function": 0.1257535345958175,
+    "entity": 0.0,
+    "other": 0.0007208368159653547
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0006133700331927982,
+    "scaffold_det": 0.0021584242836420677,
+    "predicate_verb": 0.21941677238999396,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7778114332931709
+   }
+  },
+  "a15.h9": {
+   "dla_score": 0.4387435707449913,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03515954815560959,
+    "verb": 0.015271358284070747,
+    "function": 0.9468594570319189,
+    "entity": 0.0,
+    "other": 0.0027096365284009294
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004734296686191526,
+    "scaffold_det": 0.0037522624708193823,
+    "predicate_verb": 0.9566084841338309,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.034904956709158066
+   }
+  },
+  "a0.h5": {
+   "dla_score": 0.2658082178235054,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5281749112717784,
+    "verb": 0.3212169297096401,
+    "function": 0.1459703038500447,
+    "entity": 0.0,
+    "other": 0.0046378551685367355
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011639436922319201,
+    "scaffold_det": 0.005663804479635503,
+    "predicate_verb": 0.4542821009138311,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5284146576842143
+   }
+  },
+  "a13.h0": {
+   "dla_score": 0.5107896786928177,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2615866205811422,
+    "verb": 0.006709580282496678,
+    "function": 0.718589385462627,
+    "entity": 0.0,
+    "other": 0.013114413673734336
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.003468918013755119,
+    "scaffold_det": 0.03987177785121186,
+    "predicate_verb": 0.7006297734503061,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.25602953068472695
+   }
+  },
+  "a5.h12": {
+   "dla_score": 0.3329483434557915,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7720324425753604,
+    "verb": 0.028389824854573233,
+    "function": 0.14097524462261515,
+    "entity": 0.0,
+    "other": 0.05860248794745127
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01878497444584319,
+    "scaffold_det": 0.14938118492955857,
+    "predicate_verb": 0.08128021374336804,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7505536268812301
+   }
+  },
+  "a19.h9": {
+   "dla_score": 0.3743276081979275,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04969799532221427,
+    "verb": 0.11721981118189552,
+    "function": 0.7777973721891582,
+    "entity": 0.0,
+    "other": 0.05528482130673176
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.18252309237284173,
+    "scaffold_det": 0.02183617727279022,
+    "predicate_verb": 0.7474784699001694,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0481622604541986
+   }
+  },
+  "m17": {
+   "dla_score": 1.0393980470299722,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a2.h3": {
+   "dla_score": 0.4571019333600998,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7620402059098207,
+    "verb": 0.16018204107146783,
+    "function": 0.07481623410891201,
+    "entity": 0.0,
+    "other": 0.0029615189097994647
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0093945014942459,
+    "scaffold_det": 0.0039778032064495625,
+    "predicate_verb": 0.2243888015304694,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.762238893768835
+   }
+  },
+  "a19.h10": {
+   "dla_score": 0.4075638270378113,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2589658582391263,
+    "verb": 0.16747765404761125,
+    "function": 0.5184707474105867,
+    "entity": 0.0,
+    "other": 0.05508574030267575
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.10533485616677661,
+    "scaffold_det": 0.048171695801154275,
+    "predicate_verb": 0.595450311765094,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.25104313626697505
+   }
+  },
+  "a15.h7": {
+   "dla_score": 0.3752775567770004,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.27686950592637044,
+    "verb": 0.026818362735825812,
+    "function": 0.6670270647444628,
+    "entity": 0.0,
+    "other": 0.02928506659334091
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01120393259946026,
+    "scaffold_det": 0.08041469142898791,
+    "predicate_verb": 0.6414325423443427,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.26694883362720917
+   }
+  },
+  "m3": {
+   "dla_score": 1.022119058072567,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a7.h9": {
+   "dla_score": 0.38162251278758047,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.17946267578558914,
+    "verb": 0.084937746769708,
+    "function": 0.6543793104614513,
+    "entity": 0.0,
+    "other": 0.08122026698325159
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05656299126774847,
+    "scaffold_det": 0.1806680674865565,
+    "predicate_verb": 0.6092281540994987,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1535407871461964
+   }
+  },
+  "a14.h6": {
+   "dla_score": 0.4217338415980339,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.07271336605422084,
+    "verb": 0.028572833749744907,
+    "function": 0.8953946368843191,
+    "entity": 0.0,
+    "other": 0.003319163311715183
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00440682014982167,
+    "scaffold_det": 0.005719197758172344,
+    "predicate_verb": 0.9178332742940902,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.07204070779791577
+   }
+  },
+  "a1.h3": {
+   "dla_score": 0.41507519960403444,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5553397601811655,
+    "verb": 0.16871952127564008,
+    "function": 0.25627394922345037,
+    "entity": 0.0,
+    "other": 0.019666769319744037
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.002151610925476362,
+    "scaffold_det": 0.04208743324425413,
+    "predicate_verb": 0.406229810660165,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5495311451701046
+   }
+  },
+  "a13.h5": {
+   "dla_score": 0.4297240126132965,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.022026939068572005,
+    "verb": 0.04401346896133115,
+    "function": 0.9158314981814069,
+    "entity": 0.0,
+    "other": 0.01812809378868994
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027739350680743787,
+    "scaffold_det": 0.025599117621116507,
+    "predicate_verb": 0.9275094518784581,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.01915207981968148
+   }
+  },
+  "a15.h10": {
+   "dla_score": 0.42956876039505004,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.050207191391398495,
+    "verb": 0.16256206680172544,
+    "function": 0.7374223571001356,
+    "entity": 0.0,
+    "other": 0.04980838470674052
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.08377224144364029,
+    "scaffold_det": 0.014994648676705824,
+    "predicate_verb": 0.8532903764487902,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04794273343086365
+   }
+  },
+  "a1.h4": {
+   "dla_score": 0.40636916905641557,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.35663045817135447,
+    "verb": 0.3274451374667068,
+    "function": 0.3144081426690609,
+    "entity": 0.0,
+    "other": 0.0015162616928778372
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00149192428595412,
+    "scaffold_det": 0.00226296516615856,
+    "predicate_verb": 0.6398945462479636,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.35635056429992373
+   }
+  },
+  "a2.h7": {
+   "dla_score": 0.48778742909431455,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.582291692977246,
+    "verb": 0.09368503476841009,
+    "function": 0.2405016846761316,
+    "entity": 0.0,
+    "other": 0.0835215875782123
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027281059601858813,
+    "scaffold_det": 0.19325973015762746,
+    "predicate_verb": 0.22355817589581262,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5559010343447012
+   }
+  },
+  "a7.h10": {
+   "dla_score": 0.26932386100292205,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6023871674301963,
+    "verb": 0.016760818157425698,
+    "function": 0.3514520792684844,
+    "entity": 0.0,
+    "other": 0.029399935143893795
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004410925023230396,
+    "scaffold_det": 0.12191860070995883,
+    "predicate_verb": 0.2857890456958174,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5878814285709933
+   }
+  },
+  "a8.h14": {
+   "dla_score": 0.4047868600487709,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.10680793277037169,
+    "verb": 0.07675065901301506,
+    "function": 0.7846784849781768,
+    "entity": 0.0,
+    "other": 0.03176292323843652
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.017767425308523738,
+    "scaffold_det": 0.0670354242977174,
+    "predicate_verb": 0.8162853646059989,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.09891178578776
+   }
+  },
+  "a1.h5": {
+   "dla_score": 0.42145743042230605,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8840557166242029,
+    "verb": 0.062882644726932,
+    "function": 0.036071435406588574,
+    "entity": 0.0,
+    "other": 0.016990203242276566
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011555870397883694,
+    "scaffold_det": 0.04557521997568358,
+    "predicate_verb": 0.0642925760633057,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.878576333563127
+   }
+  },
+  "m16": {
+   "dla_score": 0.8989179971814155,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a10.h2": {
+   "dla_score": 0.31511341154575345,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.32486837796008594,
+    "verb": 0.22813714618139844,
+    "function": 0.31450988632427546,
+    "entity": 0.0,
+    "other": 0.13248458953424025
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.17860787520620044,
+    "scaffold_det": 0.17087646048710123,
+    "predicate_verb": 0.3466324703657957,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3038831939409026
+   }
+  },
+  "a16.h0": {
+   "dla_score": 0.3822143027186394,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.14026837652518667,
+    "verb": 0.11237951941781942,
+    "function": 0.6929447971566337,
+    "entity": 0.0,
+    "other": 0.05440730690036011
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.07763098739674552,
+    "scaffold_det": 0.08005007838614066,
+    "predicate_verb": 0.7138547496465957,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.12846418457051823
+   }
+  },
+  "a8.h9": {
+   "dla_score": 0.421778749525547,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.011052893580370808,
+    "verb": 0.026699142396466858,
+    "function": 0.9502076114063814,
+    "entity": 0.0,
+    "other": 0.012040352616781009
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.036857008244209226,
+    "scaffold_det": 0.00040294690996159224,
+    "predicate_verb": 0.9509197380707616,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.011820306775067568
+   }
+  },
+  "a5.h6": {
+   "dla_score": 0.40396169513463975,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.23487169086862258,
+    "verb": 0.24671932931781052,
+    "function": 0.4523214872267846,
+    "entity": 0.0,
+    "other": 0.06608749258678234
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.058963307350150186,
+    "scaffold_det": 0.12501081706867143,
+    "predicate_verb": 0.5987508095384899,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.21727506604268856
+   }
+  },
+  "a10.h13": {
+   "dla_score": 0.4133586224913597,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.006699114511815964,
+    "verb": 0.001056273327471967,
+    "function": 0.9897529918070718,
+    "entity": 0.0,
+    "other": 0.0024916203536402156
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.002543738945417875,
+    "scaffold_det": 0.003429555808112278,
+    "predicate_verb": 0.9876854336672488,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.006341271579220856
+   }
+  },
+  "a5.h0": {
+   "dla_score": 0.35399534940719607,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3697442450150221,
+    "verb": 0.05684875548919048,
+    "function": 0.5450770833914595,
+    "entity": 0.0,
+    "other": 0.028329916104327845
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.016491759631195414,
+    "scaffold_det": 0.07577013176147435,
+    "predicate_verb": 0.5480546346293241,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3596834739780062
+   }
+  },
+  "a5.h11": {
+   "dla_score": 0.507407078742981,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.45348085400282784,
+    "verb": 0.13367981877758253,
+    "function": 0.30321719079745674,
+    "entity": 0.0,
+    "other": 0.10962213642213292
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03192084861260332,
+    "scaffold_det": 0.2509465663998219,
+    "predicate_verb": 0.29719386260159797,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.41993872238597674
+   }
+  },
+  "a7.h11": {
+   "dla_score": 0.455396853685379,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.140554079151706,
+    "verb": 0.07263796036576005,
+    "function": 0.7623395478788021,
+    "entity": 0.0,
+    "other": 0.02446841260373196
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012625808874944409,
+    "scaffold_det": 0.06541288453230376,
+    "predicate_verb": 0.7889712794417072,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1329900271510446
+   }
+  },
+  "a1.h13": {
+   "dla_score": 0.4514615181088448,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.400567609683963,
+    "verb": 0.2749190255084632,
+    "function": 0.2835762483371536,
+    "entity": 0.0,
+    "other": 0.04093711647042028
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027642356641664874,
+    "scaffold_det": 0.07256811784422629,
+    "predicate_verb": 0.5090532262746167,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3907362992394922
+   }
+  },
+  "a20.h4": {
+   "dla_score": 0.5003214001655578,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7729728765150545,
+    "verb": 0.004858201787279897,
+    "function": 0.20431180695115306,
+    "entity": 0.0,
+    "other": 0.017857114746512442
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.009037855090662421,
+    "scaffold_det": 0.06081982109169684,
+    "predicate_verb": 0.1664543708751866,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7636879529424542
+   }
+  },
+  "m19": {
+   "dla_score": 1.8495609068870544,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a8.h4": {
+   "dla_score": 0.43246193647384645,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.01926136837924957,
+    "verb": 0.017009130662446914,
+    "function": 0.9526038484272925,
+    "entity": 0.0,
+    "other": 0.01112565253101097
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.005953021288549319,
+    "scaffold_det": 0.028477032693463106,
+    "predicate_verb": 0.9504269740688627,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.015142971949125035
+   }
+  },
+  "a6.h12": {
+   "dla_score": 0.4275605893135071,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.26534622659461704,
+    "verb": 0.06874834549212941,
+    "function": 0.6396294070770047,
+    "entity": 0.0,
+    "other": 0.026276020836248862
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027069385806524276,
+    "scaffold_det": 0.04179965691390013,
+    "predicate_verb": 0.6692088200342922,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.26192213724528335
+   }
+  },
+  "a10.h14": {
+   "dla_score": 0.41480414777994157,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.13790389949904397,
+    "verb": 0.0986935708060638,
+    "function": 0.7139818827682711,
+    "entity": 0.0,
+    "other": 0.049420646926621126
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.11787417933112193,
+    "scaffold_det": 0.04611294248023198,
+    "predicate_verb": 0.702647725018167,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1333651531704792
+   }
+  },
+  "a4.h3": {
+   "dla_score": 0.4123057699203491,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3409101346747322,
+    "verb": 0.11184526556895914,
+    "function": 0.5347385636854198,
+    "entity": 0.0,
+    "other": 0.012506036070888779
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011269363994608357,
+    "scaffold_det": 0.02544888640230828,
+    "predicate_verb": 0.6260928725167332,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.33718887708635026
+   }
+  },
+  "a14.h5": {
+   "dla_score": 0.42087105095386507,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.07290742251595224,
+    "verb": 0.059525596119097995,
+    "function": 0.8434379970184014,
+    "entity": 0.0,
+    "other": 0.024128984346548404
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.024465263983532867,
+    "scaffold_det": 0.029608521305025334,
+    "predicate_verb": 0.8760934774905026,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0698327372209391
+   }
+  },
+  "a16.h1": {
+   "dla_score": 0.4042537361383438,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03512364906196792,
+    "verb": 0.11533846798396581,
+    "function": 0.8043337238600756,
+    "entity": 0.0,
+    "other": 0.04520415909399054
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.07915294886617648,
+    "scaffold_det": 0.029496171770995106,
+    "predicate_verb": 0.8620726239381982,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.029278255424630223
+   }
+  },
+  "a6.h2": {
+   "dla_score": 0.4174798089265823,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.18879824078858462,
+    "verb": 0.05478818055900429,
+    "function": 0.7305017149723961,
+    "entity": 0.0,
+    "other": 0.025911863680014947
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01621169981243147,
+    "scaffold_det": 0.049368750857974486,
+    "predicate_verb": 0.7505400947943447,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.18387945453524923
+   }
+  },
+  "a9.h7": {
+   "dla_score": 0.4070205596089363,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.05985080424926341,
+    "verb": 0.02788129705941601,
+    "function": 0.9021480614745179,
+    "entity": 0.0,
+    "other": 0.010119837216802883
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010832958696298921,
+    "scaffold_det": 0.015379272780808256,
+    "predicate_verb": 0.9168444995417779,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0569432689811149
+   }
+  },
+  "a3.h12": {
+   "dla_score": 0.3845461800694466,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3263610386220698,
+    "verb": 0.17178907355651782,
+    "function": 0.4398413049602171,
+    "entity": 0.0,
+    "other": 0.06200858286119521
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06285261755975945,
+    "scaffold_det": 0.09850456067825551,
+    "predicate_verb": 0.5231289716245232,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3155138501374618
+   }
+  },
+  "a14.h8": {
+   "dla_score": 0.3513516101241112,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.08382329338231559,
+    "verb": 0.09701288758585255,
+    "function": 0.7987937290566292,
+    "entity": 0.0,
+    "other": 0.020370089975202774
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04408542467612002,
+    "scaffold_det": 0.012740911776956375,
+    "predicate_verb": 0.8608482750568623,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.08232538849006119
+   }
+  },
+  "a17.h4": {
+   "dla_score": 0.8585550332069397,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7764012409313737,
+    "verb": 0.01407520675043863,
+    "function": 0.19509426536140836,
+    "entity": 0.0,
+    "other": 0.014429286956779398
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010018595526086648,
+    "scaffold_det": 0.03553795407327949,
+    "predicate_verb": 0.18213361302852757,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7723098373721063
+   }
+  },
+  "a2.h1": {
+   "dla_score": 0.4357238018512726,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3896215420226257,
+    "verb": 0.06768725038457314,
+    "function": 0.5247622680649028,
+    "entity": 0.0,
+    "other": 0.017928939527898487
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01928441880644141,
+    "scaffold_det": 0.022950524121941308,
+    "predicate_verb": 0.5707219107485988,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3870431463230185
+   }
+  },
+  "a23.h11": {
+   "dla_score": 0.4328572615981102,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9999133993554561,
+    "verb": 8.571414917428324e-11,
+    "function": 8.588246680969175e-05,
+    "entity": 0.0,
+    "other": 7.180920199429851e-07
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 8.461233250796756e-11,
+    "scaffold_det": 8.057153174431537e-05,
+    "predicate_verb": 3.0196325165311777e-05,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.999889232058478
+   }
+  },
+  "a14.h14": {
+   "dla_score": 0.41012560814619065,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.06367063774708588,
+    "verb": 0.01857080028156114,
+    "function": 0.9125821684996422,
+    "entity": 0.0,
+    "other": 0.0051763934717107595
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004836475013990134,
+    "scaffold_det": 0.015201997280455815,
+    "predicate_verb": 0.9181032045639819,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.061858323141572163
+   }
+  },
+  "a13.h3": {
+   "dla_score": 0.4372971484065056,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.15760664901079133,
+    "verb": 0.05706497289606652,
+    "function": 0.702240627290283,
+    "entity": 0.0,
+    "other": 0.0830877508028591
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05028417618352246,
+    "scaffold_det": 0.1793689019381835,
+    "predicate_verb": 0.6412113193389789,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.12913560253931533
+   }
+  },
+  "a3.h2": {
+   "dla_score": 0.42984821438789367,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3979939706057957,
+    "verb": 0.22553055198475339,
+    "function": 0.35249239105358254,
+    "entity": 0.0,
+    "other": 0.023983086355868256
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02525857355790105,
+    "scaffold_det": 0.03878890969147503,
+    "predicate_verb": 0.5429857212964465,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3929667954541774
+   }
+  },
+  "a10.h10": {
+   "dla_score": 0.511666693687439,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.09769393299287897,
+    "verb": 0.3512348202532995,
+    "function": 0.4776792080611994,
+    "entity": 0.0,
+    "other": 0.07339203869262213
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.08712738323518314,
+    "scaffold_det": 0.1036204528474409,
+    "predicate_verb": 0.7225843133525305,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.08666785056484555
+   }
+  },
+  "a14.h3": {
+   "dla_score": 0.41564380764961245,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8883896649341562,
+    "verb": 0.006881507183843112,
+    "function": 0.10338051988598972,
+    "entity": 0.0,
+    "other": 0.0013483079960109278
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0012288959412915252,
+    "scaffold_det": 0.0027478542762272044,
+    "predicate_verb": 0.10859940570915767,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8874238440733235
+   }
+  },
+  "a1.h10": {
+   "dla_score": 0.374704427421093,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9825177425154057,
+    "verb": 3.022047810292414e-05,
+    "function": 0.01102745831016611,
+    "entity": 0.0,
+    "other": 0.006424578696325325
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 1.653058581725458e-05,
+    "scaffold_det": 0.019992726307520664,
+    "predicate_verb": 0.00040836044458429047,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9795823826620778
+   }
+  },
+  "a21.h6": {
+   "dla_score": 0.382785317003727,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.00030061291853761203,
+    "verb": 0.001300311227311527,
+    "function": 0.9978013970298251,
+    "entity": 0.0,
+    "other": 0.0005976788243257943
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.001758805366074625,
+    "scaffold_det": 0.00014441603057993322,
+    "predicate_verb": 0.9977288307355424,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.00036794786780306897
+   }
+  },
+  "a3.h14": {
+   "dla_score": 0.45994698703289033,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2737896593041825,
+    "verb": 0.21411377686974434,
+    "function": 0.4093441184484184,
+    "entity": 0.0,
+    "other": 0.10275244537765477
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05409699528756233,
+    "scaffold_det": 0.19691728607523093,
+    "predicate_verb": 0.5078100385464462,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.24117568009076046
+   }
+  },
+  "a4.h15": {
+   "dla_score": 0.45028753399848936,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.464659299973818,
+    "verb": 0.28580307515672965,
+    "function": 0.24189795513567847,
+    "entity": 0.0,
+    "other": 0.007639669733773873
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010655636034815097,
+    "scaffold_det": 0.011077779642410102,
+    "predicate_verb": 0.5151903309324531,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4630762533903217
+   }
+  },
+  "a9.h10": {
+   "dla_score": 0.3521634179353714,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.11850559828009423,
+    "verb": 0.029442318915716945,
+    "function": 0.8211944106925689,
+    "entity": 0.0,
+    "other": 0.030857672111619935
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.022659453344009633,
+    "scaffold_det": 0.06389016852024461,
+    "predicate_verb": 0.8045596115217043,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1088907666140414
+   }
+  },
+  "a6.h14": {
+   "dla_score": 0.42411077827215193,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0077754520019441865,
+    "verb": 0.01062352300881752,
+    "function": 0.9796588816415074,
+    "entity": 0.0,
+    "other": 0.0019421433477310227
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.002952588906334046,
+    "scaffold_det": 0.002746736673575435,
+    "predicate_verb": 0.98668351225905,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.007617162161040567
+   }
+  },
+  "m21": {
+   "dla_score": 0.405420098900795,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a4.h7": {
+   "dla_score": 0.4477089104056358,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5641144465917738,
+    "verb": 0.10783255296711419,
+    "function": 0.2681554816403134,
+    "entity": 0.0,
+    "other": 0.059897518800798605
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01833757187237641,
+    "scaffold_det": 0.13747829595349115,
+    "predicate_verb": 0.29870767482453786,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5454764573495945
+   }
+  },
+  "a14.h11": {
+   "dla_score": 0.40155986428260804,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.24500857054146466,
+    "verb": 0.017132483193464366,
+    "function": 0.7308324877933141,
+    "entity": 0.0,
+    "other": 0.007026458471756787
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011391884869564908,
+    "scaffold_det": 0.008049907847131605,
+    "predicate_verb": 0.7366964229629415,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.24386178432036215
+   }
+  },
+  "a17.h3": {
+   "dla_score": 0.4000972345471382,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.14318198552312533,
+    "verb": 0.04476148594461923,
+    "function": 0.7942348834523401,
+    "entity": 0.0,
+    "other": 0.017821645079915262
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.026226721800885054,
+    "scaffold_det": 0.050781373118051344,
+    "predicate_verb": 0.7830586684212818,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.13993323665978186
+   }
+  },
+  "m10": {
+   "dla_score": 0.06097867697477341,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a5.h3": {
+   "dla_score": 0.3867049416899681,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5353710038058597,
+    "verb": 0.04743851729832011,
+    "function": 0.3153919452814387,
+    "entity": 0.0,
+    "other": 0.10179853361438145
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04010567964546634,
+    "scaffold_det": 0.2782348908495407,
+    "predicate_verb": 0.1849621057594506,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4966973237455424
+   }
+  },
+  "a22.h6": {
+   "dla_score": 0.38932268545031545,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7814405143867675,
+    "verb": 0.018070159845533146,
+    "function": 0.19835837762182998,
+    "entity": 0.0,
+    "other": 0.00213094814586947
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.013990101048673329,
+    "scaffold_det": 0.0025074606309522167,
+    "predicate_verb": 0.20229448258179214,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7812079557385825
+   }
+  },
+  "a0.h4": {
+   "dla_score": 0.40719779431819914,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6360034558954162,
+    "verb": 0.20021259152759593,
+    "function": 0.09229858821711537,
+    "entity": 0.0,
+    "other": 0.07148536435987252
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02389323367314585,
+    "scaffold_det": 0.1340105759912122,
+    "predicate_verb": 0.22452342468219755,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6175727656534443
+   }
+  },
+  "a0.h14": {
+   "dla_score": 0.4626317772269249,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5608935619614556,
+    "verb": 0.10990141183132854,
+    "function": 0.30884343448621643,
+    "entity": 0.0,
+    "other": 0.020361591720999515
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.014300489623670982,
+    "scaffold_det": 0.046986659234887054,
+    "predicate_verb": 0.3827664342641652,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5559464168772768
+   }
+  },
+  "a12.h1": {
+   "dla_score": 0.3618416193127632,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0858627322245912,
+    "verb": 0.06632542532933111,
+    "function": 0.833003541698437,
+    "entity": 0.0,
+    "other": 0.014808300747640784
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.013575399805732493,
+    "scaffold_det": 0.020829428466245612,
+    "predicate_verb": 0.882711273222731,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0828838985052908
+   }
+  },
+  "a2.h14": {
+   "dla_score": 0.4348738318681717,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5237218129874806,
+    "verb": 0.2714556201446506,
+    "function": 0.1557141003041507,
+    "entity": 0.0,
+    "other": 0.04910846656371812
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03253306464259434,
+    "scaffold_det": 0.09217605194190805,
+    "predicate_verb": 0.3638405734795072,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5114503099359904
+   }
+  },
+  "a9.h1": {
+   "dla_score": 0.4654353931546211,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.049250444810289055,
+    "verb": 0.06386046704478861,
+    "function": 0.8567556514012391,
+    "entity": 0.0,
+    "other": 0.030133436743683246
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.045298780427059884,
+    "scaffold_det": 0.04108743294157644,
+    "predicate_verb": 0.871935840774314,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04167794585704973
+   }
+  },
+  "a3.h10": {
+   "dla_score": 0.46327698513865473,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.42517204493163646,
+    "verb": 0.1582858694038675,
+    "function": 0.3542844154310592,
+    "entity": 0.0,
+    "other": 0.062257670233436875
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06836846212745291,
+    "scaffold_det": 0.09405269462614645,
+    "predicate_verb": 0.42197794926925797,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4156008939771428
+   }
+  },
+  "a8.h2": {
+   "dla_score": 0.4235746604204178,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.33959112135156194,
+    "verb": 0.04042885543954778,
+    "function": 0.5716709863664609,
+    "entity": 0.0,
+    "other": 0.04830903684242935
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.013710701825959242,
+    "scaffold_det": 0.12191994278803998,
+    "predicate_verb": 0.5388665157442523,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.32550283964174853
+   }
+  },
+  "a3.h0": {
+   "dla_score": 0.40440594911575317,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.34630126566454145,
+    "verb": 0.1268106277854974,
+    "function": 0.5048722160020369,
+    "entity": 0.0,
+    "other": 0.02201589054792412
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.029478032105978613,
+    "scaffold_det": 0.03523296457710576,
+    "predicate_verb": 0.5915836676734263,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3437053356434894
+   }
+  },
+  "a5.h15": {
+   "dla_score": 0.38255851417779924,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.40681386297534256,
+    "verb": 0.11740270264842118,
+    "function": 0.3800777453487437,
+    "entity": 0.0,
+    "other": 0.09570568902749263
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0360859111193421,
+    "scaffold_det": 0.18072970171244432,
+    "predicate_verb": 0.4018946375051344,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3812897496630792
+   }
+  },
+  "m15": {
+   "dla_score": 0.5967653647065163,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a9.h12": {
+   "dla_score": 0.3852210059762001,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.317300596590282,
+    "verb": 0.019149559060043442,
+    "function": 0.6126630120054215,
+    "entity": 0.0,
+    "other": 0.050886832344253126
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012608188688444972,
+    "scaffold_det": 0.19461057061899115,
+    "predicate_verb": 0.5123668103890034,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.28041443030356045
+   }
+  },
+  "m23": {
+   "dla_score": 2.0698326218128202,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a0.h12": {
+   "dla_score": 0.41220838099718093,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.30265677642708,
+    "verb": 0.09507034555011273,
+    "function": 0.5902665554516764,
+    "entity": 0.0,
+    "other": 0.012006322571130913
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02227170749624549,
+    "scaffold_det": 0.015810403264574776,
+    "predicate_verb": 0.6594721318579668,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.3024457573812128
+   }
+  },
+  "a3.h15": {
+   "dla_score": 0.3765523284673691,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3225870772995507,
+    "verb": 0.1255398225619378,
+    "function": 0.48997933091125134,
+    "entity": 0.0,
+    "other": 0.06189376922726025
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.051813369216815876,
+    "scaffold_det": 0.12680344454602843,
+    "predicate_verb": 0.5148780191027261,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.30650516713442966
+   }
+  },
+  "a2.h5": {
+   "dla_score": 0.4411401933431625,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.7623861049850363,
+    "verb": 0.07697724732692682,
+    "function": 0.10734713814718252,
+    "entity": 0.0,
+    "other": 0.05328950954085448
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.009859653976041136,
+    "scaffold_det": 0.12145686367278502,
+    "predicate_verb": 0.12305048961379123,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.7456329927373827
+   }
+  },
+  "m6": {
+   "dla_score": 0.7519921880960464,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a7.h5": {
+   "dla_score": 0.4959326186776161,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.33499832704189,
+    "verb": 0.05750415549432174,
+    "function": 0.582058476058391,
+    "entity": 0.0,
+    "other": 0.025439041405397253
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012301355145032769,
+    "scaffold_det": 0.08159362091729003,
+    "predicate_verb": 0.5824156563594217,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.32368936757825545
+   }
+  },
+  "m7": {
+   "dla_score": 0.45877880454063413,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a6.h4": {
+   "dla_score": 0.4366704168915749,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0682229753521107,
+    "verb": 0.009864255058221843,
+    "function": 0.9051585308570251,
+    "entity": 0.0,
+    "other": 0.01675423873264227
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0054546712247627,
+    "scaffold_det": 0.05166095315144531,
+    "predicate_verb": 0.8850757905665974,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.05780858505719455
+   }
+  },
+  "a21.h11": {
+   "dla_score": 0.43026751548051834,
+   "causally_marginal": false,
+   "dominant_role": "verb",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.18516398564628325,
+    "verb": 0.6742486636775521,
+    "function": 0.12748120268170893,
+    "entity": 0.0,
+    "other": 0.013106147994455855
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0007498440735918324,
+    "scaffold_det": 0.02069143026847546,
+    "predicate_verb": 0.7994232304170015,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.17913549524093134
+   }
+  },
+  "a9.h13": {
+   "dla_score": 0.43635527670383456,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.31854191304758095,
+    "verb": 0.05609667790285897,
+    "function": 0.5645629286854013,
+    "entity": 0.0,
+    "other": 0.06079848036415886
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.037170469550109664,
+    "scaffold_det": 0.16168204811857223,
+    "predicate_verb": 0.5059968782706235,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2951506040606946
+   }
+  },
+  "a12.h4": {
+   "dla_score": 0.41512798458337785,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.044460136505073154,
+    "verb": 0.009269107137523755,
+    "function": 0.9338669807125143,
+    "entity": 0.0,
+    "other": 0.012403775644888627
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010686368097494072,
+    "scaffold_det": 0.021633698105867266,
+    "predicate_verb": 0.9270673664852765,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04061256731136222
+   }
+  },
+  "a11.h15": {
+   "dla_score": 0.43421842128038407,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.01600765339075342,
+    "verb": 0.006655051323715699,
+    "function": 0.975089462439525,
+    "entity": 0.0,
+    "other": 0.0022478328460057945
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0019407441283261844,
+    "scaffold_det": 0.0054459214960392134,
+    "predicate_verb": 0.9772715489804488,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.01534178539518582
+   }
+  },
+  "a17.h13": {
+   "dla_score": 0.39428323060274123,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.08906117311452759,
+    "verb": 0.05708797909575253,
+    "function": 0.8410946618917576,
+    "entity": 0.0,
+    "other": 0.012756185897962305
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015278999243964446,
+    "scaffold_det": 0.018959679878270096,
+    "predicate_verb": 0.878367781162747,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.08739353971501844
+   }
+  },
+  "a2.h2": {
+   "dla_score": 0.39000390350818637,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.551281308697133,
+    "verb": 0.3255266281452139,
+    "function": 0.11510977833938293,
+    "entity": 0.0,
+    "other": 0.008082284818270193
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.010559043317235142,
+    "scaffold_det": 0.009928650152757927,
+    "predicate_verb": 0.4283002143456459,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.5512120921843611
+   }
+  },
+  "a7.h12": {
+   "dla_score": 0.5203090411424637,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3858103291672242,
+    "verb": 0.03406029412484483,
+    "function": 0.5563335384155844,
+    "entity": 0.0,
+    "other": 0.023795838292346497
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00428333359587108,
+    "scaffold_det": 0.07832631960035566,
+    "predicate_verb": 0.5396610134399478,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.37772933336382536
+   }
+  },
+  "a15.h13": {
+   "dla_score": 0.39213948607444765,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16144037005553044,
+    "verb": 0.018279425840116634,
+    "function": 0.7982879828016959,
+    "entity": 0.0,
+    "other": 0.02199222130265693
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.013528531592780424,
+    "scaffold_det": 0.07455239542770267,
+    "predicate_verb": 0.7575898995625052,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1543291734170118
+   }
+  },
+  "a16.h9": {
+   "dla_score": 0.4143248981237411,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.03123384645851182,
+    "verb": 0.03590573747495194,
+    "function": 0.9159937374267969,
+    "entity": 0.0,
+    "other": 0.016866678639739344
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015152154376437426,
+    "scaffold_det": 0.03330519792295585,
+    "predicate_verb": 0.9232229959943773,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.02831965170622949
+   }
+  },
+  "a14.h10": {
+   "dla_score": 0.3968199411034584,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.05353452380383707,
+    "verb": 0.044720101360639156,
+    "function": 0.8866171041939225,
+    "entity": 0.0,
+    "other": 0.015128270641601146
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03419989599321747,
+    "scaffold_det": 0.012262649582844579,
+    "predicate_verb": 0.9020489761227541,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.051488478301183874
+   }
+  },
+  "a21.h10": {
+   "dla_score": 0.4091376769542694,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6608247619007921,
+    "verb": 0.27810629560738315,
+    "function": 0.06096667408934816,
+    "entity": 0.0,
+    "other": 0.00010226840247662034
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00041832732399717487,
+    "scaffold_det": 0.0005901827274592803,
+    "predicate_verb": 0.33817881813594314,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6608126718126005
+   }
+  },
+  "a5.h1": {
+   "dla_score": 0.42383739829063416,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.48010986108673515,
+    "verb": 0.063587251529674,
+    "function": 0.4322423081026201,
+    "entity": 0.0,
+    "other": 0.02406057928097078
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.014269687963243727,
+    "scaffold_det": 0.0692774698770069,
+    "predicate_verb": 0.44681704026514374,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4696358018946055
+   }
+  },
+  "a13.h6": {
+   "dla_score": 0.4434283086657524,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.27473648266257256,
+    "verb": 0.07538369022039013,
+    "function": 0.6011858856578788,
+    "entity": 0.0,
+    "other": 0.048693941459158535
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.027855003841089358,
+    "scaffold_det": 0.0860509269484266,
+    "predicate_verb": 0.6237985142949868,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.26229555491549716
+   }
+  },
+  "a12.h14": {
+   "dla_score": 0.4747620876133442,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.14993554280121985,
+    "verb": 0.05370495258220344,
+    "function": 0.7567198813243735,
+    "entity": 0.0,
+    "other": 0.03963962329220322
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.057288869278633976,
+    "scaffold_det": 0.07295211530320109,
+    "predicate_verb": 0.7299865164373578,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.13977249898080715
+   }
+  },
+  "a3.h5": {
+   "dla_score": 0.4146430870890617,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.45244330911010144,
+    "verb": 0.09846009166232919,
+    "function": 0.3847985286050891,
+    "entity": 0.0,
+    "other": 0.06429807062248034
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.03152578979665332,
+    "scaffold_det": 0.12098809514701686,
+    "predicate_verb": 0.4114344063027315,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4360517087535984
+   }
+  },
+  "a4.h4": {
+   "dla_score": 0.525576040148735,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2989608703119409,
+    "verb": 0.14592479421711585,
+    "function": 0.5147912241175052,
+    "entity": 0.0,
+    "other": 0.04032311135343811
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02896527940678615,
+    "scaffold_det": 0.08075576445590908,
+    "predicate_verb": 0.6019202122413058,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.288358743895999
+   }
+  },
+  "a9.h5": {
+   "dla_score": 0.35000133723020554,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.5121349880632045,
+    "verb": 0.01060475767956895,
+    "function": 0.429218865080654,
+    "entity": 0.0,
+    "other": 0.048041389176572614
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011593021894552696,
+    "scaffold_det": 0.12247453269445469,
+    "predicate_verb": 0.3731688774227976,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.492763567988195
+   }
+  },
+  "a16.h2": {
+   "dla_score": 0.6101070594787598,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.577193500086556,
+    "verb": 0.001171294997911688,
+    "function": 0.4087994074958219,
+    "entity": 0.0,
+    "other": 0.012835797419710391
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0006848636460572458,
+    "scaffold_det": 0.035216424187184715,
+    "predicate_verb": 0.392068371560601,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.572030340606157
+   }
+  },
+  "a18.h9": {
+   "dla_score": 0.43072608977556226,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16398686570711093,
+    "verb": 0.08880396660833668,
+    "function": 0.7372349767248142,
+    "entity": 0.0,
+    "other": 0.009974190959738267
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015342737548902028,
+    "scaffold_det": 0.014126035302128888,
+    "predicate_verb": 0.8080706645446506,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1624605626043185
+   }
+  },
+  "a4.h0": {
+   "dla_score": 0.3753647071123123,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.35903911833932756,
+    "verb": 0.09865046088396774,
+    "function": 0.5070392990206362,
+    "entity": 0.0,
+    "other": 0.03527112175606859
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012089471822756055,
+    "scaffold_det": 0.08498017872035626,
+    "predicate_verb": 0.5537676725749563,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.34916267688193137
+   }
+  },
+  "a14.h15": {
+   "dla_score": 0.5814729878306388,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.308986139847694,
+    "verb": 0.12675141206743387,
+    "function": 0.4902588320332195,
+    "entity": 0.0,
+    "other": 0.07400361605165261
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.04601412971074431,
+    "scaffold_det": 0.16638616961968986,
+    "predicate_verb": 0.5028726339468824,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2847270667226834
+   }
+  },
+  "a3.h9": {
+   "dla_score": 0.36657890170812607,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8427213007998291,
+    "verb": 0.004020840848359249,
+    "function": 0.12062615577809996,
+    "entity": 0.0,
+    "other": 0.032631702573711625
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0028103709011910965,
+    "scaffold_det": 0.0843434905916779,
+    "predicate_verb": 0.08239969605115854,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8304464424559724
+   }
+  },
+  "a8.h12": {
+   "dla_score": 0.47509139478206636,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.1242876795730863,
+    "verb": 0.015501759876783367,
+    "function": 0.8372552183833304,
+    "entity": 0.0,
+    "other": 0.022955342166799994
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.015029600750933146,
+    "scaffold_det": 0.05429798676384854,
+    "predicate_verb": 0.8125001780643681,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.11817223442085012
+   }
+  },
+  "a17.h7": {
+   "dla_score": 0.39112449675798416,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16358429486216022,
+    "verb": 0.1862705026328401,
+    "function": 0.6147963844899996,
+    "entity": 0.0,
+    "other": 0.035348818015000165
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.055695007605024535,
+    "scaffold_det": 0.019110040144146065,
+    "predicate_verb": 0.7632397314274718,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.16195522082335756
+   }
+  },
+  "a4.h11": {
+   "dla_score": 0.38087296769022944,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6756930222624439,
+    "verb": 0.1813985498779811,
+    "function": 0.09256612775537848,
+    "entity": 0.0,
+    "other": 0.050342300104196616
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.021995291477981346,
+    "scaffold_det": 0.10512716260278372,
+    "predicate_verb": 0.21271058711096938,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6601669588082656
+   }
+  },
+  "a3.h3": {
+   "dla_score": 0.4189603927731514,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.38351684734549657,
+    "verb": 0.23559988515668728,
+    "function": 0.3177588862451316,
+    "entity": 0.0,
+    "other": 0.06312438125268448
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.06015932009740782,
+    "scaffold_det": 0.09330850288026168,
+    "predicate_verb": 0.474149857029774,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.37238231999255644
+   }
+  },
+  "a7.h15": {
+   "dla_score": 0.3899188774824143,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.16785637100111583,
+    "verb": 0.11620436829512265,
+    "function": 0.6780917314105827,
+    "entity": 0.0,
+    "other": 0.037847529293178604
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00915443220294145,
+    "scaffold_det": 0.11709537467696776,
+    "predicate_verb": 0.7220359864649086,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.1517142066551824
+   }
+  },
+  "a6.h10": {
+   "dla_score": 0.5044851619005203,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6439619416889001,
+    "verb": 0.0803086462989414,
+    "function": 0.26449890790319386,
+    "entity": 0.0,
+    "other": 0.011230504108964723
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00965042887160502,
+    "scaffold_det": 0.01891336559110064,
+    "predicate_verb": 0.32957984673096574,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6418563588063286
+   }
+  },
+  "a10.h11": {
+   "dla_score": 0.43287698239088057,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.043678607169125694,
+    "verb": 0.019540263237428544,
+    "function": 0.9199696476116946,
+    "entity": 0.0,
+    "other": 0.016811481981751093
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.017046330395745213,
+    "scaffold_det": 0.029283568737433714,
+    "predicate_verb": 0.9142737837314039,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.039396317135417226
+   }
+  },
+  "a13.h8": {
+   "dla_score": 0.3610401973128319,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.06894059989973467,
+    "verb": 0.04136344427276236,
+    "function": 0.8812413957935964,
+    "entity": 0.0,
+    "other": 0.008454560033906688
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.019978747011192986,
+    "scaffold_det": 0.011016255255076622,
+    "predicate_verb": 0.9010222674038759,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.06798273032985447
+   }
+  },
+  "a6.h0": {
+   "dla_score": 0.4520164126157761,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.07586871658752176,
+    "verb": 0.01348091269706082,
+    "function": 0.9106453335005363,
+    "entity": 0.0,
+    "other": 5.037214881008255e-06
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 1.0447553723116306e-05,
+    "scaffold_det": 6.421875543308167e-06,
+    "predicate_verb": 0.924114474462198,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.0758686561085356
+   }
+  },
+  "m11": {
+   "dla_score": 0.6424466428160668,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a16.h5": {
+   "dla_score": 0.3941446641087532,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.04342860041631151,
+    "verb": 0.02732792175128134,
+    "function": 0.9246129638536296,
+    "entity": 0.0,
+    "other": 0.004630513978777428
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05201996966691,
+    "scaffold_det": 0.004587287173017382,
+    "predicate_verb": 0.9005887837680892,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.04280395939198352
+   }
+  },
+  "a12.h13": {
+   "dla_score": 0.4206795829534531,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.45934158105708023,
+    "verb": 0.06549525720369266,
+    "function": 0.41273319502428235,
+    "entity": 0.0,
+    "other": 0.062429966714944676
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05331518393139142,
+    "scaffold_det": 0.11810275632605334,
+    "predicate_verb": 0.38689451773136446,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4416875420111907
+   }
+  },
+  "m22": {
+   "dla_score": 0.816227656006813,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "m2": {
+   "dla_score": -0.19572549402713776,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a23.h12": {
+   "dla_score": 0.5577729302644729,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.9953036407530506,
+    "verb": 4.77267025874767e-05,
+    "function": 0.003477525915613015,
+    "entity": 0.0,
+    "other": 0.0011711066287488044
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 2.9756745061097736e-06,
+    "scaffold_det": 0.004376307836898427,
+    "predicate_verb": 0.0012235860078073245,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.994397130480788
+   }
+  },
+  "a2.h13": {
+   "dla_score": 0.39298959732055666,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.6017358360052133,
+    "verb": 0.20574919285977344,
+    "function": 0.184716070744627,
+    "entity": 0.0,
+    "other": 0.007798900390386315
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.014305943536217692,
+    "scaffold_det": 0.011303305558963481,
+    "predicate_verb": 0.3734526484910271,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.6009381024137916
+   }
+  },
+  "a3.h11": {
+   "dla_score": 0.4484457767009735,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.49876678513844397,
+    "verb": 0.1435344965061285,
+    "function": 0.34108617381149725,
+    "entity": 0.0,
+    "other": 0.016612544543930217
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.012908233520799155,
+    "scaffold_det": 0.0350752663035239,
+    "predicate_verb": 0.4574475526752408,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4945689475004363
+   }
+  },
+  "a16.h3": {
+   "dla_score": 0.4332995241880417,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.053138208011859575,
+    "verb": 0.05664661739687661,
+    "function": 0.8665292449236541,
+    "entity": 0.0,
+    "other": 0.02368592966760966
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.036794540950375904,
+    "scaffold_det": 0.010411547754852432,
+    "predicate_verb": 0.9010453768828514,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.05174853441192026
+   }
+  },
+  "a1.h7": {
+   "dla_score": 0.42862911462783815,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.2707207842033556,
+    "verb": 0.019074364472650474,
+    "function": 0.693320574112469,
+    "entity": 0.0,
+    "other": 0.01688427721152513
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.005613756284889442,
+    "scaffold_det": 0.03622531371658847,
+    "predicate_verb": 0.6927144569243499,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.26544647307417213
+   }
+  },
+  "a5.h2": {
+   "dla_score": 0.4621922811865807,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.954182972589339,
+    "verb": 6.971679129667282e-05,
+    "function": 0.02887806780663056,
+    "entity": 0.0,
+    "other": 0.016869242812733796
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 6.843122241354701e-05,
+    "scaffold_det": 0.04759544438882018,
+    "predicate_verb": 0.004787743804124714,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.9475483805846416
+   }
+  },
+  "a6.h3": {
+   "dla_score": 0.396570445895195,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.008527710036580443,
+    "verb": 0.048859549635413974,
+    "function": 0.922580449197668,
+    "entity": 0.0,
+    "other": 0.02003229113033755
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.05961422041740718,
+    "scaffold_det": 0.0007751269087972716,
+    "predicate_verb": 0.9262800997089963,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.013330552964799298
+   }
+  },
+  "m12": {
+   "dla_score": 0.5994602215290069,
+   "causally_marginal": false,
+   "dominant_role": null,
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0,
+    "verb": 0.0,
+    "function": 0.0,
+    "entity": 0.0,
+    "other": 0.0
+   }
+  },
+  "a1.h9": {
+   "dla_score": 0.3033018463850021,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.43632467611891307,
+    "verb": 0.06927684859264566,
+    "function": 0.4837723623012205,
+    "entity": 0.0,
+    "other": 0.010626112987220786
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.0009396229245796145,
+    "scaffold_det": 0.02417650369607308,
+    "predicate_verb": 0.5417551306417827,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.4331287427375644
+   }
+  },
+  "a0.h15": {
+   "dla_score": 0.46754093170166017,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.02577665238559371,
+    "verb": 0.040731238223668684,
+    "function": 0.9334038670037745,
+    "entity": 0.0,
+    "other": 8.824238696299641e-05
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00024178969317998432,
+    "scaffold_det": 0.00020296890146457132,
+    "predicate_verb": 0.9737927615572417,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.025762479848113716
+   }
+  },
+  "a22.h11": {
+   "dla_score": 0.5658438378572463,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.36387291231296603,
+    "verb": 0.06098105176626896,
+    "function": 0.5728687300370539,
+    "entity": 0.0,
+    "other": 0.0022773058837111974
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.004263417933979513,
+    "scaffold_det": 0.004761619744281826,
+    "predicate_verb": 0.6275703010880482,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.36340466123369053
+   }
+  },
+  "a13.h10": {
+   "dla_score": 0.4610077691078186,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.24206474200294803,
+    "verb": 0.02911761675175259,
+    "function": 0.7045167504366973,
+    "entity": 0.0,
+    "other": 0.02430089080860225
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.02673687575717782,
+    "scaffold_det": 0.07397270714465712,
+    "predicate_verb": 0.6675559152980499,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.2317345018001153
+   }
+  },
+  "a12.h15": {
+   "dla_score": 0.4154514133930206,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.046973569410549885,
+    "verb": 0.016538221743239087,
+    "function": 0.9269448325605975,
+    "entity": 0.0,
+    "other": 0.009543376285613647
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.01242132337265214,
+    "scaffold_det": 0.011175306185976125,
+    "predicate_verb": 0.9309835518955997,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.045419818545772116
+   }
+  },
+  "a15.h6": {
+   "dla_score": 0.432784860432148,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.0319393856139222,
+    "verb": 0.02419401736228214,
+    "function": 0.936570009606873,
+    "entity": 0.0,
+    "other": 0.007296587416922646
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.024164804194008672,
+    "scaffold_det": 0.003940846694338454,
+    "predicate_verb": 0.9401084009442,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.03178594816745294
+   }
+  },
+  "a2.h0": {
+   "dla_score": 0.4566302263736725,
+   "causally_marginal": false,
+   "dominant_role": "object",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.8035852301786512,
+    "verb": 0.11130502103898034,
+    "function": 0.08120801450377657,
+    "entity": 0.0,
+    "other": 0.0039017342785918107
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.006947134853591444,
+    "scaffold_det": 0.0032741210031713218,
+    "predicate_verb": 0.18608698652082764,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.8036917576224095
+   }
+  },
+  "a4.h10": {
+   "dla_score": 0.40507027417421343,
+   "causally_marginal": false,
+   "dominant_role": "verb",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.35984920563087786,
+    "verb": 0.40936113068396424,
+    "function": 0.21320168662645936,
+    "entity": 0.0,
+    "other": 0.017587977058698686
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.011980654582496555,
+    "scaffold_det": 0.035254525872300574,
+    "predicate_verb": 0.5988442897071051,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.35392052983809774
+   }
+  },
+  "a1.h0": {
+   "dla_score": 0.506060084104538,
+   "causally_marginal": false,
+   "dominant_role": "function",
+   "attention_profile": {
+    "subject": 0.0,
+    "object": 0.3329537959090036,
+    "verb": 0.07447608603663673,
+    "function": 0.5805890205834673,
+    "entity": 0.0,
+    "other": 0.011981097470892347
+   },
+   "task_profile": {
+    "role_filler": 0.0,
+    "scaffold_prep": 0.00469847135477385,
+    "scaffold_det": 0.02981427309219341,
+    "predicate_verb": 0.6370821657098868,
+    "agent": 0.0,
+    "theme": 0.0,
+    "modifier": 0.0,
+    "other": 0.328405089843146
+   }
+  }
+ },
+ "task_roles": [
+  "role_filler",
+  "scaffold_prep",
+  "scaffold_det",
+  "predicate_verb",
+  "agent",
+  "theme",
+  "modifier",
+  "other"
+ ],
+ "meta": {
+  "model": "pythia410m",
+  "task": "topic",
+  "task_family": "SemanticRoles",
+  "kstar": 4000,
+  "split": "v1_s0",
+  "n_examples": 50,
+  "answer": "token",
+  "n_layers": 24
+ }
+}

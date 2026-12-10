@@ -1,0 +1,5699 @@
+{
+  "contract": {
+    "target": "Qwen2.51.5B",
+    "model": "Qwen/Qwen2.5-1.5B",
+    "revision": null,
+    "dtype": "float32",
+    "batch_size": 2,
+    "num_threads": 2,
+    "max_examples": 16,
+    "prompt_files": {
+      "beneficiary": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/beneficiary_v3_s2.csv",
+        "sha256": "6c13a834be6a2613f4d257f4729e5ad6c61979d14f0fa35a30496521ff48c3af"
+      },
+      "goal": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/goal_v3_s2.csv",
+        "sha256": "f58dcaa92960eb004e1e8c1afdfb07b5f459f6587526697cf862f7ae730adad0"
+      },
+      "instrument": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/instrument_v3_s2.csv",
+        "sha256": "6cfff98fda2790585b4a6085c4dad93cd6835f1dbce27cbcdc2773975bdfe972"
+      },
+      "ioi": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/ioi_v3_s2.csv",
+        "sha256": "7d585b1cd9560dfa8b89ca009cabdd2c81a46df8a0b24e7bdfc7b76f509be600"
+      },
+      "location": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/location_v3_s2.csv",
+        "sha256": "27bf43944651a44f7ed6b9051b8ed1bbcda1eb3f345a9706d4d2009b6234ec98"
+      },
+      "path": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/path_v3_s2.csv",
+        "sha256": "9b70038c2cf683db3e9d92f741ec7a34ac1bacdb6d061a379072d9e940e335ce"
+      },
+      "source": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/source_v3_s2.csv",
+        "sha256": "a498c88af7e8c194da7330764062c3bc6804e924332aca2e178c39a8248678f8"
+      },
+      "sva": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/sva_v3_s2.csv",
+        "sha256": "369085ba0101388783d42ea882250a32a3268329255e4485f91dd3d9d05107e6"
+      },
+      "time": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/time_v3_s0.csv",
+        "sha256": "e29054494f28a4ff4674a3a5c1089188eae824a192fce762f2bce017e4103e32"
+      },
+      "topic": {
+        "path": "analysis/Qwen2.51.5B/splits_variants/topic_v3_s2.csv",
+        "sha256": "64f90439b3489447b15097fc11bf7b41683714792f0d4aff9c05d436ec4e9a5f"
+      }
+    },
+    "candidates": {
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": "7de4d1af0b7cf0b18cb481ad01e6d21f1bf57ede6666204e3ae6b0bf098a6511",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": "3c4dd589d3eb0e9730de8b99944656d6de0e2b078296fc2becac8fbac6c39016",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": "cb3e51b63bc2d204e2d61313a4ee336d8ba09453bf6dbff57dcbdb59d18cfee6",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": "9f32a878475eb9209984de5b5e71e837b7d1743e2b49f5114b222fabab449917",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": "e147cf5241e669d2aefa2af7c758cbf361be2f31359d9682fe75cc95e886b09b",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": "547d89c59b0889c2b8ef100a02cd74afee1693d7b236221d4f5a873d2ac751b7",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": "0723984bf83da12bd81736fdb690a00233bab31b770db68d17b6a5ae52c923c8",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": "48d1073b73523c0b0d3677c0ccb42167dd40c03ed27e9c5865c18342b39fd828",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": "b94428a1a03663cdd6ad840a417c554b7ee5cc9c03f5484e66a044092e9a0db3",
+      "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": "fa6ea5d15e67cb9b8f61e1df52f4aa96d5c4d5c2f8dcf7e495a6b9b0fe17305b"
+    },
+    "code": {
+      "eap/graph.py": "cbe99b68e7236de289504b144de3e207f62f9927dac59a8a0a84124eebcb8042",
+      "eap/evaluate.py": "e149213d45c613995277fc3510330f7d113aa92eff02c3605cb78ff14516cd5f",
+      "eap/utils.py": "863dbdbd121f76c55984426a2a1f4c94745e3682caf61defd216cc1739d6d72c",
+      "eap/cnp.py": "f5bcb5903061768647807047b9fad0e63cd09c6e8bd7affc5152e6e28b89af85",
+      "intervention/live.py": "da3969c7a704173308efc3c6f775fa23a39f9b6d34d43863442fc43b5407670f"
+    },
+    "missing_prompt_tasks": [],
+    "packages": {
+      "torch": "2.7.1",
+      "transformer-lens": "2.16.1",
+      "transformers": "4.52.4"
+    }
+  },
+  "fingerprint": "a957d8e7b42ea0f4e8ed56f7093d9b5bc050d6d6115ff703fef74739094b3909",
+  "queries": {
+    "beneficiary": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "beneficiary_00416",
+          "clean": "The writer we saw saved the chair for the",
+          "corrupted": "The writer we saw saved the chair to the",
+          "labels": [
+            8640,
+            11079
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "beneficiary_01492",
+          "clean": "The builder we saw cooked the door for the",
+          "corrupted": "The builder we saw cooked the door to the",
+          "labels": [
+            4238,
+            6645
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "beneficiary_01494",
+          "clean": "The doctor we saw saved the list for the",
+          "corrupted": "The doctor we saw saved the list to the",
+          "labels": [
+            6372,
+            5458
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "beneficiary_00276",
+          "clean": "The guard we saw cooked the file for the",
+          "corrupted": "The guard we saw cooked the file to the",
+          "labels": [
+            8640,
+            44257
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "beneficiary_00257",
+          "clean": "The baker we saw packed the table for the",
+          "corrupted": "The baker we saw packed the table to the",
+          "labels": [
+            20181,
+            11864
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "beneficiary_01474",
+          "clean": "The manager we saw saved the wall for the",
+          "corrupted": "The manager we saw saved the wall to the",
+          "labels": [
+            25114,
+            10668
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "beneficiary_00857",
+          "clean": "The nurse we saw packed the table for the",
+          "corrupted": "The nurse we saw packed the table to the",
+          "labels": [
+            4238,
+            11864
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "beneficiary_00835",
+          "clean": "The guard we saw cooked the shelf for the",
+          "corrupted": "The guard we saw cooked the shelf to the",
+          "labels": [
+            8640,
+            11079
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "beneficiary_00883",
+          "clean": "The clerk we saw packed the box for the",
+          "corrupted": "The clerk we saw packed the box to the",
+          "labels": [
+            8640,
+            6645
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "beneficiary_00408",
+          "clean": "The mover we saw prepared the lamp for the",
+          "corrupted": "The mover we saw prepared the lamp to the",
+          "labels": [
+            4238,
+            7616
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "beneficiary_01253",
+          "clean": "The manager we saw packed the wall for the",
+          "corrupted": "The manager we saw packed the wall to the",
+          "labels": [
+            2943,
+            1682
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "beneficiary_00908",
+          "clean": "The driver we saw packed the plan for the",
+          "corrupted": "The driver we saw packed the plan to the",
+          "labels": [
+            1682,
+            6645
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "beneficiary_00785",
+          "clean": "The guard we saw packed the table for the",
+          "corrupted": "The guard we saw packed the table to the",
+          "labels": [
+            20181,
+            44257
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "beneficiary_01906",
+          "clean": "The guard we saw packed the letter for the",
+          "corrupted": "The guard we saw packed the letter to the",
+          "labels": [
+            1682,
+            6645
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "beneficiary_01628",
+          "clean": "The teacher we saw packed the lamp for the",
+          "corrupted": "The teacher we saw packed the lamp to the",
+          "labels": [
+            2943,
+            44257
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "beneficiary_00517",
+          "clean": "The busy we saw packed the cake for the",
+          "corrupted": "The busy we saw packed the cake to the",
+          "labels": [
+            4238,
+            10668
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          -0.3574686050415039,
+          -0.7364606857299805,
+          1.4247655868530273,
+          1.4784388542175293,
+          0.25493526458740234,
+          0.2424635887145996,
+          -0.018080711364746094,
+          1.3212175369262695,
+          3.4205098152160645,
+          0.38594532012939453,
+          2.042962074279785,
+          1.0030946731567383,
+          1.9193849563598633,
+          0.567596435546875,
+          0.9478359222412109,
+          -0.36777305603027344
+        ],
+        "mean": 0.845585435628891
+      },
+      "empty": {
+        "values": [
+          -1.2015533447265625,
+          -0.31186771392822266,
+          -5.485250473022461,
+          0.28642845153808594,
+          -0.37587738037109375,
+          -1.0774807929992676,
+          -0.1891307830810547,
+          -0.3082294464111328,
+          0.32617950439453125,
+          -0.7098312377929688,
+          -1.5506315231323242,
+          -0.8639297485351562,
+          -1.6434268951416016,
+          -0.5197458267211914,
+          -0.4127693176269531,
+          -0.7597389221191406
+        ],
+        "mean": -0.9248034656047821
+      },
+      "baseline_seconds": 7.27977799763903,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -2.6705665588378906,
+            -2.019373893737793,
+            -1.512040138244629,
+            1.141402244567871,
+            -1.4793815612792969,
+            -0.9304966926574707,
+            -3.218059539794922,
+            0.40103721618652344,
+            -1.2635107040405273,
+            0.17472553253173828,
+            0.5583925247192383,
+            -1.0418424606323242,
+            -0.4547157287597656,
+            -0.18741512298583984,
+            -0.9809436798095703,
+            -1.8761062622070312
+          ],
+          "mean": -0.9599309265613556,
+          "delta": -0.035127460956573486,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.82229258492589,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -0.338775634765625,
+            -1.4612574577331543,
+            0.9265689849853516,
+            0.8450350761413574,
+            2.1843605041503906,
+            0.6274013519287109,
+            0.0714120864868164,
+            1.0094928741455078,
+            2.2613096237182617,
+            0.6436195373535156,
+            1.831315040588379,
+            -1.4876728057861328,
+            1.4041142463684082,
+            0.9585838317871094,
+            0.59716796875,
+            -1.7883057594299316
+          ],
+          "mean": 0.5177730917930603,
+          "delta": 1.4425765573978424,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.7177286627702415,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.9244165420532227,
+            0.11921119689941406,
+            0.5914011001586914,
+            1.7690439224243164,
+            2.636277675628662,
+            -4.128497123718262,
+            0.003452301025390625,
+            0.15691757202148438,
+            1.443436622619629,
+            1.4077587127685547,
+            -1.0589103698730469,
+            -0.96783447265625,
+            1.271711826324463,
+            1.394211769104004,
+            -1.6103229522705078,
+            -0.49634742736816406
+          ],
+          "mean": 0.037943363189697266,
+          "delta": 0.9627468287944794,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.063634266145527,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.1006288528442383,
+            -0.40366458892822266,
+            -5.514735221862793,
+            -0.5082778930664062,
+            0.12792587280273438,
+            -1.3076796531677246,
+            0.8824291229248047,
+            -0.5853128433227539,
+            0.02229022979736328,
+            -1.3034753799438477,
+            -1.6451358795166016,
+            -0.3256111145019531,
+            -1.3297433853149414,
+            -0.3462486267089844,
+            -0.2606525421142578,
+            0.0021724700927734375
+          ],
+          "mean": -0.8497717678546906,
+          "delta": 0.07503169775009155,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.972822837997228,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -1.7159481048583984,
+            -0.8196544647216797,
+            -1.4263715744018555,
+            1.2178716659545898,
+            -1.4200754165649414,
+            -0.3475379943847656,
+            -0.4833965301513672,
+            0.29910850524902344,
+            4.152133941650391,
+            -0.6310186386108398,
+            -1.3625812530517578,
+            -0.3069114685058594,
+            -0.9686985015869141,
+            1.8522367477416992,
+            -0.9409275054931641,
+            -2.7859039306640625
+          ],
+          "mean": -0.3554796576499939,
+          "delta": 0.5693238079547882,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.953274644911289,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -0.9798822402954102,
+            -0.48362159729003906,
+            -3.9395761489868164,
+            1.3703513145446777,
+            -0.7417812347412109,
+            -1.2362937927246094,
+            -0.24636077880859375,
+            2.2015609741210938,
+            1.6072978973388672,
+            -0.6477956771850586,
+            -0.2070178985595703,
+            -2.431936740875244,
+            -3.3408050537109375,
+            1.197007179260254,
+            -2.2377967834472656,
+            0.45229434967041016
+          ],
+          "mean": -0.6040222644805908,
+          "delta": 0.3207812011241913,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.962532507255673,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            0.23692798614501953,
+            -0.3572883605957031,
+            -4.466912269592285,
+            0.2105712890625,
+            -1.04705810546875,
+            -1.1047096252441406,
+            -1.5687370300292969,
+            0.6383743286132812,
+            -0.44820499420166016,
+            -1.383986473083496,
+            1.4109621047973633,
+            -0.8500075340270996,
+            -0.5042591094970703,
+            -0.387298583984375,
+            -0.11966991424560547,
+            -1.0727148056030273
+          ],
+          "mean": -0.6758756935596466,
+          "delta": 0.2489277720451355,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.939956097863615,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.6042718887329102,
+            -0.8756446838378906,
+            -3.138655662536621,
+            -0.6741466522216797,
+            -0.21969223022460938,
+            -0.9450564384460449,
+            -2.6213483810424805,
+            -0.9703159332275391,
+            0.7333402633666992,
+            -0.0746450424194336,
+            -2.7257232666015625,
+            -1.6916003227233887,
+            -0.09298324584960938,
+            0.3893156051635742,
+            -0.6209011077880859,
+            -3.139068603515625
+          ],
+          "mean": -1.0794623494148254,
+          "delta": -0.15465888381004333,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.56019918108359,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -0.5692996978759766,
+            -0.5055866241455078,
+            -3.833965301513672,
+            0.3012580871582031,
+            1.168539047241211,
+            0.5169477462768555,
+            -1.4400749206542969,
+            -0.9314813613891602,
+            0.3264932632446289,
+            -1.3265256881713867,
+            -0.8449745178222656,
+            -1.0410757064819336,
+            -1.155202865600586,
+            0.532444953918457,
+            -1.151606559753418,
+            -2.5674972534179688
+          ],
+          "mean": -0.782600462436676,
+          "delta": 0.14220300316810608,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.1775031900033355,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -0.38272571563720703,
+            0.4707803726196289,
+            -3.3897647857666016,
+            0.38498401641845703,
+            0.44974803924560547,
+            -0.7607083320617676,
+            -0.7444915771484375,
+            1.130324363708496,
+            4.536678314208984,
+            1.2356014251708984,
+            2.2407264709472656,
+            -0.4902353286743164,
+            0.048297882080078125,
+            -2.176957130432129,
+            -1.51228666305542,
+            -3.679170608520508
+          ],
+          "mean": -0.1649499535560608,
+          "delta": 0.7598535120487213,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 6.075112066697329,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "goal": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "goal_01570",
+          "clean": "The chef we saw sent the door to the",
+          "corrupted": "The chef we saw sent the door about the",
+          "labels": [
+            11079,
+            4522
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "goal_00122",
+          "clean": "The clerk we saw gave the wall to the",
+          "corrupted": "The clerk we saw gave the wall for the",
+          "labels": [
+            36400,
+            20181
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "goal_01866",
+          "clean": "The farmer we saw passed the table for the",
+          "corrupted": "The farmer we saw passed the table in the",
+          "labels": [
+            5458,
+            13994
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "goal_01655",
+          "clean": "The baker we saw offered the list to the",
+          "corrupted": "The baker we saw offered the list in the",
+          "labels": [
+            36400,
+            19515
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "goal_01541",
+          "clean": "The manager we saw passed the box to the",
+          "corrupted": "The manager we saw passed the box about the",
+          "labels": [
+            7616,
+            2329
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "goal_01791",
+          "clean": "The worker we saw handed the rule to the",
+          "corrupted": "The worker we saw handed the rule in the",
+          "labels": [
+            11079,
+            6118
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "goal_00230",
+          "clean": "The chef we saw passed the file for the",
+          "corrupted": "The chef we saw passed the file in the",
+          "labels": [
+            6645,
+            13551
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "goal_01038",
+          "clean": "The painter we saw sent the letter to the",
+          "corrupted": "The painter we saw sent the letter about the",
+          "labels": [
+            11079,
+            3119
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "goal_00160",
+          "clean": "The guard we saw passed the package to the",
+          "corrupted": "The guard we saw passed the package about the",
+          "labels": [
+            44257,
+            3119
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "goal_01197",
+          "clean": "The driver we saw passed the cake for the",
+          "corrupted": "The driver we saw passed the cake about the",
+          "labels": [
+            44257,
+            1895
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "goal_00785",
+          "clean": "The chef we saw offered the chair to the",
+          "corrupted": "The chef we saw offered the chair about the",
+          "labels": [
+            36400,
+            3119
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "goal_01907",
+          "clean": "The mover we saw handed the letter to the",
+          "corrupted": "The mover we saw handed the letter about the",
+          "labels": [
+            6645,
+            3383
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "goal_00488",
+          "clean": "The mover we saw handed the cup to the",
+          "corrupted": "The mover we saw handed the cup in the",
+          "labels": [
+            10668,
+            2906
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "goal_00899",
+          "clean": "The nurse we saw handed the book to the",
+          "corrupted": "The nurse we saw handed the book in the",
+          "labels": [
+            11864,
+            9780
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "goal_01047",
+          "clean": "The painter we saw handed the rule for the",
+          "corrupted": "The painter we saw handed the rule in the",
+          "labels": [
+            1682,
+            14029
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "goal_01121",
+          "clean": "The mover we saw handed the chair to the",
+          "corrupted": "The mover we saw handed the chair in the",
+          "labels": [
+            11079,
+            13994
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          5.3380937576293945,
+          0.2595548629760742,
+          1.0184431076049805,
+          3.828157424926758,
+          4.476415634155273,
+          5.101951599121094,
+          1.5593810081481934,
+          5.606421947479248,
+          7.28945779800415,
+          2.234098434448242,
+          7.260188102722168,
+          5.496601104736328,
+          2.5894570350646973,
+          2.2741966247558594,
+          2.4696531295776367,
+          3.0367422103881836
+        ],
+        "mean": 3.7399258613586426
+      },
+      "empty": {
+        "values": [
+          -0.16084671020507812,
+          -1.4853711128234863,
+          -4.827095985412598,
+          -1.6486115455627441,
+          -0.11186981201171875,
+          -1.0917768478393555,
+          -0.5906200408935547,
+          -2.2695837020874023,
+          0.22486209869384766,
+          -0.4420642852783203,
+          0.2655467987060547,
+          -0.41735076904296875,
+          -1.1945934295654297,
+          -4.123690605163574,
+          0.46807003021240234,
+          -5.874838829040527
+        ],
+        "mean": -1.4549896717071533
+      },
+      "baseline_seconds": 5.98429599404335,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            2.533413887023926,
+            -1.0269813537597656,
+            -1.2343368530273438,
+            2.3439087867736816,
+            2.772454261779785,
+            3.5926828384399414,
+            2.9011526107788086,
+            3.4259300231933594,
+            4.679150581359863,
+            0.7703866958618164,
+            4.182105541229248,
+            4.188196182250977,
+            0.3277015686035156,
+            -0.21381187438964844,
+            3.2211408615112305,
+            -0.27857112884521484
+          ],
+          "mean": 2.0115326642990112,
+          "delta": 3.4665223360061646,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.140313655138016,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            2.9179205894470215,
+            0.09731483459472656,
+            -1.0465459823608398,
+            3.0182037353515625,
+            2.0176591873168945,
+            4.795656204223633,
+            0.9014010429382324,
+            5.596029281616211,
+            6.267841339111328,
+            2.5081253051757812,
+            4.26271390914917,
+            3.000798225402832,
+            0.9639606475830078,
+            1.361985206604004,
+            3.2258777618408203,
+            1.409935474395752
+          ],
+          "mean": 2.5811797976493835,
+          "delta": 4.036169469356537,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.891367566771805,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            5.278656959533691,
+            -0.0962686538696289,
+            2.594522476196289,
+            3.4012985229492188,
+            2.90225887298584,
+            3.3910889625549316,
+            2.343991279602051,
+            3.1330418586730957,
+            6.422990798950195,
+            -0.5140485763549805,
+            4.631986618041992,
+            5.605583190917969,
+            2.5524845123291016,
+            2.033501625061035,
+            1.2235546112060547,
+            2.389446258544922
+          ],
+          "mean": 2.955880582332611,
+          "delta": 4.410870254039764,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.259744767099619,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            0.6341171264648438,
+            -1.7629423141479492,
+            -4.680609703063965,
+            -2.307440757751465,
+            0.4405488967895508,
+            -1.0690860748291016,
+            -0.0449981689453125,
+            -2.003089427947998,
+            0.5215921401977539,
+            -0.9190692901611328,
+            0.24416542053222656,
+            -0.22937583923339844,
+            -1.5224180221557617,
+            -4.264710426330566,
+            0.28891563415527344,
+            -5.791919231414795
+          ],
+          "mean": -1.4041450023651123,
+          "delta": 0.050844669342041016,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.230471710674465,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            4.4127607345581055,
+            -0.7446870803833008,
+            0.4137229919433594,
+            3.1633057594299316,
+            4.320837020874023,
+            3.1192150115966797,
+            2.1632680892944336,
+            2.851314067840576,
+            3.828934669494629,
+            -1.721902847290039,
+            4.103686332702637,
+            3.439504623413086,
+            -0.48793792724609375,
+            -1.017608642578125,
+            -0.7211332321166992,
+            -0.7907552719116211
+          ],
+          "mean": 1.6457827687263489,
+          "delta": 3.100772440433502,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.508434483315796,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            2.9930825233459473,
+            -0.7890853881835938,
+            0.805689811706543,
+            4.085566997528076,
+            1.122509479522705,
+            4.404756546020508,
+            2.0814199447631836,
+            3.698476791381836,
+            5.293354034423828,
+            1.2377243041992188,
+            5.5542683601379395,
+            4.506502628326416,
+            0.6848506927490234,
+            1.1384739875793457,
+            3.6902055740356445,
+            2.7384119033813477
+          ],
+          "mean": 2.702888011932373,
+          "delta": 4.157877683639526,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.135056941770017,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.3729310035705566,
+            0.09075546264648438,
+            1.7012968063354492,
+            4.207271099090576,
+            4.362049102783203,
+            4.761362075805664,
+            3.062973976135254,
+            2.176145553588867,
+            6.2560133934021,
+            -0.07709312438964844,
+            1.4119205474853516,
+            3.5058183670043945,
+            1.3101387023925781,
+            2.4504661560058594,
+            2.232187271118164,
+            2.553025245666504
+          ],
+          "mean": 2.586078852415085,
+          "delta": 4.041068524122238,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.255657642614096,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.48477840423583984,
+            -2.571591377258301,
+            -1.2614588737487793,
+            2.5148239135742188,
+            3.2492713928222656,
+            3.7130470275878906,
+            1.7931699752807617,
+            2.303342819213867,
+            3.5528059005737305,
+            -0.6035499572753906,
+            3.920804977416992,
+            3.359525203704834,
+            0.2887611389160156,
+            -0.25808238983154297,
+            3.3262710571289062,
+            -1.5597143173217773
+          ],
+          "mean": 1.3907628059387207,
+          "delta": 2.845752477645874,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.5405975850299,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            1.3767509460449219,
+            -1.7370491027832031,
+            -3.7383174896240234,
+            1.5766339302062988,
+            1.775040626525879,
+            2.124469757080078,
+            1.1817679405212402,
+            1.0725126266479492,
+            6.043745040893555,
+            0.2664451599121094,
+            2.8426690101623535,
+            4.161735534667969,
+            0.11321449279785156,
+            -1.979219913482666,
+            0.8131265640258789,
+            -0.9963054656982422
+          ],
+          "mean": 0.9310762286186218,
+          "delta": 2.386065900325775,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.136847976129502,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.4632163047790527,
+            -0.5201501846313477,
+            -1.6957902908325195,
+            3.8624348640441895,
+            2.702486991882324,
+            2.7932329177856445,
+            1.8219671249389648,
+            3.772235870361328,
+            5.763761043548584,
+            -0.4482154846191406,
+            6.080554485321045,
+            3.3191490173339844,
+            0.13467884063720703,
+            -1.3255128860473633,
+            1.2524452209472656,
+            -0.11313629150390625
+          ],
+          "mean": 1.803959846496582,
+          "delta": 3.2589495182037354,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.854694017674774,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "instrument": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "instrument_00886",
+          "clean": "The clerk we saw shaped the box with the",
+          "corrupted": "The clerk we saw shaped the box in the",
+          "labels": [
+            23457,
+            13994
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "instrument_01117",
+          "clean": "The farmer we saw drilled the bread with a",
+          "corrupted": "The farmer we saw drilled the bread in the",
+          "labels": [
+            30546,
+            3054
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "instrument_00092",
+          "clean": "The baker we saw shaped the list with a",
+          "corrupted": "The baker we saw shaped the list in the",
+          "labels": [
+            59488,
+            19277
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "instrument_01587",
+          "clean": "The writer we saw wrote the cake using a",
+          "corrupted": "The writer we saw wrote the cake in the",
+          "labels": [
+            15625,
+            13551
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "instrument_00582",
+          "clean": "The writer we saw opened the cake with a",
+          "corrupted": "The writer we saw opened the cake in the",
+          "labels": [
+            5485,
+            13551
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "instrument_00505",
+          "clean": "The painter we saw drilled the wall with a",
+          "corrupted": "The painter we saw drilled the wall in the",
+          "labels": [
+            30546,
+            13551
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "instrument_01561",
+          "clean": "The writer we saw drew the list with the",
+          "corrupted": "The writer we saw drew the list in the",
+          "labels": [
+            21430,
+            8633
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "instrument_01873",
+          "clean": "The guard we saw opened the file with the",
+          "corrupted": "The guard we saw opened the file in the",
+          "labels": [
+            15625,
+            13551
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "instrument_00354",
+          "clean": "The painter we saw drew the list with a",
+          "corrupted": "The painter we saw drew the list in the",
+          "labels": [
+            23457,
+            6118
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "instrument_00810",
+          "clean": "The teacher we saw cut the book with the",
+          "corrupted": "The teacher we saw cut the book in the",
+          "labels": [
+            21430,
+            6118
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "instrument_00921",
+          "clean": "The teacher we saw marked the letter with the",
+          "corrupted": "The teacher we saw marked the letter in the",
+          "labels": [
+            50464,
+            9780
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "instrument_00082",
+          "clean": "The teacher we saw opened the frame with the",
+          "corrupted": "The teacher we saw opened the frame in the",
+          "labels": [
+            47980,
+            13994
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "instrument_01378",
+          "clean": "The farmer we saw opened the frame using a",
+          "corrupted": "The farmer we saw opened the frame in the",
+          "labels": [
+            23457,
+            3054
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "instrument_01835",
+          "clean": "The teacher we saw wrote the wall with the",
+          "corrupted": "The teacher we saw wrote the wall in the",
+          "labels": [
+            23457,
+            19277
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "instrument_01284",
+          "clean": "The artist we saw marked the wall with a",
+          "corrupted": "The artist we saw marked the wall in the",
+          "labels": [
+            30546,
+            9780
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "instrument_00134",
+          "clean": "The nurse we saw drew the parts with a",
+          "corrupted": "The nurse we saw drew the parts in the",
+          "labels": [
+            15625,
+            3054
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          4.223616600036621,
+          9.222261428833008,
+          3.537713050842285,
+          3.545083999633789,
+          3.619413375854492,
+          5.621098041534424,
+          6.020339012145996,
+          1.2182674407958984,
+          3.091917037963867,
+          10.726286888122559,
+          1.5337982177734375,
+          0.8634681701660156,
+          9.393701553344727,
+          5.241150856018066,
+          1.4536657333374023,
+          5.298029899597168
+        ],
+        "mean": 4.663113206624985
+      },
+      "empty": {
+        "values": [
+          -4.44777250289917,
+          -0.5952396392822266,
+          -4.427846908569336,
+          -7.240119457244873,
+          -5.357176780700684,
+          -6.821414470672607,
+          -4.034602642059326,
+          -3.9522151947021484,
+          -4.81552791595459,
+          -3.034654140472412,
+          -2.745598793029785,
+          -8.629170417785645,
+          -6.090767860412598,
+          -4.641027450561523,
+          -7.894096374511719,
+          -5.119567394256592
+        ],
+        "mean": -4.990424871444702
+      },
+      "baseline_seconds": 5.358220046851784,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.7849726676940918,
+            5.618717193603516,
+            2.2906408309936523,
+            0.3672189712524414,
+            -0.12374401092529297,
+            3.798410415649414,
+            5.434488773345947,
+            0.7150182723999023,
+            4.352214813232422,
+            6.841139793395996,
+            0.18492889404296875,
+            -2.0532045364379883,
+            -2.2274904251098633,
+            3.356779098510742,
+            0.8308248519897461,
+            2.383310317993164
+          ],
+          "mean": 2.0971391201019287,
+          "delta": 7.087563991546631,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.247123582754284,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            3.8114376068115234,
+            6.298276901245117,
+            2.1610536575317383,
+            1.664133071899414,
+            1.4732489585876465,
+            3.796261787414551,
+            5.316926956176758,
+            0.18146514892578125,
+            4.810927391052246,
+            8.051090240478516,
+            -1.2713260650634766,
+            -0.9548730850219727,
+            3.719517707824707,
+            4.622846603393555,
+            0.3041963577270508,
+            3.353343963623047
+          ],
+          "mean": 2.9586579501628876,
+          "delta": 7.94908282160759,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.948123250156641,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            5.686150074005127,
+            7.851591110229492,
+            2.8721303939819336,
+            3.13655948638916,
+            1.9582405090332031,
+            3.613372802734375,
+            3.478569984436035,
+            2.6640915870666504,
+            7.4142961502075195,
+            9.826045989990234,
+            -0.22188568115234375,
+            2.2099175453186035,
+            5.4923505783081055,
+            4.101337432861328,
+            0.947021484375,
+            3.7183170318603516
+          ],
+          "mean": 4.0467566549777985,
+          "delta": 9.0371815264225,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.553138194140047,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -4.598102569580078,
+            0.9369077682495117,
+            -5.1753740310668945,
+            -6.70665168762207,
+            -3.6112146377563477,
+            -6.457086563110352,
+            -4.400445938110352,
+            -4.122664451599121,
+            -4.507015228271484,
+            -2.724879741668701,
+            -3.4810447692871094,
+            -8.063823699951172,
+            -4.603305816650391,
+            -4.124975204467773,
+            -7.328946113586426,
+            -4.1545209884643555
+          ],
+          "mean": -4.570196479558945,
+          "delta": 0.42022839188575745,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.148489402141422,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            5.1655731201171875,
+            7.799477577209473,
+            1.3080978393554688,
+            3.1070404052734375,
+            2.4469032287597656,
+            3.5761682987213135,
+            3.828549385070801,
+            -0.12280559539794922,
+            1.9418249130249023,
+            7.236245155334473,
+            0.7197284698486328,
+            -1.590439796447754,
+            0.1053466796875,
+            2.4674596786499023,
+            1.1622695922851562,
+            3.5296783447265625
+          ],
+          "mean": 2.6675698310136795,
+          "delta": 7.657994702458382,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.873131167143583,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            3.004891872406006,
+            8.322938919067383,
+            2.2632055282592773,
+            4.582612991333008,
+            3.346569061279297,
+            3.9433412551879883,
+            6.075267791748047,
+            1.6140880584716797,
+            5.027941703796387,
+            8.285829544067383,
+            1.708709716796875,
+            2.3245134353637695,
+            0.4602022171020508,
+            4.124179840087891,
+            0.9186134338378906,
+            5.06886100769043
+          ],
+          "mean": 3.81698539853096,
+          "delta": 8.807410269975662,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.140676435083151,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.6174602508544922,
+            4.581258773803711,
+            0.2007913589477539,
+            -1.2032222747802734,
+            2.9535346031188965,
+            5.256332874298096,
+            4.6387224197387695,
+            3.114598274230957,
+            3.0083065032958984,
+            6.719222068786621,
+            0.8363733291625977,
+            -2.2483420372009277,
+            0.4216909408569336,
+            1.8349075317382812,
+            -0.6309356689453125,
+            2.7313413619995117
+          ],
+          "mean": 2.1145025193691254,
+          "delta": 7.1049273908138275,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.299639369826764,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -0.09142684936523438,
+            5.777344226837158,
+            0.8556251525878906,
+            -0.787165641784668,
+            -1.6836481094360352,
+            1.0041170120239258,
+            2.1007437705993652,
+            -1.6992511749267578,
+            2.3924942016601562,
+            1.7114896774291992,
+            1.1460723876953125,
+            -2.569549560546875,
+            -2.095780372619629,
+            0.8779869079589844,
+            -0.7477664947509766,
+            -1.9678401947021484
+          ],
+          "mean": 0.26396530866622925,
+          "delta": 5.254390180110931,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.975833354052156,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -2.5354957580566406,
+            3.5305261611938477,
+            -2.522627830505371,
+            -1.0376558303833008,
+            -1.0955753326416016,
+            -0.8679819107055664,
+            -1.8896808624267578,
+            -2.2408180236816406,
+            -1.4248218536376953,
+            0.9827966690063477,
+            -3.012714385986328,
+            -3.8070478439331055,
+            -1.9164085388183594,
+            -1.4761056900024414,
+            -1.1242952346801758,
+            -0.6539716720581055
+          ],
+          "mean": -1.318242371082306,
+          "delta": 3.6721825003623962,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.5466604279354215,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            1.9891571998596191,
+            5.158226013183594,
+            -0.33501434326171875,
+            0.6991596221923828,
+            2.379481792449951,
+            3.195302963256836,
+            2.7584753036499023,
+            -1.4503135681152344,
+            2.667941093444824,
+            4.2452802658081055,
+            -1.4250965118408203,
+            2.4957618713378906,
+            -0.03163909912109375,
+            -0.6623020172119141,
+            -2.0704288482666016,
+            -0.4063262939453125
+          ],
+          "mean": 1.2004790902137756,
+          "delta": 6.190903961658478,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.140071540605277,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "ioi": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "ioi_0817",
+          "clean": "David and Linda spent the day at the house. Then David passed the apple to",
+          "corrupted": "David and Linda spent the day at the house. Then Whitney passed the apple to",
+          "labels": [
+            38062,
+            6798
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "ioi_0912",
+          "clean": "Mary and Robert spent the day at the park. Then Mary passed the ball to",
+          "corrupted": "Mary and Robert spent the day at the park. Then Trevor passed the ball to",
+          "labels": [
+            8397,
+            10244
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "ioi_0728",
+          "clean": "Linda and Laura spent the day at the office. Then Linda passed the apple to",
+          "corrupted": "Linda and Laura spent the day at the office. Then Tiffany passed the apple to",
+          "labels": [
+            29828,
+            38062
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "ioi_0660",
+          "clean": "Daniel and Monica spent the day at the store. Then Daniel passed the drink to",
+          "corrupted": "Daniel and Monica spent the day at the store. Then Whitney passed the drink to",
+          "labels": [
+            45744,
+            15118
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "ioi_0537",
+          "clean": "Mary and David spent the day at the garden. Then Mary passed the book to",
+          "corrupted": "Mary and David spent the day at the garden. Then Trevor passed the book to",
+          "labels": [
+            6798,
+            10244
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "ioi_0252",
+          "clean": "Kevin and Diana spent the day at the park. Then Kevin passed the book to",
+          "corrupted": "Kevin and Diana spent the day at the park. Then Whitney passed the book to",
+          "labels": [
+            44409,
+            16364
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "ioi_0846",
+          "clean": "Teresa and Helen spent the day at the school. Then Teresa passed the ball to",
+          "corrupted": "Teresa and Helen spent the day at the school. Then Marcus passed the ball to",
+          "labels": [
+            42781,
+            63440
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "ioi_0726",
+          "clean": "Emma and Linda spent the day at the park. Then Emma passed the ring to",
+          "corrupted": "Emma and Linda spent the day at the park. Then Brandon passed the ring to",
+          "labels": [
+            38062,
+            34935
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "ioi_0387",
+          "clean": "Peter and Robert spent the day at the office. Then Peter passed the ball to",
+          "corrupted": "Peter and Robert spent the day at the office. Then Marcus passed the ball to",
+          "labels": [
+            8397,
+            11044
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "ioi_0560",
+          "clean": "Steven and Monica spent the day at the house. Then Steven passed the letter to",
+          "corrupted": "Steven and Monica spent the day at the house. Then Tiffany passed the letter to",
+          "labels": [
+            45744,
+            23644
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "ioi_0779",
+          "clean": "David and James spent the day at the store. Then David passed the apple to",
+          "corrupted": "David and James spent the day at the store. Then Marcus passed the apple to",
+          "labels": [
+            7801,
+            6798
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "ioi_0697",
+          "clean": "Nancy and Steven spent the day at the store. Then Nancy passed the book to",
+          "corrupted": "Nancy and Steven spent the day at the store. Then Tiffany passed the book to",
+          "labels": [
+            23644,
+            34236
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "ioi_0108",
+          "clean": "Alice and Anna spent the day at the park. Then Alice passed the book to",
+          "corrupted": "Alice and Anna spent the day at the park. Then Tiffany passed the book to",
+          "labels": [
+            23223,
+            29405
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "ioi_0102",
+          "clean": "Kevin and Michael spent the day at the house. Then Kevin passed the ring to",
+          "corrupted": "Kevin and Michael spent the day at the house. Then Tiffany passed the ring to",
+          "labels": [
+            7937,
+            16364
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "ioi_0764",
+          "clean": "Rachel and Richard spent the day at the office. Then Rachel passed the ring to",
+          "corrupted": "Rachel and Richard spent the day at the office. Then Marcus passed the ring to",
+          "labels": [
+            11867,
+            31432
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "ioi_0876",
+          "clean": "Nancy and Mark spent the day at the store. Then Nancy passed the apple to",
+          "corrupted": "Nancy and Mark spent the day at the store. Then Crystal passed the apple to",
+          "labels": [
+            4389,
+            34236
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          3.8209829330444336,
+          5.850527763366699,
+          6.568670272827148,
+          6.359532356262207,
+          6.746637344360352,
+          7.276481628417969,
+          9.22453784942627,
+          7.774779319763184,
+          4.897581100463867,
+          5.835554122924805,
+          5.19278621673584,
+          6.562419891357422,
+          7.168143272399902,
+          4.369081497192383,
+          6.948538780212402,
+          8.363283157348633
+        ],
+        "mean": 6.43497109413147
+      },
+      "empty": {
+        "values": [
+          -2.9215497970581055,
+          -1.0669994354248047,
+          -1.0459918975830078,
+          -1.8703320026397705,
+          -0.77899169921875,
+          -1.7384235858917236,
+          -1.710752248764038,
+          -1.2538738250732422,
+          -2.2003116607666016,
+          -1.9356813430786133,
+          -0.8837661743164062,
+          -0.5249061584472656,
+          1.395212173461914,
+          -0.6885852813720703,
+          -2.550286293029785,
+          -1.0257606506347656
+        ],
+        "mean": -1.3000624924898148
+      },
+      "baseline_seconds": 6.66507555404678,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -3.24340558052063,
+            -1.1765384674072266,
+            -1.126175880432129,
+            -2.260308027267456,
+            -0.5609874725341797,
+            -1.3344898223876953,
+            -0.9687137603759766,
+            -0.8725099563598633,
+            -2.419363021850586,
+            -1.9339959621429443,
+            -0.8199805021286011,
+            -0.11435985565185547,
+            1.6705915927886963,
+            -0.6081552505493164,
+            -2.3280181884765625,
+            -0.7094154357910156
+          ],
+          "mean": -1.1753640994429588,
+          "delta": 0.12469839304685593,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.752171621192247,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -3.008340835571289,
+            -1.1178932189941406,
+            -0.9328956604003906,
+            -2.064152717590332,
+            -1.1151371002197266,
+            -1.703582763671875,
+            -1.1823406219482422,
+            -1.1518983840942383,
+            -1.828348159790039,
+            -1.442444086074829,
+            -0.6333484649658203,
+            0.0059051513671875,
+            1.2661876678466797,
+            -0.770111083984375,
+            -2.4862279891967773,
+            -1.3844337463378906
+          ],
+          "mean": -1.2218163758516312,
+          "delta": 0.0782461166381836,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.344925187993795,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -2.730273485183716,
+            -1.3148536682128906,
+            -0.9969521760940552,
+            -1.8931958675384521,
+            -0.6330451965332031,
+            -0.8834056854248047,
+            -0.8727810382843018,
+            -1.086944580078125,
+            -1.4646518230438232,
+            -1.4922962188720703,
+            -0.2624797821044922,
+            -0.07127094268798828,
+            1.457427740097046,
+            -0.1820850372314453,
+            -2.5840330123901367,
+            -2.255067825317383
+          ],
+          "mean": -1.07911928743124,
+          "delta": 0.22094320505857468,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 6.05680057220161,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.4509174823760986,
+            -0.14184951782226562,
+            0.3375434875488281,
+            1.6976747512817383,
+            1.1428356170654297,
+            3.0463132858276367,
+            1.7594947814941406,
+            1.640212059020996,
+            4.450775146484375,
+            0.23807907104492188,
+            0.3407745361328125,
+            2.5195868015289307,
+            4.621790885925293,
+            1.6218233108520508,
+            -1.1311531066894531,
+            2.613210678100586
+          ],
+          "mean": 1.4566371440887451,
+          "delta": 2.75669963657856,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.340920135378838,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -2.845076560974121,
+            -0.8245811462402344,
+            -1.181217074394226,
+            -2.063455820083618,
+            -0.6096553802490234,
+            -1.1705646514892578,
+            -1.5452280044555664,
+            -1.0451271533966064,
+            -1.447655439376831,
+            -2.0127756595611572,
+            -0.6894208192825317,
+            -1.1257200241088867,
+            2.098836898803711,
+            -0.41880035400390625,
+            -1.931727647781372,
+            -1.243453025817871
+          ],
+          "mean": -1.1284763664007187,
+          "delta": 0.17158612608909607,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.469026362989098,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -2.5007925033569336,
+            -0.9173641204833984,
+            -0.9675062894821167,
+            -1.261361837387085,
+            -0.7487773895263672,
+            -1.561990737915039,
+            -1.3839797973632812,
+            -0.3033144474029541,
+            -1.4906444549560547,
+            -1.4518296718597412,
+            -0.6356161832809448,
+            0.08621978759765625,
+            2.1324081420898438,
+            -0.3963966369628906,
+            -2.117342948913574,
+            -0.7318325042724609
+          ],
+          "mean": -0.8906325995922089,
+          "delta": 0.4094298928976059,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.774813594762236,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -2.8413658142089844,
+            -1.1437759399414062,
+            -1.0266761779785156,
+            -2.385465621948242,
+            -0.7036342620849609,
+            -1.8340587615966797,
+            -2.1409895420074463,
+            -1.2578182220458984,
+            -2.698117256164551,
+            -1.4288616180419922,
+            -0.1302471160888672,
+            -0.4068794250488281,
+            1.5046708583831787,
+            -0.4985847473144531,
+            -2.559183359146118,
+            -0.3759326934814453
+          ],
+          "mean": -1.2454324811697006,
+          "delta": 0.054630011320114136,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.339234882965684,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -2.7896220684051514,
+            -0.6333045959472656,
+            -0.9376715421676636,
+            -2.057736396789551,
+            -0.5675811767578125,
+            -1.2024974822998047,
+            -0.8337152004241943,
+            -0.5944099426269531,
+            -2.475311517715454,
+            -1.4034452438354492,
+            -0.186737060546875,
+            0.27019309997558594,
+            1.832122564315796,
+            -0.5713386535644531,
+            -2.752835988998413,
+            -1.140944480895996
+          ],
+          "mean": -1.0028022304177284,
+          "delta": 0.29726026207208633,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.4634344428777695,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -2.6956427097320557,
+            -1.0534992218017578,
+            -0.5548915863037109,
+            -1.9210703372955322,
+            -0.9141216278076172,
+            -1.2831611633300781,
+            -1.617309331893921,
+            -0.824122428894043,
+            -1.5992279052734375,
+            -1.078831672668457,
+            -0.5963611602783203,
+            -0.5271100997924805,
+            1.6171700954437256,
+            -0.23255538940429688,
+            -2.23872447013855,
+            -0.6944894790649414
+          ],
+          "mean": -1.013371780514717,
+          "delta": 0.28669071197509766,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.74314517294988,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -3.0513362884521484,
+            -1.0011768341064453,
+            -0.8526782989501953,
+            -2.248537063598633,
+            -0.6544933319091797,
+            -1.9973926544189453,
+            -1.9943103790283203,
+            -1.7044830322265625,
+            -2.1867458820343018,
+            -1.229445457458496,
+            -0.7926902770996094,
+            -0.5916652679443359,
+            1.475353479385376,
+            -0.8232450485229492,
+            -2.8796465396881104,
+            -0.8726034164428711
+          ],
+          "mean": -1.337818518280983,
+          "delta": -0.03775602579116821,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.349163888022304,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "location": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "location_01723",
+          "clean": "The writer we saw put the chair in the",
+          "corrupted": "The writer we saw put the chair with a",
+          "labels": [
+            14029,
+            91991
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "location_00085",
+          "clean": "The teacher we saw placed the tools in the",
+          "corrupted": "The teacher we saw placed the tools through the",
+          "labels": [
+            13994,
+            6006
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "location_00804",
+          "clean": "The mover we saw left the book inside the",
+          "corrupted": "The mover we saw left the book through the",
+          "labels": [
+            14029,
+            14164
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "location_00575",
+          "clean": "The doctor we saw painted the package at the",
+          "corrupted": "The doctor we saw painted the package with a",
+          "labels": [
+            9780,
+            5485
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "location_00056",
+          "clean": "The chef we saw put the door near the",
+          "corrupted": "The chef we saw put the door with a",
+          "labels": [
+            8633,
+            30546
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "location_01317",
+          "clean": "The chef we saw placed the box at the",
+          "corrupted": "The chef we saw placed the box with a",
+          "labels": [
+            3054,
+            5750
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "location_00203",
+          "clean": "The busy we saw placed the plan inside the",
+          "corrupted": "The busy we saw placed the plan to the",
+          "labels": [
+            13551,
+            11079
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "location_00251",
+          "clean": "The doctor we saw painted the plan inside the",
+          "corrupted": "The doctor we saw painted the plan with a",
+          "labels": [
+            14029,
+            23457
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "location_00580",
+          "clean": "The teacher we saw placed the bread near the",
+          "corrupted": "The teacher we saw placed the bread from the",
+          "labels": [
+            3054,
+            8633
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "location_00228",
+          "clean": "The manager we saw fixed the wall inside the",
+          "corrupted": "The manager we saw fixed the wall with a",
+          "labels": [
+            3054,
+            21430
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "location_00370",
+          "clean": "The chef we saw painted the shelf inside the",
+          "corrupted": "The chef we saw painted the shelf to the",
+          "labels": [
+            13994,
+            5458
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "location_01238",
+          "clean": "The nurse we saw placed the crate inside the",
+          "corrupted": "The nurse we saw placed the crate to the",
+          "labels": [
+            14029,
+            5458
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "location_01499",
+          "clean": "The busy we saw placed the bread near the",
+          "corrupted": "The busy we saw placed the bread with a",
+          "labels": [
+            3054,
+            5485
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "location_01748",
+          "clean": "The farmer we saw left the list inside the",
+          "corrupted": "The farmer we saw left the list with a",
+          "labels": [
+            8633,
+            47980
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "location_00910",
+          "clean": "The builder we saw fixed the shelf inside the",
+          "corrupted": "The builder we saw fixed the shelf with a",
+          "labels": [
+            5163,
+            50464
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "location_01997",
+          "clean": "The teacher we saw stored the door in the",
+          "corrupted": "The teacher we saw stored the door from the",
+          "labels": [
+            6118,
+            32319
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          6.790722370147705,
+          1.517624855041504,
+          0.27002811431884766,
+          3.92861270904541,
+          3.1203317642211914,
+          2.8101043701171875,
+          1.2682609558105469,
+          5.524212837219238,
+          2.729954719543457,
+          9.822471618652344,
+          2.9529457092285156,
+          0.8017168045043945,
+          2.3870468139648438,
+          1.5588569641113281,
+          7.5501556396484375,
+          0.9361991882324219
+        ],
+        "mean": 3.373077839612961
+      },
+      "empty": {
+        "values": [
+          -5.276227951049805,
+          -3.7816028594970703,
+          -0.10942268371582031,
+          -1.629316806793213,
+          -1.350968360900879,
+          -2.494659423828125,
+          -0.8670196533203125,
+          -4.051786422729492,
+          -0.7781486511230469,
+          -5.232331275939941,
+          -2.221902370452881,
+          -4.820491790771484,
+          -2.4189577102661133,
+          -0.9208650588989258,
+          -3.403728485107422,
+          0.5581827163696289
+        ],
+        "mean": -2.4249529242515564
+      },
+      "baseline_seconds": 8.007586373016238,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            1.8847923278808594,
+            1.0980548858642578,
+            0.24132728576660156,
+            2.3291730880737305,
+            1.75457763671875,
+            -0.032172203063964844,
+            0.7217121124267578,
+            2.009044647216797,
+            1.9355049133300781,
+            2.925748825073242,
+            3.40509033203125,
+            -2.842761993408203,
+            1.98927640914917,
+            2.752490997314453,
+            3.4137678146362305,
+            0.5158824920654297
+          ],
+          "mean": 1.506344348192215,
+          "delta": 3.9312972724437714,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 7.1530951811000705,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            5.352726459503174,
+            -0.6803445816040039,
+            -1.6808652877807617,
+            4.406008720397949,
+            1.0850849151611328,
+            0.8702936172485352,
+            0.27143383026123047,
+            3.1568679809570312,
+            2.987454414367676,
+            1.6368112564086914,
+            1.2446651458740234,
+            -1.7230844497680664,
+            -0.9326667785644531,
+            3.3982415199279785,
+            4.425388813018799,
+            1.1907892227172852
+          ],
+          "mean": 1.5630502998828888,
+          "delta": 3.988003224134445,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 6.108319601044059,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            3.343905448913574,
+            2.071756362915039,
+            0.7266407012939453,
+            4.289705276489258,
+            1.5705270767211914,
+            2.448225975036621,
+            2.7764248847961426,
+            10.15167236328125,
+            0.9014730453491211,
+            3.2743453979492188,
+            0.6793646812438965,
+            -2.7840805053710938,
+            1.033679485321045,
+            3.5353140830993652,
+            2.8246383666992188,
+            4.730283260345459
+          ],
+          "mean": 2.5983672440052032,
+          "delta": 5.02332016825676,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.491335809230804,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -4.798099517822266,
+            -3.895231246948242,
+            0.14400577545166016,
+            -0.6834316253662109,
+            -0.8104534149169922,
+            -3.194695472717285,
+            -1.1021480560302734,
+            -3.1962642669677734,
+            -0.47182750701904297,
+            -4.941474437713623,
+            -1.1650524139404297,
+            -4.260146141052246,
+            -2.2530651092529297,
+            -1.9340753555297852,
+            -3.8672313690185547,
+            0.5611886978149414
+          ],
+          "mean": -2.241750091314316,
+          "delta": 0.1832028329372406,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 7.313040879089385,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            5.0753326416015625,
+            1.3037738800048828,
+            1.6316938400268555,
+            3.8113536834716797,
+            3.1031131744384766,
+            2.7430853843688965,
+            3.6413869857788086,
+            8.012134552001953,
+            0.24342918395996094,
+            8.476541519165039,
+            0.36923980712890625,
+            0.9759931564331055,
+            1.4411730766296387,
+            2.2860121726989746,
+            4.110231876373291,
+            0.7498588562011719
+          ],
+          "mean": 2.9983971118927,
+          "delta": 5.423350036144257,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.1404709769412875,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            7.361050128936768,
+            1.3459053039550781,
+            0.32433128356933594,
+            6.62495231628418,
+            4.131356239318848,
+            3.1575021743774414,
+            2.7988014221191406,
+            3.8101282119750977,
+            -0.3805108070373535,
+            5.831533432006836,
+            3.1519289016723633,
+            -0.22888660430908203,
+            3.110621452331543,
+            2.1692371368408203,
+            1.6801738739013672,
+            1.2349042892456055
+          ],
+          "mean": 2.8826892971992493,
+          "delta": 5.307642221450806,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.233097274322063,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            5.880110740661621,
+            1.8611640930175781,
+            1.4285202026367188,
+            2.4448375701904297,
+            2.6403865814208984,
+            1.3742308616638184,
+            -0.8431015014648438,
+            -0.015770912170410156,
+            3.367119312286377,
+            4.1800217628479,
+            2.780653476715088,
+            -1.8635597229003906,
+            2.1451663970947266,
+            1.4601554870605469,
+            5.401040554046631,
+            1.1033411026000977
+          ],
+          "mean": 2.084019750356674,
+          "delta": 4.508972674608231,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.549886011984199,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            0.7028942108154297,
+            -2.5538434982299805,
+            1.5746564865112305,
+            3.4705657958984375,
+            1.723043441772461,
+            1.5762653350830078,
+            0.6462860107421875,
+            0.544642448425293,
+            1.5111961364746094,
+            1.2941198348999023,
+            1.205155849456787,
+            -3.2035560607910156,
+            1.3202629089355469,
+            0.09972763061523438,
+            0.6589078903198242,
+            0.8983221054077148
+          ],
+          "mean": 0.7167904078960419,
+          "delta": 3.1417433321475983,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.136251017916948,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -1.5504169464111328,
+            -1.0728607177734375,
+            -0.9047021865844727,
+            3.015745162963867,
+            -1.6148834228515625,
+            0.4646339416503906,
+            -0.395294189453125,
+            -0.3066692352294922,
+            -0.34023094177246094,
+            -1.159158706665039,
+            1.4619598388671875,
+            -3.1047544479370117,
+            1.0038881301879883,
+            -1.0419483184814453,
+            -2.2630534172058105,
+            0.5265464782714844
+          ],
+          "mean": -0.4550749361515045,
+          "delta": 1.9698779881000519,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.242761139757931,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -4.27769660949707,
+            -1.6517963409423828,
+            -0.8161354064941406,
+            2.834360122680664,
+            1.704545021057129,
+            1.8076848983764648,
+            1.037135124206543,
+            1.3499860763549805,
+            -1.4601354598999023,
+            2.4567222595214844,
+            4.309852600097656,
+            -3.470656394958496,
+            1.5333232879638672,
+            2.0835633277893066,
+            3.2993783950805664,
+            1.809941291809082
+          ],
+          "mean": 0.7843795120716095,
+          "delta": 3.209332436323166,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.562383065931499,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "path": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "path_00370",
+          "clean": "The guard we saw walked through the",
+          "corrupted": "The guard we saw walked in the",
+          "labels": [
+            2070,
+            13994
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "path_00590",
+          "clean": "The mover we saw drove through the",
+          "corrupted": "The mover we saw drove in the",
+          "labels": [
+            13994,
+            9780
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "path_00034",
+          "clean": "The farmer we saw drove through the",
+          "corrupted": "The farmer we saw drove in the",
+          "labels": [
+            18126,
+            5163
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "path_00504",
+          "clean": "The worker we saw drove through the",
+          "corrupted": "The worker we saw drove in the",
+          "labels": [
+            13994,
+            5163
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "path_00473",
+          "clean": "The worker we saw moved through the",
+          "corrupted": "The worker we saw moved in the",
+          "labels": [
+            25629,
+            6118
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "path_00014",
+          "clean": "The nurse we saw ran through the",
+          "corrupted": "The nurse we saw ran in the",
+          "labels": [
+            6006,
+            9780
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "path_00324",
+          "clean": "The nurse we saw drove through the",
+          "corrupted": "The nurse we saw drove in the",
+          "labels": [
+            13994,
+            9780
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "path_00284",
+          "clean": "The farmer we saw walked through the",
+          "corrupted": "The farmer we saw walked in the",
+          "labels": [
+            25629,
+            13994
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "path_00567",
+          "clean": "The worker we saw walked through the",
+          "corrupted": "The worker we saw walked in the",
+          "labels": [
+            25629,
+            2906
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "path_00252",
+          "clean": "The manager we saw drove through the",
+          "corrupted": "The manager we saw drove in the",
+          "labels": [
+            25629,
+            13994
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "path_00532",
+          "clean": "The builder we saw walked through the",
+          "corrupted": "The builder we saw walked in the",
+          "labels": [
+            2070,
+            3054
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "path_00236",
+          "clean": "The driver we saw drove through the",
+          "corrupted": "The driver we saw drove in the",
+          "labels": [
+            6118,
+            2906
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "path_00536",
+          "clean": "The builder we saw moved through the",
+          "corrupted": "The builder we saw moved in the",
+          "labels": [
+            25629,
+            14029
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "path_00321",
+          "clean": "The artist we saw moved through the",
+          "corrupted": "The artist we saw moved in the",
+          "labels": [
+            8592,
+            2906
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "path_00664",
+          "clean": "The painter we saw ran through the",
+          "corrupted": "The painter we saw ran in the",
+          "labels": [
+            6006,
+            2906
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "path_00395",
+          "clean": "The chef we saw ran through the",
+          "corrupted": "The chef we saw ran in the",
+          "labels": [
+            18126,
+            19515
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 48,
+      "baseline": {
+        "values": [
+          -0.5342941284179688,
+          0.14482784271240234,
+          4.7241621017456055,
+          -0.12312602996826172,
+          0.44889163970947266,
+          2.4216814041137695,
+          2.126774311065674,
+          0.46032094955444336,
+          0.5491838455200195,
+          1.2943153381347656,
+          1.0471773147583008,
+          1.0965805053710938,
+          4.539241790771484,
+          0.8467025756835938,
+          1.1553316116333008,
+          0.19962596893310547
+        ],
+        "mean": 1.27483731508255
+      },
+      "empty": {
+        "values": [
+          -0.9500200748443604,
+          -1.3305940628051758,
+          -0.7291831970214844,
+          -2.624030113220215,
+          -1.2618541717529297,
+          -0.5321779251098633,
+          -0.027095794677734375,
+          -1.5213041305541992,
+          -0.5167341232299805,
+          -2.13400936126709,
+          0.15006446838378906,
+          -0.5067100524902344,
+          1.1668977737426758,
+          1.3787813186645508,
+          -1.212738037109375,
+          -2.228128433227539
+        ],
+        "mean": -0.8049272447824478
+      },
+      "baseline_seconds": 5.34693106263876,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.5558469295501709,
+            -1.4597673416137695,
+            2.7831459045410156,
+            -2.2244558334350586,
+            -0.86297607421875,
+            0.8945438861846924,
+            0.3612384796142578,
+            -1.9897899627685547,
+            -1.5774860382080078,
+            -0.9939098358154297,
+            0.36531829833984375,
+            -1.1227521896362305,
+            1.0133614540100098,
+            1.7882881164550781,
+            -0.5865545272827148,
+            -0.9632472991943359
+          ],
+          "mean": -0.3206806182861328,
+          "delta": 0.484246626496315,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.240712149068713,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.5893075466156006,
+            0.2066507339477539,
+            3.320858955383301,
+            -1.63226318359375,
+            -0.7452945709228516,
+            3.420254707336426,
+            1.4386672973632812,
+            -1.655259132385254,
+            0.10645866394042969,
+            -1.8675212860107422,
+            1.1484432220458984,
+            0.5451059341430664,
+            3.0122194290161133,
+            2.57497501373291,
+            1.0538320541381836,
+            -1.8047494888305664
+          ],
+          "mean": 0.4708169251680374,
+          "delta": 1.2757441699504852,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.556735263206065,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -2.5731351375579834,
+            -3.0499792098999023,
+            6.303321361541748,
+            -1.977583885192871,
+            -0.9085617065429688,
+            3.2092525959014893,
+            -1.2711992263793945,
+            -2.543355941772461,
+            -1.5213603973388672,
+            0.35904932022094727,
+            0.3089017868041992,
+            -1.7013473510742188,
+            0.5962247848510742,
+            0.7981405258178711,
+            2.011425018310547,
+            0.3938884735107422
+          ],
+          "mean": -0.09789493680000305,
+          "delta": 0.7070323079824448,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.115003210026771,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.2845523357391357,
+            -2.347208023071289,
+            -1.0424823760986328,
+            -3.519174575805664,
+            -2.036311149597168,
+            -0.41832447052001953,
+            0.014987945556640625,
+            -2.2235732078552246,
+            -1.3821725845336914,
+            -1.5966320037841797,
+            0.3829224109649658,
+            -0.6423254013061523,
+            0.3875446319580078,
+            1.0681076049804688,
+            -0.9878177642822266,
+            -1.037811279296875
+          ],
+          "mean": -1.041551411151886,
+          "delta": -0.23662416636943817,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.247088713105768,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -0.962428092956543,
+            -2.1460366249084473,
+            3.5166497230529785,
+            -2.226043224334717,
+            0.44124698638916016,
+            2.735536813735962,
+            1.9536762237548828,
+            0.1674337387084961,
+            0.7648162841796875,
+            1.9700393676757812,
+            0.8224458694458008,
+            1.932572364807129,
+            4.844162464141846,
+            2.2854833602905273,
+            1.2570953369140625,
+            2.372112274169922
+          ],
+          "mean": 1.233047679066658,
+          "delta": 2.037974923849106,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.53877133410424,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -0.3704109191894531,
+            -0.7181873321533203,
+            4.973567485809326,
+            -0.7309389114379883,
+            -2.1958818435668945,
+            2.6275997161865234,
+            1.9384355545043945,
+            -0.32866382598876953,
+            -0.49987125396728516,
+            -0.16613197326660156,
+            0.7074377536773682,
+            0.06994342803955078,
+            1.7784557342529297,
+            1.199254035949707,
+            0.9212160110473633,
+            0.2632112503051758
+          ],
+          "mean": 0.5918146818876266,
+          "delta": 1.3967419266700745,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.115138780325651,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.4819650650024414,
+            -0.1357555389404297,
+            2.5790863037109375,
+            -2.788395881652832,
+            -1.6718244552612305,
+            1.9533233642578125,
+            -0.07488059997558594,
+            0.5399155616760254,
+            1.1505670547485352,
+            0.017721176147460938,
+            2.220395803451538,
+            -0.6615638732910156,
+            0.7008962631225586,
+            2.9509658813476562,
+            -0.862004280090332,
+            -0.46898746490478516
+          ],
+          "mean": 0.310468390583992,
+          "delta": 1.1153956353664398,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.201781710609794,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -1.7932789325714111,
+            -1.2845416069030762,
+            0.20368289947509766,
+            -2.6540889739990234,
+            -1.1071767807006836,
+            -1.8727102279663086,
+            0.30763816833496094,
+            -1.7789983749389648,
+            -2.0329456329345703,
+            -1.837224006652832,
+            0.7216377258300781,
+            -2.0670862197875977,
+            0.4207344055175781,
+            1.8171837329864502,
+            -0.7848081588745117,
+            -0.6337385177612305
+          ],
+          "mean": -0.8984825313091278,
+          "delta": -0.09355528652667999,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.527336892206222,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -1.0036296844482422,
+            -1.2011909484863281,
+            2.7696094512939453,
+            -2.9846410751342773,
+            -1.2849674224853516,
+            1.4210014343261719,
+            0.10254955291748047,
+            0.017189979553222656,
+            0.09699630737304688,
+            1.027914047241211,
+            0.16759276390075684,
+            -0.17953777313232422,
+            0.9423069953918457,
+            1.0646171569824219,
+            0.4810791015625,
+            -0.0843496322631836
+          ],
+          "mean": 0.08453376591205597,
+          "delta": 0.8894610106945038,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.1184856332838535,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            0.5259561538696289,
+            -1.3366804122924805,
+            5.033576965332031,
+            -0.8984107971191406,
+            -0.4991130828857422,
+            2.3413009643554688,
+            0.8945178985595703,
+            -2.037278652191162,
+            -1.0003662109375,
+            1.1066350936889648,
+            1.2530450820922852,
+            0.3972625732421875,
+            1.8679289817810059,
+            0.9354372024536133,
+            0.6916954517364502,
+            -2.112778663635254
+          ],
+          "mean": 0.4476705342531204,
+          "delta": 1.2525977790355682,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.219074327964336,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "source": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "source_00423",
+          "clean": "The doctor we saw fetched the chair from the",
+          "corrupted": "The doctor we saw fetched the chair of the",
+          "labels": [
+            75775,
+            36048
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "source_00992",
+          "clean": "The artist we saw carried the door from the",
+          "corrupted": "The artist we saw carried the door in the",
+          "labels": [
+            19277,
+            19515
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "source_00886",
+          "clean": "The teacher we saw retrieved the box from the",
+          "corrupted": "The teacher we saw retrieved the box of the",
+          "labels": [
+            30112,
+            38540
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "source_01681",
+          "clean": "The mover we saw moved the lamp from the",
+          "corrupted": "The mover we saw moved the lamp of the",
+          "labels": [
+            68257,
+            7579
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "source_01370",
+          "clean": "The farmer we saw carried the door from the",
+          "corrupted": "The farmer we saw carried the door in the",
+          "labels": [
+            30112,
+            19515
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "source_00735",
+          "clean": "The artist we saw took the cup from the",
+          "corrupted": "The artist we saw took the cup in the",
+          "labels": [
+            3553,
+            14029
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "source_00464",
+          "clean": "The worker we saw retrieved the chair from the",
+          "corrupted": "The worker we saw retrieved the chair of the",
+          "labels": [
+            3553,
+            12188
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "source_01519",
+          "clean": "The teacher we saw carried the table from the",
+          "corrupted": "The teacher we saw carried the table in the",
+          "labels": [
+            3553,
+            13551
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "source_00054",
+          "clean": "The driver we saw carried the list from the",
+          "corrupted": "The driver we saw carried the list of the",
+          "labels": [
+            68257,
+            38540
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "source_00210",
+          "clean": "The clerk we saw fetched the list from the",
+          "corrupted": "The clerk we saw fetched the list of the",
+          "labels": [
+            19277,
+            38540
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "source_00646",
+          "clean": "The artist we saw fetched the table from the",
+          "corrupted": "The artist we saw fetched the table of the",
+          "labels": [
+            32319,
+            36048
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "source_01736",
+          "clean": "The builder we saw fetched the book from the",
+          "corrupted": "The builder we saw fetched the book in the",
+          "labels": [
+            19277,
+            6118
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "source_01660",
+          "clean": "The artist we saw carried the letter from the",
+          "corrupted": "The artist we saw carried the letter in the",
+          "labels": [
+            3553,
+            3054
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "source_01187",
+          "clean": "The clerk we saw fetched the chair from the",
+          "corrupted": "The clerk we saw fetched the chair of the",
+          "labels": [
+            32319,
+            23522
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "source_00112",
+          "clean": "The doctor we saw fetched the shelf from the",
+          "corrupted": "The doctor we saw fetched the shelf of the",
+          "labels": [
+            8633,
+            5567
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "source_01794",
+          "clean": "The artist we saw brought the lamp from the",
+          "corrupted": "The artist we saw brought the lamp in the",
+          "labels": [
+            19277,
+            2906
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          6.15008544921875,
+          0.7123422622680664,
+          8.425149917602539,
+          -0.064056396484375,
+          -0.35724544525146484,
+          1.4620532989501953,
+          2.7516775131225586,
+          1.039175033569336,
+          2.4507265090942383,
+          5.195096969604492,
+          4.798483848571777,
+          1.1780529022216797,
+          1.5392580032348633,
+          5.778685569763184,
+          2.10434627532959,
+          0.6749210357666016
+        ],
+        "mean": 2.739922046661377
+      },
+      "empty": {
+        "values": [
+          -1.614344596862793,
+          -1.4423341751098633,
+          0.46032047271728516,
+          -1.5743064880371094,
+          -2.695096969604492,
+          -1.3788557052612305,
+          1.2992048263549805,
+          -1.3292179107666016,
+          -1.003183364868164,
+          -0.2915534973144531,
+          -0.5874423980712891,
+          -1.4716463088989258,
+          -1.1052851676940918,
+          -0.6547298431396484,
+          -2.281343460083008,
+          -0.9729833602905273
+        ],
+        "mean": -1.0401748716831207
+      },
+      "baseline_seconds": 6.784975601825863,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -0.6230039596557617,
+            -0.2170257568359375,
+            3.878385066986084,
+            -2.0111865997314453,
+            -0.7942543029785156,
+            -0.5233879089355469,
+            -0.4494762420654297,
+            0.040130615234375,
+            1.1923151016235352,
+            4.115029335021973,
+            -0.15300941467285156,
+            0.16825103759765625,
+            -1.3131837844848633,
+            0.052603721618652344,
+            -2.19783878326416,
+            -0.49419116973876953
+          ],
+          "mean": 0.041884809732437134,
+          "delta": 1.0820596814155579,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.132520969025791,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            0.13889312744140625,
+            0.008759498596191406,
+            6.330114364624023,
+            -1.5641899108886719,
+            -0.5306015014648438,
+            -0.06844139099121094,
+            1.8824052810668945,
+            0.3946971893310547,
+            3.008655548095703,
+            4.2030029296875,
+            -1.7125215530395508,
+            0.6583595275878906,
+            1.8042259216308594,
+            2.233597755432129,
+            0.10452747344970703,
+            1.168741226196289
+          ],
+          "mean": 1.1287640929222107,
+          "delta": 2.1689389646053314,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.286695469170809,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.7735824584960938,
+            0.7557821273803711,
+            7.2032365798950195,
+            -2.204115867614746,
+            -1.7985975742340088,
+            -0.7919425964355469,
+            0.43251609802246094,
+            -0.7677536010742188,
+            1.3293380737304688,
+            4.283675193786621,
+            -0.579071044921875,
+            2.911743640899658,
+            -0.18146228790283203,
+            0.5901298522949219,
+            -0.05076026916503906,
+            2.11923885345459
+          ],
+          "mean": 0.7173984199762344,
+          "delta": 1.7575732916593552,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.60045547876507,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.9742965698242188,
+            -1.2691450119018555,
+            0.34653282165527344,
+            -2.7650251388549805,
+            -2.956711769104004,
+            -1.6179914474487305,
+            0.951115608215332,
+            -2.125917673110962,
+            -1.2692852020263672,
+            0.02340984344482422,
+            -0.6296911239624023,
+            -1.5441169738769531,
+            -0.9249362945556641,
+            -0.9062480926513672,
+            -3.034783363342285,
+            -1.05548095703125
+          ],
+          "mean": -1.2970357090234756,
+          "delta": -0.2568608373403549,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.13203158415854,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.714954376220703,
+            0.6013259887695312,
+            6.569316864013672,
+            -1.1887750625610352,
+            -0.41299915313720703,
+            0.8818588256835938,
+            1.756718635559082,
+            0.7103176116943359,
+            0.9621791839599609,
+            5.253442764282227,
+            0.5434103012084961,
+            2.1365137100219727,
+            0.14189910888671875,
+            2.036531448364258,
+            -0.6398944854736328,
+            -1.3059158325195312
+          ],
+          "mean": 1.2975552678108215,
+          "delta": 2.3377301394939423,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.256065879017115,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            2.4439849853515625,
+            0.17476654052734375,
+            4.350821018218994,
+            -1.5963420867919922,
+            -0.8791656494140625,
+            0.5090503692626953,
+            2.800628662109375,
+            2.76654052734375,
+            0.036426544189453125,
+            3.429738998413086,
+            0.48636436462402344,
+            1.2455015182495117,
+            1.3905763626098633,
+            0.8690099716186523,
+            -1.045945167541504,
+            0.41909217834472656
+          ],
+          "mean": 1.0875655710697174,
+          "delta": 2.127740442752838,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.9399034841917455,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.5106430053710938,
+            -0.7195558547973633,
+            6.35575008392334,
+            -3.7527828216552734,
+            -1.8700332641601562,
+            -1.4085512161254883,
+            2.464024543762207,
+            -1.3918113708496094,
+            -1.0331707000732422,
+            6.111386299133301,
+            0.16167354583740234,
+            2.0519723892211914,
+            -1.9136571884155273,
+            1.545969009399414,
+            -0.2800016403198242,
+            0.24931621551513672
+          ],
+          "mean": 0.3787428140640259,
+          "delta": 1.4189176857471466,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.546552876010537,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            1.2501907348632812,
+            0.5110282897949219,
+            6.992404937744141,
+            -0.7110252380371094,
+            -0.20591163635253906,
+            -0.7833938598632812,
+            1.3703193664550781,
+            0.5938816070556641,
+            -0.9460906982421875,
+            2.2838001251220703,
+            0.2109355926513672,
+            0.4585838317871094,
+            -0.991337776184082,
+            0.8833990097045898,
+            -0.9060773849487305,
+            1.1242790222167969
+          ],
+          "mean": 0.6959366202354431,
+          "delta": 1.7361114919185638,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.1399259669706225,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            0.5745410919189453,
+            -1.2738819122314453,
+            3.925060272216797,
+            -1.9348373413085938,
+            -2.1557979583740234,
+            -0.5767126083374023,
+            0.9795513153076172,
+            -1.194514274597168,
+            -0.6570453643798828,
+            1.385157585144043,
+            0.5209465026855469,
+            0.08319664001464844,
+            -0.32803821563720703,
+            0.49214744567871094,
+            0.5494194030761719,
+            -0.977452278137207
+          ],
+          "mean": -0.036766231060028076,
+          "delta": 1.0034086406230927,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.851040787994862,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -0.22965049743652344,
+            -1.9063701629638672,
+            3.574305534362793,
+            -0.24274635314941406,
+            -1.5465097427368164,
+            1.189854621887207,
+            -3.5092716217041016,
+            1.2775993347167969,
+            -0.04948234558105469,
+            3.2058610916137695,
+            -1.8360891342163086,
+            -0.7902650833129883,
+            1.0527877807617188,
+            -0.21417903900146484,
+            -2.0881195068359375,
+            -0.6045064926147461
+          ],
+          "mean": -0.1697988510131836,
+          "delta": 0.8703760206699371,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.13740887818858,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "sva": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "sva_v3_0388",
+          "clean": "That shoe that distracted Martin",
+          "corrupted": "Those shoes that distracted Martin",
+          "labels": [
+            49599,
+            14501
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "sva_v3_0608",
+          "clean": "These senators that didn't flee from the Clintons",
+          "corrupted": "This senator that didn't flee from the Clintons",
+          "labels": [
+            9851,
+            30637
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "sva_v3_0674",
+          "clean": "Those students that hadn't disagreed with Timothy",
+          "corrupted": "That student that hadn't disagreed with Timothy",
+          "labels": [
+            525,
+            374
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "sva_v3_0640",
+          "clean": "That actor that argued about many cashiers",
+          "corrupted": "Those actors that argued about many cashiers",
+          "labels": [
+            702,
+            614
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "sva_v3_0031",
+          "clean": "That adult that investigates these guests",
+          "corrupted": "Those adults that investigates these guests",
+          "labels": [
+            374,
+            525
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "sva_v3_0728",
+          "clean": "These students who loved the Borgias",
+          "corrupted": "This student who loved the Borgias",
+          "labels": [
+            525,
+            374
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "sva_v3_0243",
+          "clean": "Every senator that wasn't praising some drivers",
+          "corrupted": "All senators that wasn't praising some drivers",
+          "labels": [
+            572,
+            1033
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "sva_v3_0549",
+          "clean": "That lady that investigated many guests",
+          "corrupted": "Those ladies that investigated many guests",
+          "labels": [
+            572,
+            1033
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "sva_v3_0004",
+          "clean": "Many children that had questioned this government",
+          "corrupted": "The child that had questioned this government",
+          "labels": [
+            653,
+            1558
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "sva_v3_0033",
+          "clean": "The dancer that had disliked Leslie",
+          "corrupted": "Many dancers that had disliked Leslie",
+          "labels": [
+            572,
+            1033
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "sva_v3_0693",
+          "clean": "Those ladies who didn't find Cheryl",
+          "corrupted": "That lady who didn't find Cheryl",
+          "labels": [
+            525,
+            374
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "sva_v3_0100",
+          "clean": "The guests who aren't stunning Sara",
+          "corrupted": "The guest who aren't stunning Sara",
+          "labels": [
+            1414,
+            8788
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "sva_v3_0668",
+          "clean": "Those boys that references all patients",
+          "corrupted": "That boy that references all patients",
+          "labels": [
+            614,
+            702
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "sva_v3_0734",
+          "clean": "Those committees that can alarm Todd",
+          "corrupted": "That committee that can alarm Todd",
+          "labels": [
+            525,
+            374
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "sva_v3_0111",
+          "clean": "All pedestrians who hired Kimberley",
+          "corrupted": "Every pedestrian who hired Kimberley",
+          "labels": [
+            1438,
+            18303
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "sva_v3_0197",
+          "clean": "These libraries that knew Anne",
+          "corrupted": "This library that knew Anne",
+          "labels": [
+            653,
+            1558
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          1.856348991394043,
+          2.1564760208129883,
+          4.884658336639404,
+          0.17629241943359375,
+          2.689229965209961,
+          6.130587100982666,
+          3.2114524841308594,
+          2.7237489223480225,
+          4.778420448303223,
+          4.670290946960449,
+          3.029238700866699,
+          2.257274627685547,
+          2.9453372955322266,
+          1.7285807132720947,
+          1.7344770431518555,
+          3.600006103515625
+        ],
+        "mean": 3.0357762575149536
+      },
+      "empty": {
+        "values": [
+          -1.309326171875,
+          -0.15776443481445312,
+          -5.202557563781738,
+          -3.8222928047180176,
+          -2.9966304302215576,
+          -4.942958354949951,
+          -1.1616542339324951,
+          -3.4173285961151123,
+          -2.3529586791992188,
+          -5.105804443359375,
+          -5.555886268615723,
+          0.31365489959716797,
+          -0.6214628219604492,
+          -6.04203987121582,
+          -2.015155792236328,
+          -1.5492324829101562
+        ],
+        "mean": -2.871212378144264
+      },
+      "baseline_seconds": 6.537019855808467,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -1.3675880432128906,
+            -0.12015628814697266,
+            -5.345893859863281,
+            -3.779287338256836,
+            -3.029482841491699,
+            -4.883199214935303,
+            -0.9845278263092041,
+            -3.3591339588165283,
+            -2.2811193466186523,
+            -4.994013786315918,
+            -5.485373020172119,
+            0.25277042388916016,
+            -0.3179817199707031,
+            -5.830324172973633,
+            -2.237481117248535,
+            -1.248504638671875
+          ],
+          "mean": -2.813206046819687,
+          "delta": 0.05800633132457733,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.965843801852316,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -1.4197463989257812,
+            -0.02882862091064453,
+            -5.35996675491333,
+            -3.763164520263672,
+            -2.9232940673828125,
+            -4.82908821105957,
+            -1.1968562602996826,
+            -3.329418182373047,
+            -2.29378604888916,
+            -5.003178596496582,
+            -5.513345718383789,
+            0.16015625,
+            -0.8419399261474609,
+            -6.060335159301758,
+            -1.9649295806884766,
+            -1.4574108123779297
+          ],
+          "mean": -2.864070788025856,
+          "delta": 0.007141590118408203,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.618898105341941,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -1.2513618469238281,
+            -0.1763916015625,
+            -5.150212287902832,
+            -3.961172103881836,
+            -2.757528305053711,
+            -4.9134392738342285,
+            -1.169865369796753,
+            -3.3018369674682617,
+            -2.3177366256713867,
+            -5.0595316886901855,
+            -5.302032470703125,
+            0.14404964447021484,
+            -0.18197059631347656,
+            -6.035717964172363,
+            -1.997762680053711,
+            -1.4801864624023438
+          ],
+          "mean": -2.8070435374975204,
+          "delta": 0.06416884064674377,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.123527991119772,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -1.2407464981079102,
+            -0.1362018585205078,
+            -5.096351623535156,
+            -3.846907615661621,
+            -3.0194942951202393,
+            -4.936194896697998,
+            -1.161081314086914,
+            -3.3743956089019775,
+            -2.361201286315918,
+            -5.219395637512207,
+            -5.4590630531311035,
+            0.3204517364501953,
+            -0.6872396469116211,
+            -5.9729132652282715,
+            -1.8798847198486328,
+            -1.6231765747070312
+          ],
+          "mean": -2.855862259864807,
+          "delta": 0.015350118279457092,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 6.059460929129273,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -1.8237276077270508,
+            -0.18433570861816406,
+            -5.166069984436035,
+            -3.8751778602600098,
+            -2.816962242126465,
+            -4.763359069824219,
+            -1.1240968704223633,
+            -3.269975423812866,
+            -2.369781494140625,
+            -4.9992876052856445,
+            -5.46604061126709,
+            0.2734251022338867,
+            -0.6958341598510742,
+            -5.875768661499023,
+            -2.0183563232421875,
+            -1.4242820739746094
+          ],
+          "mean": -2.8499769121408463,
+          "delta": 0.02123546600341797,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.765222351998091,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -1.3395423889160156,
+            -0.3709688186645508,
+            -5.301253318786621,
+            -3.807837963104248,
+            -3.2385590076446533,
+            -5.114906311035156,
+            -1.1510858535766602,
+            -3.739708662033081,
+            -2.11374568939209,
+            -5.003552436828613,
+            -5.478326320648193,
+            0.3629274368286133,
+            -0.5885076522827148,
+            -6.330913543701172,
+            -1.9188108444213867,
+            -1.5200462341308594
+          ],
+          "mean": -2.9159273505210876,
+          "delta": -0.044714972376823425,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.132570548914373,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -0.9463224411010742,
+            -0.07042598724365234,
+            -5.235774040222168,
+            -3.8642001152038574,
+            -2.8928706645965576,
+            -4.933673858642578,
+            -1.1395463943481445,
+            -3.4204823970794678,
+            -1.7666683197021484,
+            -4.649666786193848,
+            -5.348103046417236,
+            0.33200836181640625,
+            -0.2258138656616211,
+            -5.900796413421631,
+            -1.7512226104736328,
+            -1.3783302307128906
+          ],
+          "mean": -2.6994930505752563,
+          "delta": 0.17171932756900787,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.877835673745722,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            2.5888023376464844,
+            2.174923896789551,
+            3.7340431213378906,
+            -0.018033981323242188,
+            0.41902923583984375,
+            4.380710601806641,
+            3.1450750827789307,
+            0.578831672668457,
+            1.8035378456115723,
+            1.418828010559082,
+            2.766620635986328,
+            1.904829978942871,
+            3.3332204818725586,
+            -1.3575875759124756,
+            1.5616655349731445,
+            0.8070430755615234
+          ],
+          "mean": 1.8275962471961975,
+          "delta": 4.698808625340462,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.135048886761069,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -1.293900489807129,
+            -0.4324150085449219,
+            -5.0622358322143555,
+            -3.7531938552856445,
+            -2.9056215286254883,
+            -4.95804500579834,
+            -1.113724708557129,
+            -3.3911476135253906,
+            -2.2626986503601074,
+            -5.439512252807617,
+            -5.828001022338867,
+            0.25928592681884766,
+            -0.5550060272216797,
+            -6.002164840698242,
+            -1.9812345504760742,
+            -1.5888547897338867
+          ],
+          "mean": -2.8942793905735016,
+          "delta": -0.023067012429237366,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 5.247394027654082,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -1.1419239044189453,
+            0.055451393127441406,
+            -5.320860385894775,
+            -3.551791191101074,
+            -2.7955925464630127,
+            -4.98804235458374,
+            -1.087193250656128,
+            -3.2004947662353516,
+            -1.9045305252075195,
+            -5.183126449584961,
+            -5.417550086975098,
+            0.2979259490966797,
+            -0.4528656005859375,
+            -6.110092639923096,
+            -1.826192855834961,
+            -1.292764663696289
+          ],
+          "mean": -2.744977742433548,
+          "delta": 0.12623463571071625,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.619675034191459,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "time": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "time_00417",
+          "clean": "The painter we saw arrived on",
+          "corrupted": "The painter we saw arrived at",
+          "labels": [
+            93199,
+            11458
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "time_00069",
+          "clean": "The teacher we saw stayed on",
+          "corrupted": "The teacher we saw stayed at",
+          "labels": [
+            6556,
+            38393
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "time_00042",
+          "clean": "The driver we saw started on",
+          "corrupted": "The driver we saw started at",
+          "labels": [
+            3729,
+            32333
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "time_00433",
+          "clean": "The clerk we saw started on",
+          "corrupted": "The clerk we saw started at",
+          "labels": [
+            93199,
+            37145
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "time_00345",
+          "clean": "The mover we saw started on",
+          "corrupted": "The mover we saw started at",
+          "labels": [
+            6556,
+            92885
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "time_00370",
+          "clean": "The nurse we saw stayed on",
+          "corrupted": "The nurse we saw stayed at",
+          "labels": [
+            11458,
+            37145
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "time_00204",
+          "clean": "The manager we saw arrived on",
+          "corrupted": "The manager we saw arrived at",
+          "labels": [
+            93199,
+            38393
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "time_00282",
+          "clean": "The worker we saw stayed on",
+          "corrupted": "The worker we saw stayed at",
+          "labels": [
+            11458,
+            37145
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "time_00480",
+          "clean": "The teacher we saw started on",
+          "corrupted": "The teacher we saw started at",
+          "labels": [
+            3729,
+            37145
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "time_00076",
+          "clean": "The nurse we saw arrived on",
+          "corrupted": "The nurse we saw arrived at",
+          "labels": [
+            93199,
+            37145
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "time_00428",
+          "clean": "The manager we saw arrived on",
+          "corrupted": "The manager we saw arrived at",
+          "labels": [
+            32333,
+            37145
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "time_00420",
+          "clean": "The worker we saw stayed on",
+          "corrupted": "The worker we saw stayed at",
+          "labels": [
+            6556,
+            38393
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "time_00029",
+          "clean": "The painter we saw arrived on",
+          "corrupted": "The painter we saw arrived at",
+          "labels": [
+            3729,
+            32333
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "time_00423",
+          "clean": "The builder we saw arrived on",
+          "corrupted": "The builder we saw arrived at",
+          "labels": [
+            6556,
+            92885
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "time_00153",
+          "clean": "The farmer we saw arrived on",
+          "corrupted": "The farmer we saw arrived at",
+          "labels": [
+            93199,
+            11458
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "time_00375",
+          "clean": "The mover we saw stayed on",
+          "corrupted": "The mover we saw stayed at",
+          "labels": [
+            32333,
+            37145
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          1.6396865844726562,
+          3.912611961364746,
+          1.9178400039672852,
+          1.712677001953125,
+          1.4873895645141602,
+          2.8911848068237305,
+          3.8397436141967773,
+          2.4171838760375977,
+          2.2474746704101562,
+          0.9445972442626953,
+          0.485504150390625,
+          3.0496435165405273,
+          0.3382892608642578,
+          1.545827865600586,
+          2.5590343475341797,
+          1.8164405822753906
+        ],
+        "mean": 2.050320565700531
+      },
+      "empty": {
+        "values": [
+          -5.329974174499512,
+          -0.05819892883300781,
+          -0.30169010162353516,
+          -6.278680801391602,
+          -0.5002727508544922,
+          -3.1283063888549805,
+          -6.020879745483398,
+          -2.7240514755249023,
+          -0.7567663192749023,
+          -9.854944229125977,
+          -1.0334205627441406,
+          -2.5208969116210938,
+          -0.5575542449951172,
+          -1.6075763702392578,
+          -4.7061967849731445,
+          -0.16880035400390625
+        ],
+        "mean": -2.8467631340026855
+      },
+      "baseline_seconds": 5.349646277260035,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            2.259089469909668,
+            3.075380325317383,
+            1.7587547302246094,
+            3.780076026916504,
+            1.5042667388916016,
+            3.816080093383789,
+            5.397773742675781,
+            2.889235496520996,
+            1.3448286056518555,
+            1.021484375,
+            0.3485736846923828,
+            1.290231704711914,
+            0.9605340957641602,
+            1.2088088989257812,
+            3.4539079666137695,
+            3.1144065856933594
+          ],
+          "mean": 2.326464533805847,
+          "delta": 5.173227667808533,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.268604869022965,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            -0.6284351348876953,
+            4.503530502319336,
+            1.2044219970703125,
+            1.1652650833129883,
+            2.1370458602905273,
+            2.232206344604492,
+            3.2233753204345703,
+            0.9235754013061523,
+            1.3788480758666992,
+            -1.0028972625732422,
+            0.8635730743408203,
+            2.584066390991211,
+            -0.03934955596923828,
+            0.6668109893798828,
+            -0.998927116394043,
+            1.6390151977539062
+          ],
+          "mean": 1.2407578229904175,
+          "delta": 4.087520956993103,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.545009073801339,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            1.8352537155151367,
+            5.791765213012695,
+            1.363851547241211,
+            4.256911754608154,
+            1.6087331771850586,
+            3.8044357299804688,
+            5.213133811950684,
+            2.4207887649536133,
+            0.9151287078857422,
+            3.537938117980957,
+            0.14354705810546875,
+            3.618210792541504,
+            2.1184892654418945,
+            1.0528688430786133,
+            3.9085474014282227,
+            2.9490394592285156
+          ],
+          "mean": 2.783665210008621,
+          "delta": 5.630428344011307,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.119662403129041,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -2.9542903900146484,
+            -0.5076885223388672,
+            1.4362564086914062,
+            -5.160543441772461,
+            0.1677722930908203,
+            -2.6796875,
+            -3.136021614074707,
+            -1.817276954650879,
+            1.4586076736450195,
+            -5.120142936706543,
+            -0.7432355880737305,
+            -1.6111478805541992,
+            0.7474441528320312,
+            -1.5058984756469727,
+            -3.653061866760254,
+            -0.17095184326171875
+          ],
+          "mean": -1.5781166553497314,
+          "delta": 1.268646478652954,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.2309044022113085,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            2.273601531982422,
+            4.622287750244141,
+            0.9614086151123047,
+            2.3456296920776367,
+            1.324911117553711,
+            2.75644588470459,
+            7.5102081298828125,
+            2.391256332397461,
+            2.0546817779541016,
+            3.060643196105957,
+            1.1505985260009766,
+            3.3876495361328125,
+            1.2216320037841797,
+            3.4152326583862305,
+            2.426898956298828,
+            2.386127471923828
+          ],
+          "mean": 2.7055758237838745,
+          "delta": 5.55233895778656,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.563615211285651,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            2.557252883911133,
+            4.8249053955078125,
+            1.9461874961853027,
+            2.5316781997680664,
+            2.2504396438598633,
+            3.537891387939453,
+            4.54508113861084,
+            2.193756103515625,
+            2.4072656631469727,
+            0.5488157272338867,
+            0.31146812438964844,
+            3.431659698486328,
+            1.0299005508422852,
+            2.2566614151000977,
+            2.8123388290405273,
+            2.3912830352783203
+          ],
+          "mean": 2.47353658080101,
+          "delta": 5.320299714803696,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.120594490785152,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            1.4216270446777344,
+            5.382571220397949,
+            2.0631446838378906,
+            0.3912925720214844,
+            1.2208032608032227,
+            2.098024368286133,
+            4.056394577026367,
+            0.47934913635253906,
+            2.7192602157592773,
+            2.445582389831543,
+            1.0054397583007812,
+            4.282634735107422,
+            1.9026241302490234,
+            3.151455879211426,
+            1.8366308212280273,
+            0.6808462142944336
+          ],
+          "mean": 2.1961050629615784,
+          "delta": 5.042868196964264,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.237936406861991,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            2.3374223709106445,
+            5.155214309692383,
+            0.9147148132324219,
+            3.0994176864624023,
+            2.989386558532715,
+            2.8969202041625977,
+            6.716279983520508,
+            1.4200983047485352,
+            2.470245361328125,
+            2.8375959396362305,
+            0.9697360992431641,
+            3.8103599548339844,
+            0.3474588394165039,
+            3.2618274688720703,
+            3.321549415588379,
+            2.5466318130493164
+          ],
+          "mean": 2.818428695201874,
+          "delta": 5.665191829204559,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.589498416986316,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            1.7278156280517578,
+            4.89845085144043,
+            1.609731674194336,
+            2.945981025695801,
+            2.17179012298584,
+            1.82550048828125,
+            4.60933780670166,
+            1.8567371368408203,
+            4.0519304275512695,
+            -0.18746089935302734,
+            0.2861957550048828,
+            3.0994625091552734,
+            1.033609390258789,
+            2.425823211669922,
+            2.696621894836426,
+            1.7733125686645508
+          ],
+          "mean": 2.301552474498749,
+          "delta": 5.148315608501434,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.129338568076491,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            4.578240871429443,
+            3.2732810974121094,
+            1.1817731857299805,
+            0.22208213806152344,
+            1.4573097229003906,
+            1.99560546875,
+            6.613592147827148,
+            0.7290811538696289,
+            3.165019989013672,
+            1.1322813034057617,
+            -0.0823221206665039,
+            1.2516098022460938,
+            -0.6232089996337891,
+            2.3750486373901367,
+            3.9997072219848633,
+            1.4760122299194336
+          ],
+          "mean": 2.0465696156024933,
+          "delta": 4.893332749605179,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 5.245658661238849,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    },
+    "topic": {
+      "prompts": [
+        {
+          "row": 0,
+          "base_id": "topic_00314",
+          "clean": "The baker we saw wrote about the",
+          "corrupted": "The baker we saw wrote in the",
+          "labels": [
+            4522,
+            2906
+          ]
+        },
+        {
+          "row": 1,
+          "base_id": "topic_00267",
+          "clean": "The mover we saw spoke about the",
+          "corrupted": "The mover we saw spoke in the",
+          "labels": [
+            3383,
+            9780
+          ]
+        },
+        {
+          "row": 2,
+          "base_id": "topic_00163",
+          "clean": "The chef we saw spoke about the",
+          "corrupted": "The chef we saw spoke to the",
+          "labels": [
+            2329,
+            6645
+          ]
+        },
+        {
+          "row": 3,
+          "base_id": "topic_00680",
+          "clean": "The baker we saw reported about the",
+          "corrupted": "The baker we saw reported to the",
+          "labels": [
+            5795,
+            5579
+          ]
+        },
+        {
+          "row": 4,
+          "base_id": "topic_00287",
+          "clean": "The busy we saw talked about the",
+          "corrupted": "The busy we saw talked to the",
+          "labels": [
+            4522,
+            1682
+          ]
+        },
+        {
+          "row": 5,
+          "base_id": "topic_00439",
+          "clean": "The artist we saw reported about the",
+          "corrupted": "The artist we saw reported to the",
+          "labels": [
+            5795,
+            6645
+          ]
+        },
+        {
+          "row": 6,
+          "base_id": "topic_00452",
+          "clean": "The builder we saw spoke about the",
+          "corrupted": "The builder we saw spoke to the",
+          "labels": [
+            5912,
+            11864
+          ]
+        },
+        {
+          "row": 7,
+          "base_id": "topic_00659",
+          "clean": "The guard we saw wrote about the",
+          "corrupted": "The guard we saw wrote to the",
+          "labels": [
+            4265,
+            44257
+          ]
+        },
+        {
+          "row": 8,
+          "base_id": "topic_00179",
+          "clean": "The teacher we saw reported about the",
+          "corrupted": "The teacher we saw reported in the",
+          "labels": [
+            4522,
+            3054
+          ]
+        },
+        {
+          "row": 9,
+          "base_id": "topic_00504",
+          "clean": "The clerk we saw talked about the",
+          "corrupted": "The clerk we saw talked in the",
+          "labels": [
+            2329,
+            5163
+          ]
+        },
+        {
+          "row": 10,
+          "base_id": "topic_00008",
+          "clean": "The painter we saw talked about the",
+          "corrupted": "The painter we saw talked to the",
+          "labels": [
+            4265,
+            36400
+          ]
+        },
+        {
+          "row": 11,
+          "base_id": "topic_00069",
+          "clean": "The driver we saw spoke about the",
+          "corrupted": "The driver we saw spoke in the",
+          "labels": [
+            3119,
+            5163
+          ]
+        },
+        {
+          "row": 12,
+          "base_id": "topic_00270",
+          "clean": "The chef we saw spoke about the",
+          "corrupted": "The chef we saw spoke to the",
+          "labels": [
+            8039,
+            7616
+          ]
+        },
+        {
+          "row": 13,
+          "base_id": "topic_00226",
+          "clean": "The painter we saw talked about the",
+          "corrupted": "The painter we saw talked to the",
+          "labels": [
+            3383,
+            44257
+          ]
+        },
+        {
+          "row": 14,
+          "base_id": "topic_00651",
+          "clean": "The busy we saw talked about the",
+          "corrupted": "The busy we saw talked in the",
+          "labels": [
+            5214,
+            19277
+          ]
+        },
+        {
+          "row": 15,
+          "base_id": "topic_00458",
+          "clean": "The chef we saw talked about the",
+          "corrupted": "The chef we saw talked in the",
+          "labels": [
+            3119,
+            6118
+          ]
+        }
+      ],
+      "rejected_before_cutoff": [],
+      "available_rows": 50,
+      "baseline": {
+        "values": [
+          0.061809539794921875,
+          1.386164665222168,
+          2.664518356323242,
+          0.5896968841552734,
+          1.2178773880004883,
+          -0.23911571502685547,
+          0.2299213409423828,
+          3.8767080307006836,
+          1.320146083831787,
+          1.4935188293457031,
+          2.914997100830078,
+          2.5312156677246094,
+          3.3627405166625977,
+          4.352400779724121,
+          1.764169692993164,
+          1.3920788764953613
+        ],
+        "mean": 1.807428002357483
+      },
+      "empty": {
+        "values": [
+          -4.11936092376709,
+          -2.5402450561523438,
+          -3.7832794189453125,
+          -4.068584442138672,
+          -1.5422258377075195,
+          -6.947089195251465,
+          -5.094025135040283,
+          -2.746058464050293,
+          -5.536467552185059,
+          -4.449217796325684,
+          -4.547165870666504,
+          -3.4663124084472656,
+          -4.877251625061035,
+          -3.871821403503418,
+          -3.9858384132385254,
+          -5.699977874755859
+        ],
+        "mean": -4.2046825885772705
+      },
+      "baseline_seconds": 6.183635158929974,
+      "candidates": {
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/beneficiary_v1_s0_results.json": {
+          "task": "beneficiary",
+          "values": [
+            -1.9105639457702637,
+            -1.4269394874572754,
+            2.044483184814453,
+            -1.462956428527832,
+            -0.7165212631225586,
+            -2.744218349456787,
+            -0.9244651794433594,
+            1.4004449844360352,
+            -2.363920211791992,
+            -0.5723047256469727,
+            0.6636543273925781,
+            -0.6201953887939453,
+            2.7130517959594727,
+            1.0099096298217773,
+            1.7338666915893555,
+            -1.1092243194580078
+          ],
+          "mean": -0.26786866784095764,
+          "delta": 3.936813920736313,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.553065269254148,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 246,
+            "edges": 3819
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/goal_v1_s0_results.json": {
+          "task": "goal",
+          "values": [
+            1.6672415733337402,
+            0.09843063354492188,
+            -0.046715736389160156,
+            -1.324183464050293,
+            0.6401042938232422,
+            -2.8039278984069824,
+            -1.2662835121154785,
+            0.8054981231689453,
+            -0.11935043334960938,
+            0.2429819107055664,
+            -0.6500730514526367,
+            2.767697334289551,
+            1.3796148300170898,
+            0.3626432418823242,
+            0.14922237396240234,
+            -0.48742008209228516
+          ],
+          "mean": 0.08846750855445862,
+          "delta": 4.293150097131729,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.116157833021134,
+          "before_prune": {
+            "nodes": 305,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 255,
+            "edges": 3839
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/instrument_v1_s0_results.json": {
+          "task": "instrument",
+          "values": [
+            -2.797555446624756,
+            0.11527538299560547,
+            -0.1230306625366211,
+            -0.38890647888183594,
+            1.7325525283813477,
+            0.4536705017089844,
+            -1.4803361892700195,
+            1.5415935516357422,
+            0.22652816772460938,
+            0.3045921325683594,
+            -1.1291723251342773,
+            0.31849098205566406,
+            2.8794736862182617,
+            -0.5312671661376953,
+            0.7474040985107422,
+            -1.0959100723266602
+          ],
+          "mean": 0.0483376681804657,
+          "delta": 4.253020256757736,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.852673477027565,
+          "before_prune": {
+            "nodes": 301,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 249,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/ioi_v1_s0_results.json": {
+          "task": "ioi",
+          "values": [
+            -4.006509304046631,
+            -2.3899612426757812,
+            -2.9881935119628906,
+            -4.0074968338012695,
+            -2.0176143646240234,
+            -6.668335914611816,
+            -4.911913871765137,
+            -3.495542526245117,
+            -6.063226222991943,
+            -5.154082298278809,
+            -3.757720947265625,
+            -3.815739631652832,
+            -4.98900032043457,
+            -3.7736425399780273,
+            -4.1598381996154785,
+            -6.084468841552734
+          ],
+          "mean": -4.267705410718918,
+          "delta": -0.06302282214164734,
+          "passed_behav": false,
+          "passed_causal": false,
+          "accepted": false,
+          "seconds": 4.129883082117885,
+          "before_prune": {
+            "nodes": 275,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 210,
+            "edges": 3798
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/location_v1_s0_results.json": {
+          "task": "location",
+          "values": [
+            -1.3692502975463867,
+            -0.6709733009338379,
+            -1.1161508560180664,
+            -2.4606080055236816,
+            0.5095787048339844,
+            -3.2414779663085938,
+            -2.7825117111206055,
+            1.2850260734558105,
+            0.722691535949707,
+            -1.0014896392822266,
+            0.7447004318237305,
+            0.22716426849365234,
+            0.7585811614990234,
+            1.4782981872558594,
+            0.6474094390869141,
+            1.838785171508789
+          ],
+          "mean": -0.2768891751766205,
+          "delta": 3.92779341340065,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.250811117235571,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 244,
+            "edges": 3869
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/path_v1_s0_results.json": {
+          "task": "path",
+          "values": [
+            -0.1978912353515625,
+            1.2473382949829102,
+            -1.312673568725586,
+            -2.544187545776367,
+            0.2864389419555664,
+            -2.296168327331543,
+            -1.561025619506836,
+            1.5575237274169922,
+            -1.006568431854248,
+            -2.1254892349243164,
+            1.355330467224121,
+            -1.4202957153320312,
+            -0.30113792419433594,
+            -0.3593616485595703,
+            0.2447643280029297,
+            -0.11328792572021484
+          ],
+          "mean": -0.5341682136058807,
+          "delta": 3.6705143749713898,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.946949300821871,
+          "before_prune": {
+            "nodes": 284,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3775
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/source_v1_s0_results.json": {
+          "task": "source",
+          "values": [
+            -2.3242197036743164,
+            -0.4276576042175293,
+            -1.2919130325317383,
+            1.8472871780395508,
+            0.16698169708251953,
+            -0.07567214965820312,
+            -1.7458000183105469,
+            1.0714774131774902,
+            0.2855253219604492,
+            0.021059036254882812,
+            -1.2466468811035156,
+            -0.0018329620361328125,
+            -1.4490165710449219,
+            0.4047966003417969,
+            -1.821828842163086,
+            0.5950126647949219
+          ],
+          "mean": -0.3745279908180237,
+          "delta": 3.830154597759247,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.574553447775543,
+          "before_prune": {
+            "nodes": 285,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 238,
+            "edges": 3838
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/sva_v1_s0_results.json": {
+          "task": "sva",
+          "values": [
+            -1.8672056198120117,
+            -2.168703079223633,
+            -1.7142925262451172,
+            -0.7770671844482422,
+            0.35959911346435547,
+            -1.9221649169921875,
+            -2.7065229415893555,
+            -0.4430665969848633,
+            -3.0854902267456055,
+            -3.4308176040649414,
+            0.2222604751586914,
+            -1.730168342590332,
+            -1.612234115600586,
+            -0.08229732513427734,
+            -2.4703521728515625,
+            0.32515525817871094
+          ],
+          "mean": -1.4439604878425598,
+          "delta": 2.7607221007347107,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 4.1192447389476,
+          "before_prune": {
+            "nodes": 282,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 235,
+            "edges": 3917
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/time_v1_s0_results.json": {
+          "task": "time",
+          "values": [
+            -2.8820629119873047,
+            -0.29929161071777344,
+            -2.109516143798828,
+            -3.5707883834838867,
+            -0.5753364562988281,
+            -5.6397809982299805,
+            -3.8288583755493164,
+            -1.5329017639160156,
+            -3.3207740783691406,
+            -3.2763233184814453,
+            -2.607027530670166,
+            0.6913261413574219,
+            -2.9828014373779297,
+            -2.4580936431884766,
+            -2.209031105041504,
+            -2.1211791038513184
+          ],
+          "mean": -2.4201525449752808,
+          "delta": 1.7845300436019897,
+          "passed_behav": false,
+          "passed_causal": true,
+          "accepted": false,
+          "seconds": 5.8992172768339515,
+          "before_prune": {
+            "nodes": 300,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 234,
+            "edges": 3731
+          }
+        },
+        "analysis/v2/Qwen2.51.5B-k4000_multi/results/topic_v1_s0_results.json": {
+          "task": "topic",
+          "values": [
+            -0.8881664276123047,
+            1.7934436798095703,
+            -1.3019609451293945,
+            1.6907901763916016,
+            0.7934236526489258,
+            -0.3169269561767578,
+            0.8530778884887695,
+            0.6008081436157227,
+            1.2468171119689941,
+            -0.6072988510131836,
+            3.1029319763183594,
+            -3.2040300369262695,
+            2.201251983642578,
+            3.1936845779418945,
+            2.1818065643310547,
+            -0.9039497375488281
+          ],
+          "mean": 0.6522314250469208,
+          "delta": 4.856914013624191,
+          "passed_behav": true,
+          "passed_causal": true,
+          "accepted": true,
+          "seconds": 4.103978106286377,
+          "before_prune": {
+            "nodes": 302,
+            "edges": 4000
+          },
+          "after_prune": {
+            "nodes": 247,
+            "edges": 3830
+          }
+        }
+      }
+    }
+  },
+  "model_load_seconds": 15.949237545952201,
+  "tokenizer": {
+    "name": "Qwen/Qwen2.5-1.5B",
+    "cls": "Qwen2TokenizerFast",
+    "vocab_digest": "b7a0d4b412fcb6918cf000fd132caad4f953b705c5922747f499e0f60ebc1615",
+    "bos_id": 151643,
+    "pad_id": 151643
+  }
+}

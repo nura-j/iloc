@@ -1,0 +1,7713 @@
+{
+ "settings": {
+  "target": "gpt2",
+  "rules": {
+   "analysis/v2/results/cross_model_types_val_task/gpt2/rules.json": "4aa1ec5c490e6f3f7309278b2a69af65549f18ca0bbf63c07e7ab7569cb98b56",
+   "analysis/v2/results/cross_model_types_val_operation/gpt2/rules.json": "fe7de31f768306c1ae713cb7161c219ee08de5e42ecfe2be75be9c3ea6827207",
+   "analysis/v2/results/learning/gpt2large/rules.json": "5a66a6b4714799b91039224b04a04a0e6c48b325b3290e4ba628dbc104cbed9f",
+   "analysis/v2/results/learning/gpt2/rules.json": "6bb9b7e3a16e67872f7b59e975862913ef7ec1384e12fd748cd87c136b09520d",
+   "analysis/v2/results/learning/Llama3.21B/rules.json": "b69388d5b837efae8fffd18ebd726955b42fbb44ea6ad38c3d87c5a8681df708",
+   "analysis/v2/results/learning/Llama3.23B/rules.json": "5291ba408acbac9c15be92f585dbaecb7786ffb067b824b482a01523d43bf40c",
+   "analysis/v2/results/learning/pythia14m/rules.json": "2722119f620dcbe628ef398eff8a6a170ea452df0091c77ed91846b4b9021ab6",
+   "analysis/v2/results/learning/pythia1b/rules.json": "680be3d62334e52efa855e614edabcd2b7d79d76fd0b98512a2b09ec43e895b1",
+   "analysis/v2/results/learning/pythia410m/rules.json": "ffce8e0ddec7015bb8805d262674042a7bcdc89bd773ab23ab849c9ae3c1fd8e",
+   "analysis/v2/results/learning/Qwen2.50.5B/rules.json": "c343adc63a2778255af3e0072891f46ce1a73b1c1f47f9672761ff2b558134db",
+   "analysis/v2/results/learning/Qwen2.51.5B/rules.json": "1c0e4372406d7ec39a982b6f80a4262c298984c3a19a19caeabd114529f2d3ee",
+   "analysis/v2/results/learning/Qwen2.53B/rules.json": "90d8be4598002ed4d4a09ddbe26deffa64f091a97d0cca2e374167534711db79",
+   "analysis/v2/results/hierarchy/verification.json": "fe59d148e93b7c47d480c7ca2ed779a7175df64e197ce8a326f500535457a2fe"
+  },
+  "methods": [
+   "B"
+  ],
+  "draws": 10,
+  "cap": 2000,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "circuits": {
+   "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json": "77cd004bbfbbcd11b704c35e2f2b3a0b6e4af2481da040c18d5d174ed9f7703c",
+   "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json": "a2ba303302a4facd995f05e67afc38f15d240186d9e1c9bca7b40a675b312842",
+   "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json": "b183a94f286e2e2a96bee014d744ba748feab836ad7ea889f608811d655fedf7",
+   "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json": "ebedec4298640106c36c2bb6fef5ff0106876686b65781e3d352a7def3718818",
+   "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json": "27c622a323ae8c21f4a29f5e072c8e9601682a9e96197239ebed053ddcf50d20",
+   "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json": "f9b290de56782fd84e4e5aedd828dc9adfe5ad2ba013a811d158ac2500f64e1b",
+   "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json": "07d1c3897c1cd84598b0ed7c7be24d7ae7db9623f4d6004ccb2328412a1207c5",
+   "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json": "06d31c22f1c91cd0b56aed10a8857390c38bf765a66e09439903e0f3448cbc01",
+   "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json": "1fec990e0af73ba85f37532758ed9ca14966913d60052792b573e48a1b821adb",
+   "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json": "d521f638183d9ef6299133cedc266bc7514e3c8a9dbd029fe56e0f3d0babaecd"
+  },
+  "prompt_files": {
+   "beneficiary": "88096eb2e36d30052c44558f53163fbc73094013462929bab29221b09ffed0cc",
+   "goal": "e2b17d0a2c931f458bf730b6fcd5cec2af00bad29f32f51c144939b19e269ccb",
+   "greaterthan": "57847175fa66532b7cf18a27bf4985aa33581b1b961ab0dbeb17eb521bb7043a",
+   "instrument": "6cddca811da13e7384c55af43535a0ce21bcffc3241542379dc6d758b1a7066f",
+   "location": "ee461cfd560c2a066fa462b8470d741a8ba6a94db3bb08eeaabc3f6d51375d79",
+   "path": "9fb1fc8e8acdd720bd845ba775dd593c09afda7d285ec70086b918e234046889",
+   "source": "dd30e6023aa888ab917c156e3d49ad4d540277f5b75efd217fb9119814d936f7",
+   "sva": "882a39a82bb2932f4d8e17f3b4a40878eb6661ea11e8bec3c49d4b4baaa7b701",
+   "time": "f279d541cd34b594a4c00d740e9cd4266a0ffaf2bf0ef4946bf0f7745603fa17",
+   "topic": "24ba844c6aace542f290b8c08a226b5648877108cad33556342c18754f3702d2"
+  }
+ },
+ "groups": {
+  "task|B|beneficiary|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, k), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|instrument|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_distinct(V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V2, induction), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|path|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V0, current_token), pb_headtype(V0, duplicate_token), pb_headtype(V2, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|source|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V2, 0.5), pb_edge(C, V0, V2), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V0, V2, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|sva|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|time|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_headtype(V0, current_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|sva|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V0, V2, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, current_token), pb_headtype(V2, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, k), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V1, duplicate_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.25), pb_headtype(V1, induction), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.5), pb_depth_le(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V0, previous_token), pb_headtype(V2, duplicate_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V0, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, induction), pb_headtype(V2, duplicate_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V1, current_token), pb_port(V1, V2, q), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_gap_le(V0, V1, 0), pb_headtype(V0, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V0, V1, 0.5), pb_gap_ge(V1, V2, 0.25), pb_gap_le(V1, V2, 0.25), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V3, V0), pb_type(V0, mlp), pb_type(V3, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_headtype(V0, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_depth_le(V1, 0.5), pb_edge(C, V1, V0), pb_headtype(V1, previous_token), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_gap_ge(V2, V1, 0.25), pb_headtype(V1, induction), pb_port(V2, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V2, 0.5), pb_edge(C, V0, V2), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V0, V2, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V2, V3), pb_headtype(V1, induction), pb_port(V2, V3, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.5), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V0, V1, 0.25), pb_headtype(V0, duplicate_token), pb_headtype(V2, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_type(V0, mlp), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, current_token), pb_headtype(V2, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V2, current_token), pb_strong(V0, V1), pb_strong(V1, V2).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, current_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, previous_token), pb_port(V2, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V0, V2), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V2, duplicate_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, current_token), pb_port(V0, V1, v), pb_strong(V2, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_edge(C, V2, V0), pb_headtype(V0, duplicate_token), pb_port(V2, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_headtype(V1, duplicate_token), pb_headtype(V2, induction), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.25), pb_distinct(V1, V2), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, duplicate_token), pb_strong(V2, V0), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|goal|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [
+    "a4.h11",
+    "m3"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 130,
+   "controls": {
+    "random": [
+     [
+      "a7.h5",
+      "m6"
+     ],
+     [
+      "a8.h7",
+      "m10"
+     ],
+     [
+      "a6.h10",
+      "m9"
+     ],
+     [
+      "a0.h11",
+      "m7"
+     ],
+     [
+      "a3.h9",
+      "m6"
+     ],
+     [
+      "a6.h1",
+      "m4"
+     ],
+     [
+      "a11.h9",
+      "m4"
+     ],
+     [
+      "a7.h6",
+      "m10"
+     ],
+     [
+      "a1.h6",
+      "m5"
+     ],
+     [
+      "a5.h11",
+      "m8"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a4.h3",
+      "m4"
+     ],
+     [
+      "a4.h3",
+      "m4"
+     ],
+     [
+      "a4.h6",
+      "m4"
+     ],
+     [
+      "a4.h9",
+      "m2"
+     ],
+     [
+      "a4.h6",
+      "m4"
+     ],
+     [
+      "a4.h8",
+      "m4"
+     ],
+     [
+      "a4.h4",
+      "m4"
+     ],
+     [
+      "a4.h4",
+      "m4"
+     ],
+     [
+      "a4.h2",
+      "m2"
+     ],
+     [
+      "a4.h4",
+      "m4"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.176693320274353,
+   "witness_effect": 0.2902113199234009,
+   "control_effects": {
+    "random": [
+     0.7443405389785767,
+     0.7930712997913361,
+     0.5096511095762253,
+     0.7833696901798248,
+     0.8719921112060547,
+     0.2731572985649109,
+     0.2731003910303116,
+     0.3232640027999878,
+     0.4897477328777313,
+     0.8330290019512177
+    ],
+    "same_layer": [
+     0.2731003910303116,
+     0.2731003910303116,
+     0.26639440655708313,
+     0.2204982340335846,
+     0.26639440655708313,
+     0.2731003910303116,
+     0.2570045739412308,
+     0.2570045739412308,
+     0.2204982340335846,
+     0.2570045739412308
+    ],
+    "top_attribution": [
+     3.287878602743149
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 29.409703983925283
+  },
+  "task|B|greaterthan|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [
+    "a10.h7",
+    "a11.h8",
+    "a5.h0",
+    "a6.h9",
+    "a7.h10",
+    "a7.h11",
+    "a7.h6",
+    "a8.h10",
+    "a8.h5",
+    "a8.h9",
+    "a9.h1",
+    "m10",
+    "m11",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "assignments": 19,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "top_attribution": [
+     [
+      "a0.h1",
+      "a10.h7",
+      "a6.h9",
+      "a7.h10",
+      "a8.h11",
+      "a9.h1",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 3.4810620695352554,
+   "control_effects": {
+    "top_attribution": [
+     4.3354993015527725
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 3.733778089750558
+  },
+  "task|B|location|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_le(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [
+    "a2.h2",
+    "m0"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a7.h4",
+      "m3"
+     ],
+     [
+      "a3.h9",
+      "m11"
+     ],
+     [
+      "a4.h9",
+      "m3"
+     ],
+     [
+      "a4.h9",
+      "m4"
+     ],
+     [
+      "a7.h7",
+      "m9"
+     ],
+     [
+      "a7.h6",
+      "m5"
+     ],
+     [
+      "a3.h1",
+      "m5"
+     ],
+     [
+      "a8.h0",
+      "m3"
+     ],
+     [
+      "a5.h10",
+      "m10"
+     ],
+     [
+      "a2.h7",
+      "m7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a2.h3",
+      "m1"
+     ],
+     [
+      "a2.h6",
+      "m1"
+     ],
+     [
+      "a2.h7",
+      "m1"
+     ],
+     [
+      "a2.h4",
+      "m1"
+     ],
+     [
+      "a2.h11",
+      "m1"
+     ],
+     [
+      "a2.h6",
+      "m1"
+     ],
+     [
+      "a2.h1",
+      "m1"
+     ],
+     [
+      "a2.h1",
+      "m1"
+     ],
+     [
+      "a2.h0",
+      "m1"
+     ],
+     [
+      "a2.h11",
+      "m1"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.5514792501926422,
+   "witness_effect": 2.4128162562847137,
+   "control_effects": {
+    "random": [
+     0.15154752135276794,
+     0.1094602644443512,
+     0.14920109510421753,
+     0.22738361358642578,
+     0.25662001967430115,
+     0.2827042043209076,
+     0.2914465069770813,
+     0.15154752135276794,
+     0.04660731554031372,
+     0.2741478681564331
+    ],
+    "same_layer": [
+     0.09910550713539124,
+     0.11625900864601135,
+     0.12711220979690552,
+     0.13125380873680115,
+     0.12711220979690552,
+     0.11625900864601135,
+     0.12632787227630615,
+     0.12632787227630615,
+     0.13038715720176697,
+     0.12711220979690552
+    ],
+    "top_attribution": [
+     2.3378185033798218
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.364673926960677
+  },
+  "task|B|topic|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.25), pb_gap_le(V1, V0, 0.5), pb_headtype(V0, induction), pb_type(V1, attn).",
+   "components": [
+    "a11.h10",
+    "a8.h10"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a10.h0",
+      "a9.h6"
+     ],
+     [
+      "a11.h9",
+      "a5.h6"
+     ],
+     [
+      "a0.h1",
+      "a7.h9"
+     ],
+     [
+      "a8.h7",
+      "a9.h3"
+     ],
+     [
+      "a6.h5",
+      "a7.h0"
+     ],
+     [
+      "a4.h7",
+      "a6.h10"
+     ],
+     [
+      "a10.h6",
+      "a4.h4"
+     ],
+     [
+      "a0.h6",
+      "a7.h9"
+     ],
+     [
+      "a0.h5",
+      "a9.h0"
+     ],
+     [
+      "a3.h5",
+      "a9.h7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a11.h4",
+      "a8.h8"
+     ],
+     [
+      "a11.h3",
+      "a8.h9"
+     ],
+     [
+      "a11.h3",
+      "a8.h9"
+     ],
+     [
+      "a11.h9",
+      "a8.h8"
+     ],
+     [
+      "a11.h8",
+      "a8.h9"
+     ],
+     [
+      "a11.h0",
+      "a8.h2"
+     ],
+     [
+      "a11.h4",
+      "a8.h4"
+     ],
+     [
+      "a11.h8",
+      "a8.h9"
+     ],
+     [
+      "a11.h0",
+      "a8.h8"
+     ],
+     [
+      "a11.h0",
+      "a8.h2"
+     ]
+    ],
+    "same_type": [
+     [
+      "a10.h0",
+      "a6.h3"
+     ],
+     [
+      "a6.h6",
+      "a9.h6"
+     ],
+     [
+      "a6.h0",
+      "a9.h6"
+     ],
+     [
+      "a10.h0",
+      "a6.h5"
+     ],
+     [
+      "a10.h7",
+      "a6.h1"
+     ],
+     [
+      "a10.h7",
+      "a7.h7"
+     ],
+     [
+      "a8.h0",
+      "a9.h6"
+     ],
+     [
+      "a10.h7",
+      "a7.h6"
+     ],
+     [
+      "a10.h0",
+      "a6.h8"
+     ],
+     [
+      "a10.h0",
+      "a7.h9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8065039813518524,
+   "witness_effect": -0.15782073140144348,
+   "control_effects": {
+    "random": [
+     0.0,
+     0.04059472680091858,
+     0.17736700177192688,
+     1.726481407880783,
+     0.45539620518684387,
+     -0.0896974503993988,
+     -0.020584315061569214,
+     -0.06956592202186584,
+     -0.07114318013191223,
+     0.03214305639266968
+    ],
+    "same_layer": [
+     0.01428636908531189,
+     0.08998569846153259,
+     0.08998569846153259,
+     0.01428636908531189,
+     0.07652813196182251,
+     -0.0014391541481018066,
+     0.0016934573650360107,
+     0.07652813196182251,
+     0.016743719577789307,
+     -0.0014391541481018066
+    ],
+    "same_type": [
+     0.0,
+     0.0072335898876190186,
+     0.006610959768295288,
+     -0.004554957151412964,
+     -0.04065525531768799,
+     -0.029660552740097046,
+     -0.0020810067653656006,
+     -0.11275467276573181,
+     0.009271115064620972,
+     0.0002250969409942627
+    ],
+    "top_attribution": [
+     4.689583480358124
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.6129721198231
+  },
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a11.h1",
+    "a2.h2",
+    "a3.h2",
+    "a4.h11",
+    "m10",
+    "m9"
+   ],
+   "assignments": 5,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a11.h8",
+      "a4.h7",
+      "a7.h3",
+      "a8.h3",
+      "m11",
+      "m6"
+     ],
+     [
+      "a10.h9",
+      "a7.h1",
+      "a7.h9",
+      "a9.h7",
+      "m7",
+      "m8"
+     ],
+     [
+      "a10.h7",
+      "a3.h9",
+      "a8.h3",
+      "a9.h5",
+      "m0",
+      "m11"
+     ],
+     [
+      "a0.h1",
+      "a0.h6",
+      "a2.h10",
+      "a9.h4",
+      "m0",
+      "m11"
+     ],
+     [
+      "a1.h11",
+      "a10.h7",
+      "a4.h6",
+      "a7.h8",
+      "m1",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "a11.h11",
+      "a4.h10",
+      "a6.h8",
+      "m3",
+      "m7"
+     ],
+     [
+      "a0.h6",
+      "a11.h10",
+      "a3.h3",
+      "a6.h8",
+      "m5",
+      "m7"
+     ],
+     [
+      "a0.h2",
+      "a10.h0",
+      "a4.h6",
+      "a9.h5",
+      "m11",
+      "m5"
+     ],
+     [
+      "a3.h3",
+      "a4.h7",
+      "a5.h6",
+      "a7.h9",
+      "m6",
+      "m8"
+     ],
+     [
+      "a3.h1",
+      "a4.h1",
+      "a5.h0",
+      "a9.h7",
+      "m0",
+      "m11"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a11.h4",
+      "a2.h0",
+      "a3.h9",
+      "a4.h0",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h8",
+      "a2.h10",
+      "a3.h8",
+      "a4.h8",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h11",
+      "a2.h5",
+      "a3.h7",
+      "a4.h8",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h10",
+      "a2.h8",
+      "a3.h10",
+      "a4.h1",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h4",
+      "a2.h10",
+      "a3.h8",
+      "a4.h9",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h2",
+      "a2.h3",
+      "a3.h5",
+      "a4.h4",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h11",
+      "a2.h7",
+      "a3.h10",
+      "a4.h7",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h10",
+      "a2.h5",
+      "a3.h11",
+      "a4.h4",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h10",
+      "a2.h11",
+      "a3.h3",
+      "a4.h5",
+      "m11",
+      "m8"
+     ],
+     [
+      "a11.h10",
+      "a2.h11",
+      "a3.h5",
+      "a4.h9",
+      "m11",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11",
+      "m3",
+      "m5",
+      "m7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9006496667861938,
+   "witness_effect": 0.6481531262397766,
+   "control_effects": {
+    "random": [
+     0.7710222005844116,
+     1.125329315662384,
+     1.5559577345848083,
+     1.545833557844162,
+     0.7455985248088837,
+     0.8027203381061554,
+     1.0157914757728577,
+     0.6812355816364288,
+     0.9895428717136383,
+     1.5509795844554901
+    ],
+    "same_layer": [
+     0.8587521612644196,
+     0.8761135637760162,
+     0.8081614971160889,
+     0.8803800344467163,
+     0.8837991654872894,
+     0.8412931561470032,
+     0.7670270502567291,
+     0.8445319831371307,
+     0.8967258930206299,
+     0.8485801815986633
+    ],
+    "top_attribution": [
+     1.5003607869148254
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.948465067893267
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "m11",
+    "m9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 130,
+   "controls": {
+    "random": [
+     [
+      "a0.h4",
+      "a5.h7",
+      "m10",
+      "m3"
+     ],
+     [
+      "a11.h11",
+      "a6.h4",
+      "m10",
+      "m2"
+     ],
+     [
+      "a1.h0",
+      "a7.h11",
+      "m0",
+      "m5"
+     ],
+     [
+      "a10.h11",
+      "a3.h7",
+      "m0",
+      "m7"
+     ],
+     [
+      "a1.h7",
+      "a8.h6",
+      "m1",
+      "m5"
+     ],
+     [
+      "a11.h3",
+      "a2.h3",
+      "m0",
+      "m10"
+     ],
+     [
+      "a1.h4",
+      "a3.h11",
+      "m1",
+      "m2"
+     ],
+     [
+      "a1.h5",
+      "a8.h7",
+      "m1",
+      "m5"
+     ],
+     [
+      "a10.h0",
+      "a8.h10",
+      "m5",
+      "m8"
+     ],
+     [
+      "a7.h3",
+      "a7.h6",
+      "m1",
+      "m10"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a2.h11",
+      "a3.h5",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h11",
+      "a3.h9",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h10",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h8",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h4",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h9",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h8",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h9",
+      "a3.h8",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h8",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h0",
+      "a3.h11",
+      "m10",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m5",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.176693320274353,
+   "witness_effect": 0.8610654920339584,
+   "control_effects": {
+    "random": [
+     0.37177667021751404,
+     0.5316702425479889,
+     3.3525692522525787,
+     3.3257551789283752,
+     0.6954763829708099,
+     3.4003087878227234,
+     0.5270012617111206,
+     1.224837601184845,
+     1.2079700529575348,
+     0.37330859899520874
+    ],
+    "same_layer": [
+     1.071234256029129,
+     1.1463401317596436,
+     1.087625190615654,
+     1.1792425215244293,
+     1.0833370089530945,
+     1.087625190615654,
+     1.1557831317186356,
+     1.1410330682992935,
+     1.1557831317186356,
+     1.0806342363357544
+    ],
+    "top_attribution": [
+     3.2528076767921448
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.263106716796756
+  },
+  "operation|B|greaterthan|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [
+    "a10.h7",
+    "a11.h8",
+    "a5.h0",
+    "a6.h9",
+    "a7.h10",
+    "a7.h11",
+    "a7.h6",
+    "a8.h10",
+    "a8.h5",
+    "a8.h9",
+    "a9.h1",
+    "m10",
+    "m11",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "assignments": 19,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "top_attribution": [
+     [
+      "a0.h1",
+      "a10.h7",
+      "a6.h9",
+      "a7.h10",
+      "a8.h11",
+      "a9.h1",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 3.4810620695352554,
+   "control_effects": {
+    "top_attribution": [
+     4.3354993015527725
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 3.7362131802365184
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "a3.h7",
+    "a4.h11",
+    "m10",
+    "m11",
+    "m9"
+   ],
+   "assignments": 8,
+   "truncated": false,
+   "n_components": 123,
+   "controls": {
+    "random": [
+     [
+      "a10.h4",
+      "a4.h5",
+      "a6.h3",
+      "a9.h0",
+      "m0",
+      "m1",
+      "m4"
+     ],
+     [
+      "a1.h5",
+      "a6.h1",
+      "a6.h4",
+      "a8.h9",
+      "m1",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h6",
+      "a2.h11",
+      "a4.h7",
+      "a5.h10",
+      "m0",
+      "m3",
+      "m7"
+     ],
+     [
+      "a5.h10",
+      "a6.h3",
+      "a7.h9",
+      "a9.h0",
+      "m1",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h11",
+      "a8.h11",
+      "a8.h4",
+      "a9.h5",
+      "m0",
+      "m3",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a0.h2",
+      "a7.h4",
+      "a8.h11",
+      "m3",
+      "m5",
+      "m8"
+     ],
+     [
+      "a1.h1",
+      "a1.h3",
+      "a1.h7",
+      "a8.h10",
+      "m2",
+      "m7",
+      "m8"
+     ],
+     [
+      "a2.h0",
+      "a4.h1",
+      "a5.h7",
+      "a8.h6",
+      "m2",
+      "m5",
+      "m6"
+     ],
+     [
+      "a0.h5",
+      "a11.h4",
+      "a5.h6",
+      "a7.h8",
+      "m1",
+      "m3",
+      "m4"
+     ],
+     [
+      "a1.h11",
+      "a10.h10",
+      "a6.h1",
+      "a7.h9",
+      "m0",
+      "m2",
+      "m5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m2",
+      "m4",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.1135365962982178,
+   "witness_effect": 1.9943405985832214,
+   "control_effects": {
+    "random": [
+     4.539598077535629,
+     1.794970154762268,
+     4.507820397615433,
+     2.1475212275981903,
+     4.560488045215607,
+     1.8137921690940857,
+     2.031233847141266,
+     2.1547860503196716,
+     1.9287913143634796,
+     4.573351740837097
+    ],
+    "top_attribution": [
+     4.5335380136966705
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.426089820917696
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "a3.h7",
+    "a4.h11",
+    "m10",
+    "m11",
+    "m9"
+   ],
+   "assignments": 6,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a3.h9",
+      "a6.h11",
+      "a7.h6",
+      "a8.h2",
+      "m0",
+      "m1",
+      "m2"
+     ],
+     [
+      "a5.h3",
+      "a6.h10",
+      "a6.h5",
+      "a7.h1",
+      "m1",
+      "m6",
+      "m8"
+     ],
+     [
+      "a4.h1",
+      "a7.h8",
+      "a8.h3",
+      "a8.h6",
+      "m1",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h4",
+      "a3.h6",
+      "a4.h8",
+      "a7.h9",
+      "m3",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h2",
+      "a11.h1",
+      "a11.h3",
+      "a3.h11",
+      "m0",
+      "m3",
+      "m5"
+     ],
+     [
+      "a11.h11",
+      "a5.h6",
+      "a6.h10",
+      "a8.h9",
+      "m0",
+      "m1",
+      "m8"
+     ],
+     [
+      "a2.h11",
+      "a2.h3",
+      "a6.h4",
+      "a9.h2",
+      "m0",
+      "m2",
+      "m4"
+     ],
+     [
+      "a0.h2",
+      "a1.h10",
+      "a2.h0",
+      "a8.h8",
+      "m5",
+      "m6",
+      "m7"
+     ],
+     [
+      "a2.h5",
+      "a4.h3",
+      "a5.h8",
+      "a7.h5",
+      "m3",
+      "m5",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a10.h9",
+      "a4.h9",
+      "a5.h11",
+      "m0",
+      "m6",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m2",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.5514792501926422,
+   "witness_effect": 0.46634796261787415,
+   "control_effects": {
+    "random": [
+     2.3347022235393524,
+     1.0378587543964386,
+     0.7233289480209351,
+     0.9665539264678955,
+     2.3911977410316467,
+     2.37367582321167,
+     2.4309950172901154,
+     1.0836612284183502,
+     1.045841932296753,
+     2.415438324213028
+    ],
+    "top_attribution": [
+     2.400178849697113
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.087839185725898
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "m11",
+    "m9"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 119,
+   "controls": {
+    "random": [
+     [
+      "a2.h11",
+      "a2.h5",
+      "m0",
+      "m7"
+     ],
+     [
+      "a8.h5",
+      "a9.h5",
+      "m10",
+      "m3"
+     ],
+     [
+      "a0.h10",
+      "a4.h5",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h4",
+      "a6.h0",
+      "m4",
+      "m5"
+     ],
+     [
+      "a0.h11",
+      "a2.h1",
+      "m0",
+      "m2"
+     ],
+     [
+      "a10.h4",
+      "a8.h2",
+      "m6",
+      "m7"
+     ],
+     [
+      "a6.h6",
+      "a6.h8",
+      "m3",
+      "m5"
+     ],
+     [
+      "a5.h4",
+      "a6.h1",
+      "m1",
+      "m10"
+     ],
+     [
+      "a11.h2",
+      "a3.h8",
+      "m1",
+      "m5"
+     ],
+     [
+      "a0.h11",
+      "a9.h3",
+      "m1",
+      "m10"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a2.h4",
+      "a3.h11",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h8",
+      "a3.h10",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h7",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h9",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h11",
+      "a3.h10",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h6",
+      "a3.h11",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h4",
+      "a3.h11",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h1",
+      "a3.h7",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h6",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h7",
+      "a3.h8",
+      "m10",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m3",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.317640021443367,
+   "witness_effect": 0.5040821582078934,
+   "control_effects": {
+    "random": [
+     1.3157842308282852,
+     0.1791096329689026,
+     0.09869401156902313,
+     0.27853989601135254,
+     1.3147886842489243,
+     0.24380739033222198,
+     0.3587855398654938,
+     0.3667220026254654,
+     0.41467882692813873,
+     0.4048267900943756
+    ],
+    "same_layer": [
+     0.11748063564300537,
+     0.089602530002594,
+     0.2086714208126068,
+     0.16524770855903625,
+     0.09047771990299225,
+     0.12008608877658844,
+     0.11748063564300537,
+     0.19753120839595795,
+     0.12745793163776398,
+     0.11141122877597809
+    ],
+    "top_attribution": [
+     1.2410989254713058
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.440041502937675
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "a3.h7",
+    "a4.h11",
+    "a9.h3",
+    "m10",
+    "m11",
+    "m9"
+   ],
+   "assignments": 9,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a1.h5",
+      "a4.h4",
+      "a5.h7",
+      "a7.h3",
+      "a7.h5",
+      "m4",
+      "m6",
+      "m7"
+     ],
+     [
+      "a1.h4",
+      "a5.h2",
+      "a7.h4",
+      "a9.h0",
+      "a9.h10",
+      "m0",
+      "m1",
+      "m5"
+     ],
+     [
+      "a1.h3",
+      "a11.h0",
+      "a4.h1",
+      "a4.h3",
+      "a7.h3",
+      "m1",
+      "m2",
+      "m8"
+     ],
+     [
+      "a0.h9",
+      "a1.h3",
+      "a10.h9",
+      "a11.h0",
+      "a2.h5",
+      "m5",
+      "m7",
+      "m8"
+     ],
+     [
+      "a1.h2",
+      "a1.h5",
+      "a1.h7",
+      "a10.h11",
+      "a10.h4",
+      "m1",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h3",
+      "a11.h4",
+      "a2.h0",
+      "a7.h1",
+      "a8.h9",
+      "m4",
+      "m5",
+      "m7"
+     ],
+     [
+      "a0.h9",
+      "a1.h9",
+      "a5.h3",
+      "a7.h4",
+      "a8.h4",
+      "m0",
+      "m2",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a11.h8",
+      "a2.h5",
+      "a7.h4",
+      "a8.h8",
+      "m0",
+      "m3",
+      "m7"
+     ],
+     [
+      "a2.h11",
+      "a2.h6",
+      "a5.h7",
+      "a6.h6",
+      "a8.h0",
+      "m0",
+      "m3",
+      "m6"
+     ],
+     [
+      "a1.h2",
+      "a3.h9",
+      "a4.h0",
+      "a4.h3",
+      "a8.h0",
+      "m3",
+      "m4",
+      "m5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a8.h7",
+      "m0",
+      "m1",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.0025790631771087646,
+   "witness_effect": 0.8034737706184387,
+   "control_effects": {
+    "random": [
+     0.6519089639186859,
+     1.3489891588687897,
+     0.38046589493751526,
+     0.34925124049186707,
+     0.6543033719062805,
+     0.4282955825328827,
+     1.3269149661064148,
+     1.342111974954605,
+     1.3319262266159058,
+     0.7572266161441803
+    ],
+    "top_attribution": [
+     1.3239925503730774
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.25226104212925
+  },
+  "operation|B|time|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "time",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a3.h7",
+    "m10"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 132,
+   "controls": {
+    "random": [
+     [
+      "a4.h9",
+      "m11"
+     ],
+     [
+      "a1.h10",
+      "m1"
+     ],
+     [
+      "a5.h4",
+      "m1"
+     ],
+     [
+      "a6.h11",
+      "m5"
+     ],
+     [
+      "a5.h4",
+      "m4"
+     ],
+     [
+      "a2.h11",
+      "m8"
+     ],
+     [
+      "a4.h3",
+      "m1"
+     ],
+     [
+      "a2.h4",
+      "m9"
+     ],
+     [
+      "a2.h8",
+      "m8"
+     ],
+     [
+      "a4.h9",
+      "m11"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a3.h6",
+      "m11"
+     ],
+     [
+      "a3.h10",
+      "m9"
+     ],
+     [
+      "a3.h5",
+      "m9"
+     ],
+     [
+      "a3.h6",
+      "m9"
+     ],
+     [
+      "a3.h3",
+      "m9"
+     ],
+     [
+      "a3.h11",
+      "m9"
+     ],
+     [
+      "a3.h11",
+      "m11"
+     ],
+     [
+      "a3.h8",
+      "m11"
+     ],
+     [
+      "a3.h2",
+      "m11"
+     ],
+     [
+      "a3.h9",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m7"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8476201295852661,
+   "witness_effect": 0.5903593003749847,
+   "control_effects": {
+    "random": [
+     0.37492454051971436,
+     0.09441787004470825,
+     0.08546492457389832,
+     0.042467087507247925,
+     0.20968306064605713,
+     0.6746484637260437,
+     0.09366801381111145,
+     0.7701911330223083,
+     0.675460547208786,
+     0.37492454051971436
+    ],
+    "same_layer": [
+     0.3631446957588196,
+     0.749255895614624,
+     0.753122091293335,
+     0.7534278333187103,
+     0.7586326599121094,
+     0.7605774104595184,
+     0.36948269605636597,
+     0.37232506275177,
+     0.36786949634552,
+     0.7856107354164124
+    ],
+    "top_attribution": [
+     3.127289742231369
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.524082467891276
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "m9"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a2.h5",
+      "a9.h4",
+      "m11"
+     ],
+     [
+      "a5.h7",
+      "a9.h10",
+      "m3"
+     ],
+     [
+      "a2.h5",
+      "a4.h5",
+      "m4"
+     ],
+     [
+      "a10.h3",
+      "a7.h8",
+      "m6"
+     ],
+     [
+      "a2.h6",
+      "a9.h10",
+      "m0"
+     ],
+     [
+      "a2.h5",
+      "a9.h5",
+      "m6"
+     ],
+     [
+      "a0.h11",
+      "a4.h3",
+      "m5"
+     ],
+     [
+      "a3.h1",
+      "a5.h10",
+      "m1"
+     ],
+     [
+      "a1.h8",
+      "a7.h8",
+      "m0"
+     ],
+     [
+      "a3.h7",
+      "a5.h6",
+      "m5"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a2.h8",
+      "a3.h3",
+      "m8"
+     ],
+     [
+      "a2.h6",
+      "a3.h11",
+      "m10"
+     ],
+     [
+      "a2.h1",
+      "a3.h6",
+      "m10"
+     ],
+     [
+      "a2.h7",
+      "a3.h1",
+      "m10"
+     ],
+     [
+      "a2.h5",
+      "a3.h11",
+      "m10"
+     ],
+     [
+      "a2.h0",
+      "a3.h10",
+      "m8"
+     ],
+     [
+      "a2.h6",
+      "a3.h1",
+      "m8"
+     ],
+     [
+      "a2.h10",
+      "a3.h11",
+      "m10"
+     ],
+     [
+      "a2.h0",
+      "a3.h9",
+      "m10"
+     ],
+     [
+      "a2.h6",
+      "a3.h1",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8065039813518524,
+   "witness_effect": 1.2577992677688599,
+   "control_effects": {
+    "random": [
+     0.5447583198547363,
+     1.389959067106247,
+     1.1673524677753448,
+     0.2539586126804352,
+     4.704452812671661,
+     0.2691630423069,
+     0.522680252790451,
+     0.281087726354599,
+     4.6984840631484985,
+     0.6701098680496216
+    ],
+    "same_layer": [
+     1.284827083349228,
+     0.5693126618862152,
+     0.5651260316371918,
+     0.5639118254184723,
+     0.6045721173286438,
+     1.1601288616657257,
+     1.2269561290740967,
+     0.561383068561554,
+     0.5331554114818573,
+     1.2269561290740967
+    ],
+    "top_attribution": [
+     4.7847645580768585
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.502781781367958
+  },
+  "source|B|beneficiary|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V0, V1, 0.5), pb_gap_le(V1, V2, 0), pb_headtype(V1, induction), pb_port(V0, V1, q).",
+   "components": [
+    "a10.h7",
+    "a11.h10",
+    "m10",
+    "m11",
+    "m3"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a0.h5",
+      "a8.h4",
+      "m0",
+      "m7",
+      "m8"
+     ],
+     [
+      "a6.h11",
+      "a9.h4",
+      "m1",
+      "m2",
+      "m9"
+     ],
+     [
+      "a1.h2",
+      "a4.h3",
+      "m0",
+      "m2",
+      "m4"
+     ],
+     [
+      "a2.h11",
+      "a8.h10",
+      "m1",
+      "m2",
+      "m4"
+     ],
+     [
+      "a5.h10",
+      "a5.h7",
+      "m1",
+      "m5",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a3.h10",
+      "m1",
+      "m6",
+      "m8"
+     ],
+     [
+      "a3.h11",
+      "a9.h10",
+      "m2",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h7",
+      "a4.h9",
+      "m0",
+      "m5",
+      "m9"
+     ],
+     [
+      "a6.h8",
+      "a8.h8",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a2.h4",
+      "a4.h11",
+      "m2",
+      "m4",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11",
+      "m5",
+      "m7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9006496667861938,
+   "witness_effect": 0.6522465348243713,
+   "control_effects": {
+    "random": [
+     1.5176708698272705,
+     0.5485807955265045,
+     1.510906606912613,
+     0.4104267954826355,
+     1.0594925284385681,
+     1.0309681594371796,
+     0.9406980276107788,
+     1.5343864560127258,
+     1.3493162393569946,
+     0.9059389531612396
+    ],
+    "top_attribution": [
+     1.510320246219635
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 15.893931622151285
+  },
+  "source|B|beneficiary|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V0, induction), pb_type(V2, mlp).",
+   "components": [
+    "a10.h7",
+    "a11.h10",
+    "a5.h0",
+    "m10",
+    "m11",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ],
+   "assignments": 8,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a0.h2",
+      "a1.h4",
+      "a8.h2",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h6",
+      "a6.h5",
+      "a7.h1",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a2.h4",
+      "a9.h3",
+      "a9.h5",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a4.h8",
+      "a5.h2",
+      "a8.h6",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a4.h3",
+      "a6.h1",
+      "a8.h5",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a0.h6",
+      "a11.h3",
+      "a8.h0",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a4.h0",
+      "a4.h8",
+      "a6.h1",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a10.h3",
+      "a5.h3",
+      "a7.h1",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a1.h1",
+      "a2.h10",
+      "a6.h11",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a2.h3",
+      "a3.h11",
+      "a6.h5",
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m11",
+      "m3",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9006496667861938,
+   "witness_effect": 1.4100992381572723,
+   "control_effects": {
+    "random": [
+     1.4886575043201447,
+     1.5221634209156036,
+     1.4925456941127777,
+     1.4868702292442322,
+     1.4887354671955109,
+     1.5230349600315094,
+     1.5102841556072235,
+     1.4871048033237457,
+     1.482156753540039,
+     1.4867944717407227
+    ],
+    "top_attribution": [
+     1.578561246395111
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 15.908621231094003
+  },
+  "source|B|beneficiary|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, induction), pb_headtype(V2, previous_token), pb_type(V0, mlp).",
+   "components": [
+    "a10.h0",
+    "a10.h7",
+    "a11.h10",
+    "a2.h2",
+    "a3.h2",
+    "a4.h11",
+    "m10",
+    "m9"
+   ],
+   "assignments": 9,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a0.h6",
+      "a1.h6",
+      "a10.h11",
+      "a4.h1",
+      "a5.h2",
+      "a8.h8",
+      "m1",
+      "m8"
+     ],
+     [
+      "a0.h3",
+      "a0.h6",
+      "a10.h11",
+      "a2.h5",
+      "a8.h2",
+      "a8.h8",
+      "m11",
+      "m7"
+     ],
+     [
+      "a11.h3",
+      "a4.h6",
+      "a5.h4",
+      "a5.h8",
+      "a7.h4",
+      "a7.h9",
+      "m1",
+      "m6"
+     ],
+     [
+      "a0.h8",
+      "a4.h4",
+      "a6.h8",
+      "a7.h3",
+      "a7.h8",
+      "a9.h4",
+      "m4",
+      "m7"
+     ],
+     [
+      "a0.h10",
+      "a3.h6",
+      "a5.h7",
+      "a7.h3",
+      "a8.h2",
+      "a8.h8",
+      "m2",
+      "m4"
+     ],
+     [
+      "a0.h7",
+      "a11.h0",
+      "a11.h11",
+      "a8.h3",
+      "a9.h2",
+      "a9.h5",
+      "m3",
+      "m6"
+     ],
+     [
+      "a1.h3",
+      "a3.h1",
+      "a3.h7",
+      "a4.h10",
+      "a8.h5",
+      "a8.h6",
+      "m0",
+      "m11"
+     ],
+     [
+      "a0.h4",
+      "a0.h7",
+      "a11.h4",
+      "a4.h6",
+      "a4.h7",
+      "a7.h5",
+      "m3",
+      "m5"
+     ],
+     [
+      "a0.h2",
+      "a1.h11",
+      "a2.h5",
+      "a5.h6",
+      "a6.h1",
+      "a8.h10",
+      "m11",
+      "m4"
+     ],
+     [
+      "a0.h6",
+      "a0.h9",
+      "a1.h0",
+      "a11.h2",
+      "a7.h4",
+      "a8.h11",
+      "m1",
+      "m4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h10",
+      "a10.h2",
+      "a11.h2",
+      "a2.h5",
+      "a3.h9",
+      "a4.h6",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a10.h9",
+      "a11.h3",
+      "a2.h4",
+      "a3.h11",
+      "a4.h9",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h6",
+      "a10.h9",
+      "a11.h2",
+      "a2.h11",
+      "a3.h7",
+      "a4.h8",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h2",
+      "a10.h6",
+      "a11.h11",
+      "a2.h10",
+      "a3.h11",
+      "a4.h0",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h3",
+      "a10.h6",
+      "a11.h11",
+      "a2.h7",
+      "a3.h10",
+      "a4.h1",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a10.h9",
+      "a11.h0",
+      "a2.h3",
+      "a3.h5",
+      "a4.h9",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a10.h2",
+      "a11.h3",
+      "a2.h0",
+      "a3.h10",
+      "a4.h5",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h3",
+      "a10.h6",
+      "a11.h3",
+      "a2.h6",
+      "a3.h1",
+      "a4.h6",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a10.h11",
+      "a11.h11",
+      "a2.h5",
+      "a3.h7",
+      "a4.h4",
+      "m11",
+      "m8"
+     ],
+     [
+      "a10.h11",
+      "a10.h2",
+      "a11.h11",
+      "a2.h3",
+      "a3.h10",
+      "a4.h5",
+      "m11",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m11",
+      "m3",
+      "m5",
+      "m6",
+      "m7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9006496667861938,
+   "witness_effect": 0.7066859602928162,
+   "control_effects": {
+    "random": [
+     0.9478751420974731,
+     1.0531320571899414,
+     0.588809609413147,
+     0.6566356420516968,
+     0.34124454855918884,
+     0.7136310636997223,
+     1.5156225860118866,
+     0.6296567916870117,
+     0.5646099150180817,
+     0.5058405101299286
+    ],
+    "same_layer": [
+     0.7913769781589508,
+     0.8636283874511719,
+     0.8357892036437988,
+     0.921740710735321,
+     0.8228528201580048,
+     0.8673959970474243,
+     0.8275253474712372,
+     0.8443648219108582,
+     0.8724772036075592,
+     0.8994120955467224
+    ],
+    "top_attribution": [
+     1.5774100720882416
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.625371577683836
+  },
+  "source|B|goal|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_strong(V0, V1).",
+   "components": [
+    "a4.h11",
+    "m3"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 130,
+   "controls": {
+    "random": [
+     [
+      "a10.h11",
+      "m5"
+     ],
+     [
+      "a6.h3",
+      "m2"
+     ],
+     [
+      "a9.h0",
+      "m6"
+     ],
+     [
+      "a0.h5",
+      "m1"
+     ],
+     [
+      "a5.h0",
+      "m1"
+     ],
+     [
+      "a5.h6",
+      "m7"
+     ],
+     [
+      "a8.h10",
+      "m9"
+     ],
+     [
+      "a11.h8",
+      "m4"
+     ],
+     [
+      "a3.h7",
+      "m0"
+     ],
+     [
+      "a3.h11",
+      "m9"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a4.h9",
+      "m2"
+     ],
+     [
+      "a4.h7",
+      "m2"
+     ],
+     [
+      "a4.h2",
+      "m4"
+     ],
+     [
+      "a4.h2",
+      "m2"
+     ],
+     [
+      "a4.h3",
+      "m4"
+     ],
+     [
+      "a4.h2",
+      "m4"
+     ],
+     [
+      "a4.h8",
+      "m2"
+     ],
+     [
+      "a4.h1",
+      "m2"
+     ],
+     [
+      "a4.h1",
+      "m2"
+     ],
+     [
+      "a4.h8",
+      "m2"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.176693320274353,
+   "witness_effect": 0.2902113199234009,
+   "control_effects": {
+    "random": [
+     0.5779983401298523,
+     0.2204982340335846,
+     0.7274640053510666,
+     0.030733227729797363,
+     0.08002246916294098,
+     0.9448581635951996,
+     0.42154043912887573,
+     0.2748452425003052,
+     3.3958171904087067,
+     0.5032518059015274
+    ],
+    "same_layer": [
+     0.2204982340335846,
+     -0.0017224550247192383,
+     0.2731003910303116,
+     0.2204982340335846,
+     0.2731003910303116,
+     0.2731003910303116,
+     0.2204982340335846,
+     0.24985066056251526,
+     0.24985066056251526,
+     0.2204982340335846
+    ],
+    "top_attribution": [
+     3.287878602743149
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.032169064041227
+  },
+  "source|B|greaterthan|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [
+    "a10.h7",
+    "a5.h0",
+    "a6.h9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a2.h1",
+      "a3.h0",
+      "a5.h10"
+     ],
+     [
+      "a0.h1",
+      "a1.h8",
+      "a6.h8"
+     ],
+     [
+      "a0.h4",
+      "a2.h9",
+      "a9.h9"
+     ],
+     [
+      "a11.h9",
+      "a3.h6",
+      "a4.h0"
+     ],
+     [
+      "a2.h5",
+      "a7.h0",
+      "a7.h5"
+     ],
+     [
+      "a0.h9",
+      "a1.h1",
+      "a7.h6"
+     ],
+     [
+      "a0.h0",
+      "a0.h3",
+      "a6.h0"
+     ],
+     [
+      "a0.h4",
+      "a0.h6",
+      "a1.h0"
+     ],
+     [
+      "a2.h0",
+      "a4.h5",
+      "a8.h2"
+     ],
+     [
+      "a0.h0",
+      "a0.h7",
+      "a4.h4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h4",
+      "a5.h3",
+      "a6.h8"
+     ],
+     [
+      "a10.h1",
+      "a5.h11",
+      "a6.h11"
+     ],
+     [
+      "a10.h0",
+      "a5.h10",
+      "a6.h7"
+     ],
+     [
+      "a10.h10",
+      "a5.h3",
+      "a6.h6"
+     ],
+     [
+      "a10.h2",
+      "a5.h11",
+      "a6.h0"
+     ],
+     [
+      "a10.h1",
+      "a5.h3",
+      "a6.h0"
+     ],
+     [
+      "a10.h1",
+      "a5.h11",
+      "a6.h6"
+     ],
+     [
+      "a10.h1",
+      "a5.h11",
+      "a6.h6"
+     ],
+     [
+      "a10.h0",
+      "a5.h8",
+      "a6.h4"
+     ],
+     [
+      "a10.h1",
+      "a5.h8",
+      "a6.h11"
+     ]
+    ],
+    "same_type": [
+     [
+      "a11.h10",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a5.h1",
+      "a7.h2",
+      "a9.h9"
+     ],
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a7.h10"
+     ],
+     [
+      "a11.h10",
+      "a5.h1",
+      "a7.h10"
+     ],
+     [
+      "a10.h1",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a10.h1",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a5.h5",
+      "a7.h2",
+      "a9.h9"
+     ],
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a10.h7",
+      "m0",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 0.2739875167608261,
+   "control_effects": {
+    "random": [
+     0.00926162302494049,
+     0.35536207258701324,
+     -0.1354520320892334,
+     0.10854016244411469,
+     0.004205092787742615,
+     -0.030532807111740112,
+     0.2497929334640503,
+     -0.12521076202392578,
+     0.0004432201385498047,
+     0.04832233488559723
+    ],
+    "same_layer": [
+     0.139154314994812,
+     -0.02156868577003479,
+     0.004020467400550842,
+     -0.09004338085651398,
+     0.08984196186065674,
+     0.008794322609901428,
+     -0.11129258573055267,
+     -0.11129258573055267,
+     0.10707485675811768,
+     0.025228142738342285
+    ],
+    "same_type": [
+     0.7657004743814468,
+     0.8014117330312729,
+     1.262226939201355,
+     1.6188212633132935,
+     1.5968772321939468,
+     0.786348357796669,
+     0.7878421396017075,
+     0.786348357796669,
+     0.36103855073451996,
+     1.262226939201355
+    ],
+    "top_attribution": [
+     3.8388357013463974
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.816243219189346
+  },
+  "source|B|greaterthan|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_strong(V0, V1).",
+   "components": [
+    "a10.h7",
+    "a5.h1",
+    "a5.h5",
+    "a6.h9",
+    "a7.h10",
+    "m10",
+    "m5",
+    "m7",
+    "m8",
+    "m9"
+   ],
+   "assignments": 12,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a0.h3",
+      "a11.h2",
+      "a8.h0",
+      "a8.h9",
+      "a9.h6",
+      "m0",
+      "m1",
+      "m11",
+      "m4",
+      "m6"
+     ],
+     [
+      "a1.h1",
+      "a1.h4",
+      "a2.h11",
+      "a3.h7",
+      "a7.h1",
+      "m0",
+      "m11",
+      "m2",
+      "m3",
+      "m6"
+     ],
+     [
+      "a2.h10",
+      "a2.h11",
+      "a3.h10",
+      "a8.h5",
+      "a8.h8",
+      "m0",
+      "m1",
+      "m11",
+      "m2",
+      "m3"
+     ],
+     [
+      "a2.h0",
+      "a2.h11",
+      "a2.h5",
+      "a4.h9",
+      "a5.h6",
+      "m1",
+      "m11",
+      "m2",
+      "m3",
+      "m4"
+     ],
+     [
+      "a0.h0",
+      "a10.h10",
+      "a5.h10",
+      "a8.h8",
+      "a8.h9",
+      "m0",
+      "m1",
+      "m11",
+      "m4",
+      "m6"
+     ],
+     [
+      "a1.h7",
+      "a11.h0",
+      "a2.h11",
+      "a4.h9",
+      "a7.h0",
+      "m1",
+      "m11",
+      "m2",
+      "m3",
+      "m6"
+     ],
+     [
+      "a1.h6",
+      "a2.h11",
+      "a5.h8",
+      "a7.h9",
+      "a9.h5",
+      "m1",
+      "m11",
+      "m2",
+      "m3",
+      "m6"
+     ],
+     [
+      "a1.h5",
+      "a1.h7",
+      "a4.h0",
+      "a5.h11",
+      "a9.h3",
+      "m1",
+      "m11",
+      "m3",
+      "m4",
+      "m6"
+     ],
+     [
+      "a0.h11",
+      "a2.h5",
+      "a2.h8",
+      "a4.h0",
+      "a9.h8",
+      "m1",
+      "m11",
+      "m2",
+      "m3",
+      "m4"
+     ],
+     [
+      "a2.h6",
+      "a3.h5",
+      "a4.h9",
+      "a6.h0",
+      "a9.h9",
+      "m0",
+      "m2",
+      "m3",
+      "m4",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a0.h1",
+      "a10.h7",
+      "a7.h10",
+      "a9.h1",
+      "m0",
+      "m1",
+      "m10",
+      "m2",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 3.4197501689195633,
+   "control_effects": {
+    "random": [
+     3.9987726360559464,
+     3.869965821504593,
+     3.9616015255451202,
+     1.668745994567871,
+     3.897199183702469,
+     1.7419689744710922,
+     1.7370455712080002,
+     1.6564493775367737,
+     1.6593331843614578,
+     3.7442012429237366
+    ],
+    "top_attribution": [
+     4.284397974610329
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.17012279620394
+  },
+  "source|B|greaterthan|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [
+    "a10.h7",
+    "a5.h0",
+    "a6.h9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a5.h11",
+      "a6.h1",
+      "a7.h2"
+     ],
+     [
+      "a1.h9",
+      "a4.h1",
+      "a8.h8"
+     ],
+     [
+      "a1.h9",
+      "a7.h10",
+      "a8.h8"
+     ],
+     [
+      "a11.h8",
+      "a7.h1",
+      "a8.h1"
+     ],
+     [
+      "a2.h5",
+      "a6.h0",
+      "a7.h11"
+     ],
+     [
+      "a7.h9",
+      "a8.h1",
+      "a8.h7"
+     ],
+     [
+      "a2.h1",
+      "a2.h5",
+      "a5.h7"
+     ],
+     [
+      "a10.h0",
+      "a3.h5",
+      "a8.h6"
+     ],
+     [
+      "a0.h7",
+      "a1.h4",
+      "a10.h10"
+     ],
+     [
+      "a10.h1",
+      "a11.h9",
+      "a6.h4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h0",
+      "a5.h5",
+      "a6.h11"
+     ],
+     [
+      "a10.h2",
+      "a5.h1",
+      "a6.h1"
+     ],
+     [
+      "a10.h0",
+      "a5.h11",
+      "a6.h8"
+     ],
+     [
+      "a10.h10",
+      "a5.h4",
+      "a6.h0"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a6.h4"
+     ],
+     [
+      "a10.h10",
+      "a5.h9",
+      "a6.h7"
+     ],
+     [
+      "a10.h0",
+      "a5.h6",
+      "a6.h4"
+     ],
+     [
+      "a10.h4",
+      "a5.h1",
+      "a6.h11"
+     ],
+     [
+      "a10.h0",
+      "a5.h2",
+      "a6.h11"
+     ],
+     [
+      "a10.h1",
+      "a5.h2",
+      "a6.h5"
+     ]
+    ],
+    "same_type": [
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h10"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h5",
+      "a7.h10"
+     ],
+     [
+      "a5.h1",
+      "a7.h2",
+      "a9.h6"
+     ],
+     [
+      "a5.h1",
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a10.h1",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a10.h1",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a5.h1",
+      "a7.h2",
+      "a9.h6"
+     ],
+     [
+      "a10.h1",
+      "a5.h1",
+      "a7.h2"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a10.h7",
+      "m0",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 0.2739875167608261,
+   "control_effects": {
+    "random": [
+     -0.022109970450401306,
+     0.36562933027744293,
+     1.2622810751199722,
+     0.08576346933841705,
+     0.029399529099464417,
+     -0.007072165608406067,
+     0.002205267548561096,
+     0.12185093760490417,
+     -0.016182079911231995,
+     0.0872272253036499
+    ],
+    "same_layer": [
+     0.34072400629520416,
+     0.8893071413040161,
+     -0.019935712218284607,
+     0.0010087639093399048,
+     0.8500900268554688,
+     0.00366172194480896,
+     0.08900077641010284,
+     0.8720231056213379,
+     0.009480789303779602,
+     0.07894276082515717
+    ],
+    "same_type": [
+     1.2248547226190567,
+     0.3254302740097046,
+     0.7878421396017075,
+     1.2482353150844574,
+     0.7946954369544983,
+     1.6248618364334106,
+     0.3460441529750824,
+     0.3460441529750824,
+     0.7946954369544983,
+     0.786348357796669
+    ],
+    "top_attribution": [
+     3.8388357013463974
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.72418772010133
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V1, V0, q).",
+   "components": [
+    "a0.h1",
+    "a1.h10",
+    "a1.h9",
+    "a10.h11",
+    "a2.h2",
+    "a3.h2",
+    "a3.h7",
+    "a4.h11",
+    "a9.h3",
+    "a9.h7",
+    "m0",
+    "m1",
+    "m2"
+   ],
+   "assignments": 20,
+   "truncated": false,
+   "n_components": 123,
+   "controls": {
+    "random": [
+     [
+      "a1.h0",
+      "a1.h1",
+      "a1.h11",
+      "a4.h0",
+      "a4.h6",
+      "a5.h0",
+      "a5.h2",
+      "a6.h4",
+      "a8.h8",
+      "a9.h10",
+      "m4",
+      "m5",
+      "m8"
+     ],
+     [
+      "a1.h7",
+      "a11.h7",
+      "a2.h1",
+      "a2.h8",
+      "a3.h11",
+      "a5.h2",
+      "a6.h1",
+      "a6.h5",
+      "a7.h4",
+      "a7.h5",
+      "m11",
+      "m4",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a0.h4",
+      "a0.h9",
+      "a1.h1",
+      "a1.h2",
+      "a11.h1",
+      "a4.h1",
+      "a5.h10",
+      "a5.h4",
+      "a7.h6",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h8",
+      "a1.h11",
+      "a10.h9",
+      "a2.h1",
+      "a2.h11",
+      "a3.h11",
+      "a4.h3",
+      "a4.h5",
+      "a8.h4",
+      "a9.h10",
+      "m3",
+      "m8",
+      "m9"
+     ],
+     [
+      "a10.h9",
+      "a11.h8",
+      "a3.h9",
+      "a5.h4",
+      "a5.h9",
+      "a6.h3",
+      "a6.h7",
+      "a8.h11",
+      "a9.h0",
+      "a9.h2",
+      "m3",
+      "m6",
+      "m7"
+     ],
+     [
+      "a0.h3",
+      "a1.h1",
+      "a11.h11",
+      "a11.h4",
+      "a2.h11",
+      "a4.h4",
+      "a4.h9",
+      "a5.h7",
+      "a5.h9",
+      "a8.h7",
+      "m11",
+      "m3",
+      "m4"
+     ],
+     [
+      "a0.h10",
+      "a11.h1",
+      "a11.h10",
+      "a2.h5",
+      "a2.h8",
+      "a4.h8",
+      "a5.h6",
+      "a5.h7",
+      "a5.h8",
+      "a8.h10",
+      "m10",
+      "m11",
+      "m4"
+     ],
+     [
+      "a0.h11",
+      "a1.h5",
+      "a11.h4",
+      "a11.h7",
+      "a5.h2",
+      "a6.h1",
+      "a6.h11",
+      "a8.h3",
+      "a8.h9",
+      "a9.h10",
+      "m4",
+      "m6",
+      "m9"
+     ],
+     [
+      "a1.h11",
+      "a1.h3",
+      "a1.h6",
+      "a1.h7",
+      "a10.h9",
+      "a2.h4",
+      "a2.h8",
+      "a3.h3",
+      "a5.h9",
+      "a8.h9",
+      "m11",
+      "m5",
+      "m6"
+     ],
+     [
+      "a0.h5",
+      "a0.h6",
+      "a1.h3",
+      "a1.h7",
+      "a1.h8",
+      "a2.h8",
+      "a4.h0",
+      "a6.h0",
+      "a7.h4",
+      "a8.h10",
+      "m3",
+      "m7",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a0.h1",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.1135365962982178,
+   "witness_effect": 4.614105671644211,
+   "control_effects": {
+    "random": [
+     2.2460039854049683,
+     1.6829309463500977,
+     2.5736112892627716,
+     1.8368732035160065,
+     2.384983539581299,
+     1.8541390895843506,
+     1.7234186232089996,
+     2.122486412525177,
+     1.9965326189994812,
+     2.1374975740909576
+    ],
+    "top_attribution": [
+     4.581446170806885
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.177790672983974
+  },
+  "source|B|location|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_headtype(V0, induction), pb_headtype(V2, previous_token), pb_type(V1, mlp).",
+   "components": [
+    "a10.h0",
+    "a10.h7",
+    "a2.h2",
+    "a3.h7",
+    "m11"
+   ],
+   "assignments": 4,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a0.h5",
+      "a10.h9",
+      "a2.h10",
+      "a8.h7",
+      "m0"
+     ],
+     [
+      "a3.h8",
+      "a4.h4",
+      "a5.h7",
+      "a7.h7",
+      "m6"
+     ],
+     [
+      "a1.h10",
+      "a4.h0",
+      "a6.h1",
+      "a7.h3",
+      "m8"
+     ],
+     [
+      "a0.h6",
+      "a2.h8",
+      "a5.h4",
+      "a8.h3",
+      "m1"
+     ],
+     [
+      "a1.h11",
+      "a11.h10",
+      "a7.h4",
+      "a8.h11",
+      "m4"
+     ],
+     [
+      "a1.h5",
+      "a1.h7",
+      "a2.h8",
+      "a8.h10",
+      "m3"
+     ],
+     [
+      "a11.h10",
+      "a5.h6",
+      "a5.h9",
+      "a7.h9",
+      "m6"
+     ],
+     [
+      "a2.h5",
+      "a4.h0",
+      "a7.h5",
+      "a8.h3",
+      "m6"
+     ],
+     [
+      "a4.h7",
+      "a5.h2",
+      "a6.h8",
+      "a9.h3",
+      "m6"
+     ],
+     [
+      "a0.h5",
+      "a4.h5",
+      "a6.h7",
+      "a8.h4",
+      "m4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h4",
+      "a10.h6",
+      "a2.h0",
+      "a3.h10",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h9",
+      "a2.h3",
+      "a3.h11",
+      "m10"
+     ],
+     [
+      "a10.h6",
+      "a10.h9",
+      "a2.h6",
+      "a3.h3",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h4",
+      "a2.h10",
+      "a3.h3",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h4",
+      "a2.h5",
+      "a3.h3",
+      "m10"
+     ],
+     [
+      "a10.h4",
+      "a10.h6",
+      "a2.h10",
+      "a3.h9",
+      "m10"
+     ],
+     [
+      "a10.h4",
+      "a10.h9",
+      "a2.h7",
+      "a3.h6",
+      "m10"
+     ],
+     [
+      "a10.h6",
+      "a10.h9",
+      "a2.h8",
+      "a3.h3",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h9",
+      "a2.h8",
+      "a3.h9",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h4",
+      "a2.h1",
+      "a3.h9",
+      "m10"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m6",
+      "m7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.5514792501926422,
+   "witness_effect": 0.20942717790603638,
+   "control_effects": {
+    "random": [
+     2.3941697776317596,
+     0.6329500675201416,
+     0.734648734331131,
+     0.3124564290046692,
+     0.2205829620361328,
+     0.08029502630233765,
+     0.5527477264404297,
+     0.6593556106090546,
+     0.5461621880531311,
+     0.2313455045223236
+    ],
+    "same_layer": [
+     0.013172894716262817,
+     0.27941179275512695,
+     0.024367839097976685,
+     0.2679922878742218,
+     0.2966415286064148,
+     0.0707663893699646,
+     0.0382443368434906,
+     0.08989560604095459,
+     0.3419172763824463,
+     0.2837364673614502
+    ],
+    "top_attribution": [
+     2.3962422609329224
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.292066005058587
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.25), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [
+    "a10.h0",
+    "a10.h11",
+    "a11.h10",
+    "a11.h11",
+    "a9.h2",
+    "a9.h5",
+    "m6",
+    "m7",
+    "m8"
+   ],
+   "assignments": 6,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a0.h4",
+      "a4.h0",
+      "a4.h11",
+      "a5.h11",
+      "a6.h4",
+      "a8.h2",
+      "m1",
+      "m2",
+      "m9"
+     ],
+     [
+      "a1.h0",
+      "a1.h11",
+      "a5.h6",
+      "a6.h3",
+      "a7.h1",
+      "a7.h4",
+      "m0",
+      "m11",
+      "m4"
+     ],
+     [
+      "a1.h1",
+      "a3.h6",
+      "a4.h9",
+      "a5.h6",
+      "a6.h10",
+      "a6.h8",
+      "m0",
+      "m2",
+      "m5"
+     ],
+     [
+      "a11.h1",
+      "a2.h4",
+      "a2.h6",
+      "a4.h7",
+      "a4.h9",
+      "a7.h7",
+      "m0",
+      "m2",
+      "m5"
+     ],
+     [
+      "a10.h4",
+      "a11.h0",
+      "a4.h8",
+      "a5.h9",
+      "a6.h5",
+      "a8.h8",
+      "m10",
+      "m5",
+      "m9"
+     ],
+     [
+      "a1.h6",
+      "a11.h3",
+      "a2.h10",
+      "a4.h9",
+      "a5.h4",
+      "a8.h3",
+      "m10",
+      "m3",
+      "m9"
+     ],
+     [
+      "a2.h1",
+      "a4.h1",
+      "a5.h6",
+      "a6.h10",
+      "a7.h1",
+      "a8.h6",
+      "m1",
+      "m11",
+      "m9"
+     ],
+     [
+      "a0.h1",
+      "a2.h0",
+      "a3.h10",
+      "a4.h7",
+      "a8.h0",
+      "a8.h2",
+      "m11",
+      "m2",
+      "m5"
+     ],
+     [
+      "a0.h3",
+      "a2.h3",
+      "a3.h7",
+      "a3.h9",
+      "a6.h1",
+      "a7.h7",
+      "m1",
+      "m10",
+      "m9"
+     ],
+     [
+      "a2.h6",
+      "a4.h11",
+      "a4.h4",
+      "a5.h3",
+      "a7.h6",
+      "a8.h9",
+      "m0",
+      "m11",
+      "m5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m10",
+      "m2",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.5514792501926422,
+   "witness_effect": 1.2949074804782867,
+   "control_effects": {
+    "random": [
+     0.8146512508392334,
+     2.4155526757240295,
+     2.403485268354416,
+     2.373470038175583,
+     0.6230119466781616,
+     0.5763778388500214,
+     0.5212656259536743,
+     0.4680374264717102,
+     0.4220218062400818,
+     2.374236434698105
+    ],
+    "top_attribution": [
+     2.426426410675049
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 16.209415317047387
+  },
+  "source|B|location|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, previous_token).",
+   "components": [
+    "a0.h1",
+    "a2.h2",
+    "a3.h2"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a1.h6",
+      "a11.h3",
+      "a6.h10"
+     ],
+     [
+      "a2.h6",
+      "a3.h8",
+      "a7.h0"
+     ],
+     [
+      "a2.h11",
+      "a6.h7",
+      "a7.h5"
+     ],
+     [
+      "a0.h2",
+      "a1.h6",
+      "a1.h7"
+     ],
+     [
+      "a0.h6",
+      "a0.h8",
+      "a2.h4"
+     ],
+     [
+      "a10.h4",
+      "a2.h7",
+      "a7.h8"
+     ],
+     [
+      "a5.h11",
+      "a6.h5",
+      "a6.h7"
+     ],
+     [
+      "a0.h5",
+      "a5.h10",
+      "a5.h8"
+     ],
+     [
+      "a11.h11",
+      "a2.h8",
+      "a4.h1"
+     ],
+     [
+      "a2.h3",
+      "a5.h8",
+      "a6.h7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h11",
+      "a2.h1",
+      "a3.h3"
+     ],
+     [
+      "a0.h4",
+      "a2.h1",
+      "a3.h7"
+     ],
+     [
+      "a0.h3",
+      "a2.h7",
+      "a3.h11"
+     ],
+     [
+      "a0.h2",
+      "a2.h7",
+      "a3.h6"
+     ],
+     [
+      "a0.h9",
+      "a2.h8",
+      "a3.h7"
+     ],
+     [
+      "a0.h6",
+      "a2.h0",
+      "a3.h11"
+     ],
+     [
+      "a0.h6",
+      "a2.h6",
+      "a3.h10"
+     ],
+     [
+      "a0.h10",
+      "a2.h8",
+      "a3.h10"
+     ],
+     [
+      "a0.h8",
+      "a2.h4",
+      "a3.h3"
+     ],
+     [
+      "a0.h0",
+      "a2.h5",
+      "a3.h11"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.5514792501926422,
+   "witness_effect": 0.2630961239337921,
+   "control_effects": {
+    "random": [
+     0.005735218524932861,
+     0.24805676937103271,
+     0.03570762276649475,
+     0.0013389289379119873,
+     0.07161092758178711,
+     0.06861844658851624,
+     0.016884565353393555,
+     0.007894933223724365,
+     0.08195874094963074,
+     -0.0022263824939727783
+    ],
+    "same_layer": [
+     -0.0026660561561584473,
+     -0.007928729057312012,
+     0.05984973907470703,
+     0.0057711005210876465,
+     0.045769453048706055,
+     0.0639197826385498,
+     -0.05324941873550415,
+     0.017614543437957764,
+     0.0511397123336792,
+     0.07201972603797913
+    ],
+    "top_attribution": [
+     2.352849155664444
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.428548409137875
+  },
+  "source|B|path|Llama3.23B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Llama3.23B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token), pb_type(V0, mlp).",
+   "components": [
+    "a2.h2",
+    "a3.h2",
+    "m11",
+    "m9"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 119,
+   "controls": {
+    "random": [
+     [
+      "a1.h10",
+      "a3.h1",
+      "m10",
+      "m5"
+     ],
+     [
+      "a2.h10",
+      "a5.h10",
+      "m3",
+      "m8"
+     ],
+     [
+      "a1.h7",
+      "a4.h5",
+      "m6",
+      "m7"
+     ],
+     [
+      "a11.h2",
+      "a2.h10",
+      "m1",
+      "m8"
+     ],
+     [
+      "a0.h4",
+      "a2.h9",
+      "m0",
+      "m10"
+     ],
+     [
+      "a0.h3",
+      "a5.h4",
+      "m3",
+      "m6"
+     ],
+     [
+      "a1.h2",
+      "a9.h2",
+      "m10",
+      "m8"
+     ],
+     [
+      "a4.h9",
+      "a6.h7",
+      "m4",
+      "m7"
+     ],
+     [
+      "a4.h8",
+      "a5.h10",
+      "m10",
+      "m8"
+     ],
+     [
+      "a11.h11",
+      "a7.h8",
+      "m2",
+      "m3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a2.h7",
+      "a3.h11",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h5",
+      "a3.h11",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h1",
+      "a3.h9",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h1",
+      "a3.h1",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h8",
+      "a3.h5",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h1",
+      "a3.h8",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h9",
+      "a3.h3",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h3",
+      "a3.h6",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h9",
+      "a3.h1",
+      "m10",
+      "m8"
+     ],
+     [
+      "a2.h11",
+      "a3.h10",
+      "m10",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m3",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.317640021443367,
+   "witness_effect": 0.5040821582078934,
+   "control_effects": {
+    "random": [
+     0.25157807767391205,
+     0.1478080302476883,
+     0.2524111121892929,
+     0.323645755648613,
+     1.339908853173256,
+     0.26393724977970123,
+     0.13156725466251373,
+     0.29767636954784393,
+     0.13637970387935638,
+     0.19436486065387726
+    ],
+    "same_layer": [
+     0.11534106731414795,
+     0.13665761053562164,
+     0.15352389216423035,
+     0.1367749720811844,
+     0.13566504418849945,
+     0.1127195954322815,
+     0.2676873207092285,
+     0.13417984545230865,
+     0.13698460161685944,
+     0.09047771990299225
+    ],
+    "top_attribution": [
+     1.2410989254713058
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.527024562004954
+  },
+  "source|B|path|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V1, current_token), pb_port(V2, V1, k).",
+   "components": [
+    "a0.h3",
+    "a10.h11"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 119,
+   "controls": {
+    "random": [
+     [
+      "a2.h10",
+      "a2.h6"
+     ],
+     [
+      "a11.h8",
+      "a2.h10"
+     ],
+     [
+      "a0.h2",
+      "a2.h8"
+     ],
+     [
+      "a1.h9",
+      "a4.h1"
+     ],
+     [
+      "a10.h4",
+      "a8.h7"
+     ],
+     [
+      "a3.h9",
+      "a4.h4"
+     ],
+     [
+      "a1.h9",
+      "a9.h7"
+     ],
+     [
+      "a9.h0",
+      "a9.h2"
+     ],
+     [
+      "a1.h1",
+      "a8.h8"
+     ],
+     [
+      "a0.h5",
+      "a2.h3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h2",
+      "a10.h4"
+     ],
+     [
+      "a0.h4",
+      "a10.h6"
+     ],
+     [
+      "a0.h2",
+      "a10.h4"
+     ],
+     [
+      "a0.h5",
+      "a10.h0"
+     ],
+     [
+      "a0.h7",
+      "a10.h9"
+     ],
+     [
+      "a0.h5",
+      "a10.h4"
+     ],
+     [
+      "a0.h10",
+      "a10.h4"
+     ],
+     [
+      "a0.h1",
+      "a10.h0"
+     ],
+     [
+      "a0.h11",
+      "a10.h0"
+     ],
+     [
+      "a0.h1",
+      "a10.h9"
+     ]
+    ],
+    "same_type": [
+     [
+      "a0.h1",
+      "a11.h4"
+     ],
+     [
+      "a0.h4",
+      "a10.h3"
+     ],
+     [
+      "a0.h1",
+      "a9.h2"
+     ],
+     [
+      "a0.h1",
+      "a11.h11"
+     ],
+     [
+      "a0.h1",
+      "a9.h0"
+     ],
+     [
+      "a1.h11",
+      "a10.h4"
+     ],
+     [
+      "a0.h1",
+      "a10.h4"
+     ],
+     [
+      "a0.h1",
+      "a9.h8"
+     ],
+     [
+      "a0.h4",
+      "a9.h3"
+     ],
+     [
+      "a0.h1",
+      "a9.h5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.317640021443367,
+   "witness_effect": 0.07225935161113739,
+   "control_effects": {
+    "random": [
+     -0.0014473497867584229,
+     0.0035006850957870483,
+     0.022907540202140808,
+     0.01210339367389679,
+     0.16357485949993134,
+     0.007708638906478882,
+     -0.000329628586769104,
+     0.0029250532388687134,
+     0.06068049371242523,
+     0.02624930441379547
+    ],
+    "same_layer": [
+     -0.0009265244007110596,
+     -0.0019412040710449219,
+     -0.0009265244007110596,
+     0.007706671953201294,
+     0.00030350685119628906,
+     0.013918861746788025,
+     0.007219448685646057,
+     0.05002136528491974,
+     -0.008000373840332031,
+     0.05929343402385712
+    ],
+    "same_type": [
+     0.05880899727344513,
+     0.0,
+     0.0521317720413208,
+     0.10983766615390778,
+     0.06734538078308105,
+     -0.037288129329681396,
+     0.05880899727344513,
+     0.05880899727344513,
+     0.028429418802261353,
+     0.027838021516799927
+    ],
+    "top_attribution": [
+     1.304402008652687
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.6081124949269
+  },
+  "source|B|source|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_type(V1, input).",
+   "components": [
+    "a3.h7"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 121,
+   "controls": {
+    "random": [
+     [
+      "a9.h0"
+     ],
+     [
+      "a2.h9"
+     ],
+     [
+      "a2.h4"
+     ],
+     [
+      "a6.h7"
+     ],
+     [
+      "a2.h8"
+     ],
+     [
+      "a0.h2"
+     ],
+     [
+      "a4.h2"
+     ],
+     [
+      "a1.h6"
+     ],
+     [
+      "a9.h7"
+     ],
+     [
+      "a4.h2"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a3.h10"
+     ],
+     [
+      "a3.h9"
+     ],
+     [
+      "a3.h8"
+     ],
+     [
+      "a3.h9"
+     ],
+     [
+      "a3.h1"
+     ],
+     [
+      "a3.h9"
+     ],
+     [
+      "a3.h3"
+     ],
+     [
+      "a3.h1"
+     ],
+     [
+      "a3.h2"
+     ],
+     [
+      "a3.h1"
+     ]
+    ],
+    "same_type": [
+     [
+      "a4.h11"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a3.h2"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a3.h2"
+     ],
+     [
+      "a3.h2"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a3.h2"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.0025790631771087646,
+   "witness_effect": -0.0034799277782440186,
+   "control_effects": {
+    "random": [
+     0.0,
+     0.0,
+     0.05057358741760254,
+     0.038558125495910645,
+     -0.013962656259536743,
+     0.0,
+     0.0,
+     0.0026415884494781494,
+     0.0,
+     0.0
+    ],
+    "same_layer": [
+     -0.052309274673461914,
+     0.055465757846832275,
+     0.04026615619659424,
+     0.055465757846832275,
+     0.0,
+     0.055465757846832275,
+     0.1536436676979065,
+     0.0,
+     0.06625241041183472,
+     0.0
+    ],
+    "same_type": [
+     0.08517196774482727,
+     0.08517196774482727,
+     0.08517196774482727,
+     0.08517196774482727,
+     0.06625241041183472,
+     0.08517196774482727,
+     0.06625241041183472,
+     0.06625241041183472,
+     0.08517196774482727,
+     0.06625241041183472
+    ],
+    "top_attribution": [
+     1.339136689901352
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.740894919727
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_type(V0, attn), pb_type(V1, input).",
+   "components": [
+    "a10.h9"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a5.h0"
+     ],
+     [
+      "a4.h11"
+     ],
+     [
+      "a0.h10"
+     ],
+     [
+      "a5.h10"
+     ],
+     [
+      "a1.h7"
+     ],
+     [
+      "a3.h7"
+     ],
+     [
+      "a6.h6"
+     ],
+     [
+      "a0.h8"
+     ],
+     [
+      "a11.h0"
+     ],
+     [
+      "a11.h11"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h8"
+     ],
+     [
+      "a10.h8"
+     ],
+     [
+      "a10.h5"
+     ],
+     [
+      "a10.h8"
+     ],
+     [
+      "a10.h4"
+     ],
+     [
+      "a10.h4"
+     ],
+     [
+      "a10.h11"
+     ],
+     [
+      "a10.h11"
+     ],
+     [
+      "a10.h4"
+     ],
+     [
+      "a10.h8"
+     ]
+    ],
+    "same_type": [
+     [
+      "a11.h1"
+     ],
+     [
+      "a11.h3"
+     ],
+     [
+      "a9.h10"
+     ],
+     [
+      "a9.h3"
+     ],
+     [
+      "a11.h7"
+     ],
+     [
+      "a11.h9"
+     ],
+     [
+      "a11.h11"
+     ],
+     [
+      "a11.h7"
+     ],
+     [
+      "a11.h4"
+     ],
+     [
+      "a11.h4"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.17257557809352875,
+   "witness_effect": 0.5775347203016281,
+   "control_effects": {
+    "random": [
+     0.0,
+     0.08921091258525848,
+     -0.015299782156944275,
+     -0.007546856999397278,
+     0.013470754027366638,
+     0.11023132503032684,
+     -0.0014400631189346313,
+     -0.0021354258060455322,
+     0.0001655668020248413,
+     0.0
+    ],
+    "same_layer": [
+     0.0,
+     0.0,
+     0.34177903831005096,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_type": [
+     0.0,
+     0.0,
+     -6.167590618133545e-05,
+     -0.006159618496894836,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.0023927539587020874,
+     -0.0023927539587020874
+    ],
+    "top_attribution": [
+     2.0628891736268997
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.675176055170596
+  },
+  "source|B|sva|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, v), pb_strong(V0, V1).",
+   "components": [
+    "a0.h5"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a8.h0"
+     ],
+     [
+      "a11.h8"
+     ],
+     [
+      "a2.h4"
+     ],
+     [
+      "a5.h10"
+     ],
+     [
+      "a2.h6"
+     ],
+     [
+      "a8.h3"
+     ],
+     [
+      "a2.h9"
+     ],
+     [
+      "a3.h2"
+     ],
+     [
+      "a0.h8"
+     ],
+     [
+      "a1.h0"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h8"
+     ],
+     [
+      "a0.h9"
+     ],
+     [
+      "a0.h10"
+     ],
+     [
+      "a0.h0"
+     ],
+     [
+      "a0.h2"
+     ],
+     [
+      "a0.h4"
+     ],
+     [
+      "a0.h1"
+     ],
+     [
+      "a0.h2"
+     ],
+     [
+      "a0.h0"
+     ],
+     [
+      "a0.h8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.17257557809352875,
+   "witness_effect": 0.05530373752117157,
+   "control_effects": {
+    "random": [
+     -0.0005143731832504272,
+     0.012152522802352905,
+     0.0014497041702270508,
+     -0.007546856999397278,
+     0.020976483821868896,
+     0.0,
+     0.057179808616638184,
+     0.013565629720687866,
+     -0.0021354258060455322,
+     0.12370295822620392
+    ],
+    "same_layer": [
+     -0.0021354258060455322,
+     0.01912696659564972,
+     -0.015299782156944275,
+     0.025094017386436462,
+     -1.296401023864746e-06,
+     -0.012598469853401184,
+     -0.038123443722724915,
+     -1.296401023864746e-06,
+     0.025094017386436462,
+     -0.0021354258060455322
+    ],
+    "top_attribution": [
+     2.0628891736268997
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.283200159668922
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V1, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a0.h5",
+    "a10.h5"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a4.h11",
+      "a5.h3"
+     ],
+     [
+      "a4.h5",
+      "a9.h10"
+     ],
+     [
+      "a5.h2",
+      "a9.h3"
+     ],
+     [
+      "a2.h6",
+      "a4.h0"
+     ],
+     [
+      "a10.h8",
+      "a8.h6"
+     ],
+     [
+      "a1.h0",
+      "a1.h5"
+     ],
+     [
+      "a11.h4",
+      "a11.h8"
+     ],
+     [
+      "a0.h4",
+      "a1.h5"
+     ],
+     [
+      "a11.h9",
+      "a7.h9"
+     ],
+     [
+      "a2.h3",
+      "a3.h10"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h10",
+      "a10.h4"
+     ],
+     [
+      "a0.h9",
+      "a10.h9"
+     ],
+     [
+      "a0.h11",
+      "a10.h11"
+     ],
+     [
+      "a0.h10",
+      "a10.h11"
+     ],
+     [
+      "a0.h3",
+      "a10.h11"
+     ],
+     [
+      "a0.h8",
+      "a10.h8"
+     ],
+     [
+      "a0.h3",
+      "a10.h4"
+     ],
+     [
+      "a0.h8",
+      "a10.h11"
+     ],
+     [
+      "a0.h4",
+      "a10.h11"
+     ],
+     [
+      "a0.h1",
+      "a10.h11"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m11"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.17257557809352875,
+   "witness_effect": 0.3963489681482315,
+   "control_effects": {
+    "random": [
+     0.09423618018627167,
+     0.10121895372867584,
+     -0.005790621042251587,
+     0.022848352789878845,
+     -0.0007202029228210449,
+     0.12546418607234955,
+     0.009758710861206055,
+     -0.014267638325691223,
+     0.0,
+     0.04869852960109711
+    ],
+    "same_layer": [
+     -0.015299782156944275,
+     0.5922978222370148,
+     0.01356688141822815,
+     -0.015299782156944275,
+     0.010517507791519165,
+     -0.0021354258060455322,
+     0.010517507791519165,
+     -0.0021354258060455322,
+     -0.012598469853401184,
+     -0.038123443722724915
+    ],
+    "top_attribution": [
+     2.066953808069229
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.340859493706375
+  },
+  "source|B|time|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V1, current_token), pb_type(V2, input).",
+   "components": [
+    "a0.h1",
+    "a0.h3",
+    "a1.h11",
+    "m9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 132,
+   "controls": {
+    "random": [
+     [
+      "a1.h3",
+      "a5.h3",
+      "a8.h9",
+      "m7"
+     ],
+     [
+      "a0.h5",
+      "a1.h2",
+      "a9.h10",
+      "m5"
+     ],
+     [
+      "a0.h7",
+      "a11.h3",
+      "a7.h6",
+      "m6"
+     ],
+     [
+      "a0.h5",
+      "a10.h0",
+      "a7.h3",
+      "m11"
+     ],
+     [
+      "a1.h6",
+      "a6.h1",
+      "a7.h4",
+      "m7"
+     ],
+     [
+      "a0.h2",
+      "a1.h10",
+      "a10.h2",
+      "m0"
+     ],
+     [
+      "a10.h0",
+      "a11.h3",
+      "a9.h8",
+      "m10"
+     ],
+     [
+      "a2.h9",
+      "a5.h4",
+      "a6.h8",
+      "m5"
+     ],
+     [
+      "a1.h10",
+      "a5.h7",
+      "a7.h0",
+      "m8"
+     ],
+     [
+      "a1.h8",
+      "a11.h4",
+      "a7.h4",
+      "m7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h0",
+      "a0.h6",
+      "a1.h2",
+      "m8"
+     ],
+     [
+      "a0.h5",
+      "a0.h6",
+      "a1.h3",
+      "m10"
+     ],
+     [
+      "a0.h6",
+      "a0.h9",
+      "a1.h0",
+      "m10"
+     ],
+     [
+      "a0.h0",
+      "a0.h4",
+      "a1.h3",
+      "m10"
+     ],
+     [
+      "a0.h10",
+      "a0.h6",
+      "a1.h6",
+      "m8"
+     ],
+     [
+      "a0.h10",
+      "a0.h11",
+      "a1.h7",
+      "m8"
+     ],
+     [
+      "a0.h6",
+      "a0.h8",
+      "a1.h1",
+      "m8"
+     ],
+     [
+      "a0.h11",
+      "a0.h6",
+      "a1.h2",
+      "m10"
+     ],
+     [
+      "a0.h0",
+      "a0.h2",
+      "a1.h8",
+      "m8"
+     ],
+     [
+      "a0.h0",
+      "a0.h5",
+      "a1.h1",
+      "m10"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m7",
+      "m8"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8476201295852661,
+   "witness_effect": 0.8097308278083801,
+   "control_effects": {
+    "random": [
+     0.8481701910495758,
+     0.054854512214660645,
+     0.18452584743499756,
+     0.37458139657974243,
+     0.8650870025157928,
+     3.169536292552948,
+     0.5962250530719757,
+     0.02434203028678894,
+     0.6667242646217346,
+     0.8582816421985626
+    ],
+    "same_layer": [
+     0.6780871450901031,
+     0.6001716256141663,
+     0.5411750674247742,
+     0.5888562500476837,
+     0.6520070433616638,
+     0.6382544338703156,
+     0.6648742854595184,
+     0.5841154158115387,
+     0.6795214712619781,
+     0.5976289212703705
+    ],
+    "top_attribution": [
+     3.1700716614723206
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.686425913125277
+  },
+  "source|B|topic|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [
+    "a10.h0",
+    "a10.h7",
+    "a11.h10",
+    "m9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a0.h8",
+      "a3.h1",
+      "a8.h9",
+      "m4"
+     ],
+     [
+      "a0.h3",
+      "a11.h3",
+      "a3.h3",
+      "m0"
+     ],
+     [
+      "a10.h6",
+      "a4.h8",
+      "a8.h6",
+      "m10"
+     ],
+     [
+      "a3.h6",
+      "a4.h2",
+      "a6.h0",
+      "m8"
+     ],
+     [
+      "a0.h11",
+      "a6.h4",
+      "a7.h0",
+      "m1"
+     ],
+     [
+      "a1.h5",
+      "a5.h7",
+      "a6.h2",
+      "m3"
+     ],
+     [
+      "a2.h1",
+      "a4.h9",
+      "a5.h6",
+      "m11"
+     ],
+     [
+      "a10.h4",
+      "a2.h4",
+      "a5.h7",
+      "m6"
+     ],
+     [
+      "a5.h6",
+      "a5.h8",
+      "a8.h4",
+      "m4"
+     ],
+     [
+      "a4.h11",
+      "a5.h10",
+      "a5.h7",
+      "m4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h10",
+      "a10.h3",
+      "a11.h3",
+      "m10"
+     ],
+     [
+      "a10.h4",
+      "a10.h9",
+      "a11.h8",
+      "m8"
+     ],
+     [
+      "a10.h4",
+      "a10.h6",
+      "a11.h1",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h3",
+      "a11.h3",
+      "m8"
+     ],
+     [
+      "a10.h11",
+      "a10.h3",
+      "a11.h8",
+      "m8"
+     ],
+     [
+      "a10.h10",
+      "a10.h4",
+      "a11.h8",
+      "m10"
+     ],
+     [
+      "a10.h10",
+      "a10.h3",
+      "a11.h9",
+      "m10"
+     ],
+     [
+      "a10.h11",
+      "a10.h4",
+      "a11.h9",
+      "m10"
+     ],
+     [
+      "a10.h3",
+      "a10.h9",
+      "a11.h8",
+      "m10"
+     ],
+     [
+      "a10.h10",
+      "a10.h6",
+      "a11.h0",
+      "m10"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m2",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8065039813518524,
+   "witness_effect": 0.7271876633167267,
+   "control_effects": {
+    "random": [
+     0.9995850324630737,
+     4.795137912034988,
+     0.6223551630973816,
+     1.2291336059570312,
+     0.8462181091308594,
+     1.3862040042877197,
+     0.565203070640564,
+     0.348846435546875,
+     1.1080531477928162,
+     1.3230509459972382
+    ],
+    "same_layer": [
+     0.5770125389099121,
+     1.2133528888225555,
+     0.5662091076374054,
+     1.3997580111026764,
+     1.4056974053382874,
+     0.5703103244304657,
+     0.5639118254184723,
+     0.7708543241024017,
+     0.5702351033687592,
+     0.5665098428726196
+    ],
+    "top_attribution": [
+     4.853397458791733
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.18102887412533
+  },
+  "source|B|topic|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_strong(V0, V1).",
+   "components": [
+    "a0.h1",
+    "a0.h3",
+    "a0.h5"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 124,
+   "controls": {
+    "random": [
+     [
+      "a10.h7",
+      "a4.h4",
+      "a6.h0"
+     ],
+     [
+      "a1.h0",
+      "a3.h1",
+      "a4.h0"
+     ],
+     [
+      "a1.h11",
+      "a7.h7",
+      "a7.h8"
+     ],
+     [
+      "a10.h10",
+      "a2.h4",
+      "a2.h8"
+     ],
+     [
+      "a3.h1",
+      "a4.h8",
+      "a7.h0"
+     ],
+     [
+      "a1.h11",
+      "a1.h2",
+      "a1.h6"
+     ],
+     [
+      "a0.h2",
+      "a10.h11",
+      "a6.h5"
+     ],
+     [
+      "a11.h0",
+      "a11.h10",
+      "a2.h8"
+     ],
+     [
+      "a3.h5",
+      "a4.h6",
+      "a6.h2"
+     ],
+     [
+      "a4.h2",
+      "a8.h8",
+      "a9.h5"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h2",
+      "a0.h4",
+      "a0.h9"
+     ],
+     [
+      "a0.h10",
+      "a0.h4",
+      "a0.h9"
+     ],
+     [
+      "a0.h10",
+      "a0.h4",
+      "a0.h8"
+     ],
+     [
+      "a0.h11",
+      "a0.h4",
+      "a0.h6"
+     ],
+     [
+      "a0.h10",
+      "a0.h11",
+      "a0.h2"
+     ],
+     [
+      "a0.h2",
+      "a0.h6",
+      "a0.h8"
+     ],
+     [
+      "a0.h10",
+      "a0.h7",
+      "a0.h8"
+     ],
+     [
+      "a0.h6",
+      "a0.h8",
+      "a0.h9"
+     ],
+     [
+      "a0.h4",
+      "a0.h7",
+      "a0.h8"
+     ],
+     [
+      "a0.h10",
+      "a0.h8",
+      "a0.h9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.8065039813518524,
+   "witness_effect": 0.02804127335548401,
+   "control_effects": {
+    "random": [
+     -0.05366206169128418,
+     1.12546768784523,
+     0.11512717604637146,
+     0.09338989853858948,
+     0.46363744139671326,
+     0.06819862127304077,
+     0.20379745960235596,
+     0.08361479640007019,
+     0.04026198387145996,
+     -0.020488977432250977
+    ],
+    "same_layer": [
+     0.00396159291267395,
+     0.0426957905292511,
+     0.003476262092590332,
+     -0.07235801219940186,
+     -0.07590404152870178,
+     -0.1295495629310608,
+     0.00945204496383667,
+     -0.10392320156097412,
+     0.07460922002792358,
+     -0.057073622941970825
+    ],
+    "top_attribution": [
+     4.7847645580768585
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 28.47112674312666
+  },
+  "chain|chain|greaterthan|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [
+    "a10.h7",
+    "a5.h0",
+    "a6.h9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a3.h8",
+      "a4.h0",
+      "a4.h4"
+     ],
+     [
+      "a0.h11",
+      "a10.h4",
+      "a5.h7"
+     ],
+     [
+      "a10.h1",
+      "a11.h8",
+      "a7.h6"
+     ],
+     [
+      "a10.h0",
+      "a6.h4",
+      "a7.h0"
+     ],
+     [
+      "a6.h2",
+      "a8.h10",
+      "a9.h3"
+     ],
+     [
+      "a0.h1",
+      "a0.h5",
+      "a3.h2"
+     ],
+     [
+      "a1.h1",
+      "a4.h5",
+      "a5.h4"
+     ],
+     [
+      "a2.h10",
+      "a4.h5",
+      "a9.h5"
+     ],
+     [
+      "a0.h7",
+      "a11.h8",
+      "a11.h9"
+     ],
+     [
+      "a0.h5",
+      "a1.h6",
+      "a7.h10"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h4",
+      "a5.h10",
+      "a6.h6"
+     ],
+     [
+      "a10.h0",
+      "a5.h11",
+      "a6.h11"
+     ],
+     [
+      "a10.h0",
+      "a5.h10",
+      "a6.h1"
+     ],
+     [
+      "a10.h4",
+      "a5.h2",
+      "a6.h1"
+     ],
+     [
+      "a10.h10",
+      "a5.h9",
+      "a6.h6"
+     ],
+     [
+      "a10.h1",
+      "a5.h11",
+      "a6.h2"
+     ],
+     [
+      "a10.h1",
+      "a5.h2",
+      "a6.h0"
+     ],
+     [
+      "a10.h0",
+      "a5.h9",
+      "a6.h1"
+     ],
+     [
+      "a10.h1",
+      "a5.h2",
+      "a6.h2"
+     ],
+     [
+      "a10.h2",
+      "a5.h11",
+      "a6.h8"
+     ]
+    ],
+    "same_type": [
+     [
+      "a10.h0",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a5.h1",
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h9"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h10"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h10"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a5.h1",
+      "a7.h10",
+      "a9.h9"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a5.h1",
+      "a7.h2",
+      "a9.h9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a10.h7",
+      "m0",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 0.2739875167608261,
+   "control_effects": {
+    "random": [
+     -0.05101051926612854,
+     0.16822268068790436,
+     0.07845155894756317,
+     0.08779335021972656,
+     0.10927507281303406,
+     0.6318764537572861,
+     -0.013467982411384583,
+     0.038194745779037476,
+     0.05349406599998474,
+     1.138620749115944
+    ],
+    "same_layer": [
+     0.047489434480667114,
+     -0.019935712218284607,
+     0.009955212473869324,
+     0.139154314994812,
+     -0.09474767744541168,
+     -0.02156868577003479,
+     0.008794322609901428,
+     0.018383368849754333,
+     0.00778508186340332,
+     0.08887636661529541
+    ],
+    "same_type": [
+     0.348705992102623,
+     1.6248618364334106,
+     1.260178729891777,
+     1.2248547226190567,
+     0.3254302740097046,
+     1.2248547226190567,
+     0.3254302740097046,
+     1.6321067661046982,
+     0.3254302740097046,
+     0.8014117330312729
+    ],
+    "top_attribution": [
+     3.8388357013463974
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.48289306508377
+  },
+  "chain|chain|greaterthan|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [
+    "a10.h7",
+    "a5.h0",
+    "a6.h9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a3.h1",
+      "a4.h0",
+      "a4.h5"
+     ],
+     [
+      "a1.h4",
+      "a3.h6",
+      "a9.h6"
+     ],
+     [
+      "a1.h11",
+      "a6.h11",
+      "a7.h9"
+     ],
+     [
+      "a4.h7",
+      "a7.h0",
+      "a8.h5"
+     ],
+     [
+      "a3.h2",
+      "a3.h9",
+      "a4.h11"
+     ],
+     [
+      "a0.h1",
+      "a2.h0",
+      "a3.h7"
+     ],
+     [
+      "a4.h9",
+      "a7.h7",
+      "a8.h7"
+     ],
+     [
+      "a11.h0",
+      "a3.h1",
+      "a5.h8"
+     ],
+     [
+      "a6.h1",
+      "a6.h11",
+      "a6.h4"
+     ],
+     [
+      "a1.h4",
+      "a2.h1",
+      "a8.h10"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h4",
+      "a5.h3",
+      "a6.h8"
+     ],
+     [
+      "a10.h4",
+      "a5.h4",
+      "a6.h11"
+     ],
+     [
+      "a10.h10",
+      "a5.h2",
+      "a6.h8"
+     ],
+     [
+      "a10.h4",
+      "a5.h4",
+      "a6.h4"
+     ],
+     [
+      "a10.h4",
+      "a5.h5",
+      "a6.h11"
+     ],
+     [
+      "a10.h10",
+      "a5.h1",
+      "a6.h1"
+     ],
+     [
+      "a10.h10",
+      "a5.h10",
+      "a6.h8"
+     ],
+     [
+      "a10.h1",
+      "a5.h7",
+      "a6.h8"
+     ],
+     [
+      "a10.h2",
+      "a5.h10",
+      "a6.h7"
+     ],
+     [
+      "a10.h2",
+      "a5.h1",
+      "a6.h5"
+     ]
+    ],
+    "same_type": [
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a10.h1",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a10.h1",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a7.h2"
+     ],
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h9"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h1",
+      "a7.h10"
+     ],
+     [
+      "a5.h5",
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a11.h10",
+      "a5.h5",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a5.h5",
+      "a7.h10"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a10.h7",
+      "m0",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 0.2739875167608261,
+   "control_effects": {
+    "random": [
+     -0.0020051300525665283,
+     0.13033293187618256,
+     -0.13482342660427094,
+     0.11354029178619385,
+     -0.13199849426746368,
+     0.3192169666290283,
+     0.03330634534358978,
+     0.023679062724113464,
+     0.07946667075157166,
+     0.10208681225776672
+    ],
+    "same_layer": [
+     0.139154314994812,
+     0.139154314994812,
+     0.0,
+     0.21126887202262878,
+     0.45876544713974,
+     0.7708422988653183,
+     0.0004401206970214844,
+     0.00778508186340332,
+     0.1109180599451065,
+     0.9487422555685043
+    ],
+    "same_type": [
+     1.262226939201355,
+     0.786348357796669,
+     0.786348357796669,
+     0.7878421396017075,
+     1.260178729891777,
+     0.3254302740097046,
+     1.6188212633132935,
+     1.262226939201355,
+     0.3254302740097046,
+     1.2482353150844574
+    ],
+    "top_attribution": [
+     3.8388357013463974
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.786436615046114
+  },
+  "chain|chain|greaterthan|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/gpt2-k1000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [
+    "a10.h7",
+    "a6.h9"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 125,
+   "controls": {
+    "random": [
+     [
+      "a6.h0",
+      "a6.h8"
+     ],
+     [
+      "a0.h2",
+      "a4.h8"
+     ],
+     [
+      "a3.h9",
+      "a7.h2"
+     ],
+     [
+      "a1.h8",
+      "a4.h5"
+     ],
+     [
+      "a1.h5",
+      "a8.h1"
+     ],
+     [
+      "a0.h1",
+      "a3.h8"
+     ],
+     [
+      "a4.h4",
+      "a7.h1"
+     ],
+     [
+      "a5.h2",
+      "a8.h3"
+     ],
+     [
+      "a7.h10",
+      "a8.h7"
+     ],
+     [
+      "a4.h10",
+      "a4.h7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a10.h0",
+      "a6.h1"
+     ],
+     [
+      "a10.h1",
+      "a6.h4"
+     ],
+     [
+      "a10.h10",
+      "a6.h6"
+     ],
+     [
+      "a10.h2",
+      "a6.h2"
+     ],
+     [
+      "a10.h10",
+      "a6.h11"
+     ],
+     [
+      "a10.h2",
+      "a6.h8"
+     ],
+     [
+      "a10.h4",
+      "a6.h2"
+     ],
+     [
+      "a10.h2",
+      "a6.h4"
+     ],
+     [
+      "a10.h10",
+      "a6.h6"
+     ],
+     [
+      "a10.h4",
+      "a6.h7"
+     ]
+    ],
+    "same_type": [
+     [
+      "a10.h0",
+      "a7.h2"
+     ],
+     [
+      "a10.h0",
+      "a7.h10"
+     ],
+     [
+      "a10.h1",
+      "a7.h2"
+     ],
+     [
+      "a7.h10",
+      "a9.h6"
+     ],
+     [
+      "a11.h10",
+      "a7.h2"
+     ],
+     [
+      "a11.h10",
+      "a7.h10"
+     ],
+     [
+      "a10.h0",
+      "a7.h2"
+     ],
+     [
+      "a11.h10",
+      "a7.h10"
+     ],
+     [
+      "a10.h1",
+      "a7.h10"
+     ],
+     [
+      "a11.h10",
+      "a7.h10"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m10"
+     ]
+    ]
+   },
+   "circuit_cnp": 2.7770981788635254,
+   "witness_effect": 0.39442478120326996,
+   "control_effects": {
+    "random": [
+     0.0010087639093399048,
+     0.013190150260925293,
+     0.00047409534454345703,
+     0.0004432201385498047,
+     -0.014707207679748535,
+     0.3072343021631241,
+     -0.0020394176244735718,
+     -4.233419895172119e-05,
+     0.8546324968338013,
+     0.08474089205265045
+    ],
+    "same_layer": [
+     0.009480789303779602,
+     0.0872272253036499,
+     -0.09004338085651398,
+     0.11780406534671783,
+     0.0,
+     0.11780406534671783,
+     0.139154314994812,
+     0.19829154014587402,
+     -0.09004338085651398,
+     0.12806427478790283
+    ],
+    "same_type": [
+     0.016779422760009766,
+     0.8767877370119095,
+     0.015084624290466309,
+     0.887348860502243,
+     -0.005497008562088013,
+     0.8544388562440872,
+     0.016779422760009766,
+     0.8544388562440872,
+     0.8748625665903091,
+     0.8544388562440872
+    ],
+    "top_attribution": [
+     3.9108147025108337
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 40.75096666580066
+  }
+ }
+}

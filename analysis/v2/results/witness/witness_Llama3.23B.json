@@ -1,0 +1,9070 @@
+{
+ "settings": {
+  "target": "Llama3.23B",
+  "rules": {
+   "analysis/v2/results/cross_model_types_val_task/Llama3.23B/rules.json": "b0149cbfaba0ffbaa9384d6829af559a02a1a02483deef21e91753d33ac22f3c",
+   "analysis/v2/results/cross_model_types_val_operation/Llama3.23B/rules.json": "465561b0fd89de30e3ba39eff025c9324359e51ce587b2812aa2fdb6cf9818a1",
+   "analysis/v2/results/learning/gpt2large/rules.json": "5a66a6b4714799b91039224b04a04a0e6c48b325b3290e4ba628dbc104cbed9f",
+   "analysis/v2/results/learning/gpt2/rules.json": "6bb9b7e3a16e67872f7b59e975862913ef7ec1384e12fd748cd87c136b09520d",
+   "analysis/v2/results/learning/Llama3.21B/rules.json": "b69388d5b837efae8fffd18ebd726955b42fbb44ea6ad38c3d87c5a8681df708",
+   "analysis/v2/results/learning/Llama3.23B/rules.json": "5291ba408acbac9c15be92f585dbaecb7786ffb067b824b482a01523d43bf40c",
+   "analysis/v2/results/learning/pythia14m/rules.json": "2722119f620dcbe628ef398eff8a6a170ea452df0091c77ed91846b4b9021ab6",
+   "analysis/v2/results/learning/pythia1b/rules.json": "680be3d62334e52efa855e614edabcd2b7d79d76fd0b98512a2b09ec43e895b1",
+   "analysis/v2/results/learning/pythia410m/rules.json": "ffce8e0ddec7015bb8805d262674042a7bcdc89bd773ab23ab849c9ae3c1fd8e",
+   "analysis/v2/results/learning/Qwen2.50.5B/rules.json": "c343adc63a2778255af3e0072891f46ce1a73b1c1f47f9672761ff2b558134db",
+   "analysis/v2/results/learning/Qwen2.51.5B/rules.json": "1c0e4372406d7ec39a982b6f80a4262c298984c3a19a19caeabd114529f2d3ee",
+   "analysis/v2/results/learning/Qwen2.53B/rules.json": "90d8be4598002ed4d4a09ddbe26deffa64f091a97d0cca2e374167534711db79",
+   "analysis/v2/results/hierarchy/verification.json": "fe59d148e93b7c47d480c7ca2ed779a7175df64e197ce8a326f500535457a2fe"
+  },
+  "methods": [
+   "B"
+  ],
+  "draws": 10,
+  "cap": 2000,
+  "dtype": "float32",
+  "max_examples": 16,
+  "seed": 42,
+  "circuits": {
+   "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json": "2ae91f45c0c59c78d1fb0d3384f434cf35fe276f69f92718b3a330cee839ef31",
+   "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json": "3f32b229b92610795bbcbe9749afbafa8c758fd8f5066894174af2e4adc5883a",
+   "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json": "999550569c2b8c85bb6f329972789a69c512f67d6d1cd292c83b8467a892301f",
+   "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json": "863a69ea190872832e6acd1313b30def014b3443d29e42638a8f608646e41d81",
+   "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json": "b3d684fe5414ed2b7604a39ff8f1468909e357d6277d5f1ee020c3205a01d906",
+   "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json": "a9c22d7a4c9db1772cf052c2d10c08411efb61abc869085915de277dffdc922d",
+   "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json": "48e991af8e92020e1879c489b50c1614f5ef542acd9308f30511e11a5205100c",
+   "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json": "a1c4d89e37abdf45eded385e0b133160ba14f6c7563d6e52a4f2b6708f7ee70c",
+   "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json": "f77c701e1cb0126f3996616633c3db56328bf2e66eed0dc9163d7a3dd38a0294",
+   "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json": "6f37d08791541a22e6b30d826404a097a117d53911fcceefa0e1104c0eaa70c1",
+   "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json": "62a6ccb736dad4de66c8f39643f268814e6590e118a39b8af4dd2714dd52836e"
+  },
+  "prompt_files": {
+   "beneficiary": "2e455250b80a84dddb3665e8b178f91c6b400ed7473fcc1d130aeebda86d2fa8",
+   "goal": "973d02b10dec105fa44e35e3f782f0d5833a1087bcb31caeafcb24f9813942c6",
+   "greaterthan": "fbe9c53b0981a13992473fbb5aff51e13f4b9c02089b69f4fe578ab128db4754",
+   "instrument": "3da0649228332cdf96414f387f55fc5718319b3463c33b0357ebc78d775db111",
+   "ioi": "fe233cc7e5eaea94d344f106b178a1399c97055036274f005c2a0cfb7c17d093",
+   "location": "cd9a3fd371599d2ad6282a10d513143b65355415e196681e79a52f3eea05c296",
+   "path": "5c80614b6ba554d0b458167737a06216d4f62272c82cc304c02975f7e973104e",
+   "source": "a143882ae87bead4f28db4631c58cd647c33e7e2c83cefe564539e17a6b6ecc4",
+   "sva": "3304ad6cc9e11f19294184f1f9a4d6369079d5f36fefb4b1c8221fdd21366597",
+   "time": "e754b0f11b5e0da72b3f22e01d65c38d9e52af321475ae7caeb461151823cfac",
+   "topic": "7e4d578f7c60f93710e9f855124ddadcb40e071af9d1b889ec6d812700b9b9ca"
+  }
+ },
+ "groups": {
+  "task|B|beneficiary|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, k), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|greaterthan|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|instrument|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.5), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V2, induction), pb_type(V1, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|ioi|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|location|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0.25), pb_headtype(V1, current_token), pb_headtype(V2, previous_token), pb_port(V1, V2, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|path|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_gap_ge(V0, V1, 0.25), pb_headtype(V1, previous_token), pb_headtype(V2, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|source|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|sva|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|time|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_gap_ge(V0, V1, 0.25), pb_headtype(V0, current_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|topic|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_ge(V1, V2, 0.5), pb_gap_le(V1, V2, 0.5), pb_headtype(V2, previous_token), pb_port(V1, V2, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|greaterthan|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|ioi|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|sva|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|time|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "time",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "operation|B|topic|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "topic",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V2, V1, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, induction), pb_headtype(V2, previous_token), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V0, V2, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|beneficiary|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, current_token), pb_headtype(V2, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, k), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V1, duplicate_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.25), pb_headtype(V1, induction), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|goal|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V0, previous_token), pb_headtype(V2, duplicate_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|greaterthan|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_port(V0, V1, q), pb_port(V2, V0, k), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V1, current_token), pb_port(V1, V2, q), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|instrument|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, previous_token), pb_headtype(V1, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.5), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|ioi|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_port(V1, V0, q), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_gap_le(V0, V1, 0), pb_headtype(V0, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_headtype(V0, induction), pb_headtype(V2, previous_token), pb_type(V1, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_edge(C, V0, V1), pb_headtype(V0, current_token), pb_headtype(V1, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V3, V0), pb_type(V0, mlp), pb_type(V3, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|location|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_headtype(V0, previous_token), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_port(V2, V0, q), pb_strong(V0, V1), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_depth_le(V1, 0.5), pb_edge(C, V1, V0), pb_headtype(V1, previous_token), pb_strong(V1, V0).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V1), pb_gap_ge(V2, V1, 0.25), pb_headtype(V1, induction), pb_port(V2, V1, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_port(V1, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|path|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V1, previous_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_edge(C, V2, V3), pb_headtype(V1, induction), pb_port(V2, V3, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.5), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, previous_token), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V0, V1, 0.25), pb_headtype(V0, duplicate_token), pb_headtype(V2, previous_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|source|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_edge(C, V2, V1), pb_type(V0, mlp), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_port(V0, V1, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, v), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|sva|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, previous_token), pb_port(V2, V0, k).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V1, current_token), pb_headtype(V1, duplicate_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V0, V2), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V2, duplicate_token), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_edge(C, V2, V0), pb_headtype(V0, duplicate_token), pb_port(V2, V0, v).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|time|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_headtype(V1, duplicate_token), pb_headtype(V2, induction), pb_port(V0, V1, q), pb_strong(V0, V1).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.25), pb_distinct(V1, V2), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V1, V0, q).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V1, induction), pb_port(V0, V1, v), pb_type(V0, attn).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_le(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, induction).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "source|B|topic|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V1, duplicate_token), pb_strong(V2, V0), pb_type(V2, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|beneficiary|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "beneficiary",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|goal|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "goal",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|greaterthan|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "greaterthan",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|instrument|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "instrument",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|ioi|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|location|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "location",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|path|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "path",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|source|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "source",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|sva|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "sva",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|time|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "time",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H2": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H3": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H3",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "chain|chain|topic|H4": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "topic",
+   "label": "*",
+   "source": "H4",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "h(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_headtype(V0, induction), pb_port(V1, V0, k), pb_type(V1, input).",
+   "components": [],
+   "assignments": 0,
+   "truncated": false,
+   "status": "not satisfied"
+  },
+  "task|B|goal|others": {
+   "labels": "task",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_port(V0, V1, v), pb_strong(V0, V1), pb_type(V0, mlp).",
+   "components": [
+    "a13.h6",
+    "m12"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 464,
+   "controls": {
+    "random": [
+     [
+      "a6.h22",
+      "m22"
+     ],
+     [
+      "a9.h17",
+      "m14"
+     ],
+     [
+      "a3.h8",
+      "m6"
+     ],
+     [
+      "a3.h6",
+      "m0"
+     ],
+     [
+      "a26.h4",
+      "m22"
+     ],
+     [
+      "a20.h7",
+      "m27"
+     ],
+     [
+      "a6.h17",
+      "m2"
+     ],
+     [
+      "a15.h9",
+      "m2"
+     ],
+     [
+      "a6.h6",
+      "m13"
+     ],
+     [
+      "a12.h0",
+      "m21"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h5",
+      "m11"
+     ],
+     [
+      "a13.h3",
+      "m11"
+     ],
+     [
+      "a13.h5",
+      "m13"
+     ],
+     [
+      "a13.h21",
+      "m13"
+     ],
+     [
+      "a13.h8",
+      "m11"
+     ],
+     [
+      "a13.h20",
+      "m13"
+     ],
+     [
+      "a13.h5",
+      "m13"
+     ],
+     [
+      "a13.h17",
+      "m13"
+     ],
+     [
+      "a13.h18",
+      "m13"
+     ],
+     [
+      "a13.h12",
+      "m11"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5659556686878204,
+   "witness_effect": 0.2985250949859619,
+   "control_effects": {
+    "random": [
+     0.42983484268188477,
+     0.6211847364902496,
+     0.16165220737457275,
+     2.364587754011154,
+     0.43220290541648865,
+     0.514885812997818,
+     0.4614833891391754,
+     0.4584251642227173,
+     0.5795527100563049,
+     0.4658741354942322
+    ],
+    "same_layer": [
+     0.6444190144538879,
+     0.6398073732852936,
+     0.5721814930438995,
+     0.5690411627292633,
+     0.6408976018428802,
+     0.5690411627292633,
+     0.5721814930438995,
+     0.5632300078868866,
+     0.5690411627292633,
+     0.584797739982605
+    ],
+    "top_attribution": [
+     3.2414102256298065
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 321.07331190072
+  },
+  "operation|B|beneficiary|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "m27"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a23.h2",
+      "m16"
+     ],
+     [
+      "a4.h4",
+      "m5"
+     ],
+     [
+      "a13.h10",
+      "m7"
+     ],
+     [
+      "a20.h4",
+      "m9"
+     ],
+     [
+      "a6.h16",
+      "m15"
+     ],
+     [
+      "a4.h5",
+      "m25"
+     ],
+     [
+      "a26.h7",
+      "m20"
+     ],
+     [
+      "a7.h15",
+      "m9"
+     ],
+     [
+      "a14.h11",
+      "m12"
+     ],
+     [
+      "a9.h17",
+      "m6"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h1",
+      "m26"
+     ],
+     [
+      "a13.h1",
+      "m26"
+     ],
+     [
+      "a13.h1",
+      "m26"
+     ],
+     [
+      "a13.h11",
+      "m26"
+     ],
+     [
+      "a13.h22",
+      "m26"
+     ],
+     [
+      "a13.h22",
+      "m26"
+     ],
+     [
+      "a13.h16",
+      "m26"
+     ],
+     [
+      "a13.h22",
+      "m26"
+     ],
+     [
+      "a13.h8",
+      "m26"
+     ],
+     [
+      "a13.h16",
+      "m26"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m18"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.6463821828365326,
+   "witness_effect": 0.1822187900543213,
+   "control_effects": {
+    "random": [
+     0.281493604183197,
+     0.3440183103084564,
+     -0.03782624006271362,
+     0.15078923106193542,
+     0.3635619580745697,
+     0.1960180401802063,
+     0.03811699151992798,
+     0.1305357813835144,
+     0.030254215002059937,
+     0.22938498854637146
+    ],
+    "same_layer": [
+     0.1773289442062378,
+     0.1773289442062378,
+     0.1773289442062378,
+     0.1751839816570282,
+     0.17482206225395203,
+     0.17482206225395203,
+     0.1727638840675354,
+     0.17482206225395203,
+     0.1727638840675354,
+     0.1727638840675354
+    ],
+    "top_attribution": [
+     0.8932898342609406
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 323.22723797382787
+  },
+  "operation|B|goal|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "goal",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "m27"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 464,
+   "controls": {
+    "random": [
+     [
+      "a1.h19",
+      "m25"
+     ],
+     [
+      "a11.h21",
+      "m25"
+     ],
+     [
+      "a27.h6",
+      "m15"
+     ],
+     [
+      "a4.h12",
+      "m16"
+     ],
+     [
+      "a13.h19",
+      "m13"
+     ],
+     [
+      "a10.h18",
+      "m4"
+     ],
+     [
+      "a4.h23",
+      "m1"
+     ],
+     [
+      "a16.h22",
+      "m13"
+     ],
+     [
+      "a2.h21",
+      "m23"
+     ],
+     [
+      "a9.h1",
+      "m1"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h8",
+      "m26"
+     ],
+     [
+      "a13.h19",
+      "m26"
+     ],
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h15",
+      "m26"
+     ],
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h10",
+      "m26"
+     ],
+     [
+      "a13.h7",
+      "m26"
+     ],
+     [
+      "a13.h10",
+      "m26"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5659556686878204,
+   "witness_effect": 0.5356717705726624,
+   "control_effects": {
+    "random": [
+     0.22642305493354797,
+     0.22669440507888794,
+     0.37177595496177673,
+     0.06725221872329712,
+     0.5709492564201355,
+     0.19314172863960266,
+     0.3782619833946228,
+     0.5690411627292633,
+     0.28619250655174255,
+     0.3778592348098755
+    ],
+    "same_layer": [
+     0.16730475425720215,
+     0.20464733242988586,
+     0.20200425386428833,
+     0.16730475425720215,
+     0.16730475425720215,
+     0.20016449689865112,
+     0.16730475425720215,
+     0.20450937747955322,
+     0.19370990991592407,
+     0.20450937747955322
+    ],
+    "top_attribution": [
+     3.2414102256298065
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 323.45647084899247
+  },
+  "operation|B|instrument|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "instrument",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "a27.h11"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 444,
+   "controls": {
+    "random": [
+     [
+      "a24.h2",
+      "a9.h14"
+     ],
+     [
+      "a13.h8",
+      "a4.h1"
+     ],
+     [
+      "a0.h13",
+      "a1.h19"
+     ],
+     [
+      "a12.h1",
+      "a18.h1"
+     ],
+     [
+      "a4.h13",
+      "a8.h23"
+     ],
+     [
+      "a26.h18",
+      "a3.h4"
+     ],
+     [
+      "a13.h7",
+      "a23.h23"
+     ],
+     [
+      "a12.h12",
+      "a17.h5"
+     ],
+     [
+      "a24.h6",
+      "a26.h1"
+     ],
+     [
+      "a3.h23",
+      "a4.h19"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h15",
+      "a27.h3"
+     ],
+     [
+      "a13.h0",
+      "a27.h8"
+     ],
+     [
+      "a13.h8",
+      "a27.h13"
+     ],
+     [
+      "a13.h11",
+      "a27.h18"
+     ],
+     [
+      "a13.h8",
+      "a27.h0"
+     ],
+     [
+      "a13.h0",
+      "a27.h0"
+     ],
+     [
+      "a13.h17",
+      "a27.h20"
+     ],
+     [
+      "a13.h14",
+      "a27.h14"
+     ],
+     [
+      "a13.h11",
+      "a27.h14"
+     ],
+     [
+      "a13.h4",
+      "a27.h5"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 3.8180475533008575,
+   "witness_effect": -0.08286687731742859,
+   "control_effects": {
+    "random": [
+     -0.0069290101528167725,
+     -0.004478931427001953,
+     0.009270936250686646,
+     0.08222976326942444,
+     0.027429252862930298,
+     -0.06825008988380432,
+     0.0014165937900543213,
+     -0.012415975332260132,
+     0.0,
+     -0.020661652088165283
+    ],
+    "same_layer": [
+     0.019211411476135254,
+     0.030027031898498535,
+     0.3670724630355835,
+     0.05137455463409424,
+     0.286101758480072,
+     0.2992159426212311,
+     0.0017679333686828613,
+     0.044870525598526,
+     0.003970026969909668,
+     0.031967490911483765
+    ],
+    "top_attribution": [
+     6.372433394193649
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 331.6517296526581
+  },
+  "operation|B|location|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "location",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "a27.h11",
+    "m27"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a2.h20",
+      "a5.h16",
+      "m25"
+     ],
+     [
+      "a11.h20",
+      "a6.h22",
+      "m1"
+     ],
+     [
+      "a1.h15",
+      "a27.h6",
+      "m3"
+     ],
+     [
+      "a25.h23",
+      "a3.h16",
+      "m10"
+     ],
+     [
+      "a19.h12",
+      "a6.h11",
+      "m20"
+     ],
+     [
+      "a6.h9",
+      "a7.h22",
+      "m17"
+     ],
+     [
+      "a25.h8",
+      "a9.h7",
+      "m11"
+     ],
+     [
+      "a23.h0",
+      "a4.h19",
+      "m1"
+     ],
+     [
+      "a19.h20",
+      "a5.h2",
+      "m7"
+     ],
+     [
+      "a24.h21",
+      "a6.h15",
+      "m3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h5",
+      "a27.h4",
+      "m26"
+     ],
+     [
+      "a13.h17",
+      "a27.h23",
+      "m26"
+     ],
+     [
+      "a13.h21",
+      "a27.h0",
+      "m26"
+     ],
+     [
+      "a13.h17",
+      "a27.h7",
+      "m26"
+     ],
+     [
+      "a13.h1",
+      "a27.h20",
+      "m26"
+     ],
+     [
+      "a13.h0",
+      "a27.h10",
+      "m26"
+     ],
+     [
+      "a13.h1",
+      "a27.h12",
+      "m26"
+     ],
+     [
+      "a13.h21",
+      "a27.h23",
+      "m26"
+     ],
+     [
+      "a13.h5",
+      "a27.h7",
+      "m26"
+     ],
+     [
+      "a13.h7",
+      "a27.h7",
+      "m26"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5235390961170197,
+   "witness_effect": 0.3811236619949341,
+   "control_effects": {
+    "random": [
+     0.07550299167633057,
+     0.3870360255241394,
+     0.5644680559635162,
+     0.2158697247505188,
+     0.603043407201767,
+     0.3234970271587372,
+     0.2054615318775177,
+     0.3960871398448944,
+     0.15949764847755432,
+     0.57776939868927
+    ],
+    "same_layer": [
+     0.08581122756004333,
+     0.05496931076049805,
+     0.2204914093017578,
+     0.05496931076049805,
+     0.05614882707595825,
+     0.044664204120635986,
+     0.07663217186927795,
+     0.050711214542388916,
+     0.05484035611152649,
+     0.051464229822158813
+    ],
+    "top_attribution": [
+     3.110412299633026
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 325.3484171903692
+  },
+  "operation|B|path|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "path",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "m27"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 419,
+   "controls": {
+    "random": [
+     [
+      "a18.h17",
+      "m18"
+     ],
+     [
+      "a3.h18",
+      "m0"
+     ],
+     [
+      "a9.h13",
+      "m16"
+     ],
+     [
+      "a11.h23",
+      "m22"
+     ],
+     [
+      "a0.h18",
+      "m4"
+     ],
+     [
+      "a3.h16",
+      "m3"
+     ],
+     [
+      "a27.h13",
+      "m26"
+     ],
+     [
+      "a11.h23",
+      "m20"
+     ],
+     [
+      "a2.h21",
+      "m17"
+     ],
+     [
+      "a0.h4",
+      "m0"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h7",
+      "m26"
+     ],
+     [
+      "a13.h18",
+      "m26"
+     ],
+     [
+      "a13.h11",
+      "m26"
+     ],
+     [
+      "a13.h18",
+      "m26"
+     ],
+     [
+      "a13.h11",
+      "m26"
+     ],
+     [
+      "a13.h0",
+      "m26"
+     ],
+     [
+      "a13.h10",
+      "m26"
+     ],
+     [
+      "a13.h12",
+      "m26"
+     ],
+     [
+      "a13.h7",
+      "m26"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m14"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.15727853775024414,
+   "witness_effect": -0.05109328031539917,
+   "control_effects": {
+    "random": [
+     -0.03179040551185608,
+     0.6913079619407654,
+     0.09734827280044556,
+     0.1336907148361206,
+     0.13991469144821167,
+     0.07685035467147827,
+     0.08975404500961304,
+     0.0856086015701294,
+     -0.04595188796520233,
+     0.7009513080120087
+    ],
+    "same_layer": [
+     0.06278514862060547,
+     0.04019427299499512,
+     0.052101776003837585,
+     0.060694023966789246,
+     0.052101776003837585,
+     0.060694023966789246,
+     0.052644550800323486,
+     0.05942361056804657,
+     0.06278514862060547,
+     0.04019427299499512
+    ],
+    "top_attribution": [
+     0.626194566488266
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 304.402805169113
+  },
+  "operation|B|source|others": {
+   "labels": "operation",
+   "method": "B",
+   "task": "source",
+   "label": "semantic_role",
+   "source": "others",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_semantic_role(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_gap_ge(V1, V0, 0.5), pb_headtype(V1, previous_token).",
+   "components": [
+    "a13.h6",
+    "a27.h6",
+    "m27"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 430,
+   "controls": {
+    "random": [
+     [
+      "a25.h18",
+      "a6.h6",
+      "m3"
+     ],
+     [
+      "a12.h0",
+      "a3.h11",
+      "m7"
+     ],
+     [
+      "a16.h9",
+      "a4.h12",
+      "m18"
+     ],
+     [
+      "a6.h6",
+      "a9.h4",
+      "m12"
+     ],
+     [
+      "a27.h1",
+      "a6.h14",
+      "m6"
+     ],
+     [
+      "a2.h14",
+      "a7.h12",
+      "m1"
+     ],
+     [
+      "a10.h13",
+      "a14.h17",
+      "m20"
+     ],
+     [
+      "a11.h22",
+      "a22.h17",
+      "m26"
+     ],
+     [
+      "a12.h23",
+      "a24.h8",
+      "m12"
+     ],
+     [
+      "a14.h14",
+      "a14.h18",
+      "m17"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h11",
+      "a27.h10",
+      "m26"
+     ],
+     [
+      "a13.h11",
+      "a27.h16",
+      "m26"
+     ],
+     [
+      "a13.h12",
+      "a27.h13",
+      "m26"
+     ],
+     [
+      "a13.h11",
+      "a27.h19",
+      "m26"
+     ],
+     [
+      "a13.h18",
+      "a27.h5",
+      "m26"
+     ],
+     [
+      "a13.h9",
+      "a27.h10",
+      "m26"
+     ],
+     [
+      "a13.h7",
+      "a27.h0",
+      "m26"
+     ],
+     [
+      "a13.h2",
+      "a27.h19",
+      "m26"
+     ],
+     [
+      "a13.h5",
+      "a27.h0",
+      "m26"
+     ],
+     [
+      "a13.h19",
+      "a27.h20",
+      "m26"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m14",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9991020560264587,
+   "witness_effect": 0.11331990361213684,
+   "control_effects": {
+    "random": [
+     0.11689251661300659,
+     0.1955399215221405,
+     0.19501489400863647,
+     0.16636237502098083,
+     0.03422313928604126,
+     0.28143057227134705,
+     0.34106147289276123,
+     0.07434302568435669,
+     0.21529877185821533,
+     0.14003095030784607
+    ],
+    "same_layer": [
+     0.08375796675682068,
+     0.08375796675682068,
+     0.10147708654403687,
+     0.08375796675682068,
+     0.07437458634376526,
+     0.0704461932182312,
+     0.14843794703483582,
+     0.06922712922096252,
+     0.14154720306396484,
+     0.06922712922096252
+    ],
+    "top_attribution": [
+     1.5388013124465942
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 323.88639952614903
+  },
+  "source|B|beneficiary|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_edge(C, V0, V1), pb_edge(C, V0, V2), pb_edge(C, V1, V2), pb_headtype(V0, induction), pb_type(V2, mlp).",
+   "components": [
+    "a18.h1",
+    "m18",
+    "m25"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a7.h21",
+      "m0",
+      "m12"
+     ],
+     [
+      "a19.h20",
+      "m21",
+      "m23"
+     ],
+     [
+      "a6.h12",
+      "m14",
+      "m17"
+     ],
+     [
+      "a5.h1",
+      "m1",
+      "m4"
+     ],
+     [
+      "a18.h21",
+      "m17",
+      "m24"
+     ],
+     [
+      "a15.h23",
+      "m15",
+      "m23"
+     ],
+     [
+      "a17.h1",
+      "m23",
+      "m4"
+     ],
+     [
+      "a23.h14",
+      "m20",
+      "m4"
+     ],
+     [
+      "a14.h18",
+      "m24",
+      "m26"
+     ],
+     [
+      "a7.h7",
+      "m15",
+      "m16"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a18.h8",
+      "m17",
+      "m26"
+     ],
+     [
+      "a18.h21",
+      "m17",
+      "m26"
+     ],
+     [
+      "a18.h8",
+      "m17",
+      "m26"
+     ],
+     [
+      "a18.h5",
+      "m17",
+      "m24"
+     ],
+     [
+      "a18.h0",
+      "m17",
+      "m24"
+     ],
+     [
+      "a18.h11",
+      "m17",
+      "m26"
+     ],
+     [
+      "a18.h11",
+      "m19",
+      "m26"
+     ],
+     [
+      "a18.h8",
+      "m17",
+      "m24"
+     ],
+     [
+      "a18.h5",
+      "m17",
+      "m24"
+     ],
+     [
+      "a18.h20",
+      "m19",
+      "m24"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m14",
+      "m18"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.6463821828365326,
+   "witness_effect": 0.2017166018486023,
+   "control_effects": {
+    "random": [
+     0.7239601910114288,
+     0.2665926516056061,
+     0.6369387209415436,
+     0.8053670525550842,
+     0.28644663095474243,
+     0.34821274876594543,
+     0.40220120549201965,
+     0.40919286012649536,
+     0.33853885531425476,
+     0.5948045253753662
+    ],
+    "same_layer": [
+     0.3405168652534485,
+     0.3404350280761719,
+     0.3405168652534485,
+     0.3668208420276642,
+     0.2816205322742462,
+     0.35159435868263245,
+     0.10683134198188782,
+     0.2935221493244171,
+     0.3668208420276642,
+     0.1204613745212555
+    ],
+    "top_attribution": [
+     1.081710547208786
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 324.24572444474325
+  },
+  "source|B|beneficiary|Qwen2.53B": {
+   "labels": "source",
+   "method": "B",
+   "task": "beneficiary",
+   "label": "beneficiary",
+   "source": "Qwen2.53B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/beneficiary_v1_s0_results.json",
+   "clause": "arch_beneficiary(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V1, V0), pb_type(V1, input).",
+   "components": [
+    "a14.h9",
+    "a18.h21",
+    "a20.h22",
+    "m16",
+    "m17",
+    "m18"
+   ],
+   "assignments": 6,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a11.h18",
+      "a5.h20",
+      "a8.h17",
+      "m13",
+      "m5",
+      "m7"
+     ],
+     [
+      "a2.h14",
+      "a2.h6",
+      "a5.h1",
+      "m13",
+      "m3",
+      "m7"
+     ],
+     [
+      "a19.h4",
+      "a26.h7",
+      "a4.h4",
+      "m20",
+      "m5",
+      "m8"
+     ],
+     [
+      "a14.h16",
+      "a6.h14",
+      "a7.h13",
+      "m1",
+      "m5",
+      "m8"
+     ],
+     [
+      "a4.h7",
+      "a6.h15",
+      "a8.h18",
+      "m10",
+      "m24",
+      "m25"
+     ],
+     [
+      "a15.h10",
+      "a25.h8",
+      "a7.h7",
+      "m12",
+      "m21",
+      "m25"
+     ],
+     [
+      "a1.h20",
+      "a2.h5",
+      "a7.h14",
+      "m25",
+      "m4",
+      "m5"
+     ],
+     [
+      "a18.h9",
+      "a6.h5",
+      "a8.h10",
+      "m11",
+      "m2",
+      "m22"
+     ],
+     [
+      "a23.h20",
+      "a27.h12",
+      "a5.h9",
+      "m1",
+      "m12",
+      "m3"
+     ],
+     [
+      "a12.h17",
+      "a13.h16",
+      "a22.h15",
+      "m11",
+      "m13",
+      "m23"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m14",
+      "m15",
+      "m16",
+      "m18",
+      "m19"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.6463821828365326,
+   "witness_effect": 0.7905428409576416,
+   "control_effects": {
+    "random": [
+     0.6574342548847198,
+     0.4361782371997833,
+     0.5147669613361359,
+     0.6527892053127289,
+     0.5052421391010284,
+     0.41975027322769165,
+     0.8115094900131226,
+     0.5027772784233093,
+     0.6868535578250885,
+     0.576228141784668
+    ],
+    "top_attribution": [
+     1.3533608615398407
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 183.34734000684693
+  },
+  "source|B|goal|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_strong(V0, V1).",
+   "components": [
+    "a13.h6",
+    "m12"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 464,
+   "controls": {
+    "random": [
+     [
+      "a27.h7",
+      "m13"
+     ],
+     [
+      "a4.h10",
+      "m21"
+     ],
+     [
+      "a25.h8",
+      "m5"
+     ],
+     [
+      "a19.h13",
+      "m11"
+     ],
+     [
+      "a1.h1",
+      "m2"
+     ],
+     [
+      "a22.h14",
+      "m25"
+     ],
+     [
+      "a14.h21",
+      "m26"
+     ],
+     [
+      "a6.h15",
+      "m25"
+     ],
+     [
+      "a3.h23",
+      "m0"
+     ],
+     [
+      "a10.h10",
+      "m21"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h4",
+      "m13"
+     ],
+     [
+      "a13.h19",
+      "m11"
+     ],
+     [
+      "a13.h14",
+      "m13"
+     ],
+     [
+      "a13.h11",
+      "m13"
+     ],
+     [
+      "a13.h9",
+      "m13"
+     ],
+     [
+      "a13.h10",
+      "m13"
+     ],
+     [
+      "a13.h12",
+      "m11"
+     ],
+     [
+      "a13.h18",
+      "m11"
+     ],
+     [
+      "a13.h16",
+      "m13"
+     ],
+     [
+      "a13.h21",
+      "m13"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5659556686878204,
+   "witness_effect": 0.2985250949859619,
+   "control_effects": {
+    "random": [
+     0.5690411627292633,
+     0.4650746285915375,
+     0.3389718532562256,
+     0.6590245962142944,
+     0.45865777134895325,
+     0.22672122716903687,
+     0.2046067714691162,
+     0.22219860553741455,
+     2.355759620666504,
+     0.4650746285915375
+    ],
+    "same_layer": [
+     0.5881061255931854,
+     0.6417188048362732,
+     0.5867606699466705,
+     0.5626670718193054,
+     0.5880702137947083,
+     0.5721951723098755,
+     0.584797739982605,
+     0.6398073732852936,
+     0.5690411627292633,
+     0.5690411627292633
+    ],
+    "top_attribution": [
+     3.2414102256298065
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 323.3425525748171
+  },
+  "source|B|goal|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, previous_token), pb_strong(V0, V1).",
+   "components": [
+    "a13.h6",
+    "m12"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 464,
+   "controls": {
+    "random": [
+     [
+      "a13.h1",
+      "m20"
+     ],
+     [
+      "a4.h12",
+      "m17"
+     ],
+     [
+      "a9.h6",
+      "m22"
+     ],
+     [
+      "a1.h2",
+      "m10"
+     ],
+     [
+      "a26.h18",
+      "m11"
+     ],
+     [
+      "a27.h7",
+      "m24"
+     ],
+     [
+      "a7.h3",
+      "m3"
+     ],
+     [
+      "a15.h21",
+      "m19"
+     ],
+     [
+      "a20.h17",
+      "m1"
+     ],
+     [
+      "a2.h0",
+      "m8"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h9",
+      "m11"
+     ],
+     [
+      "a13.h3",
+      "m11"
+     ],
+     [
+      "a13.h12",
+      "m13"
+     ],
+     [
+      "a13.h14",
+      "m11"
+     ],
+     [
+      "a13.h16",
+      "m13"
+     ],
+     [
+      "a13.h12",
+      "m13"
+     ],
+     [
+      "a13.h5",
+      "m11"
+     ],
+     [
+      "a13.h10",
+      "m11"
+     ],
+     [
+      "a13.h10",
+      "m11"
+     ],
+     [
+      "a13.h4",
+      "m11"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m2"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5659556686878204,
+   "witness_effect": 0.2985250949859619,
+   "control_effects": {
+    "random": [
+     0.31034785509109497,
+     0.7332682311534882,
+     0.43288183212280273,
+     0.16653865575790405,
+     0.639388769865036,
+     0.09452635049819946,
+     0.28869783878326416,
+     0.49382883310317993,
+     0.3782619833946228,
+     0.04943448305130005
+    ],
+    "same_layer": [
+     0.6579493284225464,
+     0.6398073732852936,
+     0.5316611230373383,
+     0.6723907589912415,
+     0.5690411627292633,
+     0.5316611230373383,
+     0.6444190144538879,
+     0.6372008919715881,
+     0.6372008919715881,
+     0.6533923447132111
+    ],
+    "top_attribution": [
+     3.2414102256298065
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 324.0827634749003
+  },
+  "source|B|goal|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "goal",
+   "label": "goal",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/goal_v1_s0_results.json",
+   "clause": "arch_goal(C) :- pb_depth_ge(V0, 0.5), pb_depth_le(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_gap_le(V1, V2, 0), pb_headtype(V1, induction).",
+   "components": [
+    "a15.h20",
+    "a18.h1",
+    "m14",
+    "m17",
+    "m18"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 464,
+   "controls": {
+    "random": [
+     [
+      "a0.h1",
+      "a15.h2",
+      "m13",
+      "m25",
+      "m8"
+     ],
+     [
+      "a1.h21",
+      "a6.h7",
+      "m11",
+      "m25",
+      "m6"
+     ],
+     [
+      "a1.h1",
+      "a26.h9",
+      "m12",
+      "m19",
+      "m21"
+     ],
+     [
+      "a10.h13",
+      "a20.h17",
+      "m16",
+      "m24",
+      "m7"
+     ],
+     [
+      "a11.h17",
+      "a6.h4",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a2.h2",
+      "a21.h18",
+      "m2",
+      "m22",
+      "m27"
+     ],
+     [
+      "a16.h8",
+      "a26.h20",
+      "m12",
+      "m24",
+      "m9"
+     ],
+     [
+      "a2.h21",
+      "a5.h12",
+      "m3",
+      "m6",
+      "m9"
+     ],
+     [
+      "a11.h14",
+      "a4.h4",
+      "m0",
+      "m16",
+      "m7"
+     ],
+     [
+      "a27.h23",
+      "a27.h8",
+      "m0",
+      "m10",
+      "m23"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a15.h4",
+      "a18.h6",
+      "m13",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h18",
+      "a18.h17",
+      "m13",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h15",
+      "a18.h0",
+      "m15",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h16",
+      "a18.h9",
+      "m15",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h15",
+      "a18.h8",
+      "m15",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h3",
+      "a18.h11",
+      "m15",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h9",
+      "a18.h7",
+      "m15",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h4",
+      "a18.h20",
+      "m13",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h8",
+      "a18.h11",
+      "m13",
+      "m16",
+      "m19"
+     ],
+     [
+      "a15.h19",
+      "a18.h5",
+      "m15",
+      "m16",
+      "m19"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m14",
+      "m2",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5659556686878204,
+   "witness_effect": 1.5753453373908997,
+   "control_effects": {
+    "random": [
+     0.9330207407474518,
+     0.8272595107555389,
+     1.1807611584663391,
+     0.33487874269485474,
+     0.5228992402553558,
+     1.3034402430057526,
+     0.40509292483329773,
+     0.546176552772522,
+     2.562529683113098,
+     2.724575161933899
+    ],
+    "same_layer": [
+     1.132239282131195,
+     1.1320085525512695,
+     0.9515264332294464,
+     0.9881335198879242,
+     0.9787657260894775,
+     1.2514775693416595,
+     0.9733050465583801,
+     1.131014883518219,
+     1.1392388343811035,
+     1.4185027778148651
+    ],
+    "top_attribution": [
+     3.772864729166031
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 326.00080971280113
+  },
+  "source|B|greaterthan|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "greaterthan",
+   "label": "greaterthan",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/greaterthan_v1_s0_results.json",
+   "clause": "arch_greaterthan(C) :- pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_strong(V0, V1).",
+   "components": [
+    "a18.h1",
+    "a22.h23",
+    "a23.h2",
+    "a25.h6",
+    "a25.h7",
+    "a5.h8",
+    "m15",
+    "m18",
+    "m19",
+    "m21",
+    "m22",
+    "m24",
+    "m25"
+   ],
+   "assignments": 11,
+   "truncated": false,
+   "n_components": 434,
+   "controls": {
+    "random": [
+     [
+      "a0.h15",
+      "a1.h14",
+      "a1.h23",
+      "a14.h17",
+      "a4.h3",
+      "a7.h8",
+      "m11",
+      "m12",
+      "m13",
+      "m2",
+      "m20",
+      "m26",
+      "m4"
+     ],
+     [
+      "a0.h15",
+      "a14.h22",
+      "a16.h15",
+      "a4.h10",
+      "a6.h21",
+      "a9.h17",
+      "m1",
+      "m10",
+      "m12",
+      "m14",
+      "m17",
+      "m2",
+      "m20"
+     ],
+     [
+      "a15.h10",
+      "a15.h8",
+      "a16.h17",
+      "a22.h11",
+      "a24.h10",
+      "a26.h1",
+      "m13",
+      "m20",
+      "m26",
+      "m4",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h15",
+      "a13.h21",
+      "a18.h20",
+      "a23.h16",
+      "a7.h6",
+      "a9.h14",
+      "m11",
+      "m13",
+      "m16",
+      "m20",
+      "m23",
+      "m6",
+      "m9"
+     ],
+     [
+      "a15.h3",
+      "a15.h5",
+      "a22.h22",
+      "a3.h17",
+      "a8.h10",
+      "a8.h9",
+      "m12",
+      "m13",
+      "m17",
+      "m2",
+      "m27",
+      "m3",
+      "m6"
+     ],
+     [
+      "a12.h1",
+      "a12.h17",
+      "a19.h3",
+      "a20.h5",
+      "a24.h5",
+      "a4.h0",
+      "m0",
+      "m17",
+      "m2",
+      "m23",
+      "m3",
+      "m5",
+      "m6"
+     ],
+     [
+      "a14.h13",
+      "a16.h14",
+      "a19.h4",
+      "a2.h7",
+      "a20.h12",
+      "a24.h4",
+      "m10",
+      "m2",
+      "m20",
+      "m23",
+      "m6",
+      "m7",
+      "m8"
+     ],
+     [
+      "a0.h8",
+      "a1.h18",
+      "a12.h20",
+      "a16.h14",
+      "a23.h0",
+      "a5.h17",
+      "m11",
+      "m14",
+      "m23",
+      "m3",
+      "m4",
+      "m5",
+      "m7"
+     ],
+     [
+      "a12.h6",
+      "a18.h18",
+      "a3.h23",
+      "a6.h21",
+      "a8.h11",
+      "a9.h2",
+      "m0",
+      "m1",
+      "m17",
+      "m2",
+      "m3",
+      "m6",
+      "m9"
+     ],
+     [
+      "a14.h19",
+      "a20.h9",
+      "a21.h20",
+      "a26.h17",
+      "a26.h18",
+      "a7.h4",
+      "m10",
+      "m12",
+      "m14",
+      "m16",
+      "m23",
+      "m3",
+      "m7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a0.h4",
+      "a16.h22",
+      "m0",
+      "m11",
+      "m13",
+      "m16",
+      "m17",
+      "m19",
+      "m22",
+      "m24",
+      "m25",
+      "m27",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.44052284955978394,
+   "witness_effect": 1.564776360988617,
+   "control_effects": {
+    "random": [
+     1.3540552854537964,
+     1.0486843585968018,
+     0.8024303913116455,
+     0.9461634755134583,
+     1.2601770162582397,
+     1.7236816883087158,
+     0.49808067083358765,
+     1.1646485328674316,
+     1.7694982886314392,
+     1.0167417526245117
+    ],
+    "top_attribution": [
+     1.8082462549209595
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 238.354218584951
+  },
+  "source|B|instrument|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "instrument",
+   "label": "instrument",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/instrument_v1_s0_results.json",
+   "clause": "arch_instrument(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_edge(C, V1, V2), pb_headtype(V2, previous_token), pb_port(V1, V0, q).",
+   "components": [
+    "a13.h6",
+    "a25.h23",
+    "a27.h0",
+    "m4",
+    "m7"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 444,
+   "controls": {
+    "random": [
+     [
+      "a10.h2",
+      "a20.h20",
+      "a8.h12",
+      "m22",
+      "m26"
+     ],
+     [
+      "a10.h16",
+      "a10.h17",
+      "a24.h23",
+      "m20",
+      "m6"
+     ],
+     [
+      "a13.h5",
+      "a20.h22",
+      "a22.h21",
+      "m19",
+      "m26"
+     ],
+     [
+      "a12.h10",
+      "a26.h0",
+      "a5.h13",
+      "m15",
+      "m17"
+     ],
+     [
+      "a17.h15",
+      "a26.h3",
+      "a3.h21",
+      "m10",
+      "m22"
+     ],
+     [
+      "a0.h13",
+      "a10.h7",
+      "a19.h13",
+      "m2",
+      "m23"
+     ],
+     [
+      "a0.h8",
+      "a4.h4",
+      "a9.h15",
+      "m14",
+      "m23"
+     ],
+     [
+      "a1.h4",
+      "a10.h13",
+      "a9.h20",
+      "m2",
+      "m20"
+     ],
+     [
+      "a1.h8",
+      "a19.h19",
+      "a8.h1",
+      "m10",
+      "m5"
+     ],
+     [
+      "a15.h9",
+      "a20.h18",
+      "a9.h11",
+      "m13",
+      "m8"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h18",
+      "a25.h21",
+      "a27.h14",
+      "m5",
+      "m8"
+     ],
+     [
+      "a13.h18",
+      "a25.h6",
+      "a27.h9",
+      "m3",
+      "m8"
+     ],
+     [
+      "a13.h14",
+      "a25.h20",
+      "a27.h8",
+      "m3",
+      "m6"
+     ],
+     [
+      "a13.h0",
+      "a25.h6",
+      "a27.h19",
+      "m5",
+      "m8"
+     ],
+     [
+      "a13.h8",
+      "a25.h21",
+      "a27.h12",
+      "m3",
+      "m6"
+     ],
+     [
+      "a13.h15",
+      "a25.h21",
+      "a27.h8",
+      "m3",
+      "m6"
+     ],
+     [
+      "a13.h19",
+      "a25.h20",
+      "a27.h13",
+      "m3",
+      "m6"
+     ],
+     [
+      "a13.h17",
+      "a25.h6",
+      "a27.h19",
+      "m3",
+      "m8"
+     ],
+     [
+      "a13.h11",
+      "a25.h7",
+      "a27.h9",
+      "m3",
+      "m6"
+     ],
+     [
+      "a13.h11",
+      "a25.h18",
+      "a27.h17",
+      "m5",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m16",
+      "m2",
+      "m20"
+     ]
+    ]
+   },
+   "circuit_cnp": 3.8180475533008575,
+   "witness_effect": 0.6659896075725555,
+   "control_effects": {
+    "random": [
+     0.6184878349304199,
+     0.9267758727073669,
+     0.8652518391609192,
+     1.8130502104759216,
+     0.9606244564056396,
+     1.513106495141983,
+     1.7951109111309052,
+     3.1703503280878067,
+     0.7782575786113739,
+     1.2195246517658234
+    ],
+    "same_layer": [
+     0.43890267610549927,
+     1.1007744669914246,
+     0.9695226550102234,
+     0.4463980495929718,
+     0.8183912336826324,
+     0.8680990040302277,
+     1.2324682474136353,
+     1.1065769493579865,
+     0.8079153895378113,
+     0.24042341113090515
+    ],
+    "top_attribution": [
+     6.449157267808914
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 325.77183615323156
+  },
+  "source|B|ioi|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_headtype(V0, duplicate_token).",
+   "components": [
+    "a13.h14",
+    "a26.h23",
+    "a27.h15",
+    "a27.h17",
+    "a8.h8"
+   ],
+   "assignments": 4,
+   "truncated": false,
+   "n_components": 358,
+   "controls": {
+    "random": [
+     [
+      "a10.h14",
+      "a10.h15",
+      "a15.h10",
+      "a25.h8",
+      "a7.h21"
+     ],
+     [
+      "a12.h12",
+      "a13.h21",
+      "a15.h18",
+      "a16.h21",
+      "a6.h16"
+     ],
+     [
+      "a11.h15",
+      "a15.h11",
+      "a2.h20",
+      "a27.h7",
+      "a3.h23"
+     ],
+     [
+      "a11.h22",
+      "a13.h18",
+      "a26.h1",
+      "a6.h17",
+      "a8.h0"
+     ],
+     [
+      "a10.h1",
+      "a10.h8",
+      "a11.h22",
+      "a12.h23",
+      "a9.h2"
+     ],
+     [
+      "a11.h6",
+      "a14.h6",
+      "a19.h2",
+      "a21.h2",
+      "a9.h5"
+     ],
+     [
+      "a22.h3",
+      "a23.h9",
+      "a4.h11",
+      "a8.h19",
+      "a9.h16"
+     ],
+     [
+      "a12.h2",
+      "a16.h18",
+      "a25.h7",
+      "a9.h23",
+      "a9.h5"
+     ],
+     [
+      "a13.h1",
+      "a14.h14",
+      "a16.h20",
+      "a2.h18",
+      "a26.h7"
+     ],
+     [
+      "a10.h2",
+      "a12.h7",
+      "a16.h23",
+      "a3.h20",
+      "a6.h18"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h8",
+      "a26.h1",
+      "a27.h0",
+      "a27.h7",
+      "a8.h16"
+     ],
+     [
+      "a13.h6",
+      "a26.h20",
+      "a27.h11",
+      "a27.h16",
+      "a8.h12"
+     ],
+     [
+      "a13.h21",
+      "a26.h9",
+      "a27.h2",
+      "a27.h7",
+      "a8.h17"
+     ],
+     [
+      "a13.h6",
+      "a26.h1",
+      "a27.h16",
+      "a27.h6",
+      "a8.h22"
+     ],
+     [
+      "a13.h16",
+      "a26.h2",
+      "a27.h4",
+      "a27.h9",
+      "a8.h11"
+     ],
+     [
+      "a13.h1",
+      "a26.h7",
+      "a27.h21",
+      "a27.h7",
+      "a8.h11"
+     ],
+     [
+      "a13.h23",
+      "a26.h3",
+      "a27.h21",
+      "a27.h5",
+      "a8.h0"
+     ],
+     [
+      "a13.h1",
+      "a26.h10",
+      "a27.h11",
+      "a27.h2",
+      "a8.h11"
+     ],
+     [
+      "a13.h6",
+      "a26.h16",
+      "a27.h2",
+      "a27.h5",
+      "a8.h3"
+     ],
+     [
+      "a13.h6",
+      "a26.h0",
+      "a27.h1",
+      "a27.h2",
+      "a8.h13"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h4",
+      "a14.h8",
+      "a15.h18",
+      "a15.h20",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.2936866208910942,
+   "witness_effect": 1.4301662296056747,
+   "control_effects": {
+    "random": [
+     0.10868782550096512,
+     0.23256611078977585,
+     -0.11001206189393997,
+     -0.011584058403968811,
+     -0.02353455126285553,
+     -0.12175296992063522,
+     0.09890550374984741,
+     -0.2263868972659111,
+     0.05070507526397705,
+     0.009189166128635406
+    ],
+    "same_layer": [
+     -0.011795654892921448,
+     0.06600379198789597,
+     0.05218351632356644,
+     0.05536758899688721,
+     -0.001537129282951355,
+     -0.013051174581050873,
+     0.013628654181957245,
+     0.030894048511981964,
+     0.00910358875989914,
+     0.0407831147313118
+    ],
+    "top_attribution": [
+     2.135226011276245
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 364.04962890269235
+  },
+  "source|B|ioi|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V1, induction).",
+   "components": [
+    "a2.h16",
+    "a2.h17",
+    "a4.h14",
+    "a5.h6",
+    "a5.h8",
+    "a6.h16",
+    "a6.h17",
+    "a6.h9",
+    "a7.h2",
+    "m2",
+    "m4",
+    "m5",
+    "m6",
+    "m7"
+   ],
+   "assignments": 16,
+   "truncated": false,
+   "n_components": 358,
+   "controls": {
+    "random": [
+     [
+      "a1.h17",
+      "a11.h1",
+      "a12.h7",
+      "a15.h17",
+      "a16.h8",
+      "a21.h17",
+      "a26.h0",
+      "a7.h21",
+      "a7.h6",
+      "m10",
+      "m18",
+      "m21",
+      "m24",
+      "m25"
+     ],
+     [
+      "a10.h23",
+      "a11.h1",
+      "a11.h2",
+      "a11.h23",
+      "a12.h9",
+      "a14.h5",
+      "a27.h15",
+      "a8.h12",
+      "a8.h7",
+      "m11",
+      "m12",
+      "m18",
+      "m26",
+      "m3"
+     ],
+     [
+      "a10.h9",
+      "a12.h19",
+      "a26.h19",
+      "a27.h1",
+      "a27.h15",
+      "a3.h8",
+      "a4.h11",
+      "a5.h5",
+      "a8.h8",
+      "m11",
+      "m12",
+      "m14",
+      "m23",
+      "m8"
+     ],
+     [
+      "a11.h1",
+      "a12.h6",
+      "a13.h3",
+      "a15.h17",
+      "a15.h8",
+      "a16.h14",
+      "a20.h5",
+      "a26.h3",
+      "a8.h15",
+      "m0",
+      "m1",
+      "m16",
+      "m20",
+      "m25"
+     ],
+     [
+      "a10.h9",
+      "a12.h22",
+      "a13.h10",
+      "a14.h16",
+      "a16.h19",
+      "a2.h4",
+      "a21.h12",
+      "a27.h11",
+      "a9.h15",
+      "m10",
+      "m12",
+      "m21",
+      "m25",
+      "m27"
+     ],
+     [
+      "a11.h7",
+      "a12.h0",
+      "a12.h14",
+      "a13.h21",
+      "a14.h13",
+      "a14.h5",
+      "a16.h4",
+      "a20.h19",
+      "a26.h22",
+      "m1",
+      "m10",
+      "m19",
+      "m20",
+      "m3"
+     ],
+     [
+      "a12.h13",
+      "a12.h22",
+      "a13.h7",
+      "a14.h16",
+      "a18.h19",
+      "a27.h7",
+      "a7.h6",
+      "a9.h21",
+      "a9.h23",
+      "m0",
+      "m12",
+      "m21",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h17",
+      "a10.h14",
+      "a11.h19",
+      "a11.h9",
+      "a12.h7",
+      "a20.h11",
+      "a24.h5",
+      "a27.h6",
+      "a8.h9",
+      "m1",
+      "m13",
+      "m18",
+      "m19",
+      "m22"
+     ],
+     [
+      "a12.h10",
+      "a12.h21",
+      "a12.h3",
+      "a13.h21",
+      "a16.h22",
+      "a18.h11",
+      "a21.h17",
+      "a27.h3",
+      "a3.h11",
+      "m0",
+      "m1",
+      "m11",
+      "m17",
+      "m9"
+     ],
+     [
+      "a10.h15",
+      "a14.h4",
+      "a23.h11",
+      "a27.h10",
+      "a27.h21",
+      "a3.h21",
+      "a7.h1",
+      "a8.h22",
+      "a9.h5",
+      "m1",
+      "m19",
+      "m20",
+      "m22",
+      "m25"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h4",
+      "a14.h6",
+      "a14.h8",
+      "a15.h18",
+      "a15.h20",
+      "a17.h17",
+      "a18.h11",
+      "a18.h9",
+      "a19.h1",
+      "a24.h15",
+      "m0",
+      "m11",
+      "m12",
+      "m19"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.2936866208910942,
+   "witness_effect": 1.6524652168154716,
+   "control_effects": {
+    "random": [
+     0.5239585414528847,
+     1.812475897371769,
+     1.8499736785888672,
+     2.099387377500534,
+     1.0107630044221878,
+     1.3472260162234306,
+     2.0946088656783104,
+     0.6276729628443718,
+     2.1715587750077248,
+     0.3901907503604889
+    ],
+    "top_attribution": [
+     2.1675333827733994
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 207.20469461893663
+  },
+  "source|B|ioi|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_port(V0, V1, k).",
+   "components": [
+    "a14.h12",
+    "a15.h20",
+    "a16.h21",
+    "a17.h17",
+    "a18.h9",
+    "a26.h23",
+    "a5.h8"
+   ],
+   "assignments": 6,
+   "truncated": false,
+   "n_components": 358,
+   "controls": {
+    "random": [
+     [
+      "a10.h15",
+      "a11.h1",
+      "a12.h2",
+      "a16.h20",
+      "a21.h13",
+      "a9.h10",
+      "a9.h22"
+     ],
+     [
+      "a11.h1",
+      "a16.h19",
+      "a26.h7",
+      "a27.h1",
+      "a3.h20",
+      "a7.h0",
+      "a7.h16"
+     ],
+     [
+      "a11.h2",
+      "a11.h23",
+      "a24.h17",
+      "a26.h1",
+      "a27.h15",
+      "a5.h6",
+      "a9.h3"
+     ],
+     [
+      "a10.h11",
+      "a10.h16",
+      "a10.h4",
+      "a8.h17",
+      "a9.h17",
+      "a9.h2",
+      "a9.h4"
+     ],
+     [
+      "a12.h0",
+      "a13.h2",
+      "a14.h4",
+      "a16.h15",
+      "a18.h1",
+      "a20.h13",
+      "a3.h23"
+     ],
+     [
+      "a10.h4",
+      "a11.h9",
+      "a13.h22",
+      "a18.h19",
+      "a26.h2",
+      "a5.h5",
+      "a8.h0"
+     ],
+     [
+      "a10.h16",
+      "a10.h17",
+      "a13.h14",
+      "a2.h19",
+      "a26.h11",
+      "a26.h21",
+      "a5.h6"
+     ],
+     [
+      "a10.h12",
+      "a10.h19",
+      "a18.h1",
+      "a18.h11",
+      "a23.h1",
+      "a7.h23",
+      "a8.h0"
+     ],
+     [
+      "a10.h15",
+      "a14.h20",
+      "a18.h20",
+      "a19.h7",
+      "a22.h10",
+      "a6.h17",
+      "a7.h8"
+     ],
+     [
+      "a10.h12",
+      "a14.h7",
+      "a17.h15",
+      "a19.h2",
+      "a20.h11",
+      "a27.h2",
+      "a27.h6"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a14.h14",
+      "a15.h8",
+      "a16.h12",
+      "a17.h0",
+      "a18.h19",
+      "a26.h11",
+      "a5.h20"
+     ],
+     [
+      "a14.h18",
+      "a15.h18",
+      "a16.h20",
+      "a17.h6",
+      "a18.h20",
+      "a26.h21",
+      "a5.h4"
+     ],
+     [
+      "a14.h20",
+      "a15.h18",
+      "a16.h17",
+      "a17.h1",
+      "a18.h20",
+      "a26.h2",
+      "a5.h6"
+     ],
+     [
+      "a14.h7",
+      "a15.h18",
+      "a16.h22",
+      "a17.h2",
+      "a18.h10",
+      "a26.h18",
+      "a5.h9"
+     ],
+     [
+      "a14.h13",
+      "a15.h3",
+      "a16.h18",
+      "a17.h0",
+      "a18.h1",
+      "a26.h10",
+      "a5.h3"
+     ],
+     [
+      "a14.h4",
+      "a15.h11",
+      "a16.h20",
+      "a17.h1",
+      "a18.h1",
+      "a26.h20",
+      "a5.h13"
+     ],
+     [
+      "a14.h13",
+      "a15.h19",
+      "a16.h18",
+      "a17.h15",
+      "a18.h1",
+      "a26.h11",
+      "a5.h3"
+     ],
+     [
+      "a14.h15",
+      "a15.h17",
+      "a16.h16",
+      "a17.h1",
+      "a18.h10",
+      "a26.h19",
+      "a5.h4"
+     ],
+     [
+      "a14.h7",
+      "a15.h18",
+      "a16.h23",
+      "a17.h15",
+      "a18.h20",
+      "a26.h18",
+      "a5.h3"
+     ],
+     [
+      "a14.h16",
+      "a15.h19",
+      "a16.h4",
+      "a17.h6",
+      "a18.h1",
+      "a26.h0",
+      "a5.h5"
+     ]
+    ],
+    "same_type": [
+     [
+      "a14.h20",
+      "a14.h5",
+      "a15.h9",
+      "a17.h2",
+      "a2.h17",
+      "a20.h9",
+      "a22.h3"
+     ],
+     [
+      "a14.h11",
+      "a14.h7",
+      "a15.h17",
+      "a19.h1",
+      "a19.h6",
+      "a2.h16",
+      "a22.h11"
+     ],
+     [
+      "a14.h13",
+      "a14.h15",
+      "a16.h17",
+      "a18.h20",
+      "a19.h6",
+      "a2.h16",
+      "a26.h1"
+     ],
+     [
+      "a15.h17",
+      "a15.h18",
+      "a15.h9",
+      "a16.h22",
+      "a19.h2",
+      "a2.h17",
+      "a27.h21"
+     ],
+     [
+      "a14.h10",
+      "a14.h6",
+      "a15.h10",
+      "a16.h4",
+      "a19.h8",
+      "a2.h16",
+      "a26.h10"
+     ],
+     [
+      "a15.h17",
+      "a16.h22",
+      "a16.h4",
+      "a17.h1",
+      "a17.h15",
+      "a2.h17",
+      "a27.h0"
+     ],
+     [
+      "a15.h11",
+      "a15.h5",
+      "a16.h11",
+      "a16.h22",
+      "a18.h19",
+      "a2.h16",
+      "a27.h15"
+     ],
+     [
+      "a14.h16",
+      "a14.h20",
+      "a14.h4",
+      "a15.h19",
+      "a16.h4",
+      "a27.h7",
+      "a5.h6"
+     ],
+     [
+      "a14.h14",
+      "a14.h5",
+      "a15.h19",
+      "a18.h20",
+      "a19.h2",
+      "a2.h16",
+      "a27.h6"
+     ],
+     [
+      "a14.h7",
+      "a15.h10",
+      "a15.h17",
+      "a19.h2",
+      "a2.h17",
+      "a20.h9",
+      "a25.h7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h4",
+      "a14.h8",
+      "a15.h18",
+      "a15.h20",
+      "a17.h17",
+      "a24.h15",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.2936866208910942,
+   "witness_effect": 1.961649276316166,
+   "control_effects": {
+    "random": [
+     0.12573768943548203,
+     0.02260754257440567,
+     0.04482785612344742,
+     0.028280489146709442,
+     0.043448448181152344,
+     0.040076278150081635,
+     1.2558817341923714,
+     -1.0990524962544441,
+     0.05466650426387787,
+     -0.3142285570502281
+    ],
+    "same_layer": [
+     -0.03303499519824982,
+     0.3595181703567505,
+     0.1147376149892807,
+     0.12966250628232956,
+     -0.06098588556051254,
+     0.00561176985502243,
+     -0.29851216822862625,
+     0.3510371744632721,
+     -0.29197876155376434,
+     0.010227963328361511
+    ],
+    "same_type": [
+     0.08250826597213745,
+     0.4180104583501816,
+     -0.048368893563747406,
+     0.008285202085971832,
+     0.0650765523314476,
+     -0.1849067583680153,
+     -0.08328012377023697,
+     0.043859995901584625,
+     -0.17609383910894394,
+     -0.37213875353336334
+    ],
+    "top_attribution": [
+     2.138461649417877
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 522.806843730621
+  },
+  "source|B|ioi|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "ioi",
+   "label": "ioi",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "arch_ioi(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_headtype(V0, induction), pb_headtype(V1, induction).",
+   "components": [
+    "a18.h10",
+    "a18.h11",
+    "a21.h20",
+    "a23.h10"
+   ],
+   "assignments": 5,
+   "truncated": false,
+   "n_components": 358,
+   "controls": {
+    "random": [
+     [
+      "a10.h1",
+      "a5.h8",
+      "a8.h15",
+      "a8.h5"
+     ],
+     [
+      "a11.h19",
+      "a13.h18",
+      "a15.h10",
+      "a3.h11"
+     ],
+     [
+      "a15.h8",
+      "a26.h18",
+      "a7.h6",
+      "a9.h17"
+     ],
+     [
+      "a13.h4",
+      "a23.h1",
+      "a26.h20",
+      "a26.h7"
+     ],
+     [
+      "a0.h7",
+      "a11.h14",
+      "a13.h15",
+      "a8.h15"
+     ],
+     [
+      "a13.h3",
+      "a14.h11",
+      "a27.h9",
+      "a7.h6"
+     ],
+     [
+      "a15.h10",
+      "a21.h12",
+      "a27.h4",
+      "a6.h18"
+     ],
+     [
+      "a14.h13",
+      "a17.h15",
+      "a21.h18",
+      "a24.h5"
+     ],
+     [
+      "a12.h7",
+      "a15.h20",
+      "a16.h20",
+      "a8.h5"
+     ],
+     [
+      "a1.h20",
+      "a19.h7",
+      "a20.h13",
+      "a23.h21"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a18.h1",
+      "a18.h20",
+      "a21.h12",
+      "a23.h21"
+     ],
+     [
+      "a18.h1",
+      "a18.h9",
+      "a21.h2",
+      "a23.h9"
+     ],
+     [
+      "a18.h1",
+      "a18.h20",
+      "a21.h14",
+      "a23.h1"
+     ],
+     [
+      "a18.h1",
+      "a18.h20",
+      "a21.h12",
+      "a23.h21"
+     ],
+     [
+      "a18.h1",
+      "a18.h20",
+      "a21.h18",
+      "a23.h9"
+     ],
+     [
+      "a18.h19",
+      "a18.h20",
+      "a21.h17",
+      "a23.h2"
+     ],
+     [
+      "a18.h19",
+      "a18.h20",
+      "a21.h17",
+      "a23.h2"
+     ],
+     [
+      "a18.h1",
+      "a18.h9",
+      "a21.h12",
+      "a23.h1"
+     ],
+     [
+      "a18.h1",
+      "a18.h9",
+      "a21.h19",
+      "a23.h9"
+     ],
+     [
+      "a18.h20",
+      "a18.h9",
+      "a21.h14",
+      "a23.h11"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a13.h4",
+      "a15.h18",
+      "a15.h20",
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.2936866208910942,
+   "witness_effect": -0.7920073643326759,
+   "control_effects": {
+    "random": [
+     0.37099865823984146,
+     0.0539311021566391,
+     -0.14657478779554367,
+     0.13633174449205399,
+     0.04056870937347412,
+     0.027131997048854828,
+     0.006364747881889343,
+     -0.18450278788805008,
+     0.645714670419693,
+     0.10514157265424728
+    ],
+    "same_layer": [
+     0.0,
+     -1.205624297261238,
+     0.0,
+     0.0,
+     0.009279415011405945,
+     0.025661595165729523,
+     0.025661595165729523,
+     -1.2134477645158768,
+     -1.205624297261238,
+     -1.180395022034645
+    ],
+    "top_attribution": [
+     2.13403307646513
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 364.96050527505577
+  },
+  "source|B|location|gpt2": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "gpt2",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.75), pb_depth_ge(V1, 0.75), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_port(V1, V2, k), pb_strong(V1, V2).",
+   "components": [
+    "a21.h22",
+    "a23.h0",
+    "a24.h8",
+    "a25.h20",
+    "a25.h23",
+    "a27.h11",
+    "m21",
+    "m22",
+    "m24",
+    "m25",
+    "m26"
+   ],
+   "assignments": 9,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a11.h5",
+      "a14.h7",
+      "a2.h19",
+      "a2.h6",
+      "a27.h0",
+      "a9.h18",
+      "m14",
+      "m15",
+      "m20",
+      "m3",
+      "m4"
+     ],
+     [
+      "a0.h8",
+      "a14.h0",
+      "a15.h21",
+      "a18.h7",
+      "a3.h18",
+      "a8.h11",
+      "m0",
+      "m10",
+      "m16",
+      "m2",
+      "m5"
+     ],
+     [
+      "a0.h4",
+      "a10.h9",
+      "a12.h6",
+      "a19.h19",
+      "a19.h4",
+      "a9.h20",
+      "m13",
+      "m18",
+      "m19",
+      "m23",
+      "m5"
+     ],
+     [
+      "a11.h14",
+      "a12.h17",
+      "a14.h9",
+      "a15.h9",
+      "a18.h8",
+      "a9.h9",
+      "m1",
+      "m12",
+      "m15",
+      "m17",
+      "m4"
+     ],
+     [
+      "a11.h8",
+      "a16.h9",
+      "a22.h15",
+      "a24.h2",
+      "a7.h7",
+      "a8.h3",
+      "m13",
+      "m18",
+      "m20",
+      "m4",
+      "m7"
+     ],
+     [
+      "a19.h7",
+      "a20.h7",
+      "a24.h12",
+      "a4.h19",
+      "a7.h16",
+      "a9.h11",
+      "m0",
+      "m1",
+      "m11",
+      "m13",
+      "m4"
+     ],
+     [
+      "a11.h4",
+      "a19.h9",
+      "a27.h7",
+      "a3.h4",
+      "a5.h13",
+      "a5.h20",
+      "m14",
+      "m23",
+      "m3",
+      "m4",
+      "m6"
+     ],
+     [
+      "a13.h17",
+      "a13.h7",
+      "a13.h8",
+      "a24.h15",
+      "a3.h7",
+      "a4.h9",
+      "m19",
+      "m27",
+      "m3",
+      "m4",
+      "m9"
+     ],
+     [
+      "a12.h5",
+      "a20.h0",
+      "a26.h2",
+      "a4.h11",
+      "a4.h8",
+      "a8.h8",
+      "m0",
+      "m12",
+      "m17",
+      "m5",
+      "m7"
+     ],
+     [
+      "a10.h4",
+      "a12.h21",
+      "a2.h20",
+      "a24.h16",
+      "a5.h2",
+      "a9.h12",
+      "m10",
+      "m11",
+      "m15",
+      "m16",
+      "m19"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m18",
+      "m2",
+      "m20",
+      "m3",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5235390961170197,
+   "witness_effect": 0.8609926998615265,
+   "control_effects": {
+    "random": [
+     2.4233361184597015,
+     2.883639246225357,
+     1.2206023037433624,
+     1.5678926408290863,
+     1.3440409004688263,
+     3.108602821826935,
+     1.6682469248771667,
+     1.178203284740448,
+     2.759858578443527,
+     1.7933399677276611
+    ],
+    "top_attribution": [
+     3.142350524663925
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 183.91637724405155
+  },
+  "source|B|location|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_gap_ge(V0, V1, 0.25), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [
+    "a22.h23",
+    "a23.h0",
+    "a23.h20",
+    "a25.h20",
+    "a26.h7",
+    "m14",
+    "m15",
+    "m19"
+   ],
+   "assignments": 6,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a1.h18",
+      "a2.h7",
+      "a24.h16",
+      "a3.h11",
+      "a7.h13",
+      "m11",
+      "m22",
+      "m3"
+     ],
+     [
+      "a10.h4",
+      "a11.h11",
+      "a24.h15",
+      "a26.h3",
+      "a3.h1",
+      "m17",
+      "m4",
+      "m5"
+     ],
+     [
+      "a1.h1",
+      "a10.h8",
+      "a26.h14",
+      "a26.h2",
+      "a3.h10",
+      "m21",
+      "m25",
+      "m4"
+     ],
+     [
+      "a10.h13",
+      "a14.h9",
+      "a20.h23",
+      "a23.h10",
+      "a4.h16",
+      "m16",
+      "m2",
+      "m7"
+     ],
+     [
+      "a0.h13",
+      "a15.h23",
+      "a16.h1",
+      "a21.h14",
+      "a9.h2",
+      "m13",
+      "m4",
+      "m7"
+     ],
+     [
+      "a13.h11",
+      "a22.h16",
+      "a26.h3",
+      "a4.h7",
+      "a7.h6",
+      "m12",
+      "m25",
+      "m27"
+     ],
+     [
+      "a11.h4",
+      "a13.h4",
+      "a14.h20",
+      "a25.h6",
+      "a7.h12",
+      "m13",
+      "m2",
+      "m25"
+     ],
+     [
+      "a14.h19",
+      "a26.h13",
+      "a27.h18",
+      "a4.h11",
+      "a7.h15",
+      "m10",
+      "m13",
+      "m22"
+     ],
+     [
+      "a0.h17",
+      "a14.h16",
+      "a21.h14",
+      "a6.h0",
+      "a6.h2",
+      "m18",
+      "m24",
+      "m6"
+     ],
+     [
+      "a15.h20",
+      "a2.h0",
+      "a2.h4",
+      "a27.h6",
+      "a5.h21",
+      "m1",
+      "m13",
+      "m21"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a22.h13",
+      "a23.h16",
+      "a23.h2",
+      "a25.h6",
+      "a26.h2",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h21",
+      "a23.h14",
+      "a23.h16",
+      "a25.h23",
+      "a26.h2",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h15",
+      "a23.h14",
+      "a23.h16",
+      "a25.h23",
+      "a26.h4",
+      "m13",
+      "m16",
+      "m20"
+     ],
+     [
+      "a22.h14",
+      "a23.h1",
+      "a23.h16",
+      "a25.h19",
+      "a26.h3",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h21",
+      "a23.h1",
+      "a23.h17",
+      "a25.h7",
+      "a26.h19",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h17",
+      "a23.h16",
+      "a23.h23",
+      "a25.h6",
+      "a26.h13",
+      "m13",
+      "m16",
+      "m20"
+     ],
+     [
+      "a22.h16",
+      "a23.h1",
+      "a23.h16",
+      "a25.h8",
+      "a26.h14",
+      "m13",
+      "m16",
+      "m20"
+     ],
+     [
+      "a22.h21",
+      "a23.h17",
+      "a23.h2",
+      "a25.h23",
+      "a26.h20",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h13",
+      "a23.h10",
+      "a23.h17",
+      "a25.h7",
+      "a26.h14",
+      "m13",
+      "m16",
+      "m18"
+     ],
+     [
+      "a22.h15",
+      "a23.h1",
+      "a23.h17",
+      "a25.h6",
+      "a26.h3",
+      "m13",
+      "m16",
+      "m20"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m14",
+      "m15",
+      "m2",
+      "m20",
+      "m3",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5235390961170197,
+   "witness_effect": 2.1364901959896088,
+   "control_effects": {
+    "random": [
+     1.0753453373908997,
+     0.21336868405342102,
+     0.45049476623535156,
+     0.8646582365036011,
+     0.7736397981643677,
+     0.4910060465335846,
+     1.0151281654834747,
+     0.8827897906303406,
+     0.262937068939209,
+     1.203051507472992
+    ],
+    "same_layer": [
+     1.0434878170490265,
+     1.1267162263393402,
+     1.3394010066986084,
+     1.037268489599228,
+     1.0435308516025543,
+     1.3140164017677307,
+     1.3028307259082794,
+     1.1262861788272858,
+     1.044730395078659,
+     1.257060170173645
+    ],
+    "top_attribution": [
+     3.143048018217087
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 326.84631865890697
+  },
+  "source|B|location|Qwen2.50.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.50.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, induction), pb_port(V2, V0, v).",
+   "components": [
+    "a18.h1",
+    "a19.h3",
+    "a19.h7",
+    "a27.h0",
+    "m0",
+    "m10",
+    "m14",
+    "m15",
+    "m16",
+    "m18",
+    "m2",
+    "m20",
+    "m21",
+    "m27",
+    "m4",
+    "m8"
+   ],
+   "assignments": 56,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a0.h13",
+      "a11.h2",
+      "a14.h4",
+      "a24.h16",
+      "m1",
+      "m11",
+      "m17",
+      "m22",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m5",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a11.h22",
+      "a16.h19",
+      "a2.h4",
+      "a27.h9",
+      "m1",
+      "m11",
+      "m12",
+      "m13",
+      "m17",
+      "m19",
+      "m22",
+      "m23",
+      "m24",
+      "m26",
+      "m3",
+      "m7"
+     ],
+     [
+      "a18.h8",
+      "a2.h23",
+      "a27.h17",
+      "a4.h1",
+      "m1",
+      "m13",
+      "m17",
+      "m19",
+      "m22",
+      "m24",
+      "m25",
+      "m3",
+      "m5",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h20",
+      "a17.h2",
+      "a23.h16",
+      "a27.h23",
+      "m1",
+      "m11",
+      "m12",
+      "m17",
+      "m19",
+      "m24",
+      "m25",
+      "m26",
+      "m3",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a12.h17",
+      "a17.h6",
+      "a22.h15",
+      "a8.h8",
+      "m11",
+      "m13",
+      "m17",
+      "m19",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m3",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a19.h4",
+      "a26.h1",
+      "a3.h11",
+      "a3.h9",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m3",
+      "m5",
+      "m7",
+      "m9"
+     ],
+     [
+      "a0.h7",
+      "a13.h12",
+      "a16.h11",
+      "a23.h16",
+      "m1",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m22",
+      "m23",
+      "m24",
+      "m25",
+      "m5",
+      "m6",
+      "m9"
+     ],
+     [
+      "a14.h11",
+      "a15.h4",
+      "a20.h17",
+      "a7.h3",
+      "m1",
+      "m11",
+      "m13",
+      "m17",
+      "m19",
+      "m23",
+      "m24",
+      "m26",
+      "m5",
+      "m6",
+      "m7",
+      "m9"
+     ],
+     [
+      "a14.h6",
+      "a27.h17",
+      "a27.h3",
+      "a8.h21",
+      "m1",
+      "m13",
+      "m19",
+      "m22",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m3",
+      "m5",
+      "m6",
+      "m9"
+     ],
+     [
+      "a14.h15",
+      "a22.h16",
+      "a24.h16",
+      "a5.h20",
+      "m1",
+      "m11",
+      "m13",
+      "m22",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m3",
+      "m5",
+      "m6",
+      "m7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m2",
+      "m20",
+      "m3",
+      "m4",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5235390961170197,
+   "witness_effect": 3.16638320684433,
+   "control_effects": {
+    "random": [
+     1.7349043786525726,
+     2.682638108730316,
+     2.452506333589554,
+     2.4919177889823914,
+     2.324177473783493,
+     2.4058160185813904,
+     2.4434633255004883,
+     2.338515818119049,
+     2.395409435033798,
+     2.5296962559223175
+    ],
+    "top_attribution": [
+     3.1419657766819
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 184.47283416613936
+  },
+  "source|B|location|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "location",
+   "label": "location",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/location_v1_s0_results.json",
+   "clause": "arch_location(C) :- pb_depth_ge(V0, 0.25), pb_depth_le(V1, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, duplicate_token), pb_port(V1, V0, k).",
+   "components": [
+    "a13.h14",
+    "a8.h8",
+    "m0",
+    "m3",
+    "m7"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 455,
+   "controls": {
+    "random": [
+     [
+      "a8.h1",
+      "a9.h4",
+      "m1",
+      "m15",
+      "m19"
+     ],
+     [
+      "a0.h3",
+      "a27.h13",
+      "m16",
+      "m2",
+      "m5"
+     ],
+     [
+      "a10.h16",
+      "a19.h5",
+      "m21",
+      "m26",
+      "m6"
+     ],
+     [
+      "a15.h5",
+      "a17.h20",
+      "m12",
+      "m21",
+      "m9"
+     ],
+     [
+      "a22.h23",
+      "a7.h7",
+      "m15",
+      "m21",
+      "m22"
+     ],
+     [
+      "a19.h4",
+      "a9.h13",
+      "m23",
+      "m27",
+      "m6"
+     ],
+     [
+      "a10.h4",
+      "a27.h8",
+      "m16",
+      "m25",
+      "m5"
+     ],
+     [
+      "a12.h11",
+      "a4.h18",
+      "m16",
+      "m17",
+      "m4"
+     ],
+     [
+      "a23.h17",
+      "a7.h17",
+      "m1",
+      "m14",
+      "m27"
+     ],
+     [
+      "a20.h22",
+      "a20.h7",
+      "m12",
+      "m21",
+      "m6"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h5",
+      "a8.h23",
+      "m1",
+      "m2",
+      "m6"
+     ],
+     [
+      "a13.h7",
+      "a8.h15",
+      "m1",
+      "m2",
+      "m8"
+     ],
+     [
+      "a13.h5",
+      "a8.h21",
+      "m1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a13.h2",
+      "a8.h20",
+      "m1",
+      "m4",
+      "m6"
+     ],
+     [
+      "a13.h5",
+      "a8.h3",
+      "m1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a13.h21",
+      "a8.h23",
+      "m1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a13.h18",
+      "a8.h19",
+      "m1",
+      "m4",
+      "m8"
+     ],
+     [
+      "a13.h18",
+      "a8.h19",
+      "m1",
+      "m2",
+      "m6"
+     ],
+     [
+      "a13.h21",
+      "a8.h21",
+      "m1",
+      "m4",
+      "m6"
+     ],
+     [
+      "a13.h6",
+      "a8.h12",
+      "m1",
+      "m4",
+      "m6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m14",
+      "m2",
+      "m3"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5235390961170197,
+   "witness_effect": 3.0296113789081573,
+   "control_effects": {
+    "random": [
+     1.4161937236785889,
+     0.5668911337852478,
+     0.36421599984169006,
+     0.41932326555252075,
+     1.2116634845733643,
+     0.3469628095626831,
+     0.04272383451461792,
+     0.4931460916996002,
+     1.3004289865493774,
+     0.4882146716117859
+    ],
+    "same_layer": [
+     1.2196957170963287,
+     1.3512872159481049,
+     0.6254903078079224,
+     0.8029312789440155,
+     0.6280906200408936,
+     0.6085301041603088,
+     0.635606437921524,
+     1.222810298204422,
+     0.7979705631732941,
+     0.8077089786529541
+    ],
+    "top_attribution": [
+     3.1189894676208496
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 325.34827599534765
+  },
+  "source|B|path|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "path",
+   "label": "path",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/path_v1_s0_results.json",
+   "clause": "arch_path(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V1, current_token), pb_port(V2, V1, k).",
+   "components": [
+    "a12.h21",
+    "m2",
+    "m24",
+    "m3",
+    "m8",
+    "m9"
+   ],
+   "assignments": 4,
+   "truncated": false,
+   "n_components": 419,
+   "controls": {
+    "random": [
+     [
+      "a19.h3",
+      "m0",
+      "m16",
+      "m17",
+      "m18",
+      "m22"
+     ],
+     [
+      "a25.h6",
+      "m13",
+      "m14",
+      "m15",
+      "m25",
+      "m26"
+     ],
+     [
+      "a10.h2",
+      "m1",
+      "m16",
+      "m18",
+      "m19",
+      "m21"
+     ],
+     [
+      "a20.h0",
+      "m11",
+      "m15",
+      "m17",
+      "m20",
+      "m27"
+     ],
+     [
+      "a7.h0",
+      "m1",
+      "m10",
+      "m19",
+      "m20",
+      "m21"
+     ],
+     [
+      "a10.h16",
+      "m1",
+      "m10",
+      "m12",
+      "m17",
+      "m21"
+     ],
+     [
+      "a26.h0",
+      "m0",
+      "m14",
+      "m23",
+      "m4",
+      "m6"
+     ],
+     [
+      "a13.h6",
+      "m12",
+      "m14",
+      "m21",
+      "m5",
+      "m6"
+     ],
+     [
+      "a27.h8",
+      "m1",
+      "m10",
+      "m11",
+      "m18",
+      "m7"
+     ],
+     [
+      "a3.h21",
+      "m11",
+      "m15",
+      "m22",
+      "m23",
+      "m27"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h11",
+      "m1",
+      "m10",
+      "m23",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h7",
+      "m1",
+      "m10",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h17",
+      "m1",
+      "m10",
+      "m23",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h10",
+      "m1",
+      "m10",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h8",
+      "m1",
+      "m10",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h22",
+      "m1",
+      "m10",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h2",
+      "m1",
+      "m10",
+      "m25",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h7",
+      "m1",
+      "m10",
+      "m23",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h14",
+      "m1",
+      "m10",
+      "m23",
+      "m4",
+      "m7"
+     ],
+     [
+      "a12.h22",
+      "m1",
+      "m10",
+      "m23",
+      "m4",
+      "m7"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17"
+     ]
+    ]
+   },
+   "circuit_cnp": -0.15727853775024414,
+   "witness_effect": 0.2878420948982239,
+   "control_effects": {
+    "random": [
+     0.8153902590274811,
+     0.46550267934799194,
+     0.30744802951812744,
+     0.5684338212013245,
+     0.4130931794643402,
+     0.4998641312122345,
+     0.673664391040802,
+     0.2086559534072876,
+     0.6034836769104004,
+     0.4738839864730835
+    ],
+    "same_layer": [
+     0.4910265803337097,
+     0.4395715296268463,
+     0.4910265803337097,
+     0.44527068734169006,
+     0.44012364745140076,
+     0.44689661264419556,
+     0.4373762011528015,
+     0.491245299577713,
+     0.4910265803337097,
+     0.5024388134479523
+    ],
+    "top_attribution": [
+     0.6467671990394592
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 306.66452311119065
+  },
+  "source|B|source|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_depth_ge(V1, 0.75), pb_depth_le(V2, 0.5), pb_edge(C, V0, V2), pb_edge(C, V2, V1), pb_headtype(V2, previous_token), pb_port(V0, V2, q).",
+   "components": [
+    "a13.h6",
+    "a25.h7",
+    "a26.h18",
+    "a27.h6",
+    "m11",
+    "m22",
+    "m24",
+    "m25",
+    "m27",
+    "m7",
+    "m8"
+   ],
+   "assignments": 21,
+   "truncated": false,
+   "n_components": 430,
+   "controls": {
+    "random": [
+     [
+      "a0.h18",
+      "a10.h4",
+      "a16.h21",
+      "a6.h20",
+      "m1",
+      "m15",
+      "m26",
+      "m3",
+      "m5",
+      "m6",
+      "m9"
+     ],
+     [
+      "a10.h0",
+      "a11.h10",
+      "a12.h9",
+      "a16.h9",
+      "m14",
+      "m18",
+      "m21",
+      "m23",
+      "m26",
+      "m6",
+      "m9"
+     ],
+     [
+      "a19.h9",
+      "a4.h0",
+      "a9.h1",
+      "a9.h13",
+      "m1",
+      "m13",
+      "m15",
+      "m18",
+      "m2",
+      "m4",
+      "m6"
+     ],
+     [
+      "a1.h3",
+      "a19.h18",
+      "a27.h8",
+      "a5.h19",
+      "m10",
+      "m18",
+      "m19",
+      "m23",
+      "m3",
+      "m5",
+      "m6"
+     ],
+     [
+      "a17.h14",
+      "a22.h14",
+      "a25.h21",
+      "a3.h18",
+      "m12",
+      "m13",
+      "m15",
+      "m17",
+      "m4",
+      "m5",
+      "m9"
+     ],
+     [
+      "a11.h2",
+      "a12.h8",
+      "a22.h14",
+      "a3.h17",
+      "m0",
+      "m1",
+      "m10",
+      "m17",
+      "m2",
+      "m4",
+      "m6"
+     ],
+     [
+      "a10.h12",
+      "a13.h17",
+      "a18.h7",
+      "a7.h13",
+      "m1",
+      "m10",
+      "m16",
+      "m19",
+      "m3",
+      "m6",
+      "m9"
+     ],
+     [
+      "a11.h19",
+      "a18.h1",
+      "a27.h0",
+      "a8.h17",
+      "m12",
+      "m15",
+      "m16",
+      "m21",
+      "m26",
+      "m6",
+      "m9"
+     ],
+     [
+      "a11.h21",
+      "a13.h0",
+      "a14.h16",
+      "a27.h17",
+      "m1",
+      "m12",
+      "m14",
+      "m19",
+      "m26",
+      "m3",
+      "m9"
+     ],
+     [
+      "a1.h23",
+      "a11.h18",
+      "a23.h20",
+      "a3.h22",
+      "m0",
+      "m13",
+      "m16",
+      "m17",
+      "m18",
+      "m6",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m13",
+      "m14",
+      "m15",
+      "m19",
+      "m2",
+      "m20",
+      "m3",
+      "m4",
+      "m5"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9991020560264587,
+   "witness_effect": 0.9087124168872833,
+   "control_effects": {
+    "random": [
+     1.223476231098175,
+     0.8911169171333313,
+     1.2915061712265015,
+     0.7651684582233429,
+     1.0706852674484253,
+     1.7310501039028168,
+     1.1065255105495453,
+     0.7341595590114594,
+     1.2529501914978027,
+     1.3526804149150848
+    ],
+    "top_attribution": [
+     1.806271255016327
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 184.98396242363378
+  },
+  "source|B|source|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "source",
+   "label": "source",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/source_v1_s0_results.json",
+   "clause": "arch_source(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_headtype(V1, duplicate_token), pb_port(V0, V1, q), pb_type(V0, mlp).",
+   "components": [
+    "a13.h14",
+    "m11",
+    "m12"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 430,
+   "controls": {
+    "random": [
+     [
+      "a12.h11",
+      "m1",
+      "m20"
+     ],
+     [
+      "a9.h7",
+      "m27",
+      "m9"
+     ],
+     [
+      "a17.h6",
+      "m6",
+      "m9"
+     ],
+     [
+      "a9.h17",
+      "m23",
+      "m24"
+     ],
+     [
+      "a11.h8",
+      "m1",
+      "m23"
+     ],
+     [
+      "a14.h5",
+      "m14",
+      "m6"
+     ],
+     [
+      "a23.h23",
+      "m16",
+      "m22"
+     ],
+     [
+      "a13.h3",
+      "m3",
+      "m5"
+     ],
+     [
+      "a6.h23",
+      "m14",
+      "m7"
+     ],
+     [
+      "a8.h16",
+      "m24",
+      "m9"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h18",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h9",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h12",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h18",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h3",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h2",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h3",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h20",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h19",
+      "m10",
+      "m13"
+     ],
+     [
+      "a13.h3",
+      "m10",
+      "m13"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m14",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.9991020560264587,
+   "witness_effect": 0.5730209052562714,
+   "control_effects": {
+    "random": [
+     0.6146433353424072,
+     0.282982736825943,
+     0.18603423237800598,
+     0.141696035861969,
+     0.3022564947605133,
+     0.5243018269538879,
+     0.07490774989128113,
+     0.25955164432525635,
+     0.5575993061065674,
+     0.24643844366073608
+    ],
+    "same_layer": [
+     0.45814433693885803,
+     0.47105228900909424,
+     0.4447628855705261,
+     0.45814433693885803,
+     0.4584604799747467,
+     0.4584604799747467,
+     0.4584604799747467,
+     0.45314911007881165,
+     0.4584604799747467,
+     0.4584604799747467
+    ],
+    "top_attribution": [
+     1.5388013124465942
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 326.5464727571234
+  },
+  "source|B|sva|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_type(V0, attn), pb_type(V1, input).",
+   "components": [
+    "a23.h17"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 438,
+   "controls": {
+    "random": [
+     [
+      "a3.h12"
+     ],
+     [
+      "a26.h1"
+     ],
+     [
+      "a0.h20"
+     ],
+     [
+      "a3.h19"
+     ],
+     [
+      "a13.h20"
+     ],
+     [
+      "a24.h11"
+     ],
+     [
+      "a5.h3"
+     ],
+     [
+      "a10.h13"
+     ],
+     [
+      "a15.h12"
+     ],
+     [
+      "a15.h4"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a23.h23"
+     ],
+     [
+      "a23.h23"
+     ],
+     [
+      "a23.h20"
+     ],
+     [
+      "a23.h23"
+     ],
+     [
+      "a23.h15"
+     ],
+     [
+      "a23.h15"
+     ],
+     [
+      "a23.h0"
+     ],
+     [
+      "a23.h14"
+     ],
+     [
+      "a23.h16"
+     ],
+     [
+      "a23.h6"
+     ]
+    ],
+    "same_type": [
+     [
+      "a23.h6"
+     ],
+     [
+      "a24.h18"
+     ],
+     [
+      "a26.h19"
+     ],
+     [
+      "a27.h10"
+     ],
+     [
+      "a25.h20"
+     ],
+     [
+      "a26.h0"
+     ],
+     [
+      "a24.h10"
+     ],
+     [
+      "a25.h21"
+     ],
+     [
+      "a24.h8"
+     ],
+     [
+      "a24.h6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.4899577051401138,
+   "witness_effect": 1.9238891750574112,
+   "control_effects": {
+    "random": [
+     -0.006691604852676392,
+     0.0,
+     0.008370399475097656,
+     0.0,
+     0.0,
+     -0.00021804869174957275,
+     0.0,
+     -0.005814671516418457,
+     0.0,
+     0.002230048179626465
+    ],
+    "same_layer": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.35224510729312897,
+     -0.35224510729312897,
+     0.0009157806634902954,
+     0.0006420165300369263,
+     0.041222766041755676,
+     -0.0007096678018569946
+    ],
+    "same_type": [
+     -0.0007096678018569946,
+     0.0,
+     0.003929227590560913,
+     0.0,
+     0.0,
+     5.257129669189453e-05,
+     0.0,
+     -0.00017856061458587646,
+     -0.00022265315055847168,
+     -0.0013554543256759644
+    ],
+    "top_attribution": [
+     4.190319150686264
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 479.2854097872041
+  },
+  "source|B|sva|Llama3.21B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Llama3.21B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_le(V0, 0.25), pb_edge(C, V1, V0), pb_edge(C, V2, V1), pb_headtype(V0, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a0.h0",
+    "a0.h1",
+    "a0.h13",
+    "a0.h14",
+    "a0.h15",
+    "a0.h16",
+    "a0.h17",
+    "a0.h18",
+    "a0.h19",
+    "a0.h2",
+    "a0.h20",
+    "a0.h5",
+    "a0.h6",
+    "a0.h8",
+    "a1.h0",
+    "a1.h1",
+    "a1.h12",
+    "a1.h13",
+    "a1.h14",
+    "a1.h15",
+    "a1.h17",
+    "a1.h18",
+    "a1.h19",
+    "a1.h2",
+    "a1.h20",
+    "a1.h21",
+    "a1.h22",
+    "a1.h23",
+    "a1.h3",
+    "a1.h4",
+    "a1.h6",
+    "a1.h8",
+    "a1.h9",
+    "a2.h11",
+    "a2.h14",
+    "a2.h18",
+    "a2.h23",
+    "a3.h0",
+    "a3.h1",
+    "a3.h10",
+    "a3.h11",
+    "a3.h12",
+    "a3.h13",
+    "a3.h14",
+    "a3.h16",
+    "a3.h17",
+    "a3.h21",
+    "a3.h22",
+    "a3.h23",
+    "a3.h4",
+    "a3.h6",
+    "a3.h9",
+    "a4.h14",
+    "m0",
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "assignments": 83,
+   "truncated": false,
+   "n_components": 438,
+   "controls": {
+    "random": [
+     [
+      "a1.h10",
+      "a10.h13",
+      "a10.h16",
+      "a11.h9",
+      "a13.h13",
+      "a13.h20",
+      "a14.h14",
+      "a14.h19",
+      "a14.h23",
+      "a15.h10",
+      "a15.h8",
+      "a15.h9",
+      "a18.h16",
+      "a18.h9",
+      "a2.h13",
+      "a2.h3",
+      "a2.h4",
+      "a20.h7",
+      "a21.h0",
+      "a22.h17",
+      "a22.h7",
+      "a23.h0",
+      "a23.h16",
+      "a24.h16",
+      "a25.h1",
+      "a25.h20",
+      "a26.h1",
+      "a26.h20",
+      "a27.h16",
+      "a27.h21",
+      "a27.h23",
+      "a27.h3",
+      "a4.h1",
+      "a4.h13",
+      "a4.h9",
+      "a5.h12",
+      "a5.h14",
+      "a5.h15",
+      "a5.h2",
+      "a5.h3",
+      "a6.h15",
+      "a6.h23",
+      "a6.h6",
+      "a7.h1",
+      "a7.h13",
+      "a7.h2",
+      "a7.h23",
+      "a8.h13",
+      "a8.h19",
+      "a8.h4",
+      "a8.h9",
+      "a9.h13",
+      "a9.h8",
+      "m17",
+      "m4",
+      "m5",
+      "m8"
+     ],
+     [
+      "a0.h4",
+      "a1.h10",
+      "a1.h7",
+      "a10.h12",
+      "a11.h18",
+      "a11.h22",
+      "a11.h9",
+      "a12.h23",
+      "a13.h11",
+      "a13.h12",
+      "a14.h11",
+      "a14.h18",
+      "a14.h4",
+      "a15.h15",
+      "a17.h6",
+      "a18.h5",
+      "a18.h7",
+      "a18.h8",
+      "a19.h9",
+      "a2.h0",
+      "a2.h12",
+      "a20.h13",
+      "a20.h5",
+      "a20.h6",
+      "a21.h10",
+      "a21.h11",
+      "a22.h14",
+      "a24.h10",
+      "a24.h18",
+      "a24.h23",
+      "a25.h21",
+      "a26.h0",
+      "a26.h14",
+      "a26.h19",
+      "a26.h7",
+      "a27.h4",
+      "a3.h15",
+      "a3.h7",
+      "a4.h11",
+      "a4.h8",
+      "a5.h2",
+      "a5.h20",
+      "a5.h21",
+      "a5.h9",
+      "a6.h12",
+      "a7.h11",
+      "a7.h20",
+      "a7.h7",
+      "a8.h11",
+      "a8.h12",
+      "a8.h4",
+      "a9.h18",
+      "a9.h4",
+      "m11",
+      "m12",
+      "m5",
+      "m7"
+     ],
+     [
+      "a1.h7",
+      "a10.h17",
+      "a10.h21",
+      "a10.h7",
+      "a11.h0",
+      "a11.h8",
+      "a11.h9",
+      "a12.h12",
+      "a12.h21",
+      "a13.h12",
+      "a13.h8",
+      "a14.h20",
+      "a14.h5",
+      "a15.h11",
+      "a15.h15",
+      "a15.h16",
+      "a15.h3",
+      "a15.h8",
+      "a16.h1",
+      "a16.h18",
+      "a17.h7",
+      "a18.h16",
+      "a18.h9",
+      "a19.h1",
+      "a19.h2",
+      "a19.h5",
+      "a19.h7",
+      "a20.h14",
+      "a20.h6",
+      "a21.h22",
+      "a21.h4",
+      "a23.h2",
+      "a23.h23",
+      "a25.h19",
+      "a26.h1",
+      "a26.h13",
+      "a26.h17",
+      "a26.h18",
+      "a27.h17",
+      "a27.h19",
+      "a27.h20",
+      "a4.h10",
+      "a4.h3",
+      "a4.h7",
+      "a5.h16",
+      "a5.h2",
+      "a6.h11",
+      "a7.h6",
+      "a8.h19",
+      "a8.h4",
+      "a9.h16",
+      "a9.h17",
+      "a9.h5",
+      "m10",
+      "m11",
+      "m12",
+      "m25"
+     ],
+     [
+      "a0.h3",
+      "a1.h7",
+      "a10.h0",
+      "a10.h12",
+      "a11.h11",
+      "a11.h14",
+      "a11.h2",
+      "a12.h13",
+      "a12.h21",
+      "a12.h23",
+      "a12.h6",
+      "a13.h13",
+      "a14.h23",
+      "a14.h5",
+      "a15.h4",
+      "a17.h0",
+      "a18.h17",
+      "a18.h22",
+      "a18.h7",
+      "a18.h8",
+      "a18.h9",
+      "a19.h12",
+      "a19.h13",
+      "a20.h1",
+      "a20.h6",
+      "a21.h10",
+      "a21.h23",
+      "a21.h4",
+      "a24.h1",
+      "a24.h18",
+      "a24.h7",
+      "a26.h10",
+      "a26.h12",
+      "a26.h19",
+      "a26.h7",
+      "a27.h10",
+      "a27.h17",
+      "a27.h20",
+      "a27.h5",
+      "a4.h11",
+      "a4.h19",
+      "a4.h7",
+      "a5.h10",
+      "a5.h18",
+      "a6.h12",
+      "a6.h2",
+      "a6.h21",
+      "a6.h6",
+      "a7.h20",
+      "a7.h3",
+      "a8.h13",
+      "a8.h19",
+      "a9.h21",
+      "m11",
+      "m23",
+      "m24",
+      "m8"
+     ],
+     [
+      "a0.h4",
+      "a10.h12",
+      "a11.h10",
+      "a11.h22",
+      "a11.h9",
+      "a12.h7",
+      "a13.h17",
+      "a14.h10",
+      "a14.h17",
+      "a14.h18",
+      "a14.h5",
+      "a15.h15",
+      "a15.h16",
+      "a15.h3",
+      "a16.h20",
+      "a16.h8",
+      "a17.h16",
+      "a17.h21",
+      "a19.h5",
+      "a2.h8",
+      "a21.h0",
+      "a21.h10",
+      "a21.h20",
+      "a22.h15",
+      "a26.h10",
+      "a26.h12",
+      "a26.h20",
+      "a27.h4",
+      "a27.h5",
+      "a27.h6",
+      "a3.h15",
+      "a3.h2",
+      "a4.h1",
+      "a4.h13",
+      "a4.h15",
+      "a4.h17",
+      "a4.h2",
+      "a4.h7",
+      "a5.h19",
+      "a5.h4",
+      "a6.h21",
+      "a7.h23",
+      "a7.h5",
+      "a8.h11",
+      "a8.h13",
+      "a8.h19",
+      "a8.h20",
+      "a9.h14",
+      "a9.h17",
+      "a9.h18",
+      "a9.h21",
+      "a9.h4",
+      "a9.h6",
+      "m14",
+      "m25",
+      "m5",
+      "m9"
+     ],
+     [
+      "a0.h7",
+      "a10.h16",
+      "a10.h7",
+      "a11.h0",
+      "a11.h11",
+      "a11.h19",
+      "a11.h2",
+      "a13.h0",
+      "a13.h2",
+      "a13.h8",
+      "a14.h15",
+      "a14.h3",
+      "a15.h16",
+      "a15.h20",
+      "a15.h21",
+      "a16.h1",
+      "a16.h10",
+      "a17.h16",
+      "a17.h23",
+      "a18.h20",
+      "a18.h9",
+      "a19.h1",
+      "a19.h12",
+      "a19.h7",
+      "a2.h3",
+      "a2.h7",
+      "a20.h7",
+      "a21.h20",
+      "a21.h4",
+      "a22.h17",
+      "a24.h2",
+      "a24.h8",
+      "a25.h0",
+      "a25.h7",
+      "a27.h11",
+      "a27.h6",
+      "a4.h0",
+      "a4.h10",
+      "a4.h19",
+      "a4.h20",
+      "a4.h9",
+      "a5.h12",
+      "a5.h14",
+      "a5.h18",
+      "a5.h19",
+      "a6.h12",
+      "a6.h21",
+      "a6.h23",
+      "a6.h8",
+      "a7.h8",
+      "a8.h22",
+      "a9.h22",
+      "a9.h3",
+      "m18",
+      "m19",
+      "m20",
+      "m23"
+     ],
+     [
+      "a1.h7",
+      "a10.h10",
+      "a10.h13",
+      "a10.h21",
+      "a11.h0",
+      "a12.h13",
+      "a13.h0",
+      "a13.h10",
+      "a13.h14",
+      "a13.h21",
+      "a14.h15",
+      "a15.h8",
+      "a16.h18",
+      "a16.h19",
+      "a16.h9",
+      "a17.h0",
+      "a17.h22",
+      "a17.h6",
+      "a18.h21",
+      "a19.h0",
+      "a19.h9",
+      "a2.h17",
+      "a2.h7",
+      "a20.h17",
+      "a20.h5",
+      "a20.h7",
+      "a20.h8",
+      "a23.h14",
+      "a23.h23",
+      "a24.h9",
+      "a25.h0",
+      "a25.h3",
+      "a26.h3",
+      "a27.h23",
+      "a27.h6",
+      "a3.h7",
+      "a3.h8",
+      "a4.h10",
+      "a4.h7",
+      "a4.h9",
+      "a5.h18",
+      "a5.h19",
+      "a5.h4",
+      "a6.h21",
+      "a6.h22",
+      "a6.h8",
+      "a7.h11",
+      "a7.h17",
+      "a7.h2",
+      "a7.h9",
+      "a8.h13",
+      "a9.h0",
+      "a9.h16",
+      "m11",
+      "m19",
+      "m25",
+      "m27"
+     ],
+     [
+      "a11.h0",
+      "a11.h13",
+      "a11.h14",
+      "a11.h19",
+      "a12.h23",
+      "a12.h5",
+      "a12.h6",
+      "a13.h0",
+      "a13.h7",
+      "a13.h8",
+      "a14.h11",
+      "a15.h2",
+      "a16.h21",
+      "a17.h2",
+      "a17.h7",
+      "a18.h22",
+      "a18.h5",
+      "a19.h1",
+      "a19.h2",
+      "a19.h7",
+      "a2.h13",
+      "a2.h8",
+      "a20.h17",
+      "a20.h6",
+      "a21.h0",
+      "a21.h11",
+      "a23.h0",
+      "a23.h23",
+      "a24.h10",
+      "a24.h20",
+      "a24.h7",
+      "a25.h12",
+      "a25.h18",
+      "a25.h19",
+      "a25.h23",
+      "a26.h10",
+      "a27.h10",
+      "a27.h11",
+      "a27.h6",
+      "a27.h7",
+      "a4.h0",
+      "a4.h8",
+      "a5.h14",
+      "a5.h19",
+      "a5.h20",
+      "a6.h11",
+      "a6.h12",
+      "a6.h15",
+      "a6.h16",
+      "a7.h16",
+      "a7.h17",
+      "a8.h20",
+      "a9.h6",
+      "m21",
+      "m24",
+      "m5",
+      "m7"
+     ],
+     [
+      "a11.h10",
+      "a11.h20",
+      "a11.h9",
+      "a12.h7",
+      "a13.h20",
+      "a13.h21",
+      "a13.h6",
+      "a14.h10",
+      "a14.h12",
+      "a14.h20",
+      "a14.h3",
+      "a14.h4",
+      "a15.h11",
+      "a15.h18",
+      "a17.h13",
+      "a17.h8",
+      "a18.h21",
+      "a18.h23",
+      "a18.h9",
+      "a19.h0",
+      "a19.h3",
+      "a2.h8",
+      "a20.h12",
+      "a21.h0",
+      "a21.h18",
+      "a21.h9",
+      "a22.h17",
+      "a24.h11",
+      "a24.h9",
+      "a25.h1",
+      "a25.h18",
+      "a26.h0",
+      "a26.h12",
+      "a26.h18",
+      "a27.h18",
+      "a27.h19",
+      "a27.h7",
+      "a3.h7",
+      "a4.h1",
+      "a4.h12",
+      "a4.h16",
+      "a4.h9",
+      "a5.h15",
+      "a5.h2",
+      "a5.h21",
+      "a6.h12",
+      "a7.h1",
+      "a7.h15",
+      "a7.h8",
+      "a8.h17",
+      "a8.h9",
+      "a9.h18",
+      "a9.h7",
+      "m11",
+      "m12",
+      "m4",
+      "m6"
+     ],
+     [
+      "a10.h10",
+      "a11.h16",
+      "a11.h20",
+      "a12.h5",
+      "a13.h13",
+      "a13.h17",
+      "a13.h2",
+      "a13.h6",
+      "a14.h0",
+      "a14.h10",
+      "a14.h17",
+      "a14.h19",
+      "a14.h20",
+      "a14.h5",
+      "a14.h6",
+      "a15.h18",
+      "a15.h8",
+      "a17.h22",
+      "a2.h1",
+      "a2.h5",
+      "a20.h0",
+      "a20.h12",
+      "a20.h6",
+      "a20.h7",
+      "a23.h17",
+      "a24.h11",
+      "a24.h20",
+      "a25.h1",
+      "a25.h19",
+      "a25.h21",
+      "a26.h1",
+      "a26.h12",
+      "a26.h20",
+      "a26.h3",
+      "a27.h1",
+      "a27.h8",
+      "a3.h2",
+      "a3.h7",
+      "a4.h20",
+      "a4.h23",
+      "a4.h9",
+      "a5.h11",
+      "a5.h12",
+      "a5.h16",
+      "a5.h4",
+      "a6.h11",
+      "a6.h16",
+      "a6.h2",
+      "a7.h1",
+      "a8.h11",
+      "a8.h5",
+      "a9.h3",
+      "a9.h4",
+      "m16",
+      "m26",
+      "m27",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a0.h1",
+      "a0.h15",
+      "a0.h17",
+      "a1.h1",
+      "a12.h21",
+      "a13.h12",
+      "a14.h0",
+      "a14.h23",
+      "a14.h4",
+      "a15.h8",
+      "a16.h19",
+      "a19.h3",
+      "a19.h4",
+      "a21.h21",
+      "a21.h23",
+      "a22.h15",
+      "a23.h15",
+      "a23.h17",
+      "a27.h0",
+      "a27.h11",
+      "a27.h18",
+      "a27.h19",
+      "a27.h20",
+      "a27.h21",
+      "a3.h23",
+      "a4.h11",
+      "a6.h7",
+      "a8.h3",
+      "a9.h3",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m18",
+      "m19",
+      "m2",
+      "m20",
+      "m21",
+      "m22",
+      "m23",
+      "m24",
+      "m25",
+      "m26",
+      "m27",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.4899577051401138,
+   "witness_effect": 4.302570089697838,
+   "control_effects": {
+    "random": [
+     2.1445405930280685,
+     1.1454116702079773,
+     1.8404687196016312,
+     2.505623832345009,
+     1.8089309334754944,
+     0.8109760582447052,
+     3.2398007661104202,
+     0.9758748263120651,
+     1.4567411243915558,
+     3.1928924173116684
+    ],
+    "top_attribution": [
+     4.304362237453461
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 199.06045452458784
+  },
+  "source|B|sva|pythia14m": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia14m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.5), pb_edge(C, V0, V1), pb_edge(C, V1, V2), pb_headtype(V2, current_token), pb_strong(V0, V1), pb_strong(V1, V2).",
+   "components": [
+    "a15.h8",
+    "a16.h19",
+    "a19.h4",
+    "a21.h21",
+    "a21.h23",
+    "a22.h15",
+    "a22.h17",
+    "a23.h15",
+    "a23.h17",
+    "a27.h11",
+    "a27.h20",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25",
+    "m26"
+   ],
+   "assignments": 84,
+   "truncated": false,
+   "n_components": 438,
+   "controls": {
+    "random": [
+     [
+      "a13.h2",
+      "a14.h3",
+      "a14.h6",
+      "a15.h4",
+      "a16.h11",
+      "a17.h7",
+      "a22.h7",
+      "a24.h2",
+      "a27.h4",
+      "a3.h1",
+      "a4.h8",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m2",
+      "m27",
+      "m4",
+      "m6",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h17",
+      "a1.h8",
+      "a12.h7",
+      "a14.h17",
+      "a18.h6",
+      "a25.h20",
+      "a25.h4",
+      "a27.h17",
+      "a3.h13",
+      "a7.h11",
+      "a8.h3",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m27",
+      "m3",
+      "m5",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a1.h13",
+      "a1.h15",
+      "a10.h12",
+      "a23.h14",
+      "a24.h20",
+      "a25.h0",
+      "a26.h12",
+      "a3.h17",
+      "a8.h13",
+      "a8.h19",
+      "a9.h17",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m2",
+      "m27",
+      "m3",
+      "m6",
+      "m8",
+      "m9"
+     ],
+     [
+      "a13.h15",
+      "a14.h15",
+      "a15.h14",
+      "a24.h11",
+      "a26.h20",
+      "a27.h19",
+      "a4.h1",
+      "a4.h2",
+      "a4.h6",
+      "a7.h11",
+      "a9.h14",
+      "m0",
+      "m1",
+      "m11",
+      "m12",
+      "m13",
+      "m2",
+      "m27",
+      "m4",
+      "m5",
+      "m6",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h16",
+      "a13.h11",
+      "a13.h12",
+      "a14.h14",
+      "a14.h23",
+      "a16.h10",
+      "a26.h14",
+      "a5.h11",
+      "a6.h5",
+      "a9.h1",
+      "a9.h8",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m2",
+      "m3",
+      "m4",
+      "m6",
+      "m7"
+     ],
+     [
+      "a12.h23",
+      "a14.h5",
+      "a16.h11",
+      "a16.h21",
+      "a20.h12",
+      "a25.h4",
+      "a26.h9",
+      "a3.h17",
+      "a5.h1",
+      "a6.h7",
+      "a7.h8",
+      "m0",
+      "m1",
+      "m11",
+      "m13",
+      "m27",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a0.h1",
+      "a0.h20",
+      "a14.h9",
+      "a18.h13",
+      "a25.h18",
+      "a27.h1",
+      "a27.h3",
+      "a6.h21",
+      "a6.h22",
+      "a7.h20",
+      "a9.h4",
+      "m1",
+      "m12",
+      "m13",
+      "m19",
+      "m2",
+      "m27",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a1.h10",
+      "a12.h6",
+      "a14.h10",
+      "a14.h14",
+      "a15.h14",
+      "a22.h7",
+      "a3.h16",
+      "a4.h6",
+      "a4.h9",
+      "a5.h12",
+      "a6.h6",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m19",
+      "m2",
+      "m3",
+      "m4",
+      "m6",
+      "m7",
+      "m8",
+      "m9"
+     ],
+     [
+      "a10.h21",
+      "a12.h12",
+      "a19.h1",
+      "a20.h1",
+      "a21.h22",
+      "a23.h16",
+      "a26.h13",
+      "a27.h10",
+      "a4.h23",
+      "a6.h7",
+      "a9.h21",
+      "m0",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m2",
+      "m4",
+      "m6",
+      "m8",
+      "m9"
+     ],
+     [
+      "a10.h14",
+      "a14.h12",
+      "a14.h17",
+      "a16.h9",
+      "a17.h21",
+      "a17.h8",
+      "a2.h17",
+      "a20.h8",
+      "a26.h7",
+      "a3.h5",
+      "a9.h21",
+      "m1",
+      "m10",
+      "m11",
+      "m12",
+      "m13",
+      "m19",
+      "m27",
+      "m3",
+      "m5",
+      "m6",
+      "m8",
+      "m9"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "a16.h19",
+      "a21.h23",
+      "a23.h17",
+      "m0",
+      "m1",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m17",
+      "m2",
+      "m20",
+      "m21",
+      "m22",
+      "m24",
+      "m25",
+      "m26",
+      "m27",
+      "m3",
+      "m4",
+      "m5",
+      "m6"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.4899577051401138,
+   "witness_effect": 4.2586940079927444,
+   "control_effects": {
+    "random": [
+     4.271004006266594,
+     3.8182509392499924,
+     4.270896732807159,
+     4.272443875670433,
+     4.253556132316589,
+     4.275610476732254,
+     3.98876228928566,
+     4.254061818122864,
+     4.255630761384964,
+     3.9241340309381485
+    ],
+    "top_attribution": [
+     4.303953573107719
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 183.32308773789555
+  },
+  "source|B|sva|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_edge(C, V0, V1), pb_headtype(V0, previous_token), pb_headtype(V1, current_token).",
+   "components": [
+    "a0.h1",
+    "a27.h11"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 438,
+   "controls": {
+    "random": [
+     [
+      "a3.h11",
+      "a3.h14"
+     ],
+     [
+      "a17.h8",
+      "a3.h1"
+     ],
+     [
+      "a24.h6",
+      "a3.h4"
+     ],
+     [
+      "a0.h6",
+      "a13.h14"
+     ],
+     [
+      "a14.h12",
+      "a20.h13"
+     ],
+     [
+      "a26.h7",
+      "a7.h23"
+     ],
+     [
+      "a2.h11",
+      "a3.h22"
+     ],
+     [
+      "a24.h9",
+      "a25.h20"
+     ],
+     [
+      "a15.h14",
+      "a6.h22"
+     ],
+     [
+      "a0.h16",
+      "a8.h20"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a0.h14",
+      "a27.h7"
+     ],
+     [
+      "a0.h6",
+      "a27.h4"
+     ],
+     [
+      "a0.h16",
+      "a27.h8"
+     ],
+     [
+      "a0.h2",
+      "a27.h4"
+     ],
+     [
+      "a0.h16",
+      "a27.h1"
+     ],
+     [
+      "a0.h7",
+      "a27.h20"
+     ],
+     [
+      "a0.h3",
+      "a27.h0"
+     ],
+     [
+      "a0.h8",
+      "a27.h4"
+     ],
+     [
+      "a0.h16",
+      "a27.h5"
+     ],
+     [
+      "a0.h8",
+      "a27.h18"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m27"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.4899577051401138,
+   "witness_effect": 0.12205271422863007,
+   "control_effects": {
+    "random": [
+     0.005384400486946106,
+     0.00010873377323150635,
+     0.034450680017471313,
+     0.007590636610984802,
+     0.0703614205121994,
+     -0.0005123913288116455,
+     -0.018048405647277832,
+     0.0,
+     0.034577563405036926,
+     0.009165242314338684
+    ],
+    "same_layer": [
+     -0.00206950306892395,
+     0.0016178935766220093,
+     -0.00024193525314331055,
+     0.002390071749687195,
+     0.007162556052207947,
+     -0.2254582792520523,
+     0.05289681255817413,
+     0.0014191865921020508,
+     -0.0007279962301254272,
+     0.08273673057556152
+    ],
+    "top_attribution": [
+     4.229517012834549
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 390.57395077869296
+  },
+  "source|B|sva|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "sva",
+   "label": "sva",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/sva_v1_s0_results.json",
+   "clause": "arch_sva(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_headtype(V1, duplicate_token), pb_port(V1, V0, v).",
+   "components": [
+    "a13.h14",
+    "a27.h11"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 438,
+   "controls": {
+    "random": [
+     [
+      "a25.h7",
+      "a3.h4"
+     ],
+     [
+      "a27.h1",
+      "a3.h22"
+     ],
+     [
+      "a2.h23",
+      "a25.h0"
+     ],
+     [
+      "a12.h7",
+      "a14.h19"
+     ],
+     [
+      "a10.h18",
+      "a16.h18"
+     ],
+     [
+      "a1.h18",
+      "a16.h4"
+     ],
+     [
+      "a12.h22",
+      "a8.h12"
+     ],
+     [
+      "a17.h23",
+      "a21.h1"
+     ],
+     [
+      "a13.h12",
+      "a19.h5"
+     ],
+     [
+      "a27.h0",
+      "a8.h12"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a13.h11",
+      "a27.h6"
+     ],
+     [
+      "a13.h11",
+      "a27.h16"
+     ],
+     [
+      "a13.h10",
+      "a27.h0"
+     ],
+     [
+      "a13.h23",
+      "a27.h22"
+     ],
+     [
+      "a13.h1",
+      "a27.h21"
+     ],
+     [
+      "a13.h13",
+      "a27.h19"
+     ],
+     [
+      "a13.h6",
+      "a27.h1"
+     ],
+     [
+      "a13.h15",
+      "a27.h1"
+     ],
+     [
+      "a13.h1",
+      "a27.h7"
+     ],
+     [
+      "a13.h0",
+      "a27.h6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m27"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.4899577051401138,
+   "witness_effect": -0.002465173602104187,
+   "control_effects": {
+    "random": [
+     0.03599046170711517,
+     -0.010349705815315247,
+     -1.0877847671508789e-05,
+     0.017364904284477234,
+     -0.012538105249404907,
+     -0.0024481266736984253,
+     -0.010826393961906433,
+     0.0001652538776397705,
+     -0.030203908681869507,
+     0.05053979158401489
+    ],
+    "same_layer": [
+     0.005884319543838501,
+     0.004478901624679565,
+     0.05261792242527008,
+     0.0,
+     0.05128781497478485,
+     0.2216925472021103,
+     0.030268236994743347,
+     0.007408395409584045,
+     -0.0018661916255950928,
+     0.0014625191688537598
+    ],
+    "top_attribution": [
+     4.229517012834549
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 370.66331549501047
+  },
+  "source|B|time|gpt2large": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "gpt2large",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_edge(C, V1, V0), pb_strong(V1, V0), pb_type(V1, input).",
+   "components": [
+    "m24"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 470,
+   "controls": {
+    "random": [
+     [
+      "m2"
+     ],
+     [
+      "m3"
+     ],
+     [
+      "m5"
+     ],
+     [
+      "m1"
+     ],
+     [
+      "m0"
+     ],
+     [
+      "m8"
+     ],
+     [
+      "m22"
+     ],
+     [
+      "m8"
+     ],
+     [
+      "m10"
+     ],
+     [
+      "m26"
+     ]
+    ],
+    "same_layer": [
+     [
+      "m23"
+     ],
+     [
+      "m23"
+     ],
+     [
+      "m23"
+     ],
+     [
+      "m25"
+     ],
+     [
+      "m23"
+     ],
+     [
+      "m23"
+     ],
+     [
+      "m25"
+     ],
+     [
+      "m25"
+     ],
+     [
+      "m25"
+     ],
+     [
+      "m23"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5878616273403168,
+   "witness_effect": 0.40643683075904846,
+   "control_effects": {
+    "random": [
+     0.15365156531333923,
+     0.23472610116004944,
+     0.04827004671096802,
+     0.4509141147136688,
+     3.6648286283016205,
+     0.029697388410568237,
+     0.37536004185676575,
+     0.029697388410568237,
+     0.05589595437049866,
+     0.1394922137260437
+    ],
+    "same_layer": [
+     0.23041120171546936,
+     0.23041120171546936,
+     0.23041120171546936,
+     0.30344322323799133,
+     0.23041120171546936,
+     0.23041120171546936,
+     0.30344322323799133,
+     0.30344322323799133,
+     0.30344322323799133,
+     0.23041120171546936
+    ],
+    "top_attribution": [
+     3.6648286283016205
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 301.0990255801007
+  },
+  "source|B|time|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V0, V1), pb_edge(C, V2, V0), pb_headtype(V0, current_token), pb_port(V0, V1, v), pb_strong(V2, V0).",
+   "components": [
+    "a12.h21",
+    "a26.h18",
+    "a27.h11",
+    "a27.h3",
+    "a27.h9",
+    "m19",
+    "m20",
+    "m24",
+    "m9"
+   ],
+   "assignments": 10,
+   "truncated": false,
+   "n_components": 470,
+   "controls": {
+    "random": [
+     [
+      "a0.h13",
+      "a0.h18",
+      "a12.h1",
+      "a15.h20",
+      "a2.h2",
+      "m12",
+      "m15",
+      "m17",
+      "m23"
+     ],
+     [
+      "a17.h21",
+      "a17.h5",
+      "a27.h6",
+      "a5.h14",
+      "a6.h20",
+      "m13",
+      "m21",
+      "m25",
+      "m5"
+     ],
+     [
+      "a0.h17",
+      "a17.h14",
+      "a25.h3",
+      "a3.h17",
+      "a4.h10",
+      "m11",
+      "m15",
+      "m21",
+      "m5"
+     ],
+     [
+      "a15.h21",
+      "a17.h23",
+      "a18.h1",
+      "a25.h6",
+      "a5.h18",
+      "m14",
+      "m16",
+      "m18",
+      "m25"
+     ],
+     [
+      "a0.h1",
+      "a14.h16",
+      "a19.h3",
+      "a27.h6",
+      "a7.h23",
+      "m10",
+      "m13",
+      "m27",
+      "m3"
+     ],
+     [
+      "a1.h23",
+      "a11.h10",
+      "a26.h4",
+      "a6.h14",
+      "a7.h14",
+      "m25",
+      "m26",
+      "m3",
+      "m4"
+     ],
+     [
+      "a10.h15",
+      "a14.h17",
+      "a25.h12",
+      "a3.h8",
+      "a8.h23",
+      "m1",
+      "m15",
+      "m2",
+      "m6"
+     ],
+     [
+      "a14.h17",
+      "a21.h0",
+      "a24.h23",
+      "a27.h18",
+      "a3.h23",
+      "m10",
+      "m11",
+      "m14",
+      "m25"
+     ],
+     [
+      "a12.h1",
+      "a12.h10",
+      "a15.h16",
+      "a19.h5",
+      "a20.h22",
+      "m0",
+      "m14",
+      "m17",
+      "m3"
+     ],
+     [
+      "a12.h8",
+      "a19.h8",
+      "a22.h13",
+      "a25.h3",
+      "a7.h17",
+      "m18",
+      "m21",
+      "m6",
+      "m7"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h10",
+      "a26.h15",
+      "a27.h0",
+      "a27.h1",
+      "a27.h8",
+      "m10",
+      "m18",
+      "m21",
+      "m25"
+     ],
+     [
+      "a12.h7",
+      "a26.h14",
+      "a27.h10",
+      "a27.h18",
+      "a27.h2",
+      "m10",
+      "m18",
+      "m21",
+      "m25"
+     ],
+     [
+      "a12.h9",
+      "a26.h15",
+      "a27.h1",
+      "a27.h23",
+      "a27.h5",
+      "m18",
+      "m21",
+      "m25",
+      "m8"
+     ],
+     [
+      "a12.h12",
+      "a26.h19",
+      "a27.h10",
+      "a27.h19",
+      "a27.h6",
+      "m18",
+      "m21",
+      "m23",
+      "m8"
+     ],
+     [
+      "a12.h0",
+      "a26.h7",
+      "a27.h2",
+      "a27.h21",
+      "a27.h7",
+      "m18",
+      "m21",
+      "m23",
+      "m8"
+     ],
+     [
+      "a12.h12",
+      "a26.h2",
+      "a27.h0",
+      "a27.h18",
+      "a27.h6",
+      "m10",
+      "m18",
+      "m21",
+      "m25"
+     ],
+     [
+      "a12.h18",
+      "a26.h7",
+      "a27.h10",
+      "a27.h2",
+      "a27.h6",
+      "m18",
+      "m21",
+      "m25",
+      "m8"
+     ],
+     [
+      "a12.h18",
+      "a26.h1",
+      "a27.h2",
+      "a27.h5",
+      "a27.h8",
+      "m10",
+      "m18",
+      "m21",
+      "m25"
+     ],
+     [
+      "a12.h7",
+      "a26.h13",
+      "a27.h21",
+      "a27.h7",
+      "a27.h8",
+      "m10",
+      "m18",
+      "m21",
+      "m23"
+     ],
+     [
+      "a12.h0",
+      "a26.h17",
+      "a27.h19",
+      "a27.h23",
+      "a27.h8",
+      "m18",
+      "m21",
+      "m25",
+      "m8"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m11",
+      "m13",
+      "m14",
+      "m17",
+      "m19",
+      "m2",
+      "m20"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5878616273403168,
+   "witness_effect": 2.1835857629776,
+   "control_effects": {
+    "random": [
+     1.715606689453125,
+     2.4760771691799164,
+     1.1375919878482819,
+     1.6872521340847015,
+     2.780240833759308,
+     0.7907106578350067,
+     1.6339799463748932,
+     1.2200397551059723,
+     3.9587166607379913,
+     1.2793643176555634
+    ],
+    "same_layer": [
+     1.2406848967075348,
+     1.2519169747829437,
+     1.2096883952617645,
+     1.352376937866211,
+     1.4669182896614075,
+     1.2591218054294586,
+     1.325378030538559,
+     1.2215704023838043,
+     1.3837003409862518,
+     1.2257815897464752
+    ],
+    "top_attribution": [
+     4.175332069396973
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 303.49163702502847
+  },
+  "source|B|time|pythia410m": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "pythia410m",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.75), pb_depth_le(V0, 0.75), pb_edge(C, V1, V0), pb_edge(C, V2, V0), pb_headtype(V1, current_token), pb_type(V2, input).",
+   "components": [
+    "a12.h21",
+    "a21.h21",
+    "a21.h22"
+   ],
+   "assignments": 2,
+   "truncated": false,
+   "n_components": 470,
+   "controls": {
+    "random": [
+     [
+      "a11.h13",
+      "a27.h5",
+      "a9.h3"
+     ],
+     [
+      "a27.h14",
+      "a6.h7",
+      "a8.h11"
+     ],
+     [
+      "a1.h13",
+      "a10.h22",
+      "a24.h10"
+     ],
+     [
+      "a1.h23",
+      "a16.h19",
+      "a6.h9"
+     ],
+     [
+      "a26.h0",
+      "a6.h5",
+      "a9.h3"
+     ],
+     [
+      "a1.h15",
+      "a12.h9",
+      "a14.h17"
+     ],
+     [
+      "a11.h6",
+      "a4.h13",
+      "a6.h23"
+     ],
+     [
+      "a10.h20",
+      "a13.h20",
+      "a27.h6"
+     ],
+     [
+      "a0.h16",
+      "a0.h6",
+      "a17.h1"
+     ],
+     [
+      "a12.h23",
+      "a12.h9",
+      "a20.h20"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h7",
+      "a21.h1",
+      "a21.h3"
+     ],
+     [
+      "a12.h8",
+      "a21.h10",
+      "a21.h12"
+     ],
+     [
+      "a12.h7",
+      "a21.h0",
+      "a21.h2"
+     ],
+     [
+      "a12.h12",
+      "a21.h2",
+      "a21.h3"
+     ],
+     [
+      "a12.h9",
+      "a21.h12",
+      "a21.h16"
+     ],
+     [
+      "a12.h10",
+      "a21.h0",
+      "a21.h2"
+     ],
+     [
+      "a12.h8",
+      "a21.h0",
+      "a21.h16"
+     ],
+     [
+      "a12.h0",
+      "a21.h11",
+      "a21.h12"
+     ],
+     [
+      "a12.h1",
+      "a21.h16",
+      "a21.h9"
+     ],
+     [
+      "a12.h7",
+      "a21.h1",
+      "a21.h3"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m13"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5878616273403168,
+   "witness_effect": -0.013220816850662231,
+   "control_effects": {
+    "random": [
+     -0.010702669620513916,
+     0.0026437342166900635,
+     0.008346259593963623,
+     0.002040684223175049,
+     -0.03439733386039734,
+     -0.013100236654281616,
+     0.0010572373867034912,
+     0.005321502685546875,
+     -0.0007718503475189209,
+     -0.014927208423614502
+    ],
+    "same_layer": [
+     -0.005720704793930054,
+     0.002242147922515869,
+     -0.003089338541030884,
+     0.008166998624801636,
+     0.005928218364715576,
+     0.0021520256996154785,
+     0.010196000337600708,
+     0.0,
+     0.0068191587924957275,
+     -0.005720704793930054
+    ],
+    "top_attribution": [
+     4.19426766037941
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 318.5413745571859
+  },
+  "source|B|time|Qwen2.51.5B": {
+   "labels": "source",
+   "method": "B",
+   "task": "time",
+   "label": "time",
+   "source": "Qwen2.51.5B",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/time_v1_s0_results.json",
+   "clause": "arch_time(C) :- pb_depth_ge(V0, 0.25), pb_edge(C, V1, V0), pb_headtype(V0, current_token), pb_type(V1, input).",
+   "components": [
+    "a12.h21",
+    "a26.h18",
+    "a27.h11"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 470,
+   "controls": {
+    "random": [
+     [
+      "a14.h10",
+      "a26.h13",
+      "a3.h7"
+     ],
+     [
+      "a12.h18",
+      "a12.h23",
+      "a15.h9"
+     ],
+     [
+      "a10.h22",
+      "a17.h8",
+      "a21.h21"
+     ],
+     [
+      "a14.h17",
+      "a19.h14",
+      "a2.h18"
+     ],
+     [
+      "a15.h20",
+      "a26.h9",
+      "a3.h21"
+     ],
+     [
+      "a0.h19",
+      "a4.h16",
+      "a6.h4"
+     ],
+     [
+      "a25.h9",
+      "a26.h15",
+      "a3.h18"
+     ],
+     [
+      "a20.h17",
+      "a22.h17",
+      "a5.h11"
+     ],
+     [
+      "a10.h1",
+      "a11.h9",
+      "a26.h19"
+     ],
+     [
+      "a1.h14",
+      "a15.h9",
+      "a20.h22"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h7",
+      "a26.h14",
+      "a27.h6"
+     ],
+     [
+      "a12.h2",
+      "a26.h1",
+      "a27.h10"
+     ],
+     [
+      "a12.h9",
+      "a26.h4",
+      "a27.h20"
+     ],
+     [
+      "a12.h6",
+      "a26.h20",
+      "a27.h10"
+     ],
+     [
+      "a12.h12",
+      "a26.h0",
+      "a27.h22"
+     ],
+     [
+      "a12.h2",
+      "a26.h20",
+      "a27.h5"
+     ],
+     [
+      "a12.h12",
+      "a26.h6",
+      "a27.h14"
+     ],
+     [
+      "a12.h23",
+      "a26.h20",
+      "a27.h1"
+     ],
+     [
+      "a12.h8",
+      "a26.h9",
+      "a27.h21"
+     ],
+     [
+      "a12.h0",
+      "a26.h6",
+      "a27.h19"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m13"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.5878616273403168,
+   "witness_effect": -0.0415019690990448,
+   "control_effects": {
+    "random": [
+     0.0012751519680023193,
+     -0.021932512521743774,
+     -0.025739729404449463,
+     -0.011070221662521362,
+     -0.003586500883102417,
+     -0.004138737916946411,
+     0.0012699365615844727,
+     0.015929311513900757,
+     0.025363117456436157,
+     0.02264028787612915
+    ],
+    "same_layer": [
+     0.00802755355834961,
+     0.013229399919509888,
+     -0.016370922327041626,
+     0.004760473966598511,
+     -0.016526013612747192,
+     0.0011392831802368164,
+     0.00627368688583374,
+     -0.014012545347213745,
+     0.01113077998161316,
+     0.008201658725738525
+    ],
+    "top_attribution": [
+     4.19426766037941
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 301.81191502371803
+  },
+  "source|B|topic|pythia1b": {
+   "labels": "source",
+   "method": "B",
+   "task": "topic",
+   "label": "topic",
+   "source": "pythia1b",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/topic_v1_s0_results.json",
+   "clause": "arch_topic(C) :- pb_edge(C, V0, V1), pb_headtype(V1, current_token), pb_strong(V0, V1).",
+   "components": [
+    "a12.h21",
+    "a26.h18",
+    "a27.h11",
+    "m24",
+    "m26",
+    "m9"
+   ],
+   "assignments": 3,
+   "truncated": false,
+   "n_components": 430,
+   "controls": {
+    "random": [
+     [
+      "a13.h4",
+      "a24.h12",
+      "a3.h2",
+      "m10",
+      "m2",
+      "m21"
+     ],
+     [
+      "a10.h17",
+      "a7.h14",
+      "a7.h15",
+      "m13",
+      "m18",
+      "m19"
+     ],
+     [
+      "a19.h4",
+      "a25.h6",
+      "a6.h23",
+      "m10",
+      "m11",
+      "m13"
+     ],
+     [
+      "a0.h21",
+      "a12.h7",
+      "a5.h21",
+      "m14",
+      "m16",
+      "m2"
+     ],
+     [
+      "a2.h5",
+      "a25.h20",
+      "a4.h4",
+      "m19",
+      "m21",
+      "m23"
+     ],
+     [
+      "a17.h7",
+      "a24.h6",
+      "a8.h5",
+      "m0",
+      "m11",
+      "m21"
+     ],
+     [
+      "a15.h4",
+      "a16.h9",
+      "a6.h9",
+      "m1",
+      "m12",
+      "m21"
+     ],
+     [
+      "a11.h15",
+      "a12.h6",
+      "a9.h17",
+      "m17",
+      "m20",
+      "m27"
+     ],
+     [
+      "a1.h21",
+      "a4.h5",
+      "a4.h8",
+      "m16",
+      "m23",
+      "m6"
+     ],
+     [
+      "a20.h7",
+      "a22.h17",
+      "a27.h18",
+      "m10",
+      "m20",
+      "m3"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a12.h22",
+      "a26.h9",
+      "a27.h13",
+      "m10",
+      "m23",
+      "m27"
+     ],
+     [
+      "a12.h1",
+      "a26.h13",
+      "a27.h18",
+      "m25",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h23",
+      "a26.h13",
+      "a27.h2",
+      "m25",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h12",
+      "a26.h12",
+      "a27.h6",
+      "m25",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h17",
+      "a26.h6",
+      "a27.h20",
+      "m23",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h13",
+      "a26.h13",
+      "a27.h19",
+      "m10",
+      "m23",
+      "m27"
+     ],
+     [
+      "a12.h9",
+      "a26.h7",
+      "a27.h20",
+      "m25",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h12",
+      "a26.h13",
+      "a27.h3",
+      "m23",
+      "m27",
+      "m8"
+     ],
+     [
+      "a12.h7",
+      "a26.h7",
+      "a27.h5",
+      "m10",
+      "m25",
+      "m27"
+     ],
+     [
+      "a12.h17",
+      "a26.h14",
+      "a27.h2",
+      "m10",
+      "m25",
+      "m27"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0",
+      "m1",
+      "m14",
+      "m2",
+      "m3",
+      "m4"
+     ]
+    ]
+   },
+   "circuit_cnp": 0.6193028092384338,
+   "witness_effect": 0.4837048351764679,
+   "control_effects": {
+    "random": [
+     1.2694098055362701,
+     1.0408357977867126,
+     1.1811177134513855,
+     2.1892398297786713,
+     0.9363300204277039,
+     3.186713695526123,
+     1.454838365316391,
+     1.2147215604782104,
+     0.4215264618396759,
+     0.5718943774700165
+    ],
+    "same_layer": [
+     0.8324476778507233,
+     0.3656633794307709,
+     0.3461235761642456,
+     0.36046403646469116,
+     0.3759741187095642,
+     0.4191229045391083,
+     0.4188264310359955,
+     0.37301909923553467,
+     0.455657035112381,
+     0.37655046582221985
+    ],
+    "top_attribution": [
+     3.9683926105499268
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 307.214666724205
+  },
+  "chain|chain|ioi|H1": {
+   "labels": "chain",
+   "method": "chain",
+   "task": "ioi",
+   "label": "*",
+   "source": "H1",
+   "circuit": "analysis/v2/Llama3.23B-k4000_multi/results/ioi_v1_s0_results.json",
+   "clause": "h(C) :- pb_edge(C, V0, V1), pb_headtype(V1, induction), pb_type(V0, input).",
+   "components": [
+    "a5.h8"
+   ],
+   "assignments": 1,
+   "truncated": false,
+   "n_components": 358,
+   "controls": {
+    "random": [
+     [
+      "a10.h16"
+     ],
+     [
+      "a6.h14"
+     ],
+     [
+      "a20.h9"
+     ],
+     [
+      "a14.h12"
+     ],
+     [
+      "a11.h5"
+     ],
+     [
+      "a20.h5"
+     ],
+     [
+      "a27.h9"
+     ],
+     [
+      "a18.h10"
+     ],
+     [
+      "a16.h18"
+     ],
+     [
+      "a7.h16"
+     ]
+    ],
+    "same_layer": [
+     [
+      "a5.h6"
+     ],
+     [
+      "a5.h4"
+     ],
+     [
+      "a5.h3"
+     ],
+     [
+      "a5.h3"
+     ],
+     [
+      "a5.h5"
+     ],
+     [
+      "a5.h4"
+     ],
+     [
+      "a5.h6"
+     ],
+     [
+      "a5.h4"
+     ],
+     [
+      "a5.h20"
+     ],
+     [
+      "a5.h5"
+     ]
+    ],
+    "same_type": [
+     [
+      "a2.h17"
+     ],
+     [
+      "a2.h16"
+     ],
+     [
+      "a2.h16"
+     ],
+     [
+      "a2.h17"
+     ],
+     [
+      "a2.h17"
+     ],
+     [
+      "a2.h17"
+     ],
+     [
+      "a5.h6"
+     ],
+     [
+      "a5.h6"
+     ],
+     [
+      "a5.h6"
+     ],
+     [
+      "a5.h6"
+     ]
+    ],
+    "top_attribution": [
+     [
+      "m0"
+     ]
+    ]
+   },
+   "circuit_cnp": 1.2936866208910942,
+   "witness_effect": 0.36857813596725464,
+   "control_effects": {
+    "random": [
+     0.0,
+     0.0,
+     -0.03418385982513428,
+     0.2506396621465683,
+     -0.0023458749055862427,
+     0.001728348433971405,
+     0.004100926220417023,
+     0.2704992741346359,
+     0.00032464414834976196,
+     0.0
+    ],
+    "same_layer": [
+     0.044824592769145966,
+     0.0,
+     -0.07432731986045837,
+     -0.07432731986045837,
+     0.0,
+     0.0,
+     0.044824592769145966,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_type": [
+     0.0,
+     -0.005597233772277832,
+     -0.005597233772277832,
+     0.0,
+     0.0,
+     0.0,
+     0.044824592769145966,
+     0.044824592769145966,
+     0.044824592769145966,
+     0.044824592769145966
+    ],
+    "top_attribution": [
+     2.0667589753866196
+    ]
+   },
+   "status": "evaluated",
+   "seconds": 523.3562328349799
+  }
+ }
+}
