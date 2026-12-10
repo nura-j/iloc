@@ -9,6 +9,8 @@ Code and stored results for the paper "Circuits as Logical Hypotheses: A Represe
 
 **ILoC** (Inductive Logic for Circuits) learns logical hypotheses from discovered circuits by inductive logic programming over model-independent facts: component types, relative depth, connectivity and attention-head types. A learned hypothesis executes on a circuit of any model and returns the components that satisfy it, and containment certificates order hypotheses by generality.
 
+![Animation of the ILoC method](iloc_method.gif)
+
 ## Setup
 
 ```bash
